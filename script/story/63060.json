@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "さてさて、気になる勝敗の結果は？[tab]",
-  "en": "",
+  "en": "Well, well, and how did our big match turn out?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:2",
@@ -30,10 +30,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "なんと、フォッグ・すず組の圧勝でした！[tab]",
-  "en": "",
+  "en": "Would you believe it? A landslide win for Team Max and Suzu!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:3",
@@ -42,10 +42,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "え？　ビリはどこだって？[n]んなの、決まってんじゃん！",
-  "en": "",
+  "en": "Huh? Who came in last? Oh, like you even need to ask!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:4",
@@ -54,10 +54,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "おまえのせいだぞ！[tab][tab][tab]",
-  "en": "",
+  "en": "\"It's all your fault!\"",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:5",
@@ -66,10 +66,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "はいはい。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "\"Yes, yes.\"",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:6",
@@ -78,10 +78,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "ぼくの理論通りならぜったい勝ってた。[tab]",
-  "en": "",
+  "en": "\"If we'd followed my theory, we definitely would've won.\"",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:7",
@@ -90,10 +90,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "そうだな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "\"I suppose so.\"",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:8",
@@ -102,10 +102,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "おまえ、ぼくをバカにしてるだろ！？[tab]",
-  "en": "",
+  "en": "\"You're making fun of me, aren't you!?\"",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:9",
@@ -114,10 +114,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "いーや。",
-  "en": "",
+  "en": "\"Not aaat all.\"",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:10",
@@ -126,10 +126,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "……うしゃしゃしゃ。",
-  "en": "",
+  "en": "...Nyahaha!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63060:11",
@@ -138,9 +138,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "そいじゃ、まったねぇ！",
-  "en": "",
+  "en": "Well, see ya next time!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

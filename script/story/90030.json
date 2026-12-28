@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ワイール！　あのな、リッドなっ、[n]ファラのことなっ……。",
-  "en": "",
+  "en": "Hweel! You know what? What Reid think about Farah is...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "なっ、何を言い出すんだ、[n]突然っ……！　ぼくは、そんなっ！",
-  "en": "",
+  "en": "Wh-what are you saying, all of a sudden!? I would never...!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ん？　どうしたの？　リッド？",
-  "en": "",
+  "en": "Hm? What's the matter, Reid?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ったく……、[n]何言ってんだよ……。",
-  "en": "",
+  "en": "Sheesh... What're ya babblin' about...?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あのなっ、あのなっ……。",
-  "en": "",
+  "en": "You know, you know...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:6",
@@ -78,10 +78,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "もー……リッドったら、[n]ちょっと落ちつかなきゃダメだよ？",
-  "en": "",
+  "en": "Oh, honestly, Reid! You've gotta calm down a little, okay?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そっ、そうだぞっ……、[n]ぼくもまだ心の準備が……っ",
-  "en": "",
+  "en": "Th-that's right! I'm not mentally prepared for this yet, either...!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:8",
@@ -102,10 +102,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "はぁ……、[n]オマエも落ちつけって……。",
-  "en": "",
+  "en": "*Sigh*... You calm down too, will ya...?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90030:9",
@@ -114,9 +114,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あのなっ、ん～となっ☆",
-  "en": "",
+  "en": "You know, ummm, yes~",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

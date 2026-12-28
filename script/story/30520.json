@@ -6,9 +6,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮前",
-  "en": "",
+  "en": "Outside the Dorm",
   "max": 8,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  }
 ]

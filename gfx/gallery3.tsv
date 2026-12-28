@@ -1,0 +1,141 @@
+# Gallery art 1425-1456: handwritten production notes, redrawn over the paper colour.
+# 1433 ending layout (prologue art)
+1433	112,12,106,14	note	[Ending C-22]	clear=paper align=l size=13
+1433	87,184,28,13	note	in 3DCG	clear=paper turn=15 size=11 min=0.6
+# UNSURE 1433: the object in the note at Galenos ("..渡し") is illegible; only "handing over" is certain
+1433	361,170,41,15	note	hand-off	clear=paper turn=18 size=12
+# The yellow line (y 448-450) runs through the next two notes: rects stop above and below it.
+# UNSURE 1433: circled note at bottom left, read "yoru desu" (it's night); half hidden under the yellow line
+1433	120,443,11,5	note		clear=paper
+1433	134,446,5,2	note		clear=paper
+1433	123,451,25,7	note		clear=paper
+1433	130,458,18,3	note		clear=paper
+1433	120,451,4,6	note		clear=paper
+1433	124,452,28,11	note	Night	clear=none size=11 min=0.6
+# UNSURE 1433: two cut-off kana under the pin at the frame line are unreadable; "frame" is from what the pin points at
+1433	224,447,8,1	note		clear=paper
+1433	238,445,7,3	note		clear=paper
+1433	223,451,24,6	note		clear=paper
+1433	221,452,30,11	note	frame	clear=none size=11 min=0.6
+1436	462,123,50,19	note	Dark room	clear=paper size=13 dy=2
+# UNSURE 1436: the circled mark under the chair reads "kumi" (cel match line)
+1436	334,345,21,12	note		clear=left
+1436	331,343,28,14	note	match	clear=none size=13 fill=#181818
+# UNSURE 1439: green note at the top, read "usuku purasu?"
+1439	406,11,72,16	note	Add faintly?	clear=paper size=13 fill=#58b820
+# UNSURE 1439: green circled note at the lamp flame, read "hi, moe"
+1439	485,79,5,7	note		clear=paper
+1439	511,106,7,6	note		clear=paper
+1439	483,82,31,28	note	Fire,|burns	clear=paper size=12 fill=#58b820 min=0.6
+1439	479,118,28,26	note	Lamp|cel	clear=paper size=12
+1439	483,227,24,12	note	Cel	clear=paper size=12
+# UNSURE 1439: blue circled mark, read "kumi" (cel match line)
+1439	277,289,23,13	note	match	clear=paper size=12 fill=#2060e0 min=0.6
+# 1449 Aifread colour reference
+1449	176,0,20,6	note		clear=paper
+1449	322,6,57,15	note	Aifread	clear=paper turn=10 size=14
+1449	384,22,70,14	note	Pretty rough, but.	clear=paper size=12
+1449	412,46,84,36	note		clear=paper
+1449	427,82,60,11	note		clear=paper
+1449	434,93,50,10	note		clear=paper
+1449	413,47,83,36	note	The fluff is a bit|fuller than Chat's|(longer?).	clear=none align=l size=12
+1449	430,83,66,22	note	Chat's has|thinned a bit.	clear=none align=l size=12
+1449	165,76,66,20	note	On the flashy side	clear=paper size=12 min=0.6 dy=2
+# UNSURE 1449: faint blue note, read "piasu" (earring)
+1449	409,197,38,13	note	Earring	clear=paper turn=-90 size=12 fill=#80a8e8
+1449	442,195,55,28	note		clear=paper
+1449	481,222,15,9	note		clear=paper
+1449	442,195,56,37	note	Cape:|deep crimson,|or such	clear=none size=12 min=0.6
+1449	157,229,33,12	note	Beard	clear=paper align=l size=12
+1449	196,237,42,5	note		clear=paper
+1449	157,241,84,11	note	painted two-tone.	clear=paper align=l size=12
+1449	146,304,34,13	note	Base:	clear=paper align=l size=12
+1449	146,317,28,14	note	gray.	clear=paper align=l size=12
+# the struck-out first try (red, orange, yellowish red) is dropped; only the final wording is redrawn
+1449	145,350,30,12	note		clear=paper turn=12
+1449	145,361,36,11	note		clear=paper turn=12
+1449	145,372,44,12	note		clear=paper turn=12
+1449	146,383,42,13	note		clear=paper turn=12
+1449	145,397,54,35	note		clear=paper turn=10
+1449	170,390,16,10	note		clear=paper
+1449	196,418,14,10	note		clear=paper
+1449	145,424,40,14	note		clear=paper
+1449	146,431,73,19	note		clear=paper turn=14
+1449	145,383,74,67	note	Then orange|in other|shades:|reddish,|yellowish...|paint and see.	clear=none align=l size=12 min=0.6
+1449	231,424,34,29	note	Lines:|white	clear=paper size=13 fill=#80a8e8
+1449	269,432,46,14	note	Pale blue?	clear=paper turn=-8 size=11 min=0.6
+1449	316,431,124,42	note	Belly area: black|or blackish color,|dark navy, maybe??	clear=paper size=13
+# UNSURE 1449: faint pink note, "Chat's ..." with an unreadable second word
+1449	473,290,8,18	note		clear=paper
+1449	484,290,13,18	note		clear=paper
+1449	470,291,28,13	note	Chat's	clear=none size=11 fill=#d87090 min=0.6
+# 1452 Reid as a child
+1452	214,101,32,8	note		clear=#f8f8f8
+1452	200,63,46,5	note		clear=#f8f8f8
+1452	229,60,17,4	note		clear=#f8f8f8
+1452	152,66,100,38	note	Reid as a child|No. 2	clear=paper turn=4 size=17
+# 1453 Reid as a child, full body
+1453	294,151,27,24	note	Shirt:|black	clear=paper size=12 min=0.6
+1453	287,176,50,22	note	Armband?|white/black	clear=paper size=11 min=0.6
+1453	321,197,16,29	note		clear=paper
+1453	306,196,18,7	note		clear=paper
+1453	304,205,31,13	note	Belly	clear=none align=r size=12
+1453	298,230,38,21	note		clear=paper
+1453	285,230,54,22	note	White and|blue stripes	clear=none size=11 min=0.6
+1453	327,266,15,29	note		clear=paper
+1453	309,282,13,49	note		clear=paper
+1453	290,250,48,23	note	Flap:|light blue	clear=paper size=11 min=0.6
+1453	323,268,27,13	note	Pants	clear=none size=12 min=0.6 dy=2
+1453	294,298,44,24	note	Pants:|off-white	clear=paper size=12
+1453	273,319,23,12	note	black	clear=paper size=11 min=0.6
+1453	313,335,30,13	note	white	clear=paper size=12
+1453	292,358,64,17	note		clear=paper
+1453	340,355,18,6	note		clear=paper
+1453	352,358,12,10	note		clear=paper
+1453	312,374,46,16	note		clear=paper
+1453	275,349,25,13	note	Cord	clear=paper size=12 min=0.6
+1453	306,392,28,11	note	black	clear=paper size=11 valign=b
+1453	294,360,69,32	note	Brown (like|part of the|adult's glove?)	clear=none align=l valign=t size=11 min=0.6
+1453	310,405,32,12	note	gray	clear=paper size=12
+1453	458,179,17,29	note		clear=paper
+1453	459,186,30,13	note	Skin	clear=none size=12
+# 1454 Farah's winter wear 1
+# UNSURE 1454: top box, read "chest and sleeve ties, darker red than the waist (crimson?)"
+1454	249,35,74,31	note	Chest & sleeve|ties: darker red|(crimson?)	clear=paper turn=4 size=11 min=0.6
+1454	343,64,45,12	note	Inside hood:	clear=paper size=11 min=0.6
+1454	343,76,22,14	note	black	clear=paper size=11 min=0.6
+# UNSURE 1454: the small labels down the left side (first word, and the thing the darker red is compared with)
+1454	162,113,24,11	note	Cloth:	clear=paper size=11 min=0.6
+1454	167,130,15,14	note	red	clear=paper size=11 min=0.6
+1454	163,147,16,9	note		clear=paper
+1454	163,155,27,10	note		clear=paper
+1454	163,147,27,18	note	darker|red	clear=none align=l size=11 min=0.6
+1454	166,186,19,15	note	black	clear=paper size=11 min=0.6
+1454	374,166,18,27	note	light|blue|cord	clear=paper size=11 min=0.6
+# UNSURE 1454: the box at the bottom is barely legible (something, embroidery?, that should not stand out)
+1454	178,423,115,20	note	Something like this (embroidery?),|kept from standing out.	clear=paper size=11 min=0.6
+# 1455 Farah's winter wear 2
+1455	303,54,98,16	note	Farah. Rough.	clear=paper size=15
+1455	352,79,36,21	note	Cord:|black	clear=paper size=12
+1455	340,146,5,16	note		clear=paper
+1455	343,129,53,43	note	Collar pattern:|brown + yellow|+ green, or so?	clear=paper size=12 min=0.6
+1455	506,52,86,27	note	It may change|a little, though...	clear=paper size=12 min=0.6
+1455	500,95,46,17	note	Collar: black	clear=paper size=11 min=0.6
+1455	518,126,27,25	note	Color:|red or	clear=paper size=11 min=0.6
+1455	550,144,40,15	note	purple??	clear=paper align=l size=12
+1455	360,382,22,10	note		clear=paper
+1455	360,391,64,13	note		clear=paper
+1455	360,405,167,14	note		clear=paper
+1455	486,421,32,5	note		clear=paper
+1455	360,381,62,20	note	Line here?|Pattern?	clear=none align=l size=11 min=0.6
+1455	361,402,164,22	note	Some darkish color: black, deep|purple, dark brown or such...??	clear=none align=l size=11 min=0.6
+1455	169,411,117,25	note	Lining: same color as outside,|but darker in shadow.	clear=paper size=12 min=0.6
+# 1456 Farah with hair ornament
+1456	195,58,40,26	note	Farah|rough	clear=paper size=13
+1456	299,119,92,23	note		clear=paper
+1456	331,142,32,14	note		clear=paper
+1456	299,122,95,22	note	Ornament: made of|cloth etc.(?), braided	clear=none align=l size=11 min=0.6
+1456	330,143,62,12	note	in with cord	clear=none align=l size=11
+1456	351,188,27,11	note		clear=paper
+1456	345,187,36,13	note	Pattern	clear=none size=12
+1456	332,213,40,13	note	stitching	clear=paper turn=-90 size=12 min=0.6

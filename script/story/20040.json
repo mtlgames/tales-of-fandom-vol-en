@@ -6,10 +6,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "……昨日、またディムロスの夢を見たよ。[n]ここ一週間というもの、毎日だ。",
-  "en": "",
+  "en": "...Dreamt of Dymlos again last night. That's every day for a week now.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:1",
@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "おれの名を、何度も呼ぶんだよな。[n]スタン……聞こえるか、スタン……ってさ。",
-  "en": "",
+  "en": "He keeps calling my name. \"Stahn... can you hear me, Stahn...?\" Like that.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:2",
@@ -30,10 +30,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "リリスや、サラダもう少しくれんか。",
-  "en": "",
+  "en": "Lilith, my girl, could I have a bit more of that salad?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:3",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はい、ちょっと待ってね。",
-  "en": "",
+  "en": "Sure, just a second.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:4",
@@ -54,10 +54,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ふたりとも、おれの話聞いてる？",
-  "en": "",
+  "en": "Hey, are you two even listening to me?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:5",
@@ -66,10 +66,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "すまん、聞いとらんかった。",
-  "en": "",
+  "en": "Sorry, my boy. Wasn't listening.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:6",
@@ -78,10 +78,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "あのね。",
-  "en": "",
+  "en": "Oh, come on.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃん、のんびりしてる時間ないわよ。[n]今日は遠くまで、羊を連れて行くんでしょ？",
-  "en": "",
+  "en": "No dawdling, big brother. You're taking the sheep somewhere far today, right?",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:8",
@@ -102,10 +102,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "……とほほ。もういいよ、いいですよ。[n]どうせ誰もおれの話なんて。",
-  "en": "",
+  "en": "...Aw, man. Fine, forget it. Nobody ever listens to me anyway.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:9",
@@ -114,10 +114,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "そうそう、思い出した。[n]ボブのやつが、トマトを取りに来いだと。",
-  "en": "",
+  "en": "Oh, yes, now I remember. Bob says to come pick up some tomatoes.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あ、うれしいなー。[n]ボブおじさんの作るトマト、絶品だもんね。",
-  "en": "",
+  "en": "Oh, yay! Uncle Bob's tomatoes are absolutely the best, aren't they?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:11",
@@ -138,10 +138,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "…………。",
-  "en": "",
+  "en": "...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:12",
@@ -174,10 +174,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "行ってきまーす。",
-  "en": "",
+  "en": "I'm off, then!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:15",
@@ -186,10 +186,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "行ってらっしゃーい。",
-  "en": "",
+  "en": "Have a good daaay!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:16",
@@ -198,10 +198,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "さて、それじゃわたしもそろそろ、と。",
-  "en": "",
+  "en": "Well now, I'd best be on my way too, eh?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:17",
@@ -210,10 +210,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "おう、そういえば、もうすぐアレの日だの。[n]すっかり忘れていた。",
-  "en": "",
+  "en": "Oh, that's right, it's nearly that day, eh? Clean slipped my mind.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:18",
@@ -222,10 +222,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そうなのよ。どうしようかと思って。",
-  "en": "",
+  "en": "It sure is. I've been wondering what to do about it.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:19",
@@ -234,10 +234,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "何といっても今年は、特別じゃない？",
-  "en": "",
+  "en": "I mean, this year's extra special, isn't it?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "だから、お兄ちゃんが本当に喜ぶものを、",
-  "en": "",
+  "en": "So I want to give him something that'll make him really, truly happy,",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あげたいんだけど……。",
-  "en": "",
+  "en": "but I just don't know...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:22",
@@ -270,10 +270,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "あいつが本当に喜ぶもの、か。",
-  "en": "",
+  "en": "Something that'd make the boy really happy, eh?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:23",
@@ -282,10 +282,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "はて、何かのう。",
-  "en": "",
+  "en": "Hmm, now what might that be?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20040:24",

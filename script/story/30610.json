@@ -7,10 +7,10 @@
    300
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:0",
@@ -19,10 +19,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "はあ。[n]シルフの君……。[tab][tab][tab]",
-  "en": "",
+  "en": "Haah. Lord of the Sylphs...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "も～～～～！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh, come ooooon!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "人ひとりの運命がかかってるんだから[n]なんとか思い出してよぉ～～！[tab][tab]",
-  "en": "",
+  "en": "Somebody's whole fate is riding on this, so try to remember, pleeease!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:3",
@@ -55,10 +55,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "彼の口癖は、こう。[n]『恋は失われるが、愛はその逆』。[tab]",
-  "en": "",
+  "en": "His pet phrase is: \"Desire is lost, but love is the opposite.\"",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:4",
@@ -67,10 +67,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "ああ、シルフの君……。[tab][tab][tab]",
-  "en": "",
+  "en": "Ahh, Lord of the Sylphs...",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "もうっ！[n]じゃ、後始末はよろしくねっ！[tab][tab]",
-  "en": "",
+  "en": "Oh, honestly! Then I'll leave the cleaning up to you, okay!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……それにしても。[n]風の宮殿って、いったいどこの事？[tab]",
-  "en": "",
+  "en": "...Still. Where in the world is this Palace of the Winds?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:7",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "風……シルフ……？[tab][tab][tab]",
-  "en": "",
+  "en": "Wind... Sylph...?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30610:8",
@@ -115,9 +115,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うわーん！[n]キールに聴いてみたほうがいいのかな！？[tab]",
-  "en": "",
+  "en": "Waaah! Maybe I'd better ask Keele about it!?",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

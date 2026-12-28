@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "レイゼン家前",
-  "en": "",
+  "en": "Outside Leizen Manor",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いたたた……。[n]風が吹くなんてついてないや。[tab][tab]",
-  "en": "",
+  "en": "Owowow... Just my luck, a gust of wind had to come along.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "予定では、あの、[tab][tab][tab]",
-  "en": "",
+  "en": "The plan was, you know,",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ボスがいるっぽい感じの塔のてっぺんに[n]かっこよく着陸するはずだったんだけどな。",
-  "en": "",
+  "en": "to land in style on top of that tower, the one that just screams \"boss.\"",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "まあ、塀を乗り越えられただけで[n]良しとしておこう。前向き前向き！[tab]",
-  "en": "",
+  "en": "Well, I made it over the wall, so let's call that good. Think positive!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだ、いまの音は！[tab][tab][tab]",
-  "en": "",
+  "en": "Hey, what was that noise!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "まずいっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Uh-oh!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "曲者だ！[n]出会え、出会え―っ！[tab][tab][tab]",
-  "en": "",
+  "en": "Intruder! To arms! To aaarms!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "捕まるもんですか！[n]かけっこには自信あるんだから。[tab][tab]",
-  "en": "",
+  "en": "Like I'd let you catch me! I happen to be pretty good at running.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "子供の頃、私においつけるのは[tab][tab]",
-  "en": "",
+  "en": "When I was a kid, about the only one who could keep up with me",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "近所の意地悪おばさんちの[n]黒い犬くらいだった――[tab][tab][tab]",
-  "en": "",
+  "en": "was that black dog that belonged to the mean old lady next door--",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:11",
@@ -138,10 +138,10 @@
   "actor": 6400,
   "speaker": "番犬",
   "jp": "ぐるるるる……。[tab][tab][tab]",
-  "en": "",
+  "en": "Grrrrrr...",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いやーん！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Nooooo!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:13",
@@ -162,10 +162,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "木に駆け上る[n]",
-  "en": "",
+  "en": "Scramble up a tree[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:14",
@@ -174,10 +174,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "手近な窓に飛び込む[n]",
-  "en": "",
+  "en": "Jump through a nearby window[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:15",
@@ -186,10 +186,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "このまま……[n]あの窓に突っ込むっ！[tab][tab][tab]",
-  "en": "",
+  "en": "I'll just keep going... and crash right through that window!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:16",
@@ -198,10 +198,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "う～～～……[n]うりゃああーーーーっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Raaaaaa... Hiyaaaaaaah!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:17",
@@ -210,10 +210,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:18",
@@ -222,10 +222,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "……にゃん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Meow?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:19",
@@ -234,10 +234,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "こいつ、鎧戸に頭から突っ込んだぞ？[tab]",
-  "en": "",
+  "en": "Did she just ram headfirst into the shutters?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30860:20",
@@ -246,9 +246,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "ワンワン！（バカなやつだ！）[tab][tab]",
-  "en": "",
+  "en": "Woof woof! (What an idiot!)",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

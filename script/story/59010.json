@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "うわー！　広い場所だなぁ！[tab][tab]",
-  "en": "",
+  "en": "Whoa! Man, this place is huge!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "こういうところに家を建てたら[n]気持ちいいだろうね。[tab][tab][tab]",
-  "en": "",
+  "en": "It'd feel great to build a house in a place like this, wouldn't it?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "オレはいつでも空が見られるように[n]屋根を透明ガラスにしてぇなぁ。[tab][tab]",
-  "en": "",
+  "en": "I'd want a clear glass roof, so I could always see the sky.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕は道場を併設したいな。[n]空気のいい場所での修行は格別だからね。[tab]",
-  "en": "",
+  "en": "I'd like to add a dojo. Training is extra special where the air is clean.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "げ！　家に修行する場所作るのか？[n]おまえ、変わってんのな。[tab][tab]",
-  "en": "",
+  "en": "Ugh! You'd put a trainin' room in your house? You're a weird one.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:6",
@@ -78,10 +78,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "俺はまず台所をきっちり整えるよ。[n]美味しい料理を作れるようにしてやるんだ！",
-  "en": "",
+  "en": "I'd do the kitchen up right first, so somebody can cook real tasty food!",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:7",
@@ -90,10 +90,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "料理か……確かに大事だな。[tab][tab]",
-  "en": "",
+  "en": "Food, huh... Yeah, that's important.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……使いやすいように作ってやりてぇな。[tab]",
-  "en": "",
+  "en": "...I'd wanna make it easy for her to use.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:9",
@@ -114,10 +114,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "結局、長くいる場所になるだろうしね。",
-  "en": "",
+  "en": "Same here. She'll end up spending a lot of time there, after all.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:10",
@@ -126,10 +126,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "へーえ？　クレスとリッドも[n]誰かと住む予定なんだ？[tab][tab][tab]",
-  "en": "",
+  "en": "Ohhh? So you two are planning to live with somebody, too, Cress, Reid?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:11",
@@ -138,10 +138,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "い、いや！[n]別にすぐってわけじゃ……。[tab][tab]",
-  "en": "",
+  "en": "N-No! I mean, it's not like it'd be right away...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:12",
@@ -150,10 +150,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "お、お、おまえこそ！　誰と住むんだよ！？",
-  "en": "",
+  "en": "L-L-Look who's talkin'! Who are you gonna live with!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:13",
@@ -162,10 +162,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "あ、俺？",
-  "en": "",
+  "en": "Huh, me?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:14",
@@ -174,10 +174,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "俺はじっちゃんとリリス！",
-  "en": "",
+  "en": "Me? With Gramps and Lilith!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:15",
@@ -186,10 +186,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "いや～、リリスがこれまた料理上手でさ～。",
-  "en": "",
+  "en": "Man, Lilith is such a great cook, y'knooow?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "59010:16",
@@ -198,9 +198,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……おまえ、すがすがしくていいな。[tab]",
-  "en": "",
+  "en": "...You're so pure, it's refreshin'.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

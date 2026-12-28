@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "男の人はパンツ洗ってもらうと喜ぶか！[n]よ～～し！！",
-  "en": "",
+  "en": "Men happy when you wash their underpants! Okaaay!!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:2",
@@ -30,10 +30,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "キ～～～～ル～～～～～♪",
-  "en": "",
+  "en": "Yoo-hoooooo, Keele~",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ん？　なんか用か？",
-  "en": "",
+  "en": "Hm? Do you want something?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "キールがパンツちょうだいよ～♪",
-  "en": "",
+  "en": "Give Meredy Keele underpants~",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "な、なにを言いだすんだ！",
-  "en": "",
+  "en": "Wh-what are you saying!?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:6",
@@ -78,10 +78,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なんで怒るよ～？[n]パンツちょうだい！",
-  "en": "",
+  "en": "Why you angry? Give underpants!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ふざけるなーーー！！",
-  "en": "",
+  "en": "Stop fooling arouuund!!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いいから服脱ぐよーーー！！！",
-  "en": "",
+  "en": "Just take clothes ooooff!!!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:9",
@@ -114,10 +114,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "な、なにするんだ！　やめろ！[n]やめてくれぇぇぇ（涙）",
-  "en": "",
+  "en": "Wh-what are you doing!? Stop! Please, stoooop! (tears)",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:10",
@@ -126,10 +126,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "パンツ～♪[n]ちょっと待っててな。キール♪",
-  "en": "",
+  "en": "Underpants~ Wait just a little, okay? Keele~",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90083:11",
@@ -138,9 +138,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うっ……、（涙）[n]ひどい……あんまりだ（涙）",
-  "en": "",
+  "en": "Ugh... (tears) How cruel... This is too much (tears)",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

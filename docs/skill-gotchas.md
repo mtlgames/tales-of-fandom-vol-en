@@ -17,3 +17,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` (width gate): wait for the last letter of a typewriter caption. An early shot of 90026 looked like a two-line cap but the full four lines appeared by frame 1800.
 - `pipeline.md` (boxes.py): prefix a TSV header with # or the word group becomes another required box.
 - `emulator-qa.md` (warps): a prompt that depends on changed options can vanish after patching defaults. Toggle from the loaded value and test the unchanged path with normal input.
+- `graphics.md` (Survey): a TIM walker that follows container tables misses packs whose offsets are not tables (0021, 0023, 0024 here). Also scan every non-image leaf for the raw TIM signature and render each hit; most of the rest were leftovers in padding.
+- `graphics.md` (Survey): list every image of the game in the survey, text or none, and fail on an unlisted one. A list of the images with text can't show what nobody looked at.
+- `graphics.md` (Parallel redraws): a pilot of two images plus "render, read the sheet, fix" was enough brief for five agents on 173 pictures. A `turn=` option (rect and text rotated together) handles tilted handwriting.
+- `graphics.md` (When the text is a texture): rules text can be assembled from word sprites with the word order in code. Find the sprite drawer, then its callers: a jump table by sentence type gives every form without playing to it.
+- `translation.md` (Review): reviewers don't know the width limits, so many UI suggestions can't fit. Give each menu row its limit in the pairs file.
+- `translation.md` (Batches): subagents share the scratchpad; one agent's `dis.py` there shadowed the standard library module for every other script run from that folder.

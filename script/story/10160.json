@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの村[n]広場",
-  "en": "",
+  "en": "Totus Village[n]Square",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……はあ。",
-  "en": "",
+  "en": "...Haah.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:3",
@@ -67,10 +67,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "アミィちゃん。",
-  "en": "",
+  "en": "Ami-chan.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:5",
@@ -79,10 +79,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、クレスさん……。",
-  "en": "",
+  "en": "Oh, Cress-san...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:6",
@@ -91,10 +91,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "どうしたの、こんなところで。",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:7",
@@ -103,10 +103,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ちょっと……。それより、[n]クレスさんこそどうしたんですか？",
-  "en": "",
+  "en": "Oh, just... Never mind me. What about you, Cress-san?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:8",
@@ -115,10 +115,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "鎧なんか着て、その格好、[n]まるで戦争に行くみたいですよ。",
-  "en": "",
+  "en": "With that armor on, you look like you're going off to war.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:9",
@@ -127,10 +127,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ああ、ちがうよ。",
-  "en": "",
+  "en": "Oh, no, it's nothing like that.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:10",
@@ -139,10 +139,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "裏の森に余所者が[n]入り込んだらしいんだ。",
-  "en": "",
+  "en": "It seems some strangers have gotten into the woods out back.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:11",
@@ -151,10 +151,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "だから、アルベイン流の門下生たちで[n]これから見回りに行くんだよ。",
-  "en": "",
+  "en": "So some of us pupils of the Albane school are going out on patrol.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:12",
@@ -163,10 +163,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "野盗とかだったら大変だからね。",
-  "en": "",
+  "en": "It'd be terrible if they were robbers or something.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:13",
@@ -175,10 +175,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そうだ！[n]チェスターにも参加してもらえないかな？",
-  "en": "",
+  "en": "I know! Do you think Chester would join us, too?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:14",
@@ -187,10 +187,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "アルベイン流は剣士ばかりだから、[n]弓使いが敵にいたときのために、",
-  "en": "",
+  "en": "The Albane school is all swordsmen, so in case they have archers,",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:15",
@@ -199,10 +199,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "手伝ってもらえるとありがたいんだけどな。",
-  "en": "",
+  "en": "it'd be a big help if he could lend us a hand.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:16",
@@ -211,10 +211,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……お兄ちゃん、いません。",
-  "en": "",
+  "en": "...My big brother isn't here.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:17",
@@ -223,10 +223,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ゴーリさんとこの狩猟隊に参加してるの？",
-  "en": "",
+  "en": "Is he out with Goli-san's hunting party?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:18",
@@ -235,10 +235,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "狩猟隊は、来週までおやすみです……。",
-  "en": "",
+  "en": "The hunting party is off until next week...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:19",
@@ -247,10 +247,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "どうしたの、アミィちゃん？[n]なにかあったの？",
-  "en": "",
+  "en": "What's the matter, Ami-chan? Did something happen?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:20",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "チェスターと自分のことを相談[n]",
-  "en": "",
+  "en": "Discuss Chester and yourself[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "チェスターのことだけ相談[n]",
-  "en": "",
+  "en": "Only discuss Chester[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "相談しない[n]",
-  "en": "",
+  "en": "Don't discuss it[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:24",
@@ -307,10 +307,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……お兄ちゃん、様子が変なんです。",
-  "en": "",
+  "en": "...My big brother's been acting strange.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:25",
@@ -319,10 +319,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスターが？",
-  "en": "",
+  "en": "Chester has?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:26",
@@ -331,10 +331,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "パパとママの命日が近いのに、なんだか上の空で、それなのに、",
-  "en": "",
+  "en": "It's almost Papa and Mama's memorial day, but his mind's somewhere else,",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:27",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "何を聞いても「心配するな」って[n]いうばっかりで……。",
-  "en": "",
+  "en": "and no matter what I ask, he just says, \"Don't worry\"...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:28",
@@ -355,10 +355,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ぐすっ。[n]あ、あんなお兄ちゃん、は、初めてで……。",
-  "en": "",
+  "en": "Sniff. I-I've never seen my big brother l-like this...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:29",
@@ -367,10 +367,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "だ、誰にも、そ、相談できなくて……。",
-  "en": "",
+  "en": "A-And I've got n-nobody I can talk to...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:30",
@@ -379,10 +379,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "大丈夫、大丈夫だよ、アミィちゃん。",
-  "en": "",
+  "en": "It's all right. It's all right, Ami-chan.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:31",
@@ -391,10 +391,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、あたし、お兄ちゃんと、",
-  "en": "",
+  "en": "I-I want to tell my big brother,",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:32",
@@ -403,10 +403,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "森に「夜光花」を摘みに、い、行こうね、[n]って言いたいの。ぐすっ。",
-  "en": "",
+  "en": "\"Let's g-go pick nightglow flowers in the forest.\" Sniff.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:33",
@@ -415,10 +415,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "で、でも、い、いえなくて……。",
-  "en": "",
+  "en": "B-But I j-just can't say it...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:34",
@@ -427,10 +427,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん、わかった……。[n]わかったよ、アミィちゃん。",
-  "en": "",
+  "en": "Okay, I get it... I understand, Ami-chan.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:35",
@@ -439,10 +439,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "僕がそれとなくチェスターに聞いてみるよ。",
-  "en": "",
+  "en": "I'll try asking Chester about it, without letting on.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:36",
@@ -451,10 +451,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ぐすっ……あ、ありがとうございます……。",
-  "en": "",
+  "en": "Sniff... Th-Thank you so much...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:37",
@@ -463,10 +463,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "大丈夫、任せておいて。",
-  "en": "",
+  "en": "It's okay. Just leave it to me.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:38",
@@ -487,10 +487,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……お兄ちゃん、様子が変なんです。",
-  "en": "",
+  "en": "...My big brother's been acting strange.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:40",
@@ -499,10 +499,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスターが？",
-  "en": "",
+  "en": "Chester has?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:41",
@@ -511,10 +511,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "パパとママの命日が近いのに、[n]なんだか上の空で、それなのに、",
-  "en": "",
+  "en": "It's almost Papa and Mama's memorial day, but his mind's somewhere else,",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:42",
@@ -523,10 +523,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "何を聞いても「心配するな」って[n]いうばっかりで……。",
-  "en": "",
+  "en": "and no matter what I ask, he just says, \"Don't worry\"...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:43",
@@ -535,10 +535,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ふうん……わかった。",
-  "en": "",
+  "en": "Hmm... I see.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:44",
@@ -547,10 +547,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスターにあったら、[n]僕がそれとなく聞いてみるよ。",
-  "en": "",
+  "en": "If I run into Chester, I'll ask him about it, without letting on.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:45",
@@ -559,10 +559,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……いいんですか？",
-  "en": "",
+  "en": "...Are you sure?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:46",
@@ -571,10 +571,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "大丈夫、任せておいて。",
-  "en": "",
+  "en": "It's okay. Just leave it to me.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:47",
@@ -595,10 +595,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ううん、なんでもないです。[n]……さ、仕事に戻らなくちゃ。",
-  "en": "",
+  "en": "No, it's nothing. ...Well, I've got to get back to work.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:49",
@@ -619,10 +619,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "坊ちゃん、そろそろ行きましょう。",
-  "en": "",
+  "en": "Young master, we should be on our way.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:51",
@@ -631,10 +631,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あ、うん。",
-  "en": "",
+  "en": "Oh, okay.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:52",
@@ -643,10 +643,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……それじゃ、アミィちゃん。[n]元気出して！",
-  "en": "",
+  "en": "...See you, Ami-chan. Cheer up!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10160:53",
@@ -655,9 +655,9 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はい……いってらっしゃい。",
-  "en": "",
+  "en": "I will... Take care.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

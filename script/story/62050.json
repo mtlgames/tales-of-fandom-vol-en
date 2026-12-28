@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "死ぬかと思った……。",
-  "en": "",
+  "en": "I thought I was going to die...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "もうダメだ……おやすみなさい。[tab][tab]",
-  "en": "",
+  "en": "I can't take any more... Good night.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:3",
@@ -42,10 +42,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ぎゃああああ！",
-  "en": "",
+  "en": "Gyaaaaah!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:4",
@@ -54,10 +54,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "どうしました？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What is wrong?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:5",
@@ -66,10 +66,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ボ、ボクのベッドになんか[n]べとべとした緑色の物体が！！[tab][tab]",
-  "en": "",
+  "en": "Th-There's something green and sticky in my bed!!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:6",
@@ -78,10 +78,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "大がまです。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "It is a giant toad.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:7",
@@ -90,10 +90,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "お・お・が・まーーーっ！？[tab][tab]",
-  "en": "",
+  "en": "A! Giant! Toaaad!?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:8",
@@ -102,10 +102,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "わたしの古い知り合いです。[n]ベッドが空いていたので休ませました。[tab]",
-  "en": "",
+  "en": "He is an old acquaintance of mine. The bed was free, so I let him rest.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:9",
@@ -114,10 +114,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "こ、困る！　ボクのそばに近寄らせないで。[n]動物は苦手なんだってば！！[tab][tab]",
-  "en": "",
+  "en": "N-No way! Don't let it near me. I told you, I can't stand animals!!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:10",
@@ -126,10 +126,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "そうなんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "Is that so?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:11",
@@ -138,10 +138,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "決まってるだろー！",
-  "en": "",
+  "en": "Of course it iiis!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:12",
@@ -150,10 +150,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "では後ろにいるソレは？[tab][tab][tab]",
-  "en": "",
+  "en": "Then what about the one behind you?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:13",
@@ -162,10 +162,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:14",
@@ -174,10 +174,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "クィッキー！！",
-  "en": "",
+  "en": "Quickie!!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62050:15",
@@ -186,9 +186,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いやー！　ボクを寝かせて～！！[tab][tab]",
-  "en": "",
+  "en": "Nooo! Just let me sleeeep!!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

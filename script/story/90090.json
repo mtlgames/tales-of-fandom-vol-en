@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "キール……、[n]あのな、あのな……。",
-  "en": "",
+  "en": "Keele... Um, um...",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "どうしたんだメルディ？",
-  "en": "",
+  "en": "What's wrong, Meredy?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディ、この頃いっぱいご飯食べてたら[n]体重増えちゃったよ……。",
-  "en": "",
+  "en": "Meredy eat lots of food lately, and now Meredy gain weight...",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ダイエットしたほうが[n]良いと思うか？",
-  "en": "",
+  "en": "You think Meredy should go on diet?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ダイエットは体によくない、[n]……それに、",
-  "en": "",
+  "en": "Dieting is bad for your health... Besides,",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:6",
@@ -78,10 +78,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ありのままの自分が[n]一番いいんじゃないかな？",
-  "en": "",
+  "en": "isn't it best to be yourself, just the way you are?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:7",
@@ -90,10 +90,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "わいーる！[n]キールありがとな～。",
-  "en": "",
+  "en": "Hweel! Thank you, Keele!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:8",
@@ -102,10 +102,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッド……、[n]あのね……。",
-  "en": "",
+  "en": "Reid... Um...",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どうしたんだファラ？",
-  "en": "",
+  "en": "What's wrong, Farah?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "私、最近ご飯よく食べてたら[n]体重増えちゃったみたい……。",
-  "en": "",
+  "en": "I've been eating lots of food lately, and I think I've gained weight...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:11",
@@ -138,10 +138,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ダイエットしたほうが[n]良いと思う？",
-  "en": "",
+  "en": "Do you think I should go on a diet?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:12",
@@ -150,10 +150,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ダイエットは体に[n]良くない……、それに、",
-  "en": "",
+  "en": "Dieting is bad for your health... Besides,",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90090:13",
@@ -162,9 +162,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ふとってるファラは[n]子豚みて～でうまそうだぜ！",
-  "en": "",
+  "en": "a fat Farah's like a piglet, all nice and tasty-lookin'!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

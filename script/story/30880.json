@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "大食堂",
-  "en": "",
+  "en": "Great Dining Hall",
   "max": 6,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "貴族だけに、いいもの食べてるわね。[tab]",
-  "en": "",
+  "en": "They sure eat well around here. That's nobles for you.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちょっとつまみ食い……[n]そんな場合じゃないか。[tab][tab][tab]",
-  "en": "",
+  "en": "Maybe just one little nibble... No, this isn't the time.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:3",
@@ -42,10 +42,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "へっへっへ。[n]見つけたぜ女ァ！[tab][tab][tab]",
-  "en": "",
+  "en": "Heh heh heh. Found ya, girlie!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "縛って洞窟に転がしておいたのに……[n]しつこいわねえ！",
-  "en": "",
+  "en": "I left you tied up in that warehouse... You just don't quit, do you!?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:5",
@@ -66,10 +66,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "てめえをブっ殺してレイゼン卿に[n]詫びいれることにするぜ……！[tab][tab]",
-  "en": "",
+  "en": "I'm gonna kill ya dead, and that'll be my apology to Lord Leizen...!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:6",
@@ -78,10 +78,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "食らえ、ウィンドカッター！[tab][tab]",
-  "en": "",
+  "en": "Eat this! Wind Blade!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "避けるっ！[tab][tab][tab]",
-  "en": "",
+  "en": "And I dodge!",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あーっ！[n]壊れた壁の向こうに隠し通路発見！[tab]",
-  "en": "",
+  "en": "Oh! There's a secret passage behind that broken wall!",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:9",
@@ -114,10 +114,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "く、くそーっ！[n]見るなっ。見るんじゃねーよ！[tab][tab]",
-  "en": "",
+  "en": "D-Damn it! Don't look. Don't ya dare look!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:10",
@@ -126,10 +126,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "レイゼン卿に殺されちまう～！[tab][tab]",
-  "en": "",
+  "en": "Lord Leizen's gonna kill meee!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]あんた、バカね。[tab][tab][tab]",
-  "en": "",
+  "en": "...You really are an idiot.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:12",
@@ -150,10 +150,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "うがーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Graaagh!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:13",
@@ -162,10 +162,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "バカに構ってるほど暇じゃないの。",
-  "en": "",
+  "en": "I don't have time to waste on idiots.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Take that!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:15",
@@ -186,10 +186,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ぎゃーーー！",
-  "en": "",
+  "en": "Gyaaaagh!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30880:16",
@@ -198,9 +198,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "失礼あそばせ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Do excuse me!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

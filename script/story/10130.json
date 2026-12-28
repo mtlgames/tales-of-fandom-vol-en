@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティス[n]村外れ",
-  "en": "",
+  "en": "Totus Village[n]Outskirts",
   "max": 17,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ふう。",
-  "en": "",
+  "en": "Phew.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:3",
@@ -67,10 +67,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "こんにちは。",
-  "en": "",
+  "en": "Hello.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:5",
@@ -79,10 +79,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ……。",
-  "en": "",
+  "en": "Oh...",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:6",
@@ -91,10 +91,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "思い出したわ。[n]あなたは、チェスターの妹でしょ？",
-  "en": "",
+  "en": "Now I remember. You're Chester's little sister, aren't you?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:7",
@@ -103,10 +103,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……はい。",
-  "en": "",
+  "en": "...Yes.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:8",
@@ -115,10 +115,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "あいつに言っといて、余計なことを[n]言わないでいてくれてありがとう、って。",
-  "en": "",
+  "en": "Tell him something for me. Tell him thanks for keeping his mouth shut.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:9",
@@ -127,10 +127,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "……もう、いいけど。",
-  "en": "",
+  "en": "...Not that it matters now.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:10",
@@ -139,10 +139,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "どういうことですか？",
-  "en": "",
+  "en": "What do you mean?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:11",
@@ -151,10 +151,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "あんなつまらない男に、[n]もう用はないってこと。",
-  "en": "",
+  "en": "It means I'm through with that little bore.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:12",
@@ -163,10 +163,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "チェスターのことじゃないわよ。[n]あのクレスってやつ。",
-  "en": "",
+  "en": "I don't mean Chester. I mean that Cress boy.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:13",
@@ -175,10 +175,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさんは、つまらなくなんか[n]ありません！",
-  "en": "",
+  "en": "Cress-san is not a bore!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:14",
@@ -187,10 +187,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "へえ……そういうこと。[n]ま、わたしにはもう、関係ないわ。",
-  "en": "",
+  "en": "Ohhh... So that's how it is. Well, it's nothing to do with me anymore.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:15",
@@ -199,10 +199,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "――ジム、行ってちょうだい。",
-  "en": "",
+  "en": "--Jim, let's go.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:16",
@@ -223,10 +223,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……あんな人、大っ嫌い。",
-  "en": "",
+  "en": "...I just hate her!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10130:18",

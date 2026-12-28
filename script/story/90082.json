@@ -6,9 +6,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "この二人のやりとりを[n]木に隠れて見てたメルディは、[n]何か勘違いをしているようです。",
-  "en": "",
+  "en": "Meredy was hiding behind a tree,[n]watching the two of them, and it[n]seems she got the wrong idea.",
   "max": 80,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  }
 ]

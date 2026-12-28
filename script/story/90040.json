@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "お風呂沸いたよ～！",
-  "en": "",
+  "en": "Bath's readyyy!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90040:2",
@@ -30,10 +30,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディいっちば～ん！！",
-  "en": "",
+  "en": "Meredy go fiiirst!!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90040:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "今風呂入ってるのって[n]メルディだな？",
-  "en": "",
+  "en": "That's Meredy in the bath right now, ain't it?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90040:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そうだけど、何で分かるの？",
-  "en": "",
+  "en": "Yeah, but how can you tell?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90040:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "静かにしてると[n]歌声が聞こえてくるからな。",
-  "en": "",
+  "en": "If ya keep quiet, you can hear the singin'.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90040:6",
@@ -78,9 +78,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そっか！[n]メルディいつも歌ってるもんね。",
-  "en": "",
+  "en": "Oh, right! Meredy's always singing.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:2",
@@ -43,10 +43,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "アミィさんて、すずちゃんに[n]似ていたのですか？",
-  "en": "",
+  "en": "Was Ami-san like Suzu-chan?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "どうして？",
-  "en": "",
+  "en": "Why do you ask?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:4",
@@ -67,10 +67,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "すずちゃんに聞いたんです。",
-  "en": "",
+  "en": "Suzu-chan told me something.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:5",
@@ -79,10 +79,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "チェスターさんに、妹の事を思い出して[n]放っておけないんだ、って言われたって。",
-  "en": "",
+  "en": "Chester-san said he must look out for her, as she reminds him of his sister.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:6",
@@ -91,10 +91,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そうだなあ……なんでも自分で抱え込もうと[n]するところは、似てるかな？",
-  "en": "",
+  "en": "Let me think... I guess they both try to shoulder everything on their own.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:7",
@@ -103,10 +103,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "他は、ぜんぜん似てないけど。",
-  "en": "",
+  "en": "Other than that, they're not alike at all.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……いい子だったよ、とっても。",
-  "en": "",
+  "en": "...She was a good girl. She really was.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:9",
@@ -127,10 +127,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "アミィちゃんがいなかったら、",
-  "en": "",
+  "en": "If it hadn't been for Ami-chan,",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:10",
@@ -139,10 +139,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕とチェスターは友達になってなかった[n]ろうな。",
-  "en": "",
+  "en": "I don't think Chester and I would ever have become friends.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:11",
@@ -151,10 +151,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……クレスさん。",
-  "en": "",
+  "en": "...Cress-san.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:12",
@@ -163,10 +163,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:13",
@@ -175,10 +175,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "よかったら、昔のこと、[n]聞かせてくださいませんか？",
-  "en": "",
+  "en": "If you wouldn't mind, could you tell me about those days?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:14",
@@ -187,10 +187,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "わたし、もっと知りたいんです。",
-  "en": "",
+  "en": "I would like to know more.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:15",
@@ -199,10 +199,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "この村のこと、チェスターさんのこと、[n]……クレスさんのこと。",
-  "en": "",
+  "en": "About this village, about Chester-san... and about you, Cress-san.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:16",
@@ -211,10 +211,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "思い出すの……つらい、ですか？",
-  "en": "",
+  "en": "Is it... painful to remember?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:17",
@@ -223,10 +223,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "大丈夫だよ。[n]……僕も、ミントに知ってほしい。",
-  "en": "",
+  "en": "It's all right. ...I want you to know, too, Mint.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:18",
@@ -235,10 +235,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "この村がどんなに素晴らしかったか。[n]僕たちがどんなにこの村が好きだったか。",
-  "en": "",
+  "en": "How wonderful this village was. How much we all loved it.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:19",
@@ -247,10 +247,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……だって、ミントも今日からこの村の[n]住民なんだから。",
-  "en": "",
+  "en": "...After all, Mint, as of today, you're a member of this village, too.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:20",
@@ -259,10 +259,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……はい！",
-  "en": "",
+  "en": "...Yes!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:21",
@@ -271,10 +271,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスターが、この村に来たのは、[n]今から５年前……。",
-  "en": "",
+  "en": "Chester came to this village five years ago...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10530:22",
@@ -283,9 +283,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕はまだ、世の中のことなんか何にも[n]知らない、１２歳のときだった―― ",
-  "en": "",
+  "en": "I was twelve, and I still didn't know a thing about the world--",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

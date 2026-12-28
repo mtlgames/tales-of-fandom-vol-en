@@ -6,10 +6,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:1",
@@ -18,10 +18,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんだ！？[n]い、いまの輝きは一体……！",
-  "en": "",
+  "en": "What!? Wh-What on earth was that light just now...!?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……あれ？　あれれれ？[n]なんか傷、治っちゃってるんですけど！？[tab]",
-  "en": "",
+  "en": "...Huh? Huh-huh-huh? Um, my wounds are, like, totally healed!?",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[n]わ、笑うなよ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Y-You mustn't laugh, all right?",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ま、ま、まさかとは思うが、いま一瞬、[n]大晶霊の姿が見えたような気が……。[tab]",
-  "en": "",
+  "en": "S-S-Surely not, but for an instant, I thought I saw a Greater Craymel...",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "大晶霊？",
-  "en": "",
+  "en": "A Greater Craymel?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あははははは！　まっさかぁ！[tab][tab]",
-  "en": "",
+  "en": "Ahahahahaha! No waaay!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "い、いや。[n]でも、この大規模な現象はどう考えても……",
-  "en": "",
+  "en": "N-No, but a phenomenon on this scale, any way you look at it, has to be...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そういうのって自意識過剰っていうのよ！[tab]",
-  "en": "",
+  "en": "You know what they call that? Being full of yourself!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "大晶霊が、人間なんかを助けるために[n]いちいち現れるわけないじゃない！[tab]",
-  "en": "",
+  "en": "Like a Greater Craymel would bother showing up just to help some humans!",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それともなに？[n]あなたは世界を救う英雄かなにかなの！？[tab]",
-  "en": "",
+  "en": "Or what? Are you some kind of hero who's going to save the world!?",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "い、いや、そういうわけじゃ……。[tab]",
-  "en": "",
+  "en": "N-No, that isn't what I...",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ま、[n]さっきはちょっと英雄っぽかったけどさ。",
-  "en": "",
+  "en": "Well, you did seem a teensy bit like a hero back there.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ドラゴンから逃げなかったとき。[n]ちょっとだけかっこよかった。[tab][tab]",
-  "en": "",
+  "en": "When you didn't run from the dragon. You were kinda cool. Just a little.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "プリムラ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Primula...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "パンツの件、忘れてあげる。[tab][tab]",
-  "en": "",
+  "en": "That business with the underpants? I'll do you a favor and forget it.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "！[n]ま、まだ覚えてたのかっ！？[tab][tab]",
-  "en": "",
+  "en": "! Y-You still remembered that!?",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あははは！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ahahaha!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:19",
@@ -234,10 +234,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あーあ！[n]あんなヤツらに手を貸しちゃって。[tab]",
-  "en": "",
+  "en": "Awww, man! You went and gave those guys a hand.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:20",
@@ -246,10 +246,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ほんとウンディーネって[n]お人よしだなあ！[tab][tab][tab]",
-  "en": "",
+  "en": "You're such a softie, Undine!",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:21",
@@ -258,10 +258,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:22",
@@ -270,10 +270,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キール・ツァイベル。いずれは[n]いま起こりつつあるこの大異変から[tab]",
-  "en": "",
+  "en": "Keele Zeibel. From the great catastrophe now stirring, he shall one day",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:23",
@@ -282,10 +282,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "エターニア世界を守る人間……。[tab][tab]",
-  "en": "",
+  "en": "protect the world of Eternia...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:24",
@@ -294,10 +294,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "今回は、特別ですよ……。[tab][tab]",
-  "en": "",
+  "en": "This time only, you understand...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:25",
@@ -306,10 +306,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "静まれ静まれーーーい！[tab][tab]",
-  "en": "",
+  "en": "Silence! Silence, I saaay!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:26",
@@ -318,10 +318,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あー？[n]なに、アンタ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huhhh? Who the heck are you?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:27",
@@ -330,10 +330,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "フッ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Heh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:28",
@@ -342,10 +342,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "近き者はその目に見よ、[n]遠き者は耳に聞け！[tab][tab][tab]",
-  "en": "",
+  "en": "Ye who are near, behold me! Ye who are far, lend me your ears!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:29",
@@ -354,10 +354,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "我が名はロエン・ラーモア！[n]栄光あるインフェリアの衛兵隊長だ！[tab]",
-  "en": "",
+  "en": "I am Roen Lamoa! Captain of the Imperial Guard of glorious Inferia!",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:30",
@@ -366,10 +366,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ロエン殿！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Roen-dono!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:31",
@@ -378,10 +378,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "あやつが警備兵の目をくらませて[n]逃げ出した窃盗犯、キールです！[tab][tab]",
-  "en": "",
+  "en": "There he is! Keele, the thief who gave the guards the slip and escaped!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:32",
@@ -390,10 +390,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "さっさと捕まえて王都に！[tab][tab]",
-  "en": "",
+  "en": "Seize him at once and take him to the capital!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:33",
@@ -402,10 +402,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "言われるまでもない！[n]犯罪者め、覚悟しろよ。[tab][tab][tab]",
-  "en": "",
+  "en": "You need not tell me! Prepare yourself, criminal.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:34",
@@ -414,10 +414,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "くっ……。[n]この世に正義はないのか！[tab][tab]",
-  "en": "",
+  "en": "Ngh... Is there no justice in this world!?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:35",
@@ -426,10 +426,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "ロエン様、ロエン様―！[tab][tab][tab]",
-  "en": "",
+  "en": "Roen-sama, Roen-samaaa!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:36",
@@ -438,10 +438,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "なんだ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What is it!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:37",
@@ -450,10 +450,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "旅の商人と名乗る男が、[n]ロエン様にこの書状を至急とのことで。[tab]",
-  "en": "",
+  "en": "Roen-sama! An urgent letter from a man calling himself a traveling merchant!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:38",
@@ -462,10 +462,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "なにっ？　旅の商人だと？[n]貸せ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "What? A traveling merchant? Give it here!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:39",
@@ -474,10 +474,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:40",
@@ -486,10 +486,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:41",
@@ -498,10 +498,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:42",
@@ -510,10 +510,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "なるほどな。[n]おい、アルジェントとやら。[tab][tab]",
-  "en": "",
+  "en": "I see. Hey, you. Argento, or whatever your name is.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:43",
@@ -522,10 +522,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "え？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Eh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:44",
@@ -534,10 +534,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "どうやら王都行きは貴様のほうらしいな。[tab]",
-  "en": "",
+  "en": "It seems the one bound for the capital is you.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:45",
@@ -546,10 +546,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「評議会」とやらの秘密、[n]洗いざらい話してもらうぞ。[tab][tab]",
-  "en": "",
+  "en": "You'll spit out every last secret of \"the Council,\" or whatever it's called.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:46",
@@ -558,10 +558,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ば、ばかな！[n]一体何の証拠があって――[tab][tab]",
-  "en": "",
+  "en": "P-Preposterous! What possible evidence do you have of--",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:47",
@@ -570,10 +570,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "黙れ！[n]我が友の調査に間違いはない！[tab][tab]",
-  "en": "",
+  "en": "Silence! My friend's findings are never wrong!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:48",
@@ -582,10 +582,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "よし、しょっぴけ！[n]館の周りも固めておけよ！[tab][tab]",
-  "en": "",
+  "en": "All right, haul him away! And surround the manor, too!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:49",
@@ -594,10 +594,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ひいっ！[n]た、助けて！　助けてくれー！[tab][tab]",
-  "en": "",
+  "en": "Eeek! H-Help! Somebody help meee!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:50",
@@ -606,10 +606,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "大学の地位が……[n]大学の地位がーーーーっ！[tab][tab]",
-  "en": "",
+  "en": "My position... My position at the universityyy!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:51",
@@ -618,10 +618,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "待ってください、ロエンさん！[tab][tab]",
-  "en": "",
+  "en": "Please wait, Roen-san!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:52",
@@ -630,10 +630,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "んー？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm?",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:53",
@@ -642,10 +642,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは無罪です。[tab][tab][tab]",
-  "en": "",
+  "en": "Keele is innocent.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:54",
@@ -654,10 +654,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「評議会」という犯罪結社の陰謀に[n]巻き込まれただけなんです！[tab][tab]",
-  "en": "",
+  "en": "He just got mixed up in a plot by a crime ring called \"the Council\"!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:55",
@@ -666,10 +666,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "アルジェント教授もグルなんです！[tab][n]証拠はここにあります！[tab][tab][tab]",
-  "en": "",
+  "en": "Professor Argento's in on it, too! I have the evidence right here!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:56",
@@ -678,10 +678,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "この書類に不正入学や試験漏洩の事が[n]ぜんぶ書かれています！[tab][tab][tab]",
-  "en": "",
+  "en": "Illegal admissions, the exam leak, it's all written in these documents!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:57",
@@ -690,10 +690,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "でたらめだ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Utter nonsense!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:58",
@@ -702,10 +702,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ロエン殿、よもやそのような学生の[n]世迷い事を――[tab][tab][tab]",
-  "en": "",
+  "en": "Roen-dono, surely you would not heed the ravings of such a student--",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:59",
@@ -714,10 +714,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "安心しろ。こんなガキの言うことを[n]いちいち聞くほど俺は暇ではない！[tab]",
-  "en": "",
+  "en": "Rest easy. I'm not so idle as to listen to every little thing some brat says!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:60",
@@ -726,10 +726,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:61",
@@ -738,10 +738,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:62",
@@ -750,10 +750,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "そうでしょう、そうでしょう！[n]うわっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Of course, of course! Bwaaa ha ha ha!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:63",
@@ -762,10 +762,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "だいたいこんな書類など[n]いくらでもねつ造できるではないか……。[tab]",
-  "en": "",
+  "en": "Besides, anyone could forge as many documents like these as they pleased...",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:64",
@@ -774,10 +774,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:65",
@@ -786,10 +786,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:66",
@@ -798,10 +798,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:67",
@@ -810,10 +810,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "おい。[n]この書類、どこで手に入れた？[tab][tab]",
-  "en": "",
+  "en": "Hey. These documents. Where did you get them?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:68",
@@ -822,10 +822,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "レイゼン卿の館の隠し部屋でです。[tab][tab]",
-  "en": "",
+  "en": "In a secret room in Lord Leizen's manor.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:69",
@@ -834,10 +834,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "レイゼン・デストリューク卿か……。[tab]",
-  "en": "",
+  "en": "Lord Leizen Destruque, eh...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:70",
@@ -846,10 +846,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "そういえばレイシスが調べていた。[n]ミンツの犯罪結社の話……。なるほどな。[tab]",
-  "en": "",
+  "en": "Come to think of it, Rassius was looking into a Mintche crime ring... I see.",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:71",
@@ -858,10 +858,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "――おい、アルジェントとやら。[tab][tab]",
-  "en": "",
+  "en": "--Hey, you. Argento, or whatever your name is.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:72",
@@ -870,10 +870,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "は、はい？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Y-Yes?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:73",
@@ -882,10 +882,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "どうやら王都行きは貴様のほうらしいな。[tab]",
-  "en": "",
+  "en": "It seems the one bound for the capital is you.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:74",
@@ -894,10 +894,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "「評議会」とやらの秘密、[n]洗いざらい話してもらうぞ。[tab][tab]",
-  "en": "",
+  "en": "You'll spit out every last secret of \"the Council,\" or whatever it's called.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:75",
@@ -906,10 +906,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ば、ばかな！[n]一体何の証拠があって――[tab][tab]",
-  "en": "",
+  "en": "P-Preposterous! What possible evidence do you have of--",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:76",
@@ -918,10 +918,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "黙れ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Silence!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:77",
@@ -930,10 +930,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "よし、しょっぴけ！[n]館の周りも固めておけよ！[tab][tab]",
-  "en": "",
+  "en": "All right, haul him away! And surround the manor, too!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:78",
@@ -942,10 +942,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ひいっ！[n]た、助けて！　助けてくれー！[tab][tab]",
-  "en": "",
+  "en": "Eeek! H-Help! Somebody help meee!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:79",
@@ -954,10 +954,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "大学の地位が……[n]大学の地位がーーーーっ！[tab][tab]",
-  "en": "",
+  "en": "My position... My position at the universityyy!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:80",
@@ -966,10 +966,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:81",
@@ -978,10 +978,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:82",
@@ -990,10 +990,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "終わった、のかな？[tab][tab][tab]",
-  "en": "",
+  "en": "Is it... over?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:83",
@@ -1002,10 +1002,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "のようだな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "So it would seem.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:84",
@@ -1014,10 +1014,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふ……。[n]キール、煤だらけで変な顔！[tab][tab]",
-  "en": "",
+  "en": "Hehehe... Keele, you're covered in soot! You look so funny!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:85",
@@ -1026,10 +1026,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "お、お前だって！[tab][tab][tab]",
-  "en": "",
+  "en": "S-So are you!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:86",
@@ -1038,10 +1038,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あははは。[tab][tab]",
-  "en": "",
+  "en": "Ahahaha.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:87",
@@ -1050,10 +1050,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でも本当に良かった。",
-  "en": "",
+  "en": "But I'm so, so glad.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:88",
@@ -1062,10 +1062,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "一年前の恩返しもできたっぽいし！[n]これであなたと私は対等ってことよね！[tab]",
-  "en": "",
+  "en": "Looks like I paid you back for last year, too! So now we're equals, right!?",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:89",
@@ -1074,10 +1074,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "もうダ・メー探偵だなんて[n]バカにさせないから！[tab][tab][tab]",
-  "en": "",
+  "en": "And nobody gets to call me a Defective Detective anymore!",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:90",
@@ -1086,10 +1086,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "はいはい。[n]わかりましたよ、名探偵さま。[tab][tab]",
-  "en": "",
+  "en": "Yes, yes. As you say, O great detective.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:91",
@@ -1098,10 +1098,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よーし！[n]それじゃあ町に戻ってパーッと食事でも――　",
-  "en": "",
+  "en": "All right! Then let's head back to town and go all out on a big dinner--",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:92",
@@ -1110,10 +1110,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうはいかんよ、[n]名探偵殿？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I'm afraid that won't do, my dear great detective.",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:93",
@@ -1122,10 +1122,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:94",
@@ -1134,10 +1134,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:95",
@@ -1146,10 +1146,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "貴様！[n]どうやって抜け出した！？[tab][tab][tab]",
-  "en": "",
+  "en": "You! How the devil did you escape!?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:96",
@@ -1158,10 +1158,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "君だって抜け出したじゃないか。[tab][tab]",
-  "en": "",
+  "en": "Why, you slipped out yourself, did you not?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:97",
@@ -1170,10 +1170,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "間抜けな見張りをあざむくくらい[n]なんということはないさ……。[tab][tab]",
-  "en": "",
+  "en": "Deceiving a few dim-witted guards is no trouble at all...",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:98",
@@ -1182,10 +1182,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "護送車に移される際のごたごたを利用して[n]気持ちよくスルリと抜けさせてもらったよ。",
-  "en": "",
+  "en": "As I was moved to the prison wagon, I used the fuss to slip delightfully free.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:99",
@@ -1194,10 +1194,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……なんの用かしら！？[tab][tab][tab]",
-  "en": "",
+  "en": "...And just what might you want!?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:100",
@@ -1206,10 +1206,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "オイオイ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Come, come now.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:101",
@@ -1218,10 +1218,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "君に協力したのは、リベンジの舞台を[n]整えてもらうためだったはずだ。[tab][tab]",
-  "en": "",
+  "en": "I helped you so that you would set the stage for my rematch, remember?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:102",
@@ -1230,10 +1230,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "そしてリベンジのときは、今だ……。[tab]",
-  "en": "",
+  "en": "And the time for that rematch... is now.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:103",
@@ -1254,10 +1254,10 @@
   "actor": 6700,
   "speaker": "",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:105",
@@ -1266,10 +1266,10 @@
   "actor": 6700,
   "speaker": "",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:106",
@@ -1278,10 +1278,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "あと３０秒で爆発する。[tab][tab][tab]",
-  "en": "",
+  "en": "It will explode in thirty seconds.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:107",
@@ -1290,10 +1290,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "切るべきラインは一本。[n]赤か、白か、黒か。紫か。[tab][tab]",
-  "en": "",
+  "en": "There is but one wire to cut. Is it red, or white, or black? Or purple?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:108",
@@ -1302,10 +1302,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "正解はひとつ。[n]単純なルールにしておいたよ。[tab][tab]",
-  "en": "",
+  "en": "Only one is correct. I kept the rules simple for you.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:109",
@@ -1314,10 +1314,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "この前の事件の最後、[n]君が切ったラインが今回も正解だ。[tab][tab]",
-  "en": "",
+  "en": "The wire you cut at the end of our last case is the correct one this time, too.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:110",
@@ -1326,10 +1326,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "単純だろう？[n]記憶力の問題さ……。[tab][tab][tab]",
-  "en": "",
+  "en": "Simple, is it not? A mere matter of memory...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:111",
@@ -1338,10 +1338,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:112",
@@ -1350,10 +1350,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……キール？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Keele?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:113",
@@ -1362,10 +1362,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[n]すまない。覚えていない……！[tab][tab]",
-  "en": "",
+  "en": "...I'm sorry. I don't remember...!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:114",
@@ -1374,10 +1374,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 7,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:115",
@@ -1386,10 +1386,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:116",
@@ -1398,10 +1398,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "白いラインを切る[n]",
-  "en": "",
+  "en": "Cut the white wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:117",
@@ -1410,10 +1410,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "黒いラインを切る[n]",
-  "en": "",
+  "en": "Cut the black wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:118",
@@ -1422,10 +1422,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "紫のラインを切る[n]",
-  "en": "",
+  "en": "Cut the purple wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30896:119",
@@ -1446,9 +1446,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "うわああーーーーっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Waaaaaaaagh!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:0",
@@ -19,10 +19,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君が持っている生徒一覧表で、[n]誰がどの部屋にいるのかは一目瞭然だ。[tab]",
-  "en": "",
+  "en": "Your dorm resident list shows at a glance who is in which room.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:1",
@@ -31,10 +31,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "それを見て行動するといいだろう。[n]頑張ってくれ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "You'd do well to consult it before you act. Good luck!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:2",
@@ -43,10 +43,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "「評議会」の名前を口にしていた男の名前は[n]ジャッジだかジャッドだかって男だ。[tab]",
-  "en": "",
+  "en": "The man who mentioned \"the Council\" was named Jag or Jad or something.",
   "max": 76,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:3",
@@ -55,10 +55,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "似たような名前の男の部屋に[n]行ってみてくれ！[tab][tab][tab]",
-  "en": "",
+  "en": "Try visiting the room of a man with a similar name!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:4",
@@ -67,10 +67,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "四〇二号室にジャッコって名前の男が[n]いるじゃないか。[tab][tab][tab]",
-  "en": "",
+  "en": "There's a man named Jacko in room 402, isn't there?",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:5",
@@ -79,10 +79,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "しっかりしてくれよ、まったく！　[n]僕の命運は君が握っているんだぞ！？[tab]",
-  "en": "",
+  "en": "Pull yourself together, honestly! My fate is in your hands, you know!?",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:6",
@@ -91,10 +91,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "暗号か……。たぶん、イニシャルを示して[n]いるんじゃないか？[tab][tab][tab]",
-  "en": "",
+  "en": "A code, hm... Perhaps it indicates people's initials?",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:7",
@@ -103,10 +103,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "Ｗ・Ｗ、Ａ・Ｈ、Ａ・Ｌ、だったよな？[tab]",
-  "en": "",
+  "en": "It was W.W., A.H., and A.L., wasn't it?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:8",
@@ -115,10 +115,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "たとえば君の名前はプリムラ・ロッソだから[n]イニシャルはＰ・Ｒ。[tab][tab][tab]",
-  "en": "",
+  "en": "For example, your name is Primula Rosso, so your initials are P.R.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:9",
@@ -127,10 +127,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕の場合はＫ・Ｚになるというわけだな。[tab]",
-  "en": "",
+  "en": "In my case, they would be K.Z., you see.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:10",
@@ -139,10 +139,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君が持っている生徒一覧表と[n]照らし合わせれば、[tab][tab][tab]",
-  "en": "",
+  "en": "If you check them against the dorm resident list you have,",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:11",
@@ -151,10 +151,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "イニシャルから元の名前を[n]割り出せるんじゃないかな……？[tab][tab]",
-  "en": "",
+  "en": "you should be able to work out the names from the initials, I think...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:12",
@@ -163,10 +163,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……。Ｗ・Ｗはウィリアム・ウォーベックの[n]イニシャルだろう？[tab][tab][tab]",
-  "en": "",
+  "en": "...W.W. would be the initials of William Warbeck, wouldn't it?",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:13",
@@ -175,10 +175,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "彼が住んでいるのは三〇二号室。[n]そういうふうに考えるだけの問題だろう！[tab]",
-  "en": "",
+  "en": "He lives in room 302. All you have to do is think along those lines!",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:14",
@@ -187,10 +187,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君には本当に失望させられるよ。[tab][tab]",
-  "en": "",
+  "en": "You truly are a disappointment.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:15",
@@ -199,10 +199,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "どうやら僕も覚悟を決めたほうが[n]良さそうだな……。[tab][tab][tab]",
-  "en": "",
+  "en": "It seems I had better prepare myself for the worst...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:16",
@@ -211,10 +211,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "う～ん。新聞部新聞部……。[tab][tab]",
-  "en": "",
+  "en": "Hmmm. Newspaper club, newspaper club...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:17",
@@ -223,10 +223,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "プリムラ、君の知り合いに[n]新聞部のやつはいないか？[tab][tab]",
-  "en": "",
+  "en": "Primula, don't you know anyone in the newspaper club?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:18",
@@ -235,10 +235,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "「姿なき晶霊術士事件」を解決した時に取材に来た女の子。[tab][tab][tab]",
-  "en": "",
+  "en": "The girl who came for a story when we solved the \"Unseen Craymel Mage\" case.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:19",
@@ -247,10 +247,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "取材の前に名乗ってなかったか？[tab][tab]",
-  "en": "",
+  "en": "Didn't she give her name before the interview?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:20",
@@ -259,10 +259,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ルナリアって名乗っていたよな、[n]あの女の子。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "That girl introduced herself as Lunaria, didn't she?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:21",
@@ -271,10 +271,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "風の宮殿に住んでるって……なんのことだ？",
-  "en": "",
+  "en": "He lives in the Palace of the Winds...? What is that supposed to mean?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:22",
@@ -283,10 +283,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "シルフの君……シルフ……シルフ。[tab]",
-  "en": "",
+  "en": "Lord of the Sylphs... Sylphs... Sylph.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:23",
@@ -295,10 +295,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そうだ！　シルフに関係する部屋を[n]探してみたらどうだ！？[tab][tab][tab]",
-  "en": "",
+  "en": "That's it! Why not look for a room that has something to do with Sylph!?",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:24",
@@ -307,10 +307,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "晶霊にはそれぞれイメージカラーがあるのは[n]知っているな？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "You do know that each Craymel has its own signature color, don't you?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:25",
@@ -319,10 +319,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "イフリートは赤。ウンディーネは水色。[n]シルフは……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Efreet is red. Undine is light blue. And Sylph is...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:26",
@@ -331,10 +331,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "学生寮は各階ごとに色分けされている。[tab]",
-  "en": "",
+  "en": "The student dorm is color-coded by floor.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:27",
@@ -343,10 +343,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "シルフのイメージカラーである緑色の階に[n]住んでいる男。そいつが「シルフの君」だ！",
-  "en": "",
+  "en": "Sylph's signature color: green. The man on that floor is \"Lord of the Sylphs\"!",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:28",
@@ -355,10 +355,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕たちの行為自体、ある意味神への挑戦とも[n]いえるよな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What we do here is, in a sense, a challenge to God in itself.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:29",
@@ -367,10 +367,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "「呪われし場所」というのは、単なる文章の[n]遊びだろう。あまり気にしないほうがいいな",
-  "en": "",
+  "en": "\"Cursed place\" is likely mere wordplay. I wouldn't let it bother you much.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:30",
@@ -379,10 +379,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "学問とはすなわち、[tab][tab][tab]",
-  "en": "",
+  "en": "Scholarship, in other words,",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:31",
@@ -391,10 +391,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "セイファートが定めた目に見えないルールを[n]探り当てようとする試みだ。[tab][tab]",
-  "en": "",
+  "en": "is the attempt to discover the unseen rules that Seyfert laid down.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:32",
@@ -403,10 +403,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "これを「神の御業に挑む」と[n]言っているんじゃないか？[tab][tab]",
-  "en": "",
+  "en": "Might that not be what he calls \"challenging the works of God\"?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:33",
@@ -415,10 +415,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "行くべきところは教室しかないだろう、[n]少しは自分で頭を働かせてくれ！[tab][tab]",
-  "en": "",
+  "en": "The classroom is obviously the only place to go. Use your own head a little!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:34",
@@ -427,10 +427,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君には想像力というものが[n]欠落しているのか！？[tab][tab][tab]",
-  "en": "",
+  "en": "Are you entirely devoid of imagination!?",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:35",
@@ -439,10 +439,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "これは難しいな……。[tab][tab][tab]",
-  "en": "",
+  "en": "This is a difficult one...",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:36",
@@ -451,10 +451,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ルナリアの言葉のなかに、[n]ヒントがあるのかもしれない。[tab][tab]",
-  "en": "",
+  "en": "There may be a hint somewhere in Lunaria's words.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:37",
@@ -463,10 +463,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "彼女が話した内容で、まだヒントになって[n]いないような部分がないか、[tab][tab]",
-  "en": "",
+  "en": "Is there any part of what she told you that hasn't served as a hint yet?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:38",
@@ -475,10 +475,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "しっかり思い出してくれ。[tab][tab]",
-  "en": "",
+  "en": "Try to remember it properly.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:39",
@@ -487,10 +487,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "それぞれの名前を[n]部屋番号に入れ替えてみようか。[tab][tab]",
-  "en": "",
+  "en": "Let's try replacing each name with a room number.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:40",
@@ -499,10 +499,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "キーファは「一〇二」。アンは「一〇一」[n]……う～ん、わからないな。[tab][tab]",
-  "en": "",
+  "en": "Kiefer is \"102.\" Anne is \"101\"... Hmmm, I don't see it.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:41",
@@ -511,10 +511,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そうか！[n]「恋は失われるが、愛はその逆」だ！[tab]",
-  "en": "",
+  "en": "That's it! \"Desire is lost, but love is the opposite\"!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:42",
@@ -523,10 +523,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "「失われる」を[n]「引き算する」と考えると……。[tab][tab]",
-  "en": "",
+  "en": "If we take \"lost\" to mean \"subtracted\"...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:43",
@@ -535,10 +535,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "もうわかったよな！？[tab][tab][tab]",
-  "en": "",
+  "en": "You see it now, don't you!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:44",
@@ -547,10 +547,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "やっぱり、今はやめとこ。[n]少しは自力でがんばらないとね……。",
-  "en": "",
+  "en": "Actually, I'll hold off for now. I should try a little harder on my own...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:45",
@@ -559,10 +559,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "やあ、調査は順調にすすんでいるかい？[tab]",
-  "en": "",
+  "en": "Hey there. Is the investigation coming along nicely?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:46",
@@ -571,10 +571,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "行き詰まったら、僕のクレーメルトークで[n]キールにヒントを聞いてみるといいよ！[tab]",
-  "en": "",
+  "en": "If you get stuck, try asking Keele for a hint on my Craymel Talk!",
   "max": 76,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:47",
@@ -583,10 +583,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレーメルトークを使う[n]",
-  "en": "",
+  "en": "Use the Craymel Talk[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:48",
@@ -595,10 +595,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の場所に移動する[n]",
-  "en": "",
+  "en": "Go somewhere else[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:49",
@@ -607,10 +607,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレーメルトークを使う[n]",
-  "en": "",
+  "en": "Use the Craymel Talk[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:50",
@@ -619,10 +619,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の場所に移動する[n]",
-  "en": "",
+  "en": "Go somewhere else[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:51",
@@ -631,10 +631,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "これまでに得た情報の再確認[n]",
-  "en": "",
+  "en": "Review what you've learned[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:52",
@@ -643,10 +643,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "未徴収者リストの内容[n]",
-  "en": "",
+  "en": "The Uncollected List[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:53",
@@ -655,10 +655,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "未徴収者リストの内容[n]",
-  "en": "",
+  "en": "The Uncollected List[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:54",
@@ -667,10 +667,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ルナリアの発言[n]",
-  "en": "",
+  "en": "What Lunaria said[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:55",
@@ -679,10 +679,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "未徴収者リストの内容[n]",
-  "en": "",
+  "en": "The Uncollected List[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:56",
@@ -691,10 +691,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ルナリアの発言[n]",
-  "en": "",
+  "en": "What Lunaria said[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:57",
@@ -703,10 +703,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファのメモ１[n]",
-  "en": "",
+  "en": "Kiefer's note 1[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:58",
@@ -715,10 +715,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "未徴収者リストの内容[n]",
-  "en": "",
+  "en": "The Uncollected List[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:59",
@@ -727,10 +727,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ルナリアの発言[n]",
-  "en": "",
+  "en": "What Lunaria said[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:60",
@@ -739,10 +739,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファのメモ１[n]",
-  "en": "",
+  "en": "Kiefer's note 1[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:61",
@@ -751,10 +751,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファのメモ２[n]",
-  "en": "",
+  "en": "Kiefer's note 2[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:62",
@@ -763,10 +763,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『未徴収者リスト。[n]Ｗ・Ｗ、Ａ・Ｈ、Ａ・Ｌ』",
-  "en": "",
+  "en": "\"Uncollected List.[n]W.W., A.H., A.L.\"",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:63",
@@ -775,10 +775,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「彼の口癖は、こう。",
-  "en": "",
+  "en": "\"His pet phrase is:",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:64",
@@ -787,10 +787,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『恋は失われるが、愛はその逆』。[n]ああ、シルフの君……」",
-  "en": "",
+  "en": "'Desire is lost, but love is the opposite.' Ahh, Lord of the Sylphs...\"",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:65",
@@ -799,10 +799,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「ようこそシルフの宮殿へ！[n]恋に焦がれし子猫たちよ。",
-  "en": "",
+  "en": "\"Welcome to the Palace of Sylph! You kittens burning with desire...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:66",
@@ -811,10 +811,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "人がセイファートの御業に挑まんと[n]する、かの呪われし場所にて、",
-  "en": "",
+  "en": "In that cursed place where men challenge the works of Seyfert,",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:67",
@@ -823,10 +823,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "君を待つ。[n][tab]　　　君たちのキーファ」",
-  "en": "",
+  "en": "I await you.[n]Your Kiefer\"",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:68",
@@ -835,10 +835,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「我はアンを愛し、ルナリアを[n]愛する。",
-  "en": "",
+  "en": "\"I love Anne, and I love Lunaria.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:69",
@@ -847,10 +847,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "さらにミルドレッドに恋し、[n]グロッサに恋する。",
-  "en": "",
+  "en": "I also desire Mildred, and I desire Grossa.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:70",
@@ -859,10 +859,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "最後にウィリアムとグロッサを[n]愛する……。",
-  "en": "",
+  "en": "Last, I love William and Grossa...",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30660:71",
@@ -871,9 +871,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "わが元に来れ、子猫たちよ！」",
-  "en": "",
+  "en": "Come unto me, my kittens!\"",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

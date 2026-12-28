@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "お、おい……。[n]キール泣いてるぞ……。",
-  "en": "",
+  "en": "H-hey... Keele's cryin'...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90085:2",
@@ -30,9 +30,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "メ、メルディって……、[n]意外と大胆なんだねぇ……。",
-  "en": "",
+  "en": "M-Meredy's... bolder than I thought...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

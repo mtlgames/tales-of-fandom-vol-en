@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "さて……と、だいぶ片付いたな。[n]あとはポケットの中のコイツを処分して……。",
-  "en": "",
+  "en": "Well... that's most of it done. Now to get rid of this thing in my pocket...",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88015:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あれ？　あれ？　マジかよ！",
-  "en": "",
+  "en": "Huh? Huh? You're kiddin' me!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88015:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "やっべぇ……どこで落としたんだ？",
-  "en": "",
+  "en": "Oh, crap... Where'd I drop it?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88015:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "アレ誰かに見られたりしたら……。",
-  "en": "",
+  "en": "If somebody goes and sees that...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88015:5",
@@ -66,9 +66,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "早く取り戻さねぇと！",
-  "en": "",
+  "en": "I gotta get it back, quick!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

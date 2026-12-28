@@ -18,10 +18,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "それが戦士、か。[n]あんな小娘に、さとされるとはな。",
-  "en": "",
+  "en": "\"That's what a warrior is,\" eh? To be lectured by such a slip of a girl...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:2",
@@ -30,10 +30,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "さては刃をなくしたせいで、[n]気持ちまでなまくらに成り果てたか？",
-  "en": "",
+  "en": "Has losing my blade dulled even my fighting spirit?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:3",
@@ -42,10 +42,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "……ええい、情けない。[n]そんなことでどうする！",
-  "en": "",
+  "en": "...Argh, how pathetic! What good am I like this!?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:4",
@@ -54,10 +54,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "もと地上軍・突撃隊長の名が泣くぞ、[n]ディムロス・ティンバー！",
-  "en": "",
+  "en": "You shame the name of the Earth Army's former assault commander, Dymlos Timber!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:5",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はあ～。ディムロスには、[n]威勢のいいこといっちゃったけど。",
-  "en": "",
+  "en": "Haaah... I sure talked big to Dymlos, but...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "正直このままだと、[n]ちょっち厳しいかな……。",
-  "en": "",
+  "en": "To be honest, at this rate, things might be a teensy bit rough...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:8",
@@ -102,10 +102,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "こら。わたしがやる気を出したのに、[n]お前がギブアップしてどうする？",
-  "en": "",
+  "en": "Hey. I have found my fighting spirit, and now you are giving up?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:9",
@@ -114,10 +114,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス？",
-  "en": "",
+  "en": "Dymlos?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:10",
@@ -126,10 +126,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "またか？",
-  "en": "",
+  "en": "Again?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:11",
@@ -138,10 +138,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしが見たところ、あの剣士は、[n]左からの攻撃に対して、反応がやや鈍い。",
-  "en": "",
+  "en": "From what I see, that swordsman is a bit slow to react to attacks from the left.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:12",
@@ -150,10 +150,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "そこを集中的にねらっていけ。",
-  "en": "",
+  "en": "Concentrate your attacks there.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:13",
@@ -174,10 +174,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ぐずぐずするな！　ぼけっとしていると、[n]相手につけ込まれるぞ！",
-  "en": "",
+  "en": "Don't dawdle! Stand there gaping and he will take advantage of it!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:15",
@@ -186,10 +186,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "う、うん！",
-  "en": "",
+  "en": "O-Okay!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:16",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "上段から、肩をねらって斬れ！",
-  "en": "",
+  "en": "From above, slash at the shoulder!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:17",
@@ -210,10 +210,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それっ！",
-  "en": "",
+  "en": "Take that!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:18",
@@ -222,10 +222,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "下段、腰めがけて突け！",
-  "en": "",
+  "en": "Go low, thrust at the hip!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:19",
@@ -234,10 +234,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "攻撃くるぞ。左防御！",
-  "en": "",
+  "en": "Here comes an attack. Guard left!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:20",
@@ -246,10 +246,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "どうしたんだ？[n]動きが急に見違えたぞ？",
-  "en": "",
+  "en": "What's going on? All of a sudden, she's moving like a different person!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:21",
@@ -258,10 +258,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "右！　上！　下！　左！　突け！　防御！",
-  "en": "",
+  "en": "Right! Up! Down! Left! Thrust! Guard!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:22",
@@ -270,10 +270,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "斬れ！　フェイント！　払え！　スウェー！",
-  "en": "",
+  "en": "Slash! Feint! Sweep! Sway!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:23",
@@ -282,10 +282,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ん～、いい感じ！[n]この調子でいけば、きっと勝てるわね。",
-  "en": "",
+  "en": "Mmm, this feels good! If we keep this up, I'm sure to win.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:24",
@@ -294,10 +294,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "甘いな。",
-  "en": "",
+  "en": "You are naive.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:25",
@@ -306,10 +306,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あら。",
-  "en": "",
+  "en": "Oh?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:26",
@@ -318,10 +318,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "今、我々が優勢に見えるのは、[n]あくまで一時的なものだ。",
-  "en": "",
+  "en": "We may seem to have the upper hand now, but it is only temporary.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:27",
@@ -330,10 +330,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "戦いのリズムが変わったことで、[n]向こうがとまどっているに過ぎぬ。",
-  "en": "",
+  "en": "The rhythm of the fight has changed, and he is confused. That is all.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:28",
@@ -342,10 +342,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "じゃ、どうするのよ。",
-  "en": "",
+  "en": "So what do we do?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:29",
@@ -354,10 +354,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "戦いが長引いては、どの道お前に不利だ。[n]ここは一気にケリをつけたほうがいい。",
-  "en": "",
+  "en": "A long fight only works against you. It is best to finish this in one stroke.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:30",
@@ -366,10 +366,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "必殺技をお見舞いしてやろう。",
-  "en": "",
+  "en": "Let us treat him to a finishing move.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:31",
@@ -378,10 +378,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ええ？　いきなりいわれても。",
-  "en": "",
+  "en": "Whaaat? You can't just spring that on me!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:32",
@@ -390,10 +390,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "パートナーだと宣言したくせに、[n]わたしを信用できないのか？",
-  "en": "",
+  "en": "You declared us partners, and yet you cannot trust me?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:33",
@@ -402,10 +402,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あ、いや。そんなことは無いけど……。",
-  "en": "",
+  "en": "Oh, no. It's not that...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:34",
@@ -414,10 +414,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしはお前に力を貸そう。[n]だからお前もわたしを信じろ。",
-  "en": "",
+  "en": "I shall lend you my strength. So you, too, must trust in me.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:35",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "うん！",
-  "en": "",
+  "en": "Okay!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:37",
@@ -450,10 +450,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしの中に残存する全エネルギーを、[n]お前に同調させて一気に噴射する。",
-  "en": "",
+  "en": "I will attune all the energy left in me to you, then release it in one blast.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:38",
@@ -462,10 +462,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "相手にそれを当てられるかどうかは、[n]お前次第だ。次はない。一発で決めろ。",
-  "en": "",
+  "en": "Whether it hits him is up to you. There is no second chance. Do it in one shot.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:39",
@@ -474,10 +474,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "わかったわ。",
-  "en": "",
+  "en": "Got it.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:40",
@@ -486,10 +486,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "よし。気持ちを集中しろ。[n]わたしの詠唱に合わせるんだ。行くぞ！",
-  "en": "",
+  "en": "Good. Focus your mind. Match your voice to my incantation. Here we go!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:41",
@@ -498,10 +498,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なっ、なんだ……？",
-  "en": "",
+  "en": "Wh-What's this...?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20174:42",

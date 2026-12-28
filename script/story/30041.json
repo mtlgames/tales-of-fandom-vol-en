@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:0",
@@ -19,10 +19,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちょっといいですかっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Excuse me, coming through!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは確かに変人ですけど、[n]卑怯なマネをする人間じゃないことは[tab]",
-  "en": "",
+  "en": "Keele's an oddball, no question, but he'd never do anything underhanded!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "この探偵部部長、プリムラ・ロッソが[n]請け負いますっ！[tab][tab][tab]",
-  "en": "",
+  "en": "I, Primula Rosso, president of the Detective Club, guarantee it!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:3",
@@ -55,10 +55,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "だれか、こいつをつまみ出せ！[tab][tab]",
-  "en": "",
+  "en": "Somebody throw this girl out!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ、ちょっと！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ah, hey, wait!?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "離してよ！　離しなさいってば！[n]もう、離せーーー！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Let go! I said, let go of me! Come on, let gooooo!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:6",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教授会に乗り込む[n]",
-  "en": "",
+  "en": "Storm the faculty council[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30041:7",
@@ -103,9 +103,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "キールに会って話を聞く[n]",
-  "en": "",
+  "en": "Go see Keele and hear him out[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

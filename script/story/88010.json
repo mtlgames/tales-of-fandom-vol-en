@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "なんですか、その大きな荷物！？",
-  "en": "",
+  "en": "What in the world is that huge load!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "え？　あぁ……家の大掃除中なんだ。[n]長く留守にしちまったからよ。",
-  "en": "",
+  "en": "Huh? Oh... I'm cleanin' out the house. I was gone for so long, y'know.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:3",
@@ -42,10 +42,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "へぇー。[n]いらない本あったら、ボクにくださいよ。",
-  "en": "",
+  "en": "Oh, really? If you have any books you don't need, please give them to me.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "チャットはインフェリアの文字[n]読めないだろ？",
-  "en": "",
+  "en": "You can't read Inferian, can ya, Chat?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:5",
@@ -66,10 +66,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "インフェリアの本はキレイな絵がいっぱい[n]描かれていて、それだけで楽しめるんです。",
-  "en": "",
+  "en": "Inferian books are full of lovely pictures. Those alone make them a joy.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なるほどな。ま、残念ながらオレは[n]本なんて持ってねぇよ。キールに頼め。",
-  "en": "",
+  "en": "Gotcha. Well, sorry, but I ain't got any books. Go ask Keele.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88010:7",
@@ -90,9 +90,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "キールさんの本は[n]数字だらけなんですよー。",
-  "en": "",
+  "en": "But Keele-san's books are nothing but numbers!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

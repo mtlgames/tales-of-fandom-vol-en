@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "お～いキール、[n]イイこと教えてやる！！",
-  "en": "",
+  "en": "Heeey, Keele, I got somethin' good to tell ya!!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんだイイことって！？[n]また食べ物の話なんじゃないのか？",
-  "en": "",
+  "en": "What do you mean, something good!? It's about food again, isn't it?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ちげーよ！[n]髪の毛のことだよ！！",
-  "en": "",
+  "en": "Nah! It's about hair!!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "えっ！！",
-  "en": "",
+  "en": "What!!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "髪の毛は古くなった頭皮が残ったり、",
-  "en": "",
+  "en": "When old skin gets left on your scalp,",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "整髪料が毛穴につまると[n]生えにくくなるんだぜ。",
-  "en": "",
+  "en": "or hair gel clogs up your pores, it's harder for hair to grow, y'know.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:7",
@@ -90,10 +90,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "と、あと、あ～んまり[n]アタマ使ってるとハゲるらしいなぁ。",
-  "en": "",
+  "en": "Oh, and I hear if you use your head toooo much, ya go bald.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "な、なにを根拠に……、[n]じゃあ天才はみなハゲるとでもいうのか！？",
-  "en": "",
+  "en": "O-on what grounds...? Are you saying that every genius goes bald!?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "天才ってのは、あんまりアタマ使わなくても[n]エライから天才なんじゃねーの！？",
-  "en": "",
+  "en": "Ain't a genius a genius 'cause he's smart without usin' his head much!?",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ううっ、じゃあボクは天才ではなく、[n]どちらかというと秀才タイプで、",
-  "en": "",
+  "en": "Urgh, then I'm no genius. If anything, I'm the diligent, studious type,",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "頭よく使うからハゲるかもしれない。",
-  "en": "",
+  "en": "and since I use my head a lot, I might go bald.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "『けけけ、考えろ、考えろっ！[n]そしてハゲろぉ！！』",
-  "en": "",
+  "en": "(Heh heh heh, think, think! And then go bald!!)",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:13",
@@ -162,10 +162,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "キール、[n]メルディがしつもんあるよ～",
-  "en": "",
+  "en": "Keele, Meredy have questiooon!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:14",
@@ -174,10 +174,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なんでヴォルトに[n]髪の毛ないかなぁ～☆",
-  "en": "",
+  "en": "Why Volt no have any hair~?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うあぁぁぁぁああ！！",
-  "en": "",
+  "en": "Uwaaaaaaaargh!!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:16",
@@ -198,10 +198,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なあなあ、なんでかな～？[n]キールぅ☆",
-  "en": "",
+  "en": "Hey, hey, why is thaaat? Keele~",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90050:17",
@@ -210,9 +210,9 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "『メルディ、あどけない顔して[n]さらりとトドメさしやがった！！』",
-  "en": "",
+  "en": "(Innocent face and all, Meredy just went and dealt the finishin' blow!!)",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

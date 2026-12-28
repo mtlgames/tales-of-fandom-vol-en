@@ -18,10 +18,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "あ、リオンさん！　暑いですねー。",
-  "en": "",
+  "en": "Oh, Leon-san! It's sooo hot today!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86030:2",
@@ -30,10 +30,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "こんな日はアイスが美味しそうだなぁ♪",
-  "en": "",
+  "en": "Ice cream would taste sooo good on a day like this~",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86030:3",
@@ -42,10 +42,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "わざとらしい……コレはやらんぞ。",
-  "en": "",
+  "en": "How transparent... You're not getting any.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86030:4",
@@ -54,10 +54,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ひとくち！　ひとくちだけください～。",
-  "en": "",
+  "en": "A bite! Just one little bite, pleeease!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86030:5",
@@ -66,9 +66,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "しつこい女は嫌いだ！",
-  "en": "",
+  "en": "I hate pushy women!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

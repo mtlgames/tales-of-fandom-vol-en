@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "祭りだ、祭りだ！[n]楽しいな～っと。",
-  "en": "",
+  "en": "Festival time, festival time! This is sooo fun~",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81040:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "酔ってますね？",
-  "en": "",
+  "en": "You're drunk, aren't you?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81040:3",
@@ -42,10 +42,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "んふっふー。[n]まあ、ミントも一杯どーよ？",
-  "en": "",
+  "en": "Mm-hmhmmm. C'mon, Mint, how 'bout a drink for you, too?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81040:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "私、飲めません！[n]それに急いでるんです。",
-  "en": "",
+  "en": "I can't drink! And besides, I am in a hurry.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81040:5",
@@ -66,9 +66,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "む！なっまいきー！！[n]やっちゃうよー！！",
-  "en": "",
+  "en": "Hmph! Aren't you snooty!! I'm gonna getcha!!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

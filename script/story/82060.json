@@ -18,10 +18,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "ルーティさん……、[n]リオンの贈り物を返してください。[tab]",
-  "en": "",
+  "en": "Rutee-san... Please give back Leon's gift.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82060:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "『なるほど。[n]このルージュはマリアンへの……。』",
-  "en": "",
+  "en": "(I get it. So this rouge was for Marian...)",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82060:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "やだ、って言ったら？[tab][tab]",
-  "en": "",
+  "en": "And what if I say no?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82060:4",
@@ -54,10 +54,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "……だんな様秘蔵の[n]デリスエンブレムをかけて戦います。",
-  "en": "",
+  "en": "...Then I shall fight you, and stake the master's treasured Derris Emblem.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82060:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "貴重品じゃない！　",
-  "en": "",
+  "en": "That thing's a real rarity!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82060:6",
@@ -78,9 +78,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "よーし、いくわよ！",
-  "en": "",
+  "en": "All right, here I come!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

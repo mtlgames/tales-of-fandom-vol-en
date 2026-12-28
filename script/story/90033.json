@@ -18,10 +18,10 @@
   "actor": 5100,
   "speaker": "イフリート",
   "jp": "クィッキーッ！[n]クククィッキー！！",
-  "en": "",
+  "en": "Quickieee! Qui-qui-quickie!!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90033:2",
@@ -30,9 +30,9 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "わぁぁぁぁぁぁぁんっ！！[n]動物ヤです～～～～～っ！！！！",
-  "en": "",
+  "en": "Waaaaaaah!! I hate animaaaaals!!!!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

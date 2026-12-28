@@ -18,10 +18,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ただいま！",
-  "en": "",
+  "en": "I'm home!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:2",
@@ -30,10 +30,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "おかえりなさい、エミリオ。",
-  "en": "",
+  "en": "Welcome home, Emilio.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:3",
@@ -42,10 +42,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "これ……。",
-  "en": "",
+  "en": "Here...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:4",
@@ -54,10 +54,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "この包み紙は……、[n]いちご味のアイスクリームね！",
-  "en": "",
+  "en": "This wrapping paper... It's strawberry ice cream!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:5",
@@ -66,10 +66,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "たまたま、売ってたからな。",
-  "en": "",
+  "en": "They just happened to be selling it.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:6",
@@ -78,10 +78,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "ありがとう！[n]私、いちご味が大好きなのよ。",
-  "en": "",
+  "en": "Thank you! I love strawberry.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:7",
@@ -90,10 +90,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "たまたま、選んだんだ。",
-  "en": "",
+  "en": "I just happened to choose it.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:8",
@@ -102,10 +102,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "うふふ、そうね。幸運だったわ。[n]さっそくいただこうかしら？",
-  "en": "",
+  "en": "Hee hee, of course. How lucky for me. Shall I have some right away?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:9",
@@ -114,10 +114,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "あぁ、そうしてくれ。",
-  "en": "",
+  "en": "Yes, please do.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:10",
@@ -126,10 +126,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "楽しみだわ。",
-  "en": "",
+  "en": "I can hardly wait.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:11",
@@ -138,10 +138,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "……あ。",
-  "en": "",
+  "en": "...Oh.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:12",
@@ -150,10 +150,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ドライアイスは多めに入れろと頼んだのに！",
-  "en": "",
+  "en": "I told them to put in plenty of dry ice!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:13",
@@ -162,10 +162,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ちくしょう！　あのアイス屋め！！",
-  "en": "",
+  "en": "Damn it! That wretched ice cream shop!!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:14",
@@ -174,10 +174,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "今日は暑かったからしかたないわ。",
-  "en": "",
+  "en": "It was so hot today, it couldn't be helped.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:15",
@@ -186,10 +186,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "それに私、溶けかかったアイスも好きよ。",
-  "en": "",
+  "en": "Besides, I like ice cream when it's half melted.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:16",
@@ -198,10 +198,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "マリアン、手が汚れるぞ……。",
-  "en": "",
+  "en": "Marian, you'll get your hands dirty...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:17",
@@ -210,10 +210,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "お行儀の悪さには目をつぶってちょうだい。[n]いただきます……。",
-  "en": "",
+  "en": "You'll have to forgive my manners. Now, let me have a taste...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:18",
@@ -222,10 +222,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "ん、美味しい！",
-  "en": "",
+  "en": "Mm, delicious!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:19",
@@ -234,10 +234,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86070:20",
@@ -246,9 +246,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "……よかった。",
-  "en": "",
+  "en": "...Good.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

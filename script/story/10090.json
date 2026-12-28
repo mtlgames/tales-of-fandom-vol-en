@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教会",
-  "en": "",
+  "en": "Church",
   "max": 4,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:2",
@@ -43,10 +43,10 @@
   "actor": 6200,
   "speaker": "ピンク髪の少女",
   "jp": "アミィちゃん。[n]キルト作り、だいぶ慣れてきたみたいね。",
-  "en": "",
+  "en": "You're really getting the hang of quilting, aren't you, Ami-chan?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:3",
@@ -55,10 +55,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はい！ ありがとうございます！",
-  "en": "",
+  "en": "Yes! Thank you very much!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:4",
@@ -67,10 +67,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "本当にいい子だよねえ、アミィちゃんは。",
-  "en": "",
+  "en": "Such a good girl she is, our Ami-chan.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:5",
@@ -79,10 +79,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "うちの娘にも、[n]参加するように言ってるんだけどねえ……。",
-  "en": "",
+  "en": "I keep telling my own daughter to come and join us, you know...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:6",
@@ -91,10 +91,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "ちっとも聞きやしないよ。キルト作りは、[n]村の女たちの重要な行事だってのに……。",
-  "en": "",
+  "en": "But does she listen? And quilting's such a big occasion for us village women...",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:7",
@@ -103,10 +103,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あぁ、もぅ、わかってないんだよねえ。",
-  "en": "",
+  "en": "Ahh, dear me, she just doesn't understand.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:8",
@@ -115,10 +115,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "料理も裁縫も出来なくて、[n]誰が嫁に貰ってくれるっていうんだか。",
-  "en": "",
+  "en": "She can't cook, she can't sew. Who's ever going to marry her, I ask you?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:9",
@@ -127,10 +127,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あたしが二十歳の頃には、[n]二人目の子供がお腹にいたもんさ。",
-  "en": "",
+  "en": "Why, when I was twenty, I had my second one on the way.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:10",
@@ -139,10 +139,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "うちの息子だって困ったもんさね。",
-  "en": "",
+  "en": "That son of mine's a trial, too, I tell you.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:11",
@@ -151,10 +151,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "ゴーリさんとこの狩猟隊に参加でもして、[n]少しは腕を磨くとかすりゃあいいのにさ。",
-  "en": "",
+  "en": "He ought to join Goli-san's hunting party and hone his skills a little.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:12",
@@ -163,10 +163,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "そういえば、また大猟だったらしいね。[n]お兄さん、帰ってきてるんだろ？",
-  "en": "",
+  "en": "Speaking of, I hear it was another big haul. Your brother's back, isn't he?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:13",
@@ -175,10 +175,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はい。今日は、家で体を休めてます。",
-  "en": "",
+  "en": "Yes. He's resting up at home today.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:14",
@@ -187,10 +187,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あんたの兄さんも、あれで、もう少し愛想が[n]よければいいと思うんだけどねえ……。",
-  "en": "",
+  "en": "That brother of yours, now. If only he'd be a bit friendlier, I always say...",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:15",
@@ -199,10 +199,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "すいません。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:16",
@@ -211,10 +211,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "気にすることはないよ。[n]あんたのせいじゃないんだから。",
-  "en": "",
+  "en": "Don't you fret about it, dear. It's no fault of yours.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:17",
@@ -223,10 +223,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "……それより、どうだい？[n]将来、うちの息子の嫁にならないかね？",
-  "en": "",
+  "en": "...Never mind that. How'd you like to marry my son someday?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:18",
@@ -235,10 +235,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "あんたなら、うちは大歓迎だよ。",
-  "en": "",
+  "en": "We'd be tickled to have a girl like you.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:19",
@@ -247,10 +247,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "え！？",
-  "en": "",
+  "en": "Huh!?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:20",
@@ -259,10 +259,10 @@
   "actor": 6200,
   "speaker": "ピンク髪の少女",
   "jp": "だめだめ。アミィちゃんには、[n]気になる人がいるんだから。ね？",
-  "en": "",
+  "en": "Oh no, you don't. Ami-chan already has her eye on someone. Don't you?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:21",
@@ -271,10 +271,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そ、そんな、[n]あたし―― ",
-  "en": "",
+  "en": "N-No, that's not... I--",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:22",
@@ -283,10 +283,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あらまあ、照れてるよ、この子。[n]……小さくても、女だねえ。",
-  "en": "",
+  "en": "Oh my, look at her blush! ...She may be little, but she's a woman, all right.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:23",
@@ -295,10 +295,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "それで、どこの誰だい？",
-  "en": "",
+  "en": "So, who's the lucky fellow?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:24",
@@ -307,10 +307,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "この村の男かい？",
-  "en": "",
+  "en": "Is he a village boy?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:25",
@@ -319,10 +319,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "それとも、[n]ユークリッドの垢抜けした連中かい？",
-  "en": "",
+  "en": "Or one of those polished types from Euclid?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:26",
@@ -331,10 +331,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "う、嘘ですっ！　そんな人、いません！",
-  "en": "",
+  "en": "Th-That's a lie! There isn't anyone like that!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:27",
@@ -343,10 +343,10 @@
   "actor": 6200,
   "speaker": "ピンク髪の少女",
   "jp": "バークライトさんのところの息子さんよね？",
-  "en": "",
+  "en": "It's the Albanes' boy, isn't it?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:28",
@@ -355,10 +355,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "クレス君？[tab]そうなの、アミィちゃん？",
-  "en": "",
+  "en": "Cress-kun? Is that so, Ami-chan?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:29",
@@ -379,10 +379,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "いい人だと思う、という[n]",
-  "en": "",
+  "en": "Say he's a good person[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:31",
@@ -391,10 +391,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "さりげなく話題を変える[n]",
-  "en": "",
+  "en": "Casually change the subject[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:32",
@@ -403,10 +403,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "お兄ちゃんが一番、という[n]",
-  "en": "",
+  "en": "Say your brother comes first[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:33",
@@ -415,10 +415,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "い、いい人だとは思います！",
-  "en": "",
+  "en": "I-I do think he's a good person!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:34",
@@ -427,10 +427,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "で、でも、好きとかそういうんじゃなくて、[n]その、あの―― ",
-  "en": "",
+  "en": "B-But it's not that I like him or anything. It's, um, well--",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:35",
@@ -439,10 +439,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "わかってるわかってる。",
-  "en": "",
+  "en": "We know, dear, we know.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:36",
@@ -451,10 +451,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "ハア、それにしても、[n]こんないい子に想われてるっていうのに、",
-  "en": "",
+  "en": "Haah. Still, with such a good girl sweet on him,",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:37",
@@ -463,10 +463,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "何であの子はあんな娘がいいんだかねえ。",
-  "en": "",
+  "en": "what that boy sees in that other girl, I'll never know.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:38",
@@ -475,10 +475,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "まったくだよ。",
-  "en": "",
+  "en": "You said it.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:39",
@@ -487,10 +487,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "ユークリッドの金持ちだかなんだか[n]知らないけど、あたしゃ、気に入らないね。",
-  "en": "",
+  "en": "Rich girl from Euclid or no, I don't care for her one bit.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:40",
@@ -499,10 +499,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "あっ、ちょっと！",
-  "en": "",
+  "en": "Ah! Hush, you!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:41",
@@ -511,10 +511,10 @@
   "actor": 6200,
   "speaker": "ピンク髪の少女",
   "jp": "……あ。",
-  "en": "",
+  "en": "...Oh.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:42",
@@ -535,10 +535,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ！ あたし、帰ってお兄ちゃんのお茶の[n]用意しなきゃ！",
-  "en": "",
+  "en": "Oh! I have to go home and get my big brother's tea ready!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:44",
@@ -547,10 +547,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そ、それじゃ、失礼しますっ！",
-  "en": "",
+  "en": "W-Well then, please excuse me!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:45",
@@ -559,10 +559,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あ、ちょっと―― ",
-  "en": "",
+  "en": "Oh, wait a moment--",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:46",
@@ -583,10 +583,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "ちょっと、からかいがすぎたかねえ。",
-  "en": "",
+  "en": "Maybe we teased her a little too much.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:48",
@@ -595,10 +595,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "や、やだなあ……そんなことないですよー。",
-  "en": "",
+  "en": "O-Oh, come on... It's nothing like that.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:49",
@@ -607,10 +607,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "――あ！　大変です、[n]ここ、縫い目がひとつずれてます！",
-  "en": "",
+  "en": "--Oh! This is terrible! There's a stitch out of place right here!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:50",
@@ -619,10 +619,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "え！？",
-  "en": "",
+  "en": "What!?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:51",
@@ -631,10 +631,10 @@
   "actor": 5600,
   "speaker": "女性１",
   "jp": "どこどこ？",
-  "en": "",
+  "en": "Where, where?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:52",
@@ -655,10 +655,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ！ あたし、帰ってお兄ちゃんのお茶の[n]用意しなきゃ！",
-  "en": "",
+  "en": "Oh! I have to go home and get my big brother's tea ready!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:54",
@@ -667,10 +667,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そ、それじゃ、失礼しますっ！",
-  "en": "",
+  "en": "W-Well then, please excuse me!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:55",
@@ -679,10 +679,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あ、ちょっと―― ",
-  "en": "",
+  "en": "Oh, wait a moment--",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:56",
@@ -703,10 +703,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "ちょっと、からかいがすぎたかねえ。",
-  "en": "",
+  "en": "Maybe we teased her a little too much.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:58",
@@ -715,10 +715,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ク、クレスさんですか？　違いますよぉ。",
-  "en": "",
+  "en": "C-Cress-san? Nooo, you've got it wrong!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:59",
@@ -727,10 +727,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あたし、何の苦労も知らないで大きくなった[n]人って嫌いですから。",
-  "en": "",
+  "en": "I don't like people who grew up without ever knowing any hardship.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:60",
@@ -739,10 +739,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そういう人って、きっとあたしのこと判って[n]くれないと思うんです。",
-  "en": "",
+  "en": "I don't think someone like that could ever understand me.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:61",
@@ -751,10 +751,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "今は……やっぱり、お兄ちゃんが一番です。",
-  "en": "",
+  "en": "Right now... my big brother really is number one.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10090:62",
@@ -763,9 +763,9 @@
   "actor": 6200,
   "speaker": "ピンク髪の少女",
   "jp": "あ、あら……そうなんだ。",
-  "en": "",
+  "en": "O-Oh... I see.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

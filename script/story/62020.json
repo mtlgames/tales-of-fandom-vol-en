@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あ、チャットも来た！[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, Chat's here, too!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "すずさんが寝てしまったんで……[n]おじゃまですか？[tab][tab][tab]",
-  "en": "",
+  "en": "Suzu-san fell asleep on me, so... Am I intruding?",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:3",
@@ -42,10 +42,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "まさか！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Not at all!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:4",
@@ -54,10 +54,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "私も自分の部屋から[n]遊びに来てるんですよ。",
-  "en": "",
+  "en": "I came over from my own room to visit, too.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そんなことより、さっきの話のつづき！[n]",
-  "en": "",
+  "en": "Never mind that, back to what we were saying!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ね、ミントさん！　聞かせてよ。[tab][tab]",
-  "en": "",
+  "en": "C'mon, Mint-san! Tell us.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:7",
@@ -90,10 +90,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、あぁ、えっと……著名な恋愛小説家",
-  "en": "",
+  "en": "Oh, yes, well... According to the famous romance novelist",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:8",
@@ -102,10 +102,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ボロボワ・シャムダールの意見によると[tab]",
-  "en": "",
+  "en": "Boroboa Shamdal,",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:9",
@@ -114,10 +114,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "特殊な状況下で生まれた恋は[n]長続きしないそうです。[tab][tab][tab]",
-  "en": "",
+  "en": "love born under unusual circumstances does not last long.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "特殊な状況って？[tab][tab][tab]",
-  "en": "",
+  "en": "What kind of unusual circumstances?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:11",
@@ -138,10 +138,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "冒険とかじゃないですか？[tab][tab]",
-  "en": "",
+  "en": "Wouldn't that be things like adventures?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:12",
@@ -150,10 +150,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あ、あながちそうとも言い切れないのでは？",
-  "en": "",
+  "en": "I-I'm not sure one can say that for certain...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:13",
@@ -162,10 +162,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "平穏な日々に戻ると、何もかもが退屈になり[n]相手の長所すら見えなくなってしまうとか。",
-  "en": "",
+  "en": "Once peace returns, all grows dull. One can't even see a partner's good points.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そ、そんなことないでしょ。……ねぇ？[tab][tab]",
-  "en": "",
+  "en": "Th-That's not true. ...Right?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:15",
@@ -186,10 +186,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "私もこの意見に対しては[n]反論を唱えたいですわ。[tab][tab]",
-  "en": "",
+  "en": "I, too, would like to raise an objection to this opinion.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:16",
@@ -198,10 +198,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "極限状況で育まれた愛に賞味期限はないと！",
-  "en": "",
+  "en": "Love nurtured in extreme conditions has no expiration date!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:17",
@@ -210,10 +210,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そーだ！　そーだー！[tab][tab][tab]",
-  "en": "",
+  "en": "Yeah! Yeaaah!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:18",
@@ -222,10 +222,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "そーだ！　そーだー！[tab][tab][tab]",
-  "en": "",
+  "en": "Yeah! Yeaaah!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:19",
@@ -234,10 +234,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62020:20",
@@ -246,9 +246,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "なんかこの雰囲気、違います……。",
-  "en": "",
+  "en": "Somehow, I feel rather out of place here...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

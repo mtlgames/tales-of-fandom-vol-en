@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ユークリッドの都",
-  "en": "",
+  "en": "City of Euclid",
   "max": 16,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:2",
@@ -42,10 +42,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "うう……。",
-  "en": "",
+  "en": "Ugh...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス、あたしの声、聞こえる？",
-  "en": "",
+  "en": "Dymlos, can you hear my voice?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:5",
@@ -66,10 +66,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "リリス……。",
-  "en": "",
+  "en": "Lilith...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:6",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "よかった……！　ディムロス、わかる？",
-  "en": "",
+  "en": "Thank goodness...! Dymlos, can you tell?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなた、元通りになったんだよ！",
-  "en": "",
+  "en": "You're back to the way you were!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:8",
@@ -102,10 +102,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "おお……！　この、全身にみなぎる充実感。[n]心地よい、鋼の重み。",
-  "en": "",
+  "en": "Ohh...! This vigor filling my whole body. This pleasant weight of steel.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:9",
@@ -114,10 +114,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "確かに、かつてのわたしそのものだ。",
-  "en": "",
+  "en": "Indeed, I am my old self again!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ね？",
-  "en": "",
+  "en": "See?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:11",
@@ -138,10 +138,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "わたしが意識を失っている間に、[n]精霊を見つけてくれたのか。",
-  "en": "",
+  "en": "So you found the spirit for me while I was unconscious.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "えへへ。",
-  "en": "",
+  "en": "Hee hee.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:13",
@@ -162,10 +162,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "感謝する。よくやってくれた、リリス。",
-  "en": "",
+  "en": "You have my gratitude. Well done, Lilith.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "返事してくれないときは、[n]どうなることかと思ったよ。",
-  "en": "",
+  "en": "When you didn't answer me, I didn't know what I was going to do.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:15",
@@ -186,10 +186,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "さっき、全エネルギーを放射するとか、[n]いってたよね。あれって……。",
-  "en": "",
+  "en": "Back there, you said you'd release all your energy, right? Was that...?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:16",
@@ -198,10 +198,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "人間でいうなら、生命力に等しいな。[n]あの後のわたしは、死んだも同然だった。",
-  "en": "",
+  "en": "For a human, it would equal life itself. After that, I was as good as dead.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:17",
@@ -210,10 +210,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "お前がこうして復活させてくれなかったら、[n]ずっとそのままだ。",
-  "en": "",
+  "en": "If you had not revived me like this, I would have stayed that way forever.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:18",
@@ -222,10 +222,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっぱり……もう！[n]なんでそんな危ないことするのよ！",
-  "en": "",
+  "en": "I knew it... Honestly! Why would you do something that dangerous!?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:19",
@@ -234,10 +234,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "お前ならきっと何とかしてくれると、[n]信じていたからだ。",
-  "en": "",
+  "en": "Because I trusted that you would surely find some way.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そうだろう？　パートナーよ。",
-  "en": "",
+  "en": "Is that not so, partner?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……ばか。",
-  "en": "",
+  "en": "...Dummy.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:22",
@@ -270,10 +270,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "あの口ぶりだと、うまくいったようだな。",
-  "en": "",
+  "en": "From the way she's talking, I'd say it went well.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:23",
@@ -282,10 +282,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "よかった……。",
-  "en": "",
+  "en": "Thank goodness...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:24",
@@ -294,10 +294,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ありがとうございます、クラースさん。[n]クレスさんも。",
-  "en": "",
+  "en": "Thank you so much, Klarth-san. You too, Cress-san.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:25",
@@ -306,10 +306,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "リリス！　そこにいるのは、[n]先ほど戦っていた剣士ではないか！",
-  "en": "",
+  "en": "Lilith! That man there, is he not the swordsman you were just fighting!?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:26",
@@ -318,10 +318,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "クレスさんよ。隣にいるのはクラースさん。[n]クラースさんがオリジンを呼んでくれたの。",
-  "en": "",
+  "en": "That's Cress-san. Next to him is Klarth-san. He summoned Origin for us.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:27",
@@ -330,10 +330,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "オリジン？",
-  "en": "",
+  "en": "Origin?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:28",
@@ -342,10 +342,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "精霊だよ！　オリジンが、ディムロスと、[n]リバヴィウス鉱を融合してくれたんだよ。",
-  "en": "",
+  "en": "A spirit! It was Origin who fused you with the Libavius ore, Dymlos!",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:29",
@@ -354,10 +354,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "そうだったのか……。",
-  "en": "",
+  "en": "So that is what happened...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:30",
@@ -366,10 +366,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "剣をきたえる精霊を探してるって聞いて、[n]すぐオリジンのことだとわかったよ。",
-  "en": "",
+  "en": "You needed a spirit to forge a sword, so I knew at once it had to be Origin.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:31",
@@ -378,10 +378,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "わたしたちに出会えて、よかったな。",
-  "en": "",
+  "en": "I'd say you were lucky to run into us.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:32",
@@ -390,10 +390,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "リリスさん、申し訳ありませんでした。",
-  "en": "",
+  "en": "Lilith-san, I am so very sorry.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:33",
@@ -402,10 +402,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なんておわびをしていいか。",
-  "en": "",
+  "en": "I don't know how to apologize to you.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:34",
@@ -414,10 +414,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いいんですよ。クレスさんたちのおかげで、[n]ディムロスも元通りになったんですから。",
-  "en": "",
+  "en": "It's fine, really. Thanks to you both, Cress-san, Dymlos is good as new.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:35",
@@ -426,10 +426,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "終わりよければ、すべてよしです。",
-  "en": "",
+  "en": "All's well that ends well.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:36",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "久しぶりに暴れて、スカッとできましたし。",
-  "en": "",
+  "en": "And I got to go wild for the first time in ages. That felt great!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:37",
@@ -450,10 +450,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そういってもらえると、気が楽になります。",
-  "en": "",
+  "en": "It eases my mind to hear you say that.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:38",
@@ -462,10 +462,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "元はといえばいきなり空中に現われた、[n]我々のほうが悪いのだ。",
-  "en": "",
+  "en": "We are the ones at fault, for appearing out of thin air to begin with.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:39",
@@ -474,10 +474,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "あれで怪しまれないはずがない。[n]クレスどのの行動は、当然だ。",
-  "en": "",
+  "en": "Anyone would have been suspicious. Cress-dono's actions were only natural.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:40",
@@ -486,10 +486,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "我々、じゃないでしょ。",
-  "en": "",
+  "en": "There's no \"we\" about it.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:41",
@@ -498,10 +498,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "いいや、連帯責任だ。[n]なぜならわたしたちは……。",
-  "en": "",
+  "en": "Oh, yes, there is. We share the blame. After all, you and I are...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:42",
@@ -510,10 +510,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あーはいはい、パートナーだってんでしょ。[n]あんた、直るなり減らず口ばっかね。",
-  "en": "",
+  "en": "Yeah, yeah, partners, right? You're barely fixed and you're all talk again.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:43",
@@ -522,10 +522,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "それで？　これからどうする？[n]すぐに、元の世界へ戻るのか？",
-  "en": "",
+  "en": "Well? What will you do now? Head straight back to your own world?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:44",
@@ -534,10 +534,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そうですね。そろそろお夕飯のしたく、[n]しなくちゃいけないし。帰ります。",
-  "en": "",
+  "en": "I think so. It's about time I got dinner ready, so I'm going home.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:45",
@@ -546,10 +546,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "そうか。なら仕方ないな。[n]異世界の話を、もっと聞きたかったが。",
-  "en": "",
+  "en": "I see. Well, a pity. I'd have liked to hear more about other worlds.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:46",
@@ -558,10 +558,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "リリスさん。もし僕の力が必要なら、[n]いつでもいってください。",
-  "en": "",
+  "en": "Lilith-san. If you ever need my strength, please just say the word.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:47",
@@ -570,10 +570,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "時空を飛び越えて、[n]必ず助けにいきますから！",
-  "en": "",
+  "en": "I'll leap across time and space and come to help you, without fail!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:48",
@@ -582,10 +582,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ありがと、クレスさん。[n]そのときはよろしくね。",
-  "en": "",
+  "en": "Thanks, Cress-san. I'll be counting on you.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:49",
@@ -594,10 +594,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "この世界の人々に、幸あらんことを。",
-  "en": "",
+  "en": "May fortune smile upon the people of this world.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:50",
@@ -606,10 +606,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスが、みなさんによろしくって。",
-  "en": "",
+  "en": "Dymlos sends you all his best wishes.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:51",
@@ -618,10 +618,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それじゃ、あたしたち、行きます。[n]本当にどうも、ありがとうございました。",
-  "en": "",
+  "en": "Well then, we'll be going. Thank you so much for everything.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:52",
@@ -654,10 +654,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "スカッとした、か。[n]あの子にはかなわないな。",
-  "en": "",
+  "en": "\"That felt great,\" huh? I'm no match for that girl.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:55",
@@ -666,10 +666,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "いい体験ができたと思えばいい。[n]そうだろう？",
-  "en": "",
+  "en": "Just think of it as a good experience, eh?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:56",
@@ -678,10 +678,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ええ。今日のことを反省材料に、[n]また自分を鍛え直します。",
-  "en": "",
+  "en": "Yes. I'll learn from what happened today and train myself all over again.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:57",
@@ -690,10 +690,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "頑張れよ。",
-  "en": "",
+  "en": "Good luck with it.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:58",
@@ -702,10 +702,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "はい。",
-  "en": "",
+  "en": "Thank you.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:59",
@@ -714,10 +714,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグ「クレスに勝った」[n]",
-  "en": "",
+  "en": "Debug \"Beat Cress\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:60",
@@ -726,10 +726,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグ「クレスと相打ち」[n]",
-  "en": "",
+  "en": "Debug \"Draw with Cress\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:61",
@@ -738,10 +738,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "でも……おたまに負けたのは、[n]やっぱりショックですよ。はああ～……。",
-  "en": "",
+  "en": "But... losing to a ladle is still a real shock. Haaah...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20190:62",

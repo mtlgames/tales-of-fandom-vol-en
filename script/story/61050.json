@@ -18,10 +18,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "どうでした？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "How was it?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61050:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "もう疲れちゃった……。",
-  "en": "",
+  "en": "I'm totally worn out...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61050:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "忍者のカンはすごいですね。[tab][tab]",
-  "en": "",
+  "en": "A ninja's intuition is an amazing thing.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61050:4",
@@ -54,9 +54,9 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "えぇ。またの名を[tab][n]女のカンと言うんです。[tab][tab][tab]",
-  "en": "",
+  "en": "Yes. It is also known as woman's intuition.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

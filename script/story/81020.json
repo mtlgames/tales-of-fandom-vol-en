@@ -18,10 +18,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "こっちに来てはだめ！　危ないわ。",
-  "en": "",
+  "en": "Don't come this way! It's dangerous.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81020:2",
@@ -30,10 +30,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "生徒がいたずらで落とし穴作っちゃってね。",
-  "en": "",
+  "en": "My pupils dug a pitfall trap as a prank, you see.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81020:3",
@@ -42,10 +42,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "急いでるんです！　通らせてください。",
-  "en": "",
+  "en": "I am in a hurry! Please let me through.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81020:4",
@@ -54,10 +54,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "聞き分けのないこと言わないで。",
-  "en": "",
+  "en": "Now, don't be unreasonable.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81020:5",
@@ -66,10 +66,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "急がなくちゃいけないんです！",
-  "en": "",
+  "en": "I simply must hurry!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81020:6",
@@ -78,9 +78,9 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "ダーメ！　危ないって言ってるでしょ！",
-  "en": "",
+  "en": "Nooo! I'm telling you, it's dangerous!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

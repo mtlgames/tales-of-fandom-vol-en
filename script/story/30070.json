@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "プリムラの部屋",
-  "en": "",
+  "en": "Primula's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うーむ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うーむ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うーむ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ダメだー！[n]そもそも私考えるのは得意じゃない～！[tab]",
-  "en": "",
+  "en": "It's no uuuse! I was never any good at thinking to begin with!",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うわーーー。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Waaaah.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うわーーー。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Waaaah.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……はあ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "*sigh*",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でもさぁ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Y'know, though...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私ひとりで事件を解決したら[tab]",
-  "en": "",
+  "en": "if I solved this case all on my own,",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "キール、きっと驚くだろうなぁ……[tab]",
-  "en": "",
+  "en": "I bet Keele would be so surprised...",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "えへへ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Eheheh...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:14",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ありがとう、プリムラ。[n]君のおかげでこうして自由になれたよ。[tab]",
-  "en": "",
+  "en": "Thank you, Primula. It's thanks to you that I'm a free man again.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんのなんの！[n]私たち、パートナーじゃない！[tab][tab]",
-  "en": "",
+  "en": "Don't mention it! We're partners, after all!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ああ。[n]君の助手でいられて本当に幸せだよ！　[tab]",
-  "en": "",
+  "en": "Yes. I'm truly happy just to be your assistant!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:18",
@@ -222,10 +222,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕はインフェリアいちの果報者だ！[n]一生君の助手にしてくれ！[tab][tab]",
-  "en": "",
+  "en": "I'm the luckiest man in Inferia! Let me be your assistant for life!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:19",
@@ -234,10 +234,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なあ、なにか恩返しはできないか？[tab]",
-  "en": "",
+  "en": "Say, isn't there some way I can repay you?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:20",
@@ -246,10 +246,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うーん、そうねえ……。[tab][tab][tab]",
-  "en": "",
+  "en": "Hmm, let's see...",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:21",
@@ -258,10 +258,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それじゃあ今度、[n]フルコースの食事にでもエスコートしてよ。",
-  "en": "",
+  "en": "Then take me out for a full-course dinner sometime.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:22",
@@ -270,10 +270,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "おやすいご用さ。[tab][tab][tab]",
-  "en": "",
+  "en": "It would be my pleasure.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:23",
@@ -282,10 +282,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……えへへ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Eheheh.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:24",
@@ -294,10 +294,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:25",
@@ -306,10 +306,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:26",
@@ -318,10 +318,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はっ！？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ah!?",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:27",
@@ -330,10 +330,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ばかばかばかばかー！[n]現実逃避してる場合じゃないわ！[tab][tab]",
-  "en": "",
+  "en": "Dummy, dummy, dummy, dummy! This is no time to escape from reality!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:28",
@@ -342,10 +342,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "早く情報収集しなくっちゃ！[tab][tab]",
-  "en": "",
+  "en": "I've gotta hurry up and gather some information!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:29",
@@ -366,10 +366,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "町の中で情報収集[n]",
-  "en": "",
+  "en": "Gather information in town[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30070:31",
@@ -378,9 +378,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "もう少しだけ現実逃避[n]",
-  "en": "",
+  "en": "Escape from reality a bit more[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

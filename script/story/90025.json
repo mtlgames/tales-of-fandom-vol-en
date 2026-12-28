@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "コイツはかなり厳しいぞ！！[n]気合い入れて行こう！！",
-  "en": "",
+  "en": "This one's gonna be real tough!! Let's go in all fired up!!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "鳳凰天駆！！",
-  "en": "",
+  "en": "Rising Phoenix!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "よし、ひるんだ！[n]ファラ、ブラッディローズを……。",
-  "en": "",
+  "en": "All right, it flinched! Farah, hit it with Bloody Rose...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……ファラ？",
-  "en": "",
+  "en": "...Farah?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "サーチガルド！！",
-  "en": "",
+  "en": "Search Gald!!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "よ～し！　５ガルド発見！！",
-  "en": "",
+  "en": "Awww yeah! Found 5 Gald!!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:8",
@@ -102,10 +102,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "……アレ？　どしたの、リッド？[n]戦闘終わった？",
-  "en": "",
+  "en": "...Huh? What's with you, Reid? Fight over already?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90025:9",
@@ -114,9 +114,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……論外。",
-  "en": "",
+  "en": "...Out of the question.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

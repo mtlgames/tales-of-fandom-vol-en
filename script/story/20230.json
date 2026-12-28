@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ええ～？[n]なによ、ここで終わり～？",
-  "en": "",
+  "en": "Whaaat? You mean it ends heeere?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20230:2",

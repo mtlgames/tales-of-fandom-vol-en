@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "どこかの野原",
-  "en": "",
+  "en": "A Field Somewhere",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:2",
@@ -43,10 +43,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ハッ！？",
-  "en": "",
+  "en": "Ah!?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:3",
@@ -55,10 +55,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふう……夢、か。",
-  "en": "",
+  "en": "Haah... So it was a dream.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:4",
@@ -67,10 +67,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "そうよね……おにいちゃんは、結局、[n]あれきり帰ってこなかったんだもの。",
-  "en": "",
+  "en": "That's right... My big brother never did come back, after that.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:5",
@@ -79,10 +79,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "幸せな生活なんて……夢だわ。",
-  "en": "",
+  "en": "A happy life... That's just a dream.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:6",
@@ -91,10 +91,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "村がユークリッド王家に納める税金を積んだ[n]馬車が襲われ、たくさんの人が死んだ……。",
-  "en": "",
+  "en": "The wagon taking our taxes to Euclid's royal house was attacked. Many died...",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:7",
@@ -103,10 +103,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "でも……お兄ちゃんが、その仲間だった[n]なんて話は、あたしは信じない。",
-  "en": "",
+  "en": "But... I refuse to believe that my big brother was one of those who did it.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:8",
@@ -115,10 +115,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "必ずお兄ちゃんを見つけ出して、[n]真実を突き止める。",
-  "en": "",
+  "en": "I'll find my big brother, no matter what, and I'll uncover the truth.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:9",
@@ -127,10 +127,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "たとえ、クレスさんが追ってくるのだと[n]しても。",
-  "en": "",
+  "en": "Even if Cress-san is the one hunting us down.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "その時は……。",
-  "en": "",
+  "en": "If it comes to that...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10180:11",
@@ -163,9 +163,9 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……戦う。",
-  "en": "",
+  "en": "...I'll fight.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

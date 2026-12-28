@@ -18,10 +18,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ってことで、リオンさんが代表して[n]商品を突き返しにいってるそうです。[tab]",
-  "en": "",
+  "en": "So Leon-san's gone to give it back for all of them, they saaay.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "へぇ……大変だね。[tab][tab][tab]",
-  "en": "",
+  "en": "Wow... That's rough.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:3",
@@ -42,10 +42,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "まったくですよねぇ！[n]",
-  "en": "",
+  "en": "It suuure is!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:4",
@@ -54,10 +54,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ま、都会はこのように怖い場所なんです。[tab]",
-  "en": "",
+  "en": "Well, that's how scary a place the big city is.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:5",
@@ -66,10 +66,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "わたし達女の子にとってはさらに危険が[n]……あれ？　フィリアさんは？[tab][tab]",
-  "en": "",
+  "en": "And it's even more dangerous for us girls... Huh? Where's Philia-san?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ん？　さっきまでいたのにな。[tab][tab]",
-  "en": "",
+  "en": "Hm? She was here just a second ago.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64030:7",
@@ -90,9 +90,9 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "あっ、あそこ！　大変ですぅ！",
-  "en": "",
+  "en": "Ah, over there! This is baaad!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

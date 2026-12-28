@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "リーネの村",
-  "en": "",
+  "en": "Lienea Village",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:2",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お待たせ－、ディムロス。",
-  "en": "",
+  "en": "Thanks for waiting, Dymlos!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:4",
@@ -54,10 +54,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "遅い！",
-  "en": "",
+  "en": "You're late!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ごめんごめん。お夕飯のスープの準備、[n]してたからさ。",
-  "en": "",
+  "en": "Sorry, sorry. I was getting the soup ready for dinner.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:6",
@@ -78,10 +78,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なんでお前はそう……ええい、だから！[n]その手に握っているおたまはなんだ！",
-  "en": "",
+  "en": "Why must you always... Argh, enough! What is that ladle doing in your hand!?",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あははは！　つい、持ってきちゃった。",
-  "en": "",
+  "en": "Ahahaha! I just sort of brought it along.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あは、あはははは……。",
-  "en": "",
+  "en": "Aha, ahahahaha...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:9",
@@ -114,10 +114,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あははじゃない！",
-  "en": "",
+  "en": "Don't you \"ahaha\" me!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "まあまあ。あって困るものでもないし。",
-  "en": "",
+  "en": "Now, now. It's not like it'll hurt to have it.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:11",
@@ -138,10 +138,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なくても困らん！",
-  "en": "",
+  "en": "Nor would it hurt not to!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "もう、そんな怒ってばっかいないでさ。",
-  "en": "",
+  "en": "Oh, come on, don't be such a grouch.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "早く精霊さん、探しに行こうよ。",
-  "en": "",
+  "en": "Let's hurry up and go find that spirit.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:14",
@@ -174,10 +174,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "まったく……。",
-  "en": "",
+  "en": "Good grief...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20150:15",

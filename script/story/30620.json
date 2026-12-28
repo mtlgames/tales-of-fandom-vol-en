@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファの部屋",
-  "en": "",
+  "en": "Kiefer's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "緑の部屋でしかも男が住んでるって言ったら[n]ここしかないわけだけど……。[tab][tab]",
-  "en": "",
+  "en": "A green room, and one with a man living in it. It has to be this one, but...",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ん？[n]ドアになにか紙が貼ってあるわ。[tab][tab]",
-  "en": "",
+  "en": "Hm? There's some kind of paper stuck to the door.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『ようこそシルフの宮殿へ！[n]恋に焦がれし子猫たちよ。[tab][tab]",
-  "en": "",
+  "en": "\"Welcome to the Palace of Sylph! You kittens burning with desire...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "人がセイファートの御業に挑まんとする[n]かの呪われし場所にて、君を待つ。[tab]",
-  "en": "",
+  "en": "In that cursed place where men challenge the works of Seyfert, I await you.",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "君たちのキーファ』[tab][tab][tab]",
-  "en": "",
+  "en": "Your Kiefer\"",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:6",
@@ -91,10 +91,10 @@
   "actor": 6700,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30620:7",
@@ -103,9 +103,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "一発ぶん殴ってやろうかしら……！[tab]",
-  "en": "",
+  "en": "I've got half a mind to slug him one...!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

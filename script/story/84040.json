@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "よぉ、クレス。",
-  "en": "",
+  "en": "Well, hello there, Cress.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84040:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あの、デートなら他でやってくれませんか？",
-  "en": "",
+  "en": "Um, if this is a date, could you please have it somewhere else?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84040:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "で、デート……ではないぞ。別に。",
-  "en": "",
+  "en": "A d-date...? No, it isn't. Not as such.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84040:4",
@@ -54,10 +54,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "違うんだ？",
-  "en": "",
+  "en": "Oh, it isn't?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84040:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "え？　あ、",
-  "en": "",
+  "en": "Hm? Ah,",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84040:6",
@@ -78,9 +78,9 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ぐっ……クレス！[n]おまえさんが余計なこと言うからだぞ！",
-  "en": "",
+  "en": "Urk... Cress! You just had to go and say that, didn't you, my friend!?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

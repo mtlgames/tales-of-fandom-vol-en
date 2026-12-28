@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "みんな、ひでぇよ……。[tab][tab][tab]",
-  "en": "",
+  "en": "You guys are the worst...",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65020:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ほら、泣いてないで皿洗う！[n]タダ食いは許さないよ！[tab][tab][tab]",
-  "en": "",
+  "en": "Come on, quit crying and wash those dishes! Nobody eats for free here!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65020:3",
@@ -42,9 +42,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんでこうなるんだーーーー！[tab][tab]",
-  "en": "",
+  "en": "How'd it end up like thiiiiis!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

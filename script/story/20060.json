@@ -18,10 +18,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はあ、はあ……。[n]どこ行ったのかしら？",
-  "en": "",
+  "en": "Haah, haah... Where did he go?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:2",
@@ -30,10 +30,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……あら？　なにかしら？",
-  "en": "",
+  "en": "...Huh? What's that?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:3",
@@ -42,10 +42,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『スタン……』",
-  "en": "",
+  "en": "\"Stahn...\"",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:4",
@@ -54,10 +54,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『スタン……聞こえるか、わたしの声が』",
-  "en": "",
+  "en": "\"Stahn... can you hear my voice...?\"",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あれは……。",
-  "en": "",
+  "en": "Could that be...?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:6",
@@ -78,10 +78,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『うらあ～～っ！　いつまでわたしを、[n]こんなところで野ざらしにする気だ！』",
-  "en": "",
+  "en": "\"Raaagh! How long do you intend to leave me out here in the wind and rain!?\"",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:7",
@@ -90,10 +90,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "これだけ呼んでいるのに聞こえないなんて",
-  "en": "",
+  "en": "I call and I call, and still you do not hear!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:8",
@@ -102,10 +102,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "お前の耳はただの飾りか！　スタン！",
-  "en": "",
+  "en": "Are those ears of yours just for show!? Stahn!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20060:9",

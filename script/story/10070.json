@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティス[n]村外れ",
-  "en": "",
+  "en": "Totus Village[n]Outskirts",
   "max": 17,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あー、楽しかった！[n]みんな、いい人だよね、お兄ちゃん？",
-  "en": "",
+  "en": "Ahh, that was fun! They're all nice people, aren't they, big brother?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:3",
@@ -55,10 +55,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "どうだかな。",
-  "en": "",
+  "en": "I wouldn't bet on it.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:4",
@@ -67,10 +67,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "もう。[n]お兄ちゃんたら、どうしてそうかなあ。",
-  "en": "",
+  "en": "Honestly! Why do you have to be like that, big brother?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:5",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスへの態度を批判する[n]",
-  "en": "",
+  "en": "Scold him for snubbing Cress[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:7",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスを弁護する[n]",
-  "en": "",
+  "en": "Stick up for Cress[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "皆と仲良くしてと言う[n]",
-  "en": "",
+  "en": "Tell him to befriend everyone[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:9",
@@ -127,10 +127,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "昼間の事だって、",
-  "en": "",
+  "en": "This afternoon, too.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:10",
@@ -139,10 +139,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさんに、あんな言いかたするのって、[n]よくないと思うよ？",
-  "en": "",
+  "en": "I don't think it's nice to talk to Cress-san like that.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:11",
@@ -151,10 +151,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "何の苦労も知らねえで育ったような[n]ボンボンに、同情されて喜べってのか？",
-  "en": "",
+  "en": "What, I should be glad to get pity from some rich kid who never had it hard?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:12",
@@ -163,10 +163,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "いいか、アミィ。",
-  "en": "",
+  "en": "Listen, Ami.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:13",
@@ -175,10 +175,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ああいう奴は、他人に同情することで、[n]いい事をした、って満足してるだけだ。",
-  "en": "",
+  "en": "Guys like that feel sorry for people just to pat themselves on the back.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:14",
@@ -187,10 +187,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "俺たちは、可哀相なやつだ、って[n]馬鹿にされてんだ。わかったな？",
-  "en": "",
+  "en": "He's lookin' down on us, like we're some poor little things. Got it?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:15",
@@ -199,10 +199,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "わかったら、[n]あんな奴となれなれしくすんじゃねえぞ。",
-  "en": "",
+  "en": "If ya got it, then don't go gettin' all chummy with him.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:16",
@@ -223,10 +223,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……なによ、お兄ちゃんのばか。[n]クレスさんは、そんなんじゃないんだから。",
-  "en": "",
+  "en": "...What do you know, you dummy? Cress-san isn't like that at all.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:18",
@@ -247,10 +247,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさんのことだって、[n]何であんな態度取るの？",
-  "en": "",
+  "en": "Why do you have to act that way with Cress-san?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:20",
@@ -259,10 +259,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさん、いい人だよ？",
-  "en": "",
+  "en": "Cress-san's a nice person, you know?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:21",
@@ -271,10 +271,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ハッ！　どうだかな。いい人面して、[n]俺たちに近づいてきた連中を忘れたのか？",
-  "en": "",
+  "en": "Hah! Is he? Ya forget the people who came up to us actin' all nice?",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:22",
@@ -283,10 +283,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "どいつもこいつも、[n]ハイエナ以下の奴らだったろうが。",
-  "en": "",
+  "en": "Every last one of 'em was lower than a hyena.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:23",
@@ -295,10 +295,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そうだけど……。",
-  "en": "",
+  "en": "I know, but...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:24",
@@ -319,10 +319,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……でも、クレスさんは違うと思う。",
-  "en": "",
+  "en": "...But I think Cress-san is different.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:26",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさんのこともそうだけど、[n]もっとみんなと仲良くした方がいいよ。",
-  "en": "",
+  "en": "And not just Cress-san. You should get along better with everybody.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:28",
@@ -355,10 +355,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あたしたち、ここで暮らしていくんだから。",
-  "en": "",
+  "en": "We're going to be living here, after all.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:29",
@@ -367,10 +367,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "こびろってのか？　ごめんだね。",
-  "en": "",
+  "en": "So I'm s'posed to suck up to 'em? Forget it.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:30",
@@ -379,10 +379,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん……。",
-  "en": "",
+  "en": "Big brother...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:31",
@@ -403,10 +403,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "このままじゃ、いけないよ……やっぱり。",
-  "en": "",
+  "en": "This isn't right... It just isn't.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:33",
@@ -427,10 +427,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "何してんだ、早く来いよ。",
-  "en": "",
+  "en": "What're ya doin'? Hurry up.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:35",
@@ -439,10 +439,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はーい。",
-  "en": "",
+  "en": "Comiiing.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10070:36",

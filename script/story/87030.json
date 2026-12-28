@@ -18,10 +18,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おーい、クラースのだんな！",
-  "en": "",
+  "en": "Heeey, Klarth, old man!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87030:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What is it?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87030:3",
@@ -42,10 +42,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "アーチェから話は聞いたぜ。[n]年長者がルール違反をしちゃ、いけないな。",
-  "en": "",
+  "en": "Arche told me all about it. The oldest guy here shouldn't be breakin' rules.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87030:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "埋め合わせはする。[n]今は行かせてくれ。な？",
-  "en": "",
+  "en": "I'll make it up to you. Just let me go for now. All right?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87030:5",
@@ -66,9 +66,9 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "どうしても行きたいのか？[n]だったらおれを倒していけ～！",
-  "en": "",
+  "en": "You just gotta go, huh? Then you'll have to go through meee!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

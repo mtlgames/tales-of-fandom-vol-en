@@ -18,10 +18,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "チェルシーが持ってるアイテムの中で[n]一番値段が高いのって、なに？",
-  "en": "",
+  "en": "Chelsea, what's the most expensive item you've got on you?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:2",
@@ -30,10 +30,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "おまじない用のベルベーヌですねえ。",
-  "en": "",
+  "en": "That'd be the Verbena I use for my looove charms~",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "『売ったら３７５ガルドか。』",
-  "en": "",
+  "en": "(So that'd sell for 375 Gald.)",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "それ、あたしにちょうだい。",
-  "en": "",
+  "en": "Give it to me.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:5",
@@ -66,10 +66,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "え？　やですよぅ。[tab]",
-  "en": "",
+  "en": "Huh? No waaay.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "いいじゃない。願なんてかけても[n]無理なもんは無理よ。[tab]",
-  "en": "",
+  "en": "Oh, come on. Wish all you like, what's hopeless is hopeless.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82040:7",
@@ -90,9 +90,9 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ひどいですぅ～！",
-  "en": "",
+  "en": "You're sooo meeean!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

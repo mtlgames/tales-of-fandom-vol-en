@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30510:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミンツ大学前",
-  "en": "",
+  "en": "Outside Mintche University",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30510:1",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "繁華街へ行く[n]",
-  "en": "",
+  "en": "Go downtown[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30510:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリアへ行く[n]",
-  "en": "",
+  "en": "Go to the cafeteria[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30510:3",
@@ -55,10 +55,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "大学内へ行く[n]",
-  "en": "",
+  "en": "Go into the university[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30510:4",
@@ -67,9 +67,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮へ行く[n]",
-  "en": "",
+  "en": "Go to the student dorm[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

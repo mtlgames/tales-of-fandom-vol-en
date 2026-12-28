@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "実験室前",
-  "en": "",
+  "en": "Outside the Laboratory",
   "max": 8,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30190:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールに会わせてもらえないかな～？[tab]",
-  "en": "",
+  "en": "Couldn't you pleeease let me see Keele?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30190:2",
@@ -30,10 +30,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "だめだめ！　帰った帰った！[tab][tab][n]あまりしつこいと君もしょっぴくぞ！[tab]",
-  "en": "",
+  "en": "No, no! Go home, go home! Keep pestering me and I'll haul you in too!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30190:3",
@@ -42,9 +42,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ひえ～。[tab][tab][tab]",
-  "en": "",
+  "en": "Eeek!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

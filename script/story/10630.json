@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:2",
@@ -43,10 +43,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "イライザさんとは、その後、[n]どうなったのですか？",
-  "en": "",
+  "en": "What became of you and Eliza-san after that?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "それきり、だよ。",
-  "en": "",
+  "en": "That was the end of it.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:4",
@@ -67,10 +67,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "もう手紙も来なくなったし、父親と[n]いっしょに村に来ることもなくなった。",
-  "en": "",
+  "en": "Her letters stopped, and she never came to the village with her father again.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:5",
@@ -79,10 +79,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "一年位前に、別の町に引っ越したって[n]チェスターから聞いたけど、",
-  "en": "",
+  "en": "Chester told me she moved to another town about a year ago,",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:6",
@@ -91,10 +91,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "どこかは知らないんだ。",
-  "en": "",
+  "en": "but I don't know where.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:7",
@@ -103,10 +103,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ショック……でしたか？",
-  "en": "",
+  "en": "Was it... a shock?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うーん……それがさ、不思議なんだけど、[n]そうでもなかったんだ。",
-  "en": "",
+  "en": "Hmm... It's funny, but no, it wasn't, really.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:9",
@@ -127,10 +127,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスターのことが、あったからかも[n]しれないけど。",
-  "en": "",
+  "en": "Maybe because there was that whole thing with Chester.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:10",
@@ -139,10 +139,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "チェスターさん？",
-  "en": "",
+  "en": "With Chester-san?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:11",
@@ -151,10 +151,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。あいつが村にいるときは、[n]毎日話しかけてたからさ。",
-  "en": "",
+  "en": "Yeah. Whenever he was in the village, I'd go and talk to him every day.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:12",
@@ -163,10 +163,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ほとんど相手にされてなかったけど、[n]もう意地だったよ。",
-  "en": "",
+  "en": "He hardly gave me the time of day, but I'd dug my heels in by then.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:13",
@@ -175,10 +175,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "狩猟隊の人が、[n]チェスターはいつもああだから気にするな、",
-  "en": "",
+  "en": "The hunting party would comfort me, saying Chester was always like that",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:14",
@@ -187,10 +187,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "って慰めてくれたりしたけど、",
-  "en": "",
+  "en": "and not to let it bother me.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:15",
@@ -199,10 +199,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "おもしろかったな。",
-  "en": "",
+  "en": "It was kind of fun, though.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:16",
@@ -211,10 +211,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "どうしてですか？",
-  "en": "",
+  "en": "Why is that?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:17",
@@ -223,10 +223,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "父さんは、この村の相談役だったんだ。",
-  "en": "",
+  "en": "My father was the village's adviser, you see.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:18",
@@ -235,10 +235,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "だから、どの家の人も、[n]僕には気を使ってくれてね。",
-  "en": "",
+  "en": "So every family here was always careful around me.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:19",
@@ -247,10 +247,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ちやほやされてきた、っていうのかな。",
-  "en": "",
+  "en": "I guess you could say I'd been pampered.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:20",
@@ -259,10 +259,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "だけど、チェスターは容赦がなくてさ。",
-  "en": "",
+  "en": "But Chester never pulled his punches.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:21",
@@ -271,10 +271,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "それが、なんだか新鮮で楽しかったんだ。",
-  "en": "",
+  "en": "It felt new to me somehow, and I enjoyed it.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:22",
@@ -283,10 +283,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……でも、そんなので、どうして[n]チェスターさんと仲良くなれたのですか？",
-  "en": "",
+  "en": "...But if that is how it was, how did you and Chester-san become friends?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:23",
@@ -295,10 +295,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "何かきっかけが、あったのですか？",
-  "en": "",
+  "en": "Was there something that brought it about?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:24",
@@ -307,10 +307,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。……あったんだ。",
-  "en": "",
+  "en": "Yeah. ...There was.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:25",
@@ -319,10 +319,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕と、チェスターしか知らない……。[n]ある事件が。",
-  "en": "",
+  "en": "Something that only Chester and I know about... A certain incident.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10630:26",

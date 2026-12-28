@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ん……んん……。[n]こ、ここは……？[tab][tab][tab]",
-  "en": "",
+  "en": "Nn... Nngh... Wh-Where am I...?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "どこかの倉庫さ、子猫ちゃん。[tab]",
-  "en": "",
+  "en": "In a warehouse somewhere, kitten.",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……はっ！[n]",
-  "en": "",
+  "en": "...Ah!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キーファ！？　あなたどうして――！[tab]",
-  "en": "",
+  "en": "Kiefer!? How come you're here--!?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "くっ！[tab]縛られて動けないっ！[tab][tab]",
-  "en": "",
+  "en": "Ngh! I'm tied up, I can't move!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:6",
@@ -78,10 +78,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ムダムダ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "No use, no use.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:7",
@@ -90,10 +90,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "そう簡単にほどけるようにゃ[n]縛っちゃいねえよ……。[tab][tab][tab]",
-  "en": "",
+  "en": "I ain't tied ya up so loose ya can just wriggle free...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなた……。[n]「評議会」の手下のジャッコ！[tab][tab]",
-  "en": "",
+  "en": "You're... Jacko! The henchman from \"the Council\"!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:9",
@@ -114,10 +114,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "つまんねえことかぎ回りやがって。[tab]",
-  "en": "",
+  "en": "Ya just had to go sniffin' around where ya don't belong.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:10",
@@ -126,10 +126,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "おかげでアルジェントの野郎に[n]ドヤされちまったじゃねえか……。[tab]",
-  "en": "",
+  "en": "Thanks to you, that damn Argento chewed me out good...",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "悪党！　あなたたちの悪事は[n]もう全部わかっちゃったんだから！[tab]",
-  "en": "",
+  "en": "You villain! We already know all about your evil deeds!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:12",
@@ -150,10 +150,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "らしいな。だがもうすぐ、[n]それを知る者はこの世からいなくなる。[tab]",
-  "en": "",
+  "en": "So I hear. But real soon, there won't be nobody left in this world who knows.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:13",
@@ -162,10 +162,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "二人まとめて、な。[tab][tab][tab]",
-  "en": "",
+  "en": "The both of ya, together.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:14",
@@ -174,10 +174,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "くそっ……。[n]ゲームオーバーってやつか……！[tab][tab]",
-  "en": "",
+  "en": "Damn it... So this is what they call \"game over\"...!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:15",
@@ -186,10 +186,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ジャッコを挑発する[n]",
-  "en": "",
+  "en": "Taunt Jacko[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:16",
@@ -198,10 +198,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "手首の関節を外して逃れる[n]",
-  "en": "",
+  "en": "Dislocate a wrist to get free[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:17",
@@ -210,10 +210,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファに期待する[n]",
-  "en": "",
+  "en": "Count on Kiefer[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:18",
@@ -222,10 +222,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "泣きまねをする[n]",
-  "en": "",
+  "en": "Pretend to cry[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:19",
@@ -246,10 +246,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ちょっとそこのバカ面！[n]あんたあんた！　アンタのことよ！[tab]",
-  "en": "",
+  "en": "Hey, you with the stupid face! Yeah, you, you! I'm talking to you!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:21",
@@ -258,10 +258,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「お荷物デース」なんて古典的な[n]不意打ちかましてくれちゃってさ、[tab]",
-  "en": "",
+  "en": "Pulling the old \"Deliveryyy!\" trick on me like that...",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:22",
@@ -270,10 +270,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "正面からじゃ女の子とも戦えないわけ？[tab]",
-  "en": "",
+  "en": "What, can't you even take on a girl face-to-face?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:23",
@@ -282,10 +282,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ふっふっふ。[n]威勢のいいお姉ちゃんだな。[tab][tab]",
-  "en": "",
+  "en": "Heh heh heh. Feisty little lady, ain't ya?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:24",
@@ -294,10 +294,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "だが俺はおしとやかな女が[n]好みでねえ……オラッ！",
-  "en": "",
+  "en": "But I like my women nice and ladylike, see... Take that!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:25",
@@ -318,10 +318,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うあっ……！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Agh...!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:27",
@@ -330,10 +330,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "オラオラー！[n]泣いて詫び入れてみせろ！[tab][tab]",
-  "en": "",
+  "en": "C'mon, c'mon! Cry and beg me for forgiveness!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:28",
@@ -342,10 +342,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "やめろーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Leave her alone!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:29",
@@ -354,10 +354,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ひゃーっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Hyaaah ha ha ha!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:30",
@@ -378,10 +378,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "安心して、キーファ！[n]関節を外してロープから抜け出すから！[tab]",
-  "en": "",
+  "en": "Don't worry, Kiefer! I'll dislocate my wrist and slip right out of these ropes!",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:32",
@@ -390,10 +390,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "たのむぜ、子猫ちゃん！[tab][tab][tab]",
-  "en": "",
+  "en": "I'm counting on you, kitten!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:33",
@@ -402,10 +402,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:34",
@@ -414,10 +414,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:35",
@@ -426,10 +426,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ、あの……。[n]関節ってどうやって外すの……？[tab][tab]",
-  "en": "",
+  "en": "U-Um... How exactly do you dislocate a wrist...?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:36",
@@ -438,10 +438,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "おいおい！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh, come on!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:37",
@@ -462,10 +462,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "おいおい、俺に期待してくれるなよ？[tab]",
-  "en": "",
+  "en": "Hey, hey, don't go counting on me, all right?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:39",
@@ -474,10 +474,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "昔から言うじゃないか。[n]色男、金と力はナントヤラ、ってさ。[tab]",
-  "en": "",
+  "en": "You know what they say. \"All looks, no money, no muscle,\" or whatever.",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:40",
@@ -486,10 +486,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "くすん……もうだめだわ。[tab][tab]",
-  "en": "",
+  "en": "Sniffle... It's all over.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:41",
@@ -498,10 +498,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せっかく頑張ってきたのに、[tab][tab]",
-  "en": "",
+  "en": "After I tried so hard and came this far,",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:42",
@@ -510,10 +510,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "こんなところで誰にも知られず[n]殺されちゃうなんて……。[tab][tab]",
-  "en": "",
+  "en": "I'm going to be killed in a place like this, and no one will ever know...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:43",
@@ -522,10 +522,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "しくしく……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Boo hoo...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:44",
@@ -534,10 +534,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ひっひっひ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hee hee hee.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:45",
@@ -546,10 +546,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "女のクセに探偵なんか気取ってるから[n]こういう目にあうんだよ、バカが！[tab]",
-  "en": "",
+  "en": "That's whatcha get for playin' detective when you're just a woman, ya idiot!",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:46",
@@ -558,10 +558,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "女は家に引っ込んで、皿でも洗ってりゃ[n]いいんだよー！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Women oughta just stay shut up at home and wash the dishes!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:47",
@@ -570,10 +570,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ん～～～？[n]怖いかぁ～～？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmmm? Scaaared, are ya?",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:48",
@@ -582,10 +582,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『しめた！[n]顔を近づけてきた……！』[tab][tab]",
-  "en": "",
+  "en": "(Gotcha! He's bringing his face closer...!)",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:49",
@@ -594,10 +594,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "頭突きを食らわせる[n]",
-  "en": "",
+  "en": "Headbutt him[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:50",
@@ -606,10 +606,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "顔に唾をはきかける[n]",
-  "en": "",
+  "en": "Spit in his face[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:51",
@@ -618,10 +618,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "どりゃーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hiyaaah!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:52",
@@ -630,10 +630,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ぐわっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Gwah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:53",
@@ -642,10 +642,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "こ、この女ァ……。[tab][tab]",
-  "en": "",
+  "en": "Wh-Why, ya little...!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:54",
@@ -654,10 +654,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うあっ……！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Agh...!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:55",
@@ -666,10 +666,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "オラオラー！[n]泣いて詫び入れてみせろ！[tab][tab]",
-  "en": "",
+  "en": "C'mon, c'mon! Cry and beg me for forgiveness!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:56",
@@ -678,10 +678,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "やめろーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Leave her alone!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:57",
@@ -690,10 +690,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ひゃーっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Hyaaah ha ha ha!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:58",
@@ -702,10 +702,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ぺっ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ptooey!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:59",
@@ -714,10 +714,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "う、うわっ！[n]なにしやがる、この女ァ！[tab][tab]",
-  "en": "",
+  "en": "Wh-Whoa! What the hell're ya doin', girlie!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:60",
@@ -726,10 +726,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いい！？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "You listen here!",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:61",
@@ -738,10 +738,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私はここで死んじゃうかもしれないけど[n]絶対誰かがあなたを捕まえるんだから！[tab]",
-  "en": "",
+  "en": "I might die right here, but someone is absolutely going to catch you!",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:62",
@@ -750,10 +750,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ウソとか悪事とか、そんなことが[n]長く続くはずないんだから！[tab][tab]",
-  "en": "",
+  "en": "You can't get away with lies and dirty tricks forever!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:63",
@@ -762,10 +762,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ほざけぇ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Shut yer trap...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:64",
@@ -774,10 +774,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うあっ……！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Agh...!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:65",
@@ -786,10 +786,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "オラオラー！[n]泣いて詫び入れてみせろ！[tab][tab]",
-  "en": "",
+  "en": "C'mon, c'mon! Cry and beg me for forgiveness!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:66",
@@ -798,10 +798,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "やめろーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Leave her alone!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:67",
@@ -810,10 +810,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ひゃーっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Hyaaah ha ha ha!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:68",
@@ -822,10 +822,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "遊びはここまでだ。[tab][tab][tab]",
-  "en": "",
+  "en": "Playtime's over.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:69",
@@ -834,10 +834,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "どっちからやってやろうかなぁ？[n]へっへっへ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Now, which one of ya should I do first? Heh heh heh!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:70",
@@ -846,10 +846,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "俺からやれ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Start with me!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:71",
@@ -858,10 +858,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:72",
@@ -870,10 +870,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "よう、お姉ちゃん？[n]さっきまでの威勢はどうしたよ？[tab][tab]",
-  "en": "",
+  "en": "Yo, little lady? What happened to all that spunk ya had?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:73",
@@ -882,10 +882,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "はーっはっは！[n]けっ、これだから女ってやつはよ。[tab]",
-  "en": "",
+  "en": "Hah hah hah! Pah, that's women for ya.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:74",
@@ -894,10 +894,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "キーキー猿みたいにわめくくせに、[n]いざとなったら涙目でだんまりだ！[tab]",
-  "en": "",
+  "en": "Screechin' like a monkey, but when it counts, she's all teary and quiet!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:75",
@@ -906,10 +906,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……名探偵入門２１２ページ。[tab][tab]",
-  "en": "",
+  "en": "...\"The Great Detective's Handbook,\" page 212.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:76",
@@ -918,10 +918,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "あぁ～？　なにをブツブツと。[tab][tab]",
-  "en": "",
+  "en": "Huuuh? What're ya mutterin' about?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:77",
@@ -930,10 +930,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あらゆる状況をあらかじめ想定していれば[n]百のピンチからも必ず生還できるものなり。",
-  "en": "",
+  "en": "\"Foresee every situation, and thou shalt always survive, even a hundred perils.\"",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:78",
@@ -942,10 +942,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "……プリムラ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Primula?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:79",
@@ -954,10 +954,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――あんたたちみたいな[n]狂暴な連中を相手に回すのに、[tab][tab]",
-  "en": "",
+  "en": "--When I'm taking on a violent bunch like you,",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:80",
@@ -966,10 +966,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私がなにも用意をしてなかったとでも？[tab]",
-  "en": "",
+  "en": "did you really think I'd come without preparing anything?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:81",
@@ -978,10 +978,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "負け惜しみ言ってんじゃ……[n]……ん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Don't gimme that sore loser cra-- ...Huh?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:82",
@@ -990,10 +990,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "う、うわっ！？　[n]な、なんだこの煙は！？[tab][tab][tab]",
-  "en": "",
+  "en": "Wh-Whoa!? Wh-What's with this smoke!?",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:83",
@@ -1002,10 +1002,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私が「姿なき晶霊術士」事件を解決した[n]プリムラ・ロッソさんだって事を[tab][tab]",
-  "en": "",
+  "en": "I'm Primula Rosso-san, who solved the \"Unseen Craymel Mage\" case.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:84",
@@ -1014,10 +1014,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "忘れてたみたいね。[tab][tab][tab]",
-  "en": "",
+  "en": "Looks like that slipped your mind.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:85",
@@ -1026,10 +1026,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "！！！[n]ま、まさか……！[tab][tab][tab]",
-  "en": "",
+  "en": "!!! N-No way...!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:86",
@@ -1038,10 +1038,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "しょ、晶霊爆弾ッ！？[tab][tab][tab]",
-  "en": "",
+  "en": "A C-Craymel bomb!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:87",
@@ -1050,10 +1050,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いざというときのために[n]ポケットに入れといたんだけど、[tab][tab]",
-  "en": "",
+  "en": "I put it in my pocket just in case,",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:88",
@@ -1062,10 +1062,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたが殴ってくれた時に[n]スイッチが入っちゃったみたいね。[tab]",
-  "en": "",
+  "en": "but I guess the switch got flipped when you were kind enough to hit me.",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:89",
@@ -1074,10 +1074,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "自爆なんて趣味じゃないけど[n]こうなったら仕方ないかな……。[tab][tab]",
-  "en": "",
+  "en": "Blowing myself up isn't my style, but I suppose there's no helping it now...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:90",
@@ -1086,10 +1086,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ひ、ひいっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "E-Eeegh!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:91",
@@ -1098,10 +1098,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "逃げてもムダよ！[n]あと１分で爆発するわ。[tab][tab][tab]",
-  "en": "",
+  "en": "Running won't do you any good! It'll explode in one minute.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:92",
@@ -1110,10 +1110,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "周辺３０００ランゲは焼け野原よ！[tab]",
-  "en": "",
+  "en": "Everything within 3,000 ranges will be scorched earth!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:93",
@@ -1122,10 +1122,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "う、うわーっ！[n]止めろ！　止めてくれっ！[tab][tab]",
-  "en": "",
+  "en": "W-Waaagh! Stop it! Stop it, will ya!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:94",
@@ -1134,10 +1134,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "えー。止めろっていっても[n]手が動かないんじゃなー……。[tab][tab]",
-  "en": "",
+  "en": "Hmmm. You say stop it, but if I can't move my hands...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:95",
@@ -1146,10 +1146,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ほどくっ！[n]ほどくから爆弾を止めろっ！[tab][tab]",
-  "en": "",
+  "en": "I'll untie ya! I'll untie ya, so stop the bomb!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:96",
@@ -1158,10 +1158,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……ふう。ギチギチに縛られてたから[n]手がしびれちゃってうまく動かないなー。",
-  "en": "",
+  "en": "...Phew. I was tied so tight, my hands went numb. They won't work right...",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:97",
@@ -1170,10 +1170,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "は、早く止めろって言ってんだ！[n]お前らも木っ端微塵なんだぞ！[tab][tab]",
-  "en": "",
+  "en": "H-Hurry up and stop it, I said! The two of ya'll be blown to bits, too!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:98",
@@ -1182,10 +1182,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あんたみたいなゴミをこの世から[n]消せるならそれも本望よっ！[tab][tab]",
-  "en": "",
+  "en": "If I can wipe trash like you off the face of the earth, I'll die happy!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:99",
@@ -1194,10 +1194,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "おい、お前っ！[n]お前からもなんとか言えっ！[tab][tab]",
-  "en": "",
+  "en": "Hey, you! You say somethin' to her, too!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:100",
@@ -1206,10 +1206,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "んーん、スリルあるねぇ。[n]こういうの、悪くないねェ……。[tab][tab]",
-  "en": "",
+  "en": "Mmm, what a thrill. You know, this isn't half bad...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:101",
@@ -1218,10 +1218,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "うわー！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Waaagh!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:102",
@@ -1230,10 +1230,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "お願いします！　止めてっ！[n]止めてくださーいっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Please, miss, I'm beggin' ya! Stop it! Please, stop iiit!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:103",
@@ -1242,10 +1242,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "事件の黒幕の名前を聞く[n]",
-  "en": "",
+  "en": "Ask who the mastermind is[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:104",
@@ -1254,10 +1254,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "土下座して謝らせる[n]",
-  "en": "",
+  "en": "Make him grovel and apologize[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:105",
@@ -1266,10 +1266,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "黒幕の名前を言ってもらうわ。[tab][tab]",
-  "en": "",
+  "en": "You're going to tell me the mastermind's name.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:106",
@@ -1278,10 +1278,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "く、黒幕……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Th-The mastermind...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:107",
@@ -1290,10 +1290,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あと３０秒くらいで[n]イッちゃうかなー。[tab][tab][tab]",
-  "en": "",
+  "en": "Another thirty seconds or so and it'll go off, I'd saaay.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:108",
@@ -1302,10 +1302,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "レイゼン卿だっ！[n]レイゼン卿が全部取りしきってる！[tab]",
-  "en": "",
+  "en": "It's Lord Leizen! Lord Leizen's runnin' the whole show!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:109",
@@ -1314,10 +1314,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "不正入学の手続きも、[tab][tab][tab]",
-  "en": "",
+  "en": "Arrangin' the illegal admissions,",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:110",
@@ -1326,10 +1326,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "試験問題の販売も、[tab][tab][tab]",
-  "en": "",
+  "en": "sellin' the exam questions,",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:111",
@@ -1338,10 +1338,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "全部レイゼン卿がやってるんだっ！[tab]",
-  "en": "",
+  "en": "it's all Lord Leizen's doin'!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:112",
@@ -1350,10 +1350,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "もういいだろ！[n]早く止めねえと爆発しちまう！[tab][tab]",
-  "en": "",
+  "en": "That's enough, ain't it!? Hurry up and stop it, or it's gonna blow!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:113",
@@ -1362,10 +1362,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "さっき誰かさん、[tab][tab][tab]",
-  "en": "",
+  "en": "Just a minute ago, a certain somebody",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:114",
@@ -1374,10 +1374,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キーキー猿みたいにわめくとか、[n]いろいろ言ってくれちゃってたわねえ。[tab]",
-  "en": "",
+  "en": "said I was screeching like a monkey, and all kinds of other things, didn't he?",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:115",
@@ -1386,10 +1386,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "す、すみません！[n]私が悪うございました。[tab][tab][tab]",
-  "en": "",
+  "en": "I-I'm sorry, miss! It was very wrong of me.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:116",
@@ -1398,10 +1398,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "だから止めて……止めてーーっ！[tab][tab]",
-  "en": "",
+  "en": "So stop it... Please stop iiit!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:117",
@@ -1410,10 +1410,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "止めて止めて止めて止めてーっ！[tab][tab]",
-  "en": "",
+  "en": "Stop it, stop it, stop it, stop iiit!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:118",
@@ -1422,10 +1422,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "しょうがないなあ。",
-  "en": "",
+  "en": "Oh, all right.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:119",
@@ -1434,10 +1434,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それじゃあ停止スイッチを……。[tab][tab]",
-  "en": "",
+  "en": "Now then, the off switch is...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:120",
@@ -1446,10 +1446,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:121",
@@ -1458,10 +1458,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:122",
@@ -1470,10 +1470,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ。",
-  "en": "",
+  "en": "Oh.",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:123",
@@ -1482,10 +1482,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "えっ？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:124",
@@ -1494,10 +1494,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "止めかた忘れちゃった！[tab][tab][tab]",
-  "en": "",
+  "en": "I forgot how to stop it!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:125",
@@ -1506,10 +1506,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "う、うーん……。[tab][tab][tab]",
-  "en": "",
+  "en": "Unnngh...",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:126",
@@ -1518,10 +1518,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "あらら。気絶しちまった！[tab][tab]",
-  "en": "",
+  "en": "Well, well. He's out cold!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:127",
@@ -1530,10 +1530,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "なあ子猫ちゃん、止めかたを[n]忘れたってたのは冗談なんだろう？[tab]",
-  "en": "",
+  "en": "Say, kitten, you were joking about forgetting how to stop it, weren't you?",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:128",
@@ -1542,10 +1542,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ううん。冗談じゃないよ。[tab][tab]",
-  "en": "",
+  "en": "Nuh-uh. No joke.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:129",
@@ -1554,10 +1554,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "おいおい！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh, come on!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:130",
@@ -1566,10 +1566,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "だってこれ、晶霊爆弾じゃないもの。[tab]",
-  "en": "",
+  "en": "I mean, this isn't a Craymel bomb.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:131",
@@ -1578,10 +1578,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "えっ？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:132",
@@ -1590,10 +1590,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "乱暴に扱うと煙が出る、か。[tab][tab]",
-  "en": "",
+  "en": "\"Handle it roughly and it smokes,\" huh?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:133",
@@ -1602,10 +1602,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "不良品もたまには悪くないわね、[n]サンク！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "A faulty gadget's not so bad once in a while, Sank!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:134",
@@ -1614,10 +1614,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "しかし……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Still...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:135",
@@ -1626,10 +1626,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "相棒さんの無罪を証明するには[n]試験問題がないとまずいぜ。[tab][tab]",
-  "en": "",
+  "en": "without the exam paper, it'll be hard to prove your partner's innocence.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:136",
@@ -1638,10 +1638,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "俺の証言だけじゃ信ぴょう性が薄い。",
-  "en": "",
+  "en": "My testimony alone isn't very credible.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:137",
@@ -1650,10 +1650,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ジャッコの野郎もだんまりきめこむ[n]かもしれない。なにより時間がない。[tab]",
-  "en": "",
+  "en": "That damn Jacko may clam up, too. And worst of all, there's no time.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:138",
@@ -1662,10 +1662,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ロエンとかいう王都の役人が、[tab][tab]",
-  "en": "",
+  "en": "That official from the capital, Roen or something,",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:139",
@@ -1674,10 +1674,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "犯罪者を引き取りに[n]今晩中にでもやってくるらしい。[tab][tab]",
-  "en": "",
+  "en": "will be here to collect the criminals before the night is out, I hear.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:140",
@@ -1686,10 +1686,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……覚悟決めるしかないわね。[tab][tab]",
-  "en": "",
+  "en": "...Guess I'll just have to steel myself.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:141",
@@ -1698,10 +1698,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "覚悟……？[n]お、おい！　まさか……！[tab][tab]",
-  "en": "",
+  "en": "Steel yourself...? H-Hey! You can't mean...!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:142",
@@ -1710,10 +1710,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それしか手がないなら[n]しかたないでしょう？[tab][tab][tab]",
-  "en": "",
+  "en": "If that's the only way left, then what choice do I have?",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:143",
@@ -1722,10 +1722,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "無茶だ！[n]貴族の館に侵入なんかできっこない！[tab]",
-  "en": "",
+  "en": "That's crazy! You can't just break into a noble's manor!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:144",
@@ -1734,10 +1734,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "高い塀に見張りの番犬に……。[tab][tab]",
-  "en": "",
+  "en": "High walls, guard dogs on watch...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:145",
@@ -1746,10 +1746,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "「評議会」の黒幕だとしたら[n]それどころじゃすまないかもしれない！[tab]",
-  "en": "",
+  "en": "And if he's the mastermind of \"the Council,\" that may be the least of it!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:146",
@@ -1758,10 +1758,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "危険過ぎる。命を落とすぞ。[tab][tab]",
-  "en": "",
+  "en": "It's too dangerous. You'll get yourself killed.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:147",
@@ -1770,10 +1770,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私の相棒のセリフなんだけどね――[tab]",
-  "en": "",
+  "en": "This is actually my partner's line, but--",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:148",
@@ -1782,10 +1782,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:149",
@@ -1794,10 +1794,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "真実を得るためならば、私は戦う。[tab]",
-  "en": "",
+  "en": "To reach the truth, I will fight.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:150",
@@ -1806,10 +1806,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "子猫ちゃん……。[tab][tab][tab]",
-  "en": "",
+  "en": "Kitten...",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:151",
@@ -1818,10 +1818,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それにさ！[n]秘密兵器もあることだしねっ。[tab][tab]",
-  "en": "",
+  "en": "And besides! I've got a secret weapon!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30840:152",
@@ -1830,9 +1830,9 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "秘密兵器……？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "A secret weapon...?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:2",
@@ -43,10 +43,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "それで……どうなったのですか？",
-  "en": "",
+  "en": "And then... what happened?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。結局、チェスターの言ったことは[n]嘘だったんだ。",
-  "en": "",
+  "en": "Well, it turned out that what Chester had said was a lie.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:4",
@@ -67,10 +67,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "森の奥には盗賊団がいた。",
-  "en": "",
+  "en": "There was a gang of bandits deep in the forest.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:5",
@@ -79,10 +79,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あいつはその、ユークリッド時代の悪い[n]仲間と結託して、",
-  "en": "",
+  "en": "He'd teamed up with that bad crowd from his Euclid days,",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:6",
@@ -91,10 +91,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "村が王都に納める税金を積んだ輸送馬車を[n]襲う計画を立ててたんだ。",
-  "en": "",
+  "en": "and they were planning to rob the wagon taking our taxes to the capital.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:7",
@@ -103,10 +103,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "その人たちは、その後は？",
-  "en": "",
+  "en": "What became of those people afterward?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "盗賊団のほとんどは、ユークリッドに[n]送られて、裁判の末に縛り首になったよ。",
-  "en": "",
+  "en": "Most of the bandits were sent to Euclid, tried, and hanged.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:9",
@@ -127,10 +127,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "チェスターさんも……？",
-  "en": "",
+  "en": "Chester-san as well...?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:10",
@@ -139,10 +139,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "いや。あいつはならなかった。[n]護送中に、まんまと逃げたんだ。",
-  "en": "",
+  "en": "No, he wasn't. He got clean away while they were taking him there.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:11",
@@ -151,10 +151,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "それきり、行方が知れない。",
-  "en": "",
+  "en": "Nobody's seen or heard from him since.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:12",
@@ -175,10 +175,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……あの、クレスさん？",
-  "en": "",
+  "en": "...Um, Cress-san?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:14",
@@ -187,10 +187,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:15",
@@ -199,10 +199,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "チェスターさん、て、わたしたちと一緒に、[n]ダオスと戦いませんでした……？",
-  "en": "",
+  "en": "Did Chester-san not fight Dhaos together with us...?",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:16",
@@ -211,10 +211,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "やだなあ、そんなことあるわけないだろ？",
-  "en": "",
+  "en": "Oh, come on, there's no way he could have.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:17",
@@ -223,10 +223,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "じ、じゃあ、どうして、クレスさんは[n]わたしに、",
-  "en": "",
+  "en": "Th-Then, Cress-san, why is it",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:18",
@@ -235,10 +235,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "チェスターさんのお話をしてくださった[n]のですか？",
-  "en": "",
+  "en": "that you told me this story about Chester-san?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:19",
@@ -247,10 +247,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そういえば……どうしてだろう？",
-  "en": "",
+  "en": "Now that you mention it... I wonder why.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:20",
@@ -271,10 +271,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ま、まあ、いいじゃないか。",
-  "en": "",
+  "en": "W-Well, what does it matter?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:22",
@@ -283,10 +283,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "そ、そうですね。",
-  "en": "",
+  "en": "Y-Yes, you are right.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:23",
@@ -295,10 +295,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あ、あははははは……。",
-  "en": "",
+  "en": "A-Ahahahaha...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10670:24",
@@ -307,9 +307,9 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "うふふふ……。",
-  "en": "",
+  "en": "Hee hee hee...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

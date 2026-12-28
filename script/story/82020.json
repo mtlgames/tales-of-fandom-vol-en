@@ -18,10 +18,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ハ～イ、スタン！[n]その手に持ってるの、な～に～？[tab]",
-  "en": "",
+  "en": "Hiii, Stahn! What's that you've got in your haaand?",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:2",
@@ -30,10 +30,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "オベロナミンＣだけど？",
-  "en": "",
+  "en": "This? It's an Oberonamin C.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "『売り値は２５ガルド。よしっ！』",
-  "en": "",
+  "en": "(Sells for 25 Gald. Yes!)",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "スーパーアップルグミと交換したげるわ！",
-  "en": "",
+  "en": "I'll trade you this Super Apple Gel for it!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:5",
@@ -66,10 +66,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "スーパーって……それ、",
-  "en": "",
+  "en": "Super? Hang on, that's...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:6",
@@ -78,10 +78,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "普通のアップルグミじゃないか！",
-  "en": "",
+  "en": "That's just a plain old Apple Gel!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82020:7",
@@ -90,9 +90,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あら、バレたー？",
-  "en": "",
+  "en": "Oops, you noticed?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

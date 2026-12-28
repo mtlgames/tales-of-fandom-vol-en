@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あいつはあたしも苦手なんだけど。",
-  "en": "",
+  "en": "I'm not too fond of this guy myself, but...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "それ、究極召喚！",
-  "en": "",
+  "en": "Here goes! Ultimate summon!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、くだらんな。",
-  "en": "",
+  "en": "Hmph. Ridiculous.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:5",
@@ -66,10 +66,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐぁっ！",
-  "en": "",
+  "en": "Gwah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:6",
@@ -78,10 +78,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、くだらんな。",
-  "en": "",
+  "en": "Hmph. Ridiculous.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85050:7",
@@ -90,9 +90,9 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐぁっ！",
-  "en": "",
+  "en": "Gwah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

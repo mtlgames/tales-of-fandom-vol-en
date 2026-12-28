@@ -6,10 +6,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "試験勉強で徹夜続きでお肌がカサカサ。[tab]",
-  "en": "",
+  "en": "All these all-nighters for the exam have left my skin so dry and rough.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:1",
@@ -18,10 +18,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "しっかり考えて行動すると、[n]名探偵ポイントがあがるらしいわよ。[tab]",
-  "en": "",
+  "en": "Word is, if you think hard before you act, your Great Detective Points go up.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:2",
@@ -30,10 +30,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:3",
@@ -42,10 +42,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "伝説の生物ねこにん……。[n]友達になりたい……。[tab][tab][tab]",
-  "en": "",
+  "en": "Katz, those creatures of legend... I want to be friends with one...",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:4",
@@ -54,10 +54,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "適当に移動していると名探偵ポイントが[n]下がっちゃうわよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Wander around at random and your Great Detective Points will drop, y'know.",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:5",
@@ -66,10 +66,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:6",
@@ -78,10 +78,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "ウルタス・ブイの劇、観に行きたいなあ……",
-  "en": "",
+  "en": "I'd love to go see that Ultas Bui play...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:7",
@@ -90,10 +90,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "適当に動き回るくらいなら[n]アドバイスを仰いだほうが賢明ね[tab][tab]",
-  "en": "",
+  "en": "If you're just going to wander around, you'd be wiser to ask for advice.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:8",
@@ -102,10 +102,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:9",
@@ -114,10 +114,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "大晶霊が主人公の小説を書いているの。[tab]",
-  "en": "",
+  "en": "I'm writing a novel with a Greater Craymel as the hero.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:10",
@@ -126,10 +126,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "イフリート様は知性的で、[n]ハンサムなお方なのよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Efreet-sama is so intelligent, and so handsome.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:11",
@@ -138,10 +138,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "ああ、イフリート様……。[tab][tab]",
-  "en": "",
+  "en": "Ahh, Efreet-sama...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:12",
@@ -150,10 +150,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "王都から来るロエンって人、[n]アレンデ姫にぞっこんなんだって！[tab]",
-  "en": "",
+  "en": "That Roen guy coming from the capital? He's crazy about Princess Arende!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:13",
@@ -162,10 +162,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "世界は謎に満ちている……ぶつぶつぶつ……",
-  "en": "",
+  "en": "The world is full of mysteries... Mutter, mutter, mutter...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに動いても時間の無駄だわ。[tab]",
-  "en": "",
+  "en": "Running around at random is just a waste of time.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:15",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちゃんと考えて行動しなくちゃ[n]名探偵の名が泣くわ！[tab][tab][tab]",
-  "en": "",
+  "en": "I've gotta think before I act, or I can't call myself a great detective!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに動いても無意味だわ！[tab]",
-  "en": "",
+  "en": "Running around at random is pointless!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "[tab]ここはよーく考えて……考えて……[n]考えて……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I need to think this through... Think... Think...",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "プリムラ。僕は実は……。[tab][tab][tab]",
-  "en": "",
+  "en": "Primula. The truth is, I'm...",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:19",
@@ -234,10 +234,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "セレスティアから来た[n]セレスティア王子なんだ！[tab][tab]",
-  "en": "",
+  "en": "I'm the prince of Celestia, come all the way from Celestia!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:20",
@@ -246,10 +246,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "えーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whaaat!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:21",
@@ -258,10 +258,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……はっ？！",
-  "en": "",
+  "en": "...Huh!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:22",
@@ -270,10 +270,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "また無意味な妄想に逃げてしまった……。[tab]",
-  "en": "",
+  "en": "I escaped into another pointless fantasy...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30650:23",
@@ -282,9 +282,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "グロッサの部屋",
-  "en": "",
+  "en": "Grossa's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  }
 ]

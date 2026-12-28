@@ -18,10 +18,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "サーチガルド！　サーチガルド！[tab]",
-  "en": "",
+  "en": "Search Gald! Search Gald!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:2",
@@ -30,10 +30,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "いつまで探してるつもりだ？[n]もうレンズもガルドも根こそぎ拾ったろ？[tab]",
-  "en": "",
+  "en": "How long will you keep at it? You've already cleaned out every Lens and Gald.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "うっさいわねぇ！　もぅ落とし物したのよ！[tab]",
-  "en": "",
+  "en": "Oh, shut up! I dropped something, okay!?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:4",
@@ -54,10 +54,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "まぁ！　何を落とされたのです？[n]私達も一緒に探しますわ。",
-  "en": "",
+  "en": "Oh my! What did you drop? We shall help you look for it.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "え……い、いいわよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Huh...? N-No, that's okay.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:6",
@@ -78,10 +78,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "おまえが遠慮するなんて気持ち悪いぞ。",
-  "en": "",
+  "en": "You, turning down help? How unsettling.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:7",
@@ -90,10 +90,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "なにアンタまでしゃがんでんのよ！[n]いいってば！　ホントに！！",
-  "en": "",
+  "en": "Why are you crouching down, too!? I said it's fine! Really!!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:8",
@@ -102,10 +102,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "はーい！[n]コレ、そこの草むらで見つけましたぁ！[tab]",
-  "en": "",
+  "en": "Heeere! I found this in the grass over theeere!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:9",
@@ -114,10 +114,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ずいぶん分厚いノートだな。",
-  "en": "",
+  "en": "That's one thick notebook.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:10",
@@ -126,10 +126,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "にっきちょう……と書いてありますね。[tab]",
-  "en": "",
+  "en": "It says \"Di-a-ry\" on it.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:11",
@@ -138,10 +138,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "うわああああああ！　見ないで！！[tab]",
-  "en": "",
+  "en": "Waaaaaah! Don't look!!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:12",
@@ -150,10 +150,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "おまえ、日記なんてつけていたのか？[n]似合わんな。",
-  "en": "",
+  "en": "You keep a diary? It doesn't suit you.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:13",
@@ -162,10 +162,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "日記帳っていうより[n]おこづかい帳なんじゃないですかぁ？[tab]",
-  "en": "",
+  "en": "Isn't it more like an account book than a diaryyy?",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:14",
@@ -174,10 +174,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "さすがルーティさん！[n]金銭管理の腕は確かですね。[tab][tab]",
-  "en": "",
+  "en": "How like you, Rutee-san! You truly do have a gift for managing money.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:15",
@@ -186,10 +186,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "45010:16",
@@ -198,9 +198,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "……ふつう、もうちょっと興味示さない？",
-  "en": "",
+  "en": "...Wouldn't normal people be a little more curious?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

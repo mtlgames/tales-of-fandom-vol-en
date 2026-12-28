@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッド！",
-  "en": "",
+  "en": "Reid!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あのさぁ、お願いがあるんだけど……。",
-  "en": "",
+  "en": "Listen, I've got a favor to ask...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "やだね。",
-  "en": "",
+  "en": "Nope.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ぐっ！[n]あ、あのね……。",
-  "en": "",
+  "en": "Ngh! W-well, you see...",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どうせまた余計なことに[n]人を巻き込もうってんだろ？",
-  "en": "",
+  "en": "Lemme guess, you're draggin' me into another pointless mess, right?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ぐぐ……。",
-  "en": "",
+  "en": "Nnngh...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そ、そうかもしれないけど……。",
-  "en": "",
+  "en": "M-maybe I am, but...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83060:8",
@@ -102,9 +102,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そんな言い方ってないじゃない！",
-  "en": "",
+  "en": "You don't have to put it like that!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

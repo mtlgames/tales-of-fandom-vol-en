@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "実験室",
-  "en": "",
+  "en": "Laboratory",
   "max": 6,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……ん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Hm?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "*pant, pant*",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "プリムラじゃないか！[n]なにやってるんだ、そんな窓から！？[tab]",
-  "en": "",
+  "en": "Primula!? What are you doing, coming in through the window like that!?",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "い、いいから手、貸してってば！[tab]",
-  "en": "",
+  "en": "J-Just give me a hand already!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ。[tab]",
-  "en": "",
+  "en": "*pant, pant*",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだか大変な事になっちゃったね。[tab]",
-  "en": "",
+  "en": "This has turned into a real mess, hasn't it?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うむ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Indeed...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたは、やってないのよね？[tab][tab]",
-  "en": "",
+  "en": "You didn't do it, right?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "当たり前だ！[n]まさかおまえ、僕のことを――[tab][tab]",
-  "en": "",
+  "en": "Obviously not! Don't tell me you think that I--",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そんなわけないでしょ！[tab][tab][tab]",
-  "en": "",
+  "en": "Of course I don't!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "一応確認しただけよ。[tab][tab][tab]",
-  "en": "",
+  "en": "I was only making sure.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……くそっ！[n]いったい誰が、なんのためにこんな事を。[tab]",
-  "en": "",
+  "en": "...Damn it! Who on earth would do this, and what for!?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "安心して、キール。[n]私が絶対になんとかしてあげるから！[tab]",
-  "en": "",
+  "en": "Don't worry, Keele. I'll fix this, I swear I will!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:15",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:16",
@@ -198,10 +198,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "余計なことはしなくていい。[tab][tab]",
-  "en": "",
+  "en": "Don't go meddling.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "え？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:18",
@@ -222,10 +222,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なにもしなくていいって言ったんだ。[tab]",
-  "en": "",
+  "en": "I said, you don't need to do anything.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:19",
@@ -234,10 +234,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "教授会が終わるまであと６メウム。[n]こうなったら静かに待つしかない。[tab]",
-  "en": "",
+  "en": "Six meums until the faculty council ends. All we can do now is wait quietly.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:20",
@@ -246,10 +246,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "で、でも――[tab][tab][tab][tab]",
-  "en": "",
+  "en": "B-But--",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:21",
@@ -258,10 +258,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君がどうこうできる問題じゃない。[tab]",
-  "en": "",
+  "en": "This isn't a problem you can do anything about.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:22",
@@ -270,10 +270,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君ひとりでなにか事件を解決したことが[n]いままで一回でもあったか？[tab][tab]",
-  "en": "",
+  "en": "Have you ever solved a case on your own? Even once?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:23",
@@ -282,10 +282,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "打開策はひとりで考える。[n]帰ってくれ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I'll think of a way out by myself. Go home.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:24",
@@ -294,10 +294,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールのバカ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Keele, you big dummy!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:25",
@@ -306,10 +306,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うわーん！[tab][tab][tab]",
-  "en": "",
+  "en": "Waaaah!",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:26",
@@ -318,10 +318,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "お、おい！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "H-Hey!?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:27",
@@ -330,10 +330,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "なんだ君は！　どこから入った！？[n]ちょっと待て、おーい……！[tab][tab]",
-  "en": "",
+  "en": "Who are you!? How did you get in!? Wait a minute! Heeey...!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30050:28",
@@ -342,9 +342,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ありがとう、プリムラ。[tab][tab][tab]",
-  "en": "",
+  "en": "Thank you, Primula.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -66,10 +66,10 @@
   "id": "0020/0/7/0@0",
   "mirror": "0049/0/0/7/0",
   "jp": "どのデータからプレイしますか？",
-  "en": "",
+  "en": "Which save do you want to use?",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/8/0@0",
@@ -120,10 +120,10 @@
   "id": "0020/0/13/0@0",
   "mirror": "0049/0/0/13/0",
   "jp": "カオドラファイルを選択してください。",
-  "en": "",
+  "en": "Select a Face Drama file.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/14/0@0",
@@ -228,217 +228,217 @@
   "id": "0020/0/25/0@0",
   "mirror": "0049/0/0/25/0",
   "jp": "これから、ご覧いただくカオドラは、",
-  "en": "",
+  "en": "The Face Drama you are about to see was",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/25/1@0",
   "mirror": "0049/0/0/25/1",
   "jp": "人気や評判などを考慮せず、他のユーザーが",
-  "en": "",
+  "en": "submitted by another user and chosen at",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/25/2@0",
   "mirror": "0049/0/0/25/2",
   "jp": "投稿したものがランダムに表示されます。",
-  "en": "",
+  "en": "random, regardless of its popularity or",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/25/3@0",
   "mirror": "0049/0/0/25/3",
   "jp": "閲覧終了時に、ご覧になった作品の評価を",
-  "en": "",
+  "en": "ratings. When it ends, please rate the",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/25/4@0",
   "mirror": "0049/0/0/25/4",
   "jp": "していただきます。",
-  "en": "",
+  "en": "drama.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/26/0@0",
   "mirror": "0049/0/0/26/0",
   "jp": "検索条件に該当する作品は",
-  "en": "",
+  "en": "No dramas matching your search",
   "max": 24,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/26/1@0",
   "mirror": "0049/0/0/26/1",
   "jp": "見つかりませんでした。",
-  "en": "",
+  "en": "were found.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/27/0@0",
   "mirror": "0049/0/0/27/0",
   "jp": "カオドラオンラインのトップメニューに",
-  "en": "",
+  "en": "Return to the top menu of",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/27/1@0",
   "mirror": "0049/0/0/27/1",
   "jp": "もどりますか？",
-  "en": "",
+  "en": "Face Drama Online?",
   "max": 14,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/28/0@0",
   "mirror": "0049/0/0/28/0",
   "jp": "この作品は面白かったですか？",
-  "en": "",
+  "en": "Did you enjoy this drama?",
   "max": 28,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/29/0@0",
   "mirror": "0049/0/0/29/0",
   "jp": "投票が完了しました。",
-  "en": "",
+  "en": "Your vote has been counted.",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/29/1@0",
   "mirror": "0049/0/0/29/1",
   "jp": "投票システムについての詳細は下記ＵＲＬを",
-  "en": "",
+  "en": "For details on the voting system, see",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/29/2@0",
   "mirror": "0049/0/0/29/2",
   "jp": "ご覧ください。",
-  "en": "",
+  "en": "the URL below.",
   "max": 14,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/0@0",
   "mirror": "0049/0/0/30/0",
   "jp": "作品を投稿する際には、下記ＵＲＬに記載の",
-  "en": "",
+  "en": "When you submit a drama, take care not",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/1@0",
   "mirror": "0049/0/0/30/1",
   "jp": "禁止行為に反しないようご注意ください。",
-  "en": "",
+  "en": "to break the rules listed at the URL",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/2@0",
   "mirror": "0049/0/0/30/2",
   "jp": "投稿作品は、当社が開発する製品に収録して",
-  "en": "",
+  "en": "below. Submitted dramas may be included",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/3@0",
   "mirror": "0049/0/0/30/3",
   "jp": "販売され、また、広告、宣伝等のために、",
-  "en": "",
+  "en": "in products we develop and sell, or sent",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/4@0",
   "mirror": "0049/0/0/30/4",
   "jp": "ネットワークを通じて送信されることが",
-  "en": "",
+  "en": "over networks for advertising and",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/30/5@0",
   "mirror": "0049/0/0/30/5",
   "jp": "あります。",
-  "en": "",
+  "en": "promotion.",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/31/0@0",
   "mirror": "0049/0/0/31/0",
   "jp": "投稿された作品は、他のお客様から評価され",
-  "en": "",
+  "en": "Submitted dramas are rated by other",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/31/1@0",
   "mirror": "0049/0/0/31/1",
   "jp": "その評価が低い場合には、削除されることが",
-  "en": "",
+  "en": "users, and those with low ratings may be",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/31/2@0",
   "mirror": "0049/0/0/31/2",
   "jp": "あります。また、利用規約、禁止行為に",
-  "en": "",
+  "en": "deleted. We will also delete any drama",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/31/3@0",
   "mirror": "0049/0/0/31/3",
   "jp": "反すると当社が判断した投稿は、",
-  "en": "",
+  "en": "that we judge to be against the terms of",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/31/4@0",
   "mirror": "0049/0/0/31/4",
   "jp": "削除させていただきます。",
-  "en": "",
+  "en": "use or the rules.",
   "max": 24,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/32/0@0",
@@ -462,64 +462,64 @@
   "id": "0020/0/34/0@0",
   "mirror": "0049/0/0/34/0",
   "jp": "作品の投稿に成功いたしました。",
-  "en": "",
+  "en": "Your drama has been submitted.",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/34/1@0",
   "mirror": "0049/0/0/34/1",
   "jp": "「新作カオドラ」では、ご自分の作品は",
-  "en": "",
+  "en": "Please note that \"New Face Dramas\" does",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/34/2@0",
   "mirror": "0049/0/0/34/2",
   "jp": "ご覧になれませんので、ご注意ください。",
-  "en": "",
+  "en": "not let you view your own dramas.",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/34/3@0",
   "mirror": "0049/0/0/34/3",
   "jp": "投票システムについての詳細は下記ＵＲＬを",
-  "en": "",
+  "en": "For details on the voting system, see",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/34/4@0",
   "mirror": "0049/0/0/34/4",
   "jp": "ご覧ください。",
-  "en": "",
+  "en": "the URL below.",
   "max": 14,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/35/0@0",
   "mirror": "0049/0/0/35/0",
   "jp": "削除可能な投稿作品はありません。",
-  "en": "",
+  "en": "None of your submissions can be deleted.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/36/0@0",
   "mirror": "0049/0/0/36/0",
   "jp": "投稿作品を削除しました。",
-  "en": "",
+  "en": "Your submitted drama has been deleted.",
   "max": 24,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/37/0@0",
@@ -534,37 +534,37 @@
   "id": "0020/0/38/0@0",
   "mirror": "0049/0/0/38/0",
   "jp": "この作品をダウンロードします。",
-  "en": "",
+  "en": "This drama will be downloaded.",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/39/0@0",
   "mirror": "0049/0/0/39/0",
   "jp": "この作品をアップロードします。",
-  "en": "",
+  "en": "This drama will be uploaded.",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/40/0@0",
   "mirror": "0049/0/0/40/0",
   "jp": "この作品を削除します。",
-  "en": "",
+  "en": "This drama will be deleted.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/41/0@0",
   "mirror": "0049/0/0/41/0",
   "jp": "削除するカオドラを選択してください。",
-  "en": "",
+  "en": "Select the Face Drama to delete.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/42/0@0",
@@ -633,280 +633,280 @@
   "id": "0020/0/49/0@0",
   "mirror": "0049/0/0/49/0",
   "jp": "スキットオールスターズ",
-  "en": "",
+  "en": "Skit All Stars",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/50/0@0",
   "mirror": "0049/0/0/50/0",
   "jp": "テイルズウェブ投稿作品",
-  "en": "",
+  "en": "Tales Web Submissions",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/51/0@0",
   "mirror": "0049/0/0/51/0",
   "jp": "人気リスト",
-  "en": "",
+  "en": "Popular Dramas",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/52/0@0",
   "mirror": "0049/0/0/52/0",
   "jp": "名作リスト",
-  "en": "",
+  "en": "Classics",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/53/0@0",
   "mirror": "0049/0/0/53/0",
   "jp": "メモリーカード差込口１のメモリーカードを",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/53/1@0",
   "mirror": "0049/0/0/53/1",
   "jp": "チェックしています。",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/54/0@0",
   "mirror": "0049/0/0/54/0",
   "jp": "メモリーカードがメモリーカード差込口１に",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/54/1@0",
   "mirror": "0049/0/0/54/1",
   "jp": "差されていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/55/0@0",
   "mirror": "0049/0/0/55/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/55/1@0",
   "mirror": "0049/0/0/55/1",
   "jp": "メモリーカードにアクセスできません。",
-  "en": "",
+  "en": "Cannot access the memory card.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/56/0@0",
   "mirror": "0049/0/0/56/0",
   "jp": "ユーザーファイルが壊れています。",
-  "en": "",
+  "en": "The User File is damaged.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/57/0@0",
   "mirror": "0049/0/0/57/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/57/1@0",
   "mirror": "0049/0/0/57/1",
   "jp": "メモリーカードにアクセスしています。",
-  "en": "",
+  "en": "Accessing the memory card.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/58/0@0",
   "mirror": "0049/0/0/58/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/58/1@0",
   "mirror": "0049/0/0/58/1",
   "jp": "メモリーカードのアクセスに失敗しました。",
-  "en": "",
+  "en": "Failed to access the memory card.",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/59/0@0",
   "mirror": "0049/0/0/59/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/59/1@0",
   "mirror": "0049/0/0/59/1",
   "jp": "メモリーカードに、ユーザーファイルが",
-  "en": "",
+  "en": "The memory card has no User File.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/59/2@0",
   "mirror": "0049/0/0/59/2",
   "jp": "ありません。ユーザーファイルを作成",
-  "en": "",
+  "en": "Do you want to create",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/59/3@0",
   "mirror": "0049/0/0/59/3",
   "jp": "しますか？",
-  "en": "",
+  "en": "a User File?",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/60/0@0",
   "mirror": "0049/0/0/60/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/60/1@0",
   "mirror": "0049/0/0/60/1",
   "jp": "メモリーカードの空きブロックが足りません。",
-  "en": "",
+  "en": "The memory card has too few free blocks.",
   "max": 42,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/61/0@0",
   "mirror": "0049/0/0/61/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/61/1@0",
   "mirror": "0049/0/0/61/1",
   "jp": "メモリーカードは、フォーマットされて",
-  "en": "",
+  "en": "The memory card is not",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/61/2@0",
   "mirror": "0049/0/0/61/2",
   "jp": "いません。",
-  "en": "",
+  "en": "formatted.",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/61/3@0",
   "mirror": "0049/0/0/61/3",
   "jp": "メモリーカードをフォーマットしますか？",
-  "en": "",
+  "en": "Do you want to format the memory card?",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/62/0@0",
   "mirror": "0049/0/0/62/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/62/1@0",
   "mirror": "0049/0/0/62/1",
   "jp": "メモリーカードをフォーマットしています。",
-  "en": "",
+  "en": "Formatting the memory card.",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/63/0@0",
   "mirror": "0049/0/0/63/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/63/1@0",
   "mirror": "0049/0/0/63/1",
   "jp": "メモリーカードのフォーマットに失敗",
-  "en": "",
+  "en": "The memory card could not be",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/63/2@0",
   "mirror": "0049/0/0/63/2",
   "jp": "しました。",
-  "en": "",
+  "en": "formatted.",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/64/0@0",
   "mirror": "0049/0/0/64/0",
   "jp": "ユーザーファイルを作成しました。",
-  "en": "",
+  "en": "The User File has been created.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/65/0@0",
@@ -921,1936 +921,1936 @@
   "id": "0020/0/66/0@0",
   "mirror": "0049/0/0/66/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/66/1@0",
   "mirror": "0049/0/0/66/1",
   "jp": "メモリーカード内のユーザーファイルが",
-  "en": "",
+  "en": "The User File on the memory card",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/66/2@0",
   "mirror": "0049/0/0/66/2",
   "jp": "破損しています。",
-  "en": "",
+  "en": "is damaged.",
   "max": 16,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/66/3@0",
   "mirror": "0049/0/0/66/3",
   "jp": "上書きセーブをしてよろしいでしょうか？",
-  "en": "",
+  "en": "Is it all right to overwrite it?",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/67/0@0",
   "mirror": "0049/0/0/67/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/67/1@0",
   "mirror": "0049/0/0/67/1",
   "jp": "メモリーカード内のユーザーファイルが、",
-  "en": "",
+  "en": "The User File on the memory card",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/67/2@0",
   "mirror": "0049/0/0/67/2",
   "jp": "前にアクセスしたときのファイルと",
-  "en": "",
+  "en": "differs from the file that was",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/67/3@0",
   "mirror": "0049/0/0/67/3",
   "jp": "異なります。",
-  "en": "",
+  "en": "last accessed.",
   "max": 12,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/67/4@0",
   "mirror": "0049/0/0/67/4",
   "jp": "上書きセーブをしてよろしいでしょうか？",
-  "en": "",
+  "en": "Is it all right to overwrite it?",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/68/0@0",
   "mirror": "0049/0/0/68/0",
   "jp": "メモリーカードにセーブしています。",
-  "en": "",
+  "en": "Saving to the memory card.",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/68/1@0",
   "mirror": "0049/0/0/68/1",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": "",
+  "en": "Do not remove the memory card.",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/69/0@0",
   "mirror": "0049/0/0/69/0",
   "jp": "セーブに失敗しました。",
-  "en": "",
+  "en": "Failed to save.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/70/0@0",
   "mirror": "0049/0/0/70/0",
   "jp": "セーブが終了しました。",
-  "en": "",
+  "en": "Save complete.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/71/0@0",
   "mirror": "0049/0/0/71/0",
   "jp": "メモリーカード差込口１のメモリーカードに、",
-  "en": "",
+  "en": "Save the User File to the memory card in",
   "max": 42,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/71/1@0",
   "mirror": "0049/0/0/71/1",
   "jp": "ユーザーファイルをセーブしますか？",
-  "en": "",
+  "en": "MEMORY CARD slot 1?",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/72/0@0",
   "mirror": "0049/0/0/72/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/72/1@0",
   "mirror": "0049/0/0/72/1",
   "jp": "メモリーカードは、フォーマットされて",
-  "en": "",
+  "en": "The memory card is not",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/72/2@0",
   "mirror": "0049/0/0/72/2",
   "jp": "いません。",
-  "en": "",
+  "en": "formatted.",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/73/0@0",
   "mirror": "0049/0/0/73/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/73/1@0",
   "mirror": "0049/0/0/73/1",
   "jp": "メモリーカードには、カオドラファイルが",
-  "en": "",
+  "en": "The memory card has no",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/73/2@0",
   "mirror": "0049/0/0/73/2",
   "jp": "ありません。",
-  "en": "",
+  "en": "Face Drama file.",
   "max": 12,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/74/0@0",
   "mirror": "0049/0/0/74/0",
   "jp": "カオドラファイルが壊れています。",
-  "en": "",
+  "en": "The Face Drama file is damaged.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/75/0@0",
   "mirror": "0049/0/0/75/0",
   "jp": "メモリーカード差込口１のメモリーカードに、",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 42,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/75/1@0",
   "mirror": "0049/0/0/75/1",
   "jp": "カオドラファイルをセーブしますか？",
-  "en": "",
+  "en": "Save the Face Drama file?",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/76/0@0",
   "mirror": "0049/0/0/76/0",
   "jp": "カオドラファイルを選択してください。",
-  "en": "",
+  "en": "Select a Face Drama file.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/77/0@0",
   "mirror": "0049/0/0/77/0",
   "jp": "メモリーカード差込口１のメモリーカードか",
-  "en": "",
+  "en": "Load the User File from the memory card",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/77/1@0",
   "mirror": "0049/0/0/77/1",
   "jp": "ら、ユーザーファイルをロードしますか？",
-  "en": "",
+  "en": "in MEMORY CARD slot 1?",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/78/0@0",
   "mirror": "0049/0/0/78/0",
   "jp": "選択されたカオドラファイルが、前にアクセ",
-  "en": "",
+  "en": "This Face Drama file differs from the",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/78/1@0",
   "mirror": "0049/0/0/78/1",
   "jp": "スしたときのファイルと異なります。",
-  "en": "",
+  "en": "file that was last accessed.",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/78/2@0",
   "mirror": "0049/0/0/78/2",
   "jp": "上書きセーブをしてよろしいですか？",
-  "en": "",
+  "en": "Is it all right to overwrite it?",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/79/0@0",
   "mirror": "0049/0/0/79/0",
   "jp": "ユーザーファイルをロードしています。",
-  "en": "",
+  "en": "Loading the User File.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/80/0@0",
   "mirror": "0049/0/0/80/0",
   "jp": "ユーザーファイルをロードしました。",
-  "en": "",
+  "en": "The User File has been loaded.",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/81/0@0",
   "mirror": "0049/0/0/81/0",
   "jp": "ユーザーファイルのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the User File.",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/82/0@0",
   "mirror": "0049/0/0/82/0",
   "jp": "ユーザーファイルをロードしないでゲームを",
-  "en": "",
+  "en": "The game will start without loading a",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/82/1@0",
   "mirror": "0049/0/0/82/1",
   "jp": "始めます。（オプション内でもロードは可能",
-  "en": "",
+  "en": "User File. (You can also load it later",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/82/2@0",
   "mirror": "0049/0/0/82/2",
   "jp": "です。）",
-  "en": "",
+  "en": "from the Options menu.)",
   "max": 8,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/83/0@0",
   "mirror": "0049/0/0/83/0",
   "jp": "ユーザーファイルをセーブしないでゲームを",
-  "en": "",
+  "en": "Is it all right to continue the game",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/83/1@0",
   "mirror": "0049/0/0/83/1",
   "jp": "進めてもよろしいでしょうか？",
-  "en": "",
+  "en": "without saving the User File?",
   "max": 28,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/84/0@0",
   "mirror": "0049/0/0/84/0",
   "jp": "メモリーカード差込口１に差されている",
-  "en": "",
+  "en": "MEMORY CARD slot 1:",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/84/1@0",
   "mirror": "0049/0/0/84/1",
   "jp": "メモリーカードには、ユーザーファイルが",
-  "en": "",
+  "en": "The memory card has no",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/84/2@0",
   "mirror": "0049/0/0/84/2",
   "jp": "ありません。",
-  "en": "",
+  "en": "User File.",
   "max": 12,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/85/0@0",
   "mirror": "0049/0/0/85/0",
   "jp": "ユーザーファイルを作成するには、",
-  "en": "",
+  "en": "To create a User File, you need",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/85/1@0",
   "mirror": "0049/0/0/85/1",
   "jp": "少なくとも１ブロックの空きが存在する",
-  "en": "",
+  "en": "at least one free block on the",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/85/2@0",
   "mirror": "0049/0/0/85/2",
   "jp": "メモリーカードが必要です。",
-  "en": "",
+  "en": "memory card.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/86/0@0",
   "mirror": "0049/0/0/86/0",
   "jp": "ユーザーファイルをロードしないで",
-  "en": "",
+  "en": "Continue without loading",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/86/1@0",
   "mirror": "0049/0/0/86/1",
   "jp": "よろしいでしょうか？",
-  "en": "",
+  "en": "the User File?",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/87/0@0",
   "mirror": "0049/0/0/87/0",
   "jp": "カオドラファイルをロードしないで",
-  "en": "",
+  "en": "Continue without loading",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/87/1@0",
   "mirror": "0049/0/0/87/1",
   "jp": "よろしいでしょうか？",
-  "en": "",
+  "en": "the Face Drama file?",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/88/0@0",
   "mirror": "0049/0/0/88/0",
   "jp": "カオドラファイルを作成するには、",
-  "en": "",
+  "en": "To create a Face Drama file, you need",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/88/1@0",
   "mirror": "0049/0/0/88/1",
   "jp": "少なくとも１ブロックの空きが存在する",
-  "en": "",
+  "en": "at least one free block on the",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/88/2@0",
   "mirror": "0049/0/0/88/2",
   "jp": "メモリーカードが必要です。",
-  "en": "",
+  "en": "memory card.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/89/0@0",
   "mirror": "0049/0/0/89/0",
   "jp": "カオドラファイルをセーブしないで",
-  "en": "",
+  "en": "Continue without saving",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/89/1@0",
   "mirror": "0049/0/0/89/1",
   "jp": "よろしいでしょうか？",
-  "en": "",
+  "en": "the Face Drama file?",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/90/0@0",
   "mirror": "0049/0/0/90/0",
   "jp": "ｉモードに接続しています。",
-  "en": "",
+  "en": "Connecting to i-mode.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/91/0@0",
   "mirror": "0049/0/0/91/0",
   "jp": "ｉモード圏外です。",
-  "en": "",
+  "en": "Outside the i-mode service area.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/92/0@0",
   "mirror": "0049/0/0/92/0",
   "jp": "ｉモード未契約です。",
-  "en": "",
+  "en": "You are not subscribed to i-mode.",
   "max": 20,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/93/0@0",
   "mirror": "0049/0/0/93/0",
   "jp": "しばらくお待ちください。",
-  "en": "",
+  "en": "Please wait.",
   "max": 24,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/94/0@0",
   "mirror": "0049/0/0/94/0",
   "jp": "ダイヤルロック中です。",
-  "en": "",
+  "en": "Dial lock is on.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/95/0@0",
   "mirror": "0049/0/0/95/0",
   "jp": "ｉモードロック中です。",
-  "en": "",
+  "en": "i-mode lock is on.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/96/0@0",
   "mirror": "0049/0/0/96/0",
   "jp": "ｉモードが中断されました。",
-  "en": "",
+  "en": "i-mode was interrupted.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/96/1@0",
   "mirror": "0049/0/0/96/1",
   "jp": "（ＴＩＭＥＯＵＴ）",
-  "en": "",
+  "en": "(TIMEOUT)",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/97/0@0",
   "mirror": "0049/0/0/97/0",
   "jp": "ｉモードが中断されました。",
-  "en": "",
+  "en": "i-mode was interrupted.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/98/0@0",
   "mirror": "0049/0/0/98/0",
   "jp": "データが不正です。",
-  "en": "",
+  "en": "The data is invalid.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/99/0@0",
   "mirror": "0049/0/0/99/0",
   "jp": "メールが届いています。",
-  "en": "",
+  "en": "You have mail.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/100/0@0",
   "mirror": "0049/0/0/100/0",
   "jp": "圏外です。",
-  "en": "",
+  "en": "Out of range.",
   "max": 10,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/101/0@0",
   "mirror": "0049/0/0/101/0",
   "jp": "ｉモードに接続できません。",
-  "en": "",
+  "en": "Cannot connect to i-mode.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/0@0",
   "mirror": "0049/0/0/102/0",
   "jp": "ユーザーＩＤまたはパスワードが間違ってい",
-  "en": "",
+  "en": "The User ID or password is",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/1@0",
   "mirror": "0049/0/0/102/1",
   "jp": "ます。",
-  "en": "",
+  "en": "incorrect.",
   "max": 6,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/2@0",
   "mirror": "0049/0/0/102/2",
   "jp": "ユーザーＩＤはテイルズオブファンダム・オ",
-  "en": "",
+  "en": "Your User ID is in the first email you",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/3@0",
   "mirror": "0049/0/0/102/3",
   "jp": "ンラインから最初に来たメールに記載されて",
-  "en": "",
+  "en": "received from Tales of Fandom Online.",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/4@0",
   "mirror": "0049/0/0/102/4",
   "jp": "います。まだユーザーＩＤをお持ちでない場",
-  "en": "",
+  "en": "If you do not have a User ID yet, visit",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/5@0",
   "mirror": "0049/0/0/102/5",
   "jp": "合は、ｉモード携帯電話から下記ＵＲＬにア",
-  "en": "",
+  "en": "the URL below on an i-mode phone and",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/102/6@0",
   "mirror": "0049/0/0/102/6",
   "jp": "クセスし、ユーザー登録を行ってください。",
-  "en": "",
+  "en": "register as a user.",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/103/0@0",
   "mirror": "0049/0/0/103/0",
   "jp": "携帯電話接続ケーブル（ドコモｉモード携帯",
-  "en": "",
+  "en": "The cable for DoCoMo i-mode phones",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/103/1@0",
   "mirror": "0049/0/0/103/1",
   "jp": "電話対応）が接続されていません。",
-  "en": "",
+  "en": "is not connected.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/104/0@0",
   "mirror": "0049/0/0/104/0",
   "jp": "通話中あるいは音声着信がありました。",
-  "en": "",
+  "en": "A call is in progress or coming in.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/0@0",
   "mirror": "0049/0/0/105/0",
   "jp": "現在、本ソフトのネットワークサービスは",
-  "en": "",
+  "en": "The network service for this game",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/1@0",
   "mirror": "0049/0/0/105/1",
   "jp": "行っておりません。",
-  "en": "",
+  "en": "is not available at present.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/2@0",
   "mirror": "0049/0/0/105/2",
   "jp": "詳しくはナムコ・ワンダーページを",
-  "en": "",
+  "en": "For details, see the Namco Wonder Page.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/3@0",
   "mirror": "0049/0/0/105/3",
   "jp": "ご覧ください。ナムコ・ワンダーページの",
-  "en": "",
+  "en": "The URL of the Namco Wonder Page",
   "max": 38,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/4@0",
   "mirror": "0049/0/0/105/4",
   "jp": "ＵＲＬは、パッケージの裏に",
-  "en": "",
+  "en": "is printed on the back",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/105/5@0",
   "mirror": "0049/0/0/105/5",
   "jp": "記載されています。",
-  "en": "",
+  "en": "of the package.",
   "max": 18,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/106/0@0",
   "mirror": "0049/0/0/106/0",
   "jp": "現在、カオドラ作品の投稿は",
-  "en": "",
+  "en": "Face Drama submissions are",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/106/1@0",
   "mirror": "0049/0/0/106/1",
   "jp": "受け付けておりません。",
-  "en": "",
+  "en": "closed at present.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/106/2@0",
   "mirror": "0049/0/0/106/2",
   "jp": "詳しくは下記のＵＲＬをご覧ください。",
-  "en": "",
+  "en": "For details, see the URL below.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/107/0@0",
   "mirror": "0049/0/0/107/0",
   "jp": "該当する作品は見つかりませんでした。",
-  "en": "",
+  "en": "No matching dramas were found.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/108/0@0",
   "mirror": "0049/0/0/108/0",
   "jp": "すでに１００作品が投稿されています。",
-  "en": "",
+  "en": "You have already submitted 100 dramas.",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/108/1@0",
   "mirror": "0049/0/0/108/1",
   "jp": "これ以上投稿したい場合は、",
-  "en": "",
+  "en": "To submit more, please",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/108/2@0",
   "mirror": "0049/0/0/108/2",
   "jp": "いずれかの作品を削除してください。",
-  "en": "",
+  "en": "delete one of them.",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/109/0@0",
   "mirror": "0049/0/0/109/0",
   "jp": "前回の投稿作が、現在まだ審査中です。",
-  "en": "",
+  "en": "Your last submission is still under",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/109/1@0",
   "mirror": "0049/0/0/109/1",
   "jp": "しばらくお待ちいただいてから、",
-  "en": "",
+  "en": "review. Please wait a while and",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/109/2@0",
   "mirror": "0049/0/0/109/2",
   "jp": "再度投稿してください。",
-  "en": "",
+  "en": "submit again.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/110/0@0",
   "mirror": "0049/0/0/110/0",
   "jp": "作品に含まれる文章のなかに、不適切と",
-  "en": "",
+  "en": "Some of the text in your drama was found",
   "max": 36,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/110/1@0",
   "mirror": "0049/0/0/110/1",
   "jp": "思われる箇所が見つかりました。",
-  "en": "",
+  "en": "to be inappropriate.",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/110/2@0",
   "mirror": "0049/0/0/110/2",
   "jp": "表現を変えるなど修正したうえで、",
-  "en": "",
+  "en": "Please change the wording and",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/110/3@0",
   "mirror": "0049/0/0/110/3",
   "jp": "再度投稿してください。",
-  "en": "",
+  "en": "submit it again.",
   "max": 22,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/111/0@0",
   "mirror": "0049/0/0/111/0",
   "jp": "サーバーとの接続に失敗しました。",
-  "en": "",
+  "en": "Failed to connect to the server.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/112/0@0",
   "mirror": "0049/0/0/112/0",
   "jp": "新作カオドラが１０００作を越えてしまった",
-  "en": "",
+  "en": "There are over 1,000 new Face Dramas,",
   "max": 40,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/112/1@0",
   "mirror": "0049/0/0/112/1",
   "jp": "ため、ただいま投稿の受付を中止しています。",
-  "en": "",
+  "en": "so submissions are closed for now.",
   "max": 42,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/113/0@0",
   "mirror": "0049/0/0/113/0",
   "jp": "この作品にはすでに投票済みです。",
-  "en": "",
+  "en": "You have already voted on this drama.",
   "max": 32,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/114/0@0",
   "mirror": "0049/0/0/114/0",
   "jp": "バッファがあふれています。",
-  "en": "",
+  "en": "The buffer is full.",
   "max": 26,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/115/0@0",
   "mirror": "0049/0/0/115/0",
   "jp": "さらに続けて新作を見ますか？",
-  "en": "",
+  "en": "Do you want to see more new dramas?",
   "max": 28,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/116/0@0",
   "mirror": "0049/0/0/116/0",
   "jp": "さらに続けて削除をしますか？",
-  "en": "",
+  "en": "Do you want to delete more?",
   "max": 28,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/117/0@0",
   "mirror": "0049/0/0/117/0",
   "jp": "ｉモードに接続し、次のページを",
-  "en": "",
+  "en": "The game will connect to i-mode and",
   "max": 30,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/0/117/1@0",
   "mirror": "0049/0/0/117/1",
   "jp": "読み込みますがよろしいでしょうか？",
-  "en": "",
+  "en": "load the next page. Is that all right?",
   "max": 34,
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/0/0@0",
   "mirror": "0049/0/1/0/0",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/0/1@0",
   "mirror": "0049/0/1/0/1",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/1/0@0",
   "mirror": "0049/0/1/1/0",
   "jp": "アミィ編",
-  "en": "",
+  "en": "Ami's Story",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/1/1@0",
   "mirror": "0049/0/1/1/1",
   "jp": "クレス編",
-  "en": "",
+  "en": "Cress's Story",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/1/2@0",
   "mirror": "0049/0/1/1/2",
   "jp": "エピローグ",
-  "en": "",
+  "en": "Epilogue",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/2/0@0",
   "mirror": "0049/0/1/2/0",
   "jp": "最初からプレイ",
-  "en": "",
+  "en": "Play from the Beginning",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/2/1@0",
   "mirror": "0049/0/1/2/1",
   "jp": "ロードしてプレイ",
-  "en": "",
+  "en": "Load and Play",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/3/0@0",
   "mirror": "0049/0/1/3/0",
   "jp": "再開",
-  "en": "",
+  "en": "Resume",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/3/1@0",
   "mirror": "0049/0/1/3/1",
   "jp": "セーブ",
-  "en": "",
+  "en": "Save",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/3/2@0",
   "mirror": "0049/0/1/3/2",
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/4/0@0",
   "mirror": "0049/0/1/4/0",
   "jp": "プレイ",
-  "en": "",
+  "en": "Play",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/4/1@0",
   "mirror": "0049/0/1/4/1",
   "jp": "エディット",
-  "en": "",
+  "en": "Edit",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/4/2@0",
   "mirror": "0049/0/1/4/2",
   "jp": "オンライン",
-  "en": "",
+  "en": "Online",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/4/3@0",
   "mirror": "0049/0/1/4/3",
   "jp": "トップメニューに戻る",
-  "en": "",
+  "en": "Back to Top Menu",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/5/0@0",
   "mirror": "0049/0/1/5/0",
   "jp": "スキットオールスターズ",
-  "en": "",
+  "en": "Skit All Stars",
   "max": 22,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/5/1@0",
   "mirror": "0049/0/1/5/1",
   "jp": "テイルズウェブ投稿作品",
-  "en": "",
+  "en": "Tales Web Submissions",
   "max": 22,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/5/2@0",
   "mirror": "0049/0/1/5/2",
   "jp": "メモリーカード",
-  "en": "",
+  "en": "Memory Card",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/6/0@0",
   "mirror": "0049/0/1/6/0",
   "jp": "もういちどプレイする",
-  "en": "",
+  "en": "Play Again",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/6/1@0",
   "mirror": "0049/0/1/6/1",
   "jp": "終わる",
-  "en": "",
+  "en": "Quit",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/7/0@0",
   "mirror": "0049/0/1/7/0",
   "jp": "新規作成",
-  "en": "",
+  "en": "Create New",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/7/1@0",
   "mirror": "0049/0/1/7/1",
   "jp": "メモリーカード",
-  "en": "",
+  "en": "Memory Card",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/0@0",
   "mirror": "0049/0/1/8/0",
   "jp": "次カットと間に新カットを挿入",
-  "en": "",
+  "en": "Insert a Panel after This One",
   "max": 28,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/1@0",
   "mirror": "0049/0/1/8/1",
   "jp": "編集中カットの削除",
-  "en": "",
+  "en": "Delete This Panel",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/2@0",
   "mirror": "0049/0/1/8/2",
   "jp": "編集中カットのプレビュー",
-  "en": "",
+  "en": "Preview This Panel",
   "max": 24,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/3@0",
   "mirror": "0049/0/1/8/3",
   "jp": "基本設定の変更",
-  "en": "",
+  "en": "Change Settings",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/4@0",
   "mirror": "0049/0/1/8/4",
   "jp": "セーブ",
-  "en": "",
+  "en": "Save",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/8/5@0",
   "mirror": "0049/0/1/8/5",
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/9/0@0",
   "mirror": "0049/0/1/9/0",
   "jp": "通常カット",
-  "en": "",
+  "en": "Normal Panel",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/9/1@0",
   "mirror": "0049/0/1/9/1",
   "jp": "文字カット",
-  "en": "",
+  "en": "Text Panel",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/9/2@0",
   "mirror": "0049/0/1/9/2",
   "jp": "擬音カット",
-  "en": "",
+  "en": "Sound Text Panel",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/0@0",
   "mirror": "0049/0/1/10/0",
   "jp": "新作カオドラ",
-  "en": "",
+  "en": "New Face Dramas",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/1@0",
   "mirror": "0049/0/1/10/1",
   "jp": "人気リスト",
-  "en": "",
+  "en": "Popular Dramas",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/2@0",
   "mirror": "0049/0/1/10/2",
   "jp": "名作リスト",
-  "en": "",
+  "en": "Classics",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/3@0",
   "mirror": "0049/0/1/10/3",
   "jp": "投稿",
-  "en": "",
+  "en": "Submit",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/4@0",
   "mirror": "0049/0/1/10/4",
   "jp": "削除",
-  "en": "",
+  "en": "Delete",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/10/5@0",
   "mirror": "0049/0/1/10/5",
   "jp": "カオドラトップメニューに戻る",
-  "en": "",
+  "en": "Back to Face Drama Top Menu",
   "max": 28,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/11/0@0",
   "mirror": "0049/0/1/11/0",
   "jp": "面白かった",
-  "en": "",
+  "en": "I Liked It",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/11/1@0",
   "mirror": "0049/0/1/11/1",
   "jp": "面白くなかった",
-  "en": "",
+  "en": "I Didn't Like It",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/0@0",
   "mirror": "0049/0/1/12/0",
   "jp": "ミントのひみつ",
-  "en": "",
+  "en": "Mint's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/1@0",
   "mirror": "0049/0/1/12/1",
   "jp": "クラースのひみつ",
-  "en": "",
+  "en": "Klarth's Secret",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/2@0",
   "mirror": "0049/0/1/12/2",
   "jp": "アーチェのひみつ",
-  "en": "",
+  "en": "Arche's Secret",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/3@0",
   "mirror": "0049/0/1/12/3",
   "jp": "リオンのひみつ",
-  "en": "",
+  "en": "Leon's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/4@0",
   "mirror": "0049/0/1/12/4",
   "jp": "ルーティのひみつ",
-  "en": "",
+  "en": "Rutee's Secret",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/5@0",
   "mirror": "0049/0/1/12/5",
   "jp": "チェルシーのひみつ",
-  "en": "",
+  "en": "Chelsea's Secret",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/6@0",
   "mirror": "0049/0/1/12/6",
   "jp": "スタンのひみつ",
-  "en": "",
+  "en": "Stahn's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/7@0",
   "mirror": "0049/0/1/12/7",
   "jp": "セルシウスのひみつ",
-  "en": "",
+  "en": "Celsius's Secret",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/8@0",
   "mirror": "0049/0/1/12/8",
   "jp": "チャットのひみつ",
-  "en": "",
+  "en": "Chat's Secret",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/9@0",
   "mirror": "0049/0/1/12/9",
   "jp": "アイラのひみつ",
-  "en": "",
+  "en": "Ayla's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/10@0",
   "mirror": "0049/0/1/12/10",
   "jp": "メルディのひみつ",
-  "en": "",
+  "en": "Meredy's Secret",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/11@0",
   "mirror": "0049/0/1/12/11",
   "jp": "クィッキーのひみつ",
-  "en": "",
+  "en": "Quickie's Secret",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/12@0",
   "mirror": "0049/0/1/12/12",
   "jp": "ファラのひみつ",
-  "en": "",
+  "en": "Farah's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/13@0",
   "mirror": "0049/0/1/12/13",
   "jp": "リッドのひみつ",
-  "en": "",
+  "en": "Reid's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/14@0",
   "mirror": "0049/0/1/12/14",
   "jp": "キールのひみつ",
-  "en": "",
+  "en": "Keele's Secret",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/15@0",
   "mirror": "0049/0/1/12/15",
   "jp": "しんのしゅやく",
-  "en": "",
+  "en": "The True Hero",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/16@0",
   "mirror": "0049/0/1/12/16",
   "jp": "ヒロインナンバーワン",
-  "en": "",
+  "en": "Number One Heroine",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/17@0",
   "mirror": "0049/0/1/12/17",
   "jp": "だれが大人？",
-  "en": "",
+  "en": "Who's the Grown-Up?",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/18@0",
   "mirror": "0049/0/1/12/18",
   "jp": "ぼくたちのマイホーム",
-  "en": "",
+  "en": "Our Dream Home",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/19@0",
   "mirror": "0049/0/1/12/19",
   "jp": "わたしたちのヒーロー",
-  "en": "",
+  "en": "Our Heroes",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/20@0",
   "mirror": "0049/0/1/12/20",
   "jp": "宴会の夜",
-  "en": "",
+  "en": "Party Night",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/21@0",
   "mirror": "0049/0/1/12/21",
   "jp": "パジャマタイム",
-  "en": "",
+  "en": "Pajama Time",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/22@0",
   "mirror": "0049/0/1/12/22",
   "jp": "ウィス決定戦",
-  "en": "",
+  "en": "Wis Championship",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/23@0",
   "mirror": "0049/0/1/12/23",
   "jp": "街角にて",
-  "en": "",
+  "en": "On a Street Corner",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/12/24@0",
   "mirror": "0049/0/1/12/24",
   "jp": "レストラン",
-  "en": "",
+  "en": "At the Restaurant",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/0@0",
   "mirror": "0049/0/1/13/0",
   "jp": "キール！これ読んでほしいな！！",
-  "en": "",
+  "en": "Keele! Read This to Me!!",
   "max": 30,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/1@0",
   "mirror": "0049/0/1/13/1",
   "jp": "ファラ、ヒロインとしての悩み。",
-  "en": "",
+  "en": "Farah's Heroine Troubles.",
   "max": 30,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/2@0",
   "mirror": "0049/0/1/13/2",
   "jp": "もし、設定が間違ってたら…",
-  "en": "",
+  "en": "If the Roles Got Mixed Up...",
   "max": 26,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/3@0",
   "mirror": "0049/0/1/13/3",
   "jp": "お風呂でする事",
-  "en": "",
+  "en": "What People Do in the Bath",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/4@0",
   "mirror": "0049/0/1/13/4",
   "jp": "悩めるキール♪",
-  "en": "",
+  "en": "Keele's Worries~",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/5@0",
   "mirror": "0049/0/1/13/5",
   "jp": "『バンエルティア』を訳すと…",
-  "en": "",
+  "en": "Translating \"Van Eltia\"...",
   "max": 28,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/6@0",
   "mirror": "0049/0/1/13/6",
   "jp": "相手がわるい。",
-  "en": "",
+  "en": "She Picked the Wrong Guy.",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/7@0",
   "mirror": "0049/0/1/13/7",
   "jp": "意外と大胆なんだね…",
-  "en": "",
+  "en": "Bolder Than I Thought...",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/8@0",
   "mirror": "0049/0/1/13/8",
   "jp": "ぽっちゃり系",
-  "en": "",
+  "en": "Pleasantly Plump",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/13/9@0",
   "mirror": "0049/0/1/13/9",
   "jp": "マネッコ、マネマネ♪",
-  "en": "",
+  "en": "Copycat, Copy-Copy~",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/14/0@0",
   "mirror": "0049/0/1/14/0",
   "jp": "もういちど接続する",
-  "en": "",
+  "en": "Connect Again",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/14/1@0",
   "mirror": "0049/0/1/14/1",
   "jp": "投票せずに終了する",
-  "en": "",
+  "en": "Quit without Voting",
   "max": 18,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/0@0",
   "mirror": "0049/0/1/15/0",
   "jp": "すべて",
-  "en": "",
+  "en": "All",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/1@0",
   "mirror": "0049/0/1/15/1",
   "jp": "ギャグ",
-  "en": "",
+  "en": "Comedy",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/2@0",
   "mirror": "0049/0/1/15/2",
   "jp": "パロディー",
-  "en": "",
+  "en": "Parody",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/3@0",
   "mirror": "0049/0/1/15/3",
   "jp": "ナンセンス",
-  "en": "",
+  "en": "Nonsense",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/4@0",
   "mirror": "0049/0/1/15/4",
   "jp": "ほのぼの",
-  "en": "",
+  "en": "Cozy",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/5@0",
   "mirror": "0049/0/1/15/5",
   "jp": "シリアス",
-  "en": "",
+  "en": "Serious",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/15/6@0",
   "mirror": "0049/0/1/15/6",
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/16/0@0",
   "mirror": "0049/0/1/16/0",
   "jp": "すべて",
-  "en": "",
+  "en": "All",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/16/1@0",
   "mirror": "0049/0/1/16/1",
   "jp": "ファンタジア",
-  "en": "",
+  "en": "Phantasia",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/16/2@0",
   "mirror": "0049/0/1/16/2",
   "jp": "デスティニー",
-  "en": "",
+  "en": "Destiny",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/16/3@0",
   "mirror": "0049/0/1/16/3",
   "jp": "エターニア",
-  "en": "",
+  "en": "Eternia",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/16/4@0",
   "mirror": "0049/0/1/16/4",
   "jp": "オールスター",
-  "en": "",
+  "en": "All-Star",
   "max": 12,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/0@0",
   "mirror": "0049/0/1/17/0",
   "jp": "すべて",
-  "en": "",
+  "en": "All",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/1@0",
   "mirror": "0049/0/1/17/1",
   "jp": "９歳以下",
-  "en": "",
+  "en": "Under 10",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/2@0",
   "mirror": "0049/0/1/17/2",
   "jp": "１０歳代",
-  "en": "",
+  "en": "10-19",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/3@0",
   "mirror": "0049/0/1/17/3",
   "jp": "２０歳代",
-  "en": "",
+  "en": "20-29",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/4@0",
   "mirror": "0049/0/1/17/4",
   "jp": "３０歳代",
-  "en": "",
+  "en": "30-39",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/17/5@0",
   "mirror": "0049/0/1/17/5",
   "jp": "４０歳以上",
-  "en": "",
+  "en": "40 or Over",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/18/0@0",
   "mirror": "0049/0/1/18/0",
   "jp": "する",
-  "en": "",
+  "en": "Yes",
   "max": 4,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/18/1@0",
   "mirror": "0049/0/1/18/1",
   "jp": "しない",
-  "en": "",
+  "en": "No",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/0@0",
   "mirror": "0049/0/1/19/0",
   "jp": "内藤シェル",
-  "en": "",
+  "en": "Shell Naito",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/1@0",
   "mirror": "0049/0/1/19/1",
   "jp": "まちゃる",
-  "en": "",
+  "en": "Macharu",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/2@0",
   "mirror": "0049/0/1/19/2",
   "jp": "ふかみ",
-  "en": "",
+  "en": "Fukami",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/3@0",
   "mirror": "0049/0/1/19/3",
   "jp": "あまにんどーふ",
-  "en": "",
+  "en": "Amanindofu",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/4@0",
   "mirror": "0049/0/1/19/4",
   "jp": "シロー",
-  "en": "",
+  "en": "Shiro",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/5@0",
   "mirror": "0049/0/1/19/5",
   "jp": "Ｔｏｍ",
-  "en": "",
+  "en": "Tom",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/6@0",
   "mirror": "0049/0/1/19/6",
   "jp": "Ｒｙｏｕ",
-  "en": "",
+  "en": "Ryou",
   "max": 8,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/7@0",
   "mirror": "0049/0/1/19/7",
   "jp": "ホロロ",
-  "en": "",
+  "en": "Hororo",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/8@0",
   "mirror": "0049/0/1/19/8",
   "jp": "はぐれ",
-  "en": "",
+  "en": "Hagure",
   "max": 6,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/19/9@0",
   "mirror": "0049/0/1/19/9",
   "jp": "ぽん太修一",
-  "en": "",
+  "en": "Shuichi Ponta",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/20/0@0",
   "mirror": "0049/0/1/20/0",
   "jp": "宝石の思い出～アミィ編",
-  "en": "",
+  "en": "Jeweled Memories: Ami",
   "max": 22,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/20/1@0",
   "mirror": "0049/0/1/20/1",
   "jp": "宝石の思い出～クレス編",
-  "en": "",
+  "en": "Jeweled Memories: Cress",
   "max": 22,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/20/2@0",
   "mirror": "0049/0/1/20/2",
   "jp": "宝石～エピローグ",
-  "en": "",
+  "en": "Jeweled Memories: Epilogue",
   "max": 16,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/20/3@0",
   "mirror": "0049/0/1/20/3",
   "jp": "リリスがんばります！",
-  "en": "",
+  "en": "Lilith Does Her Best!",
   "max": 20,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/20/4@0",
   "mirror": "0049/0/1/20/4",
   "jp": "晶霊探偵！",
-  "en": "",
+  "en": "Craymel Detective!",
   "max": 10,
   "box": "menu",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0020/1/21/0@0",

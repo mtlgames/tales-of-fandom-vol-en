@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "チャット？[n]なにを見てるんだい？",
-  "en": "",
+  "en": "Chat? What's that you're looking at?",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんだ……自分の肖像画か。",
-  "en": "",
+  "en": "Oh... It's just your own portrait.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "こうやって見ると、[n]まさに男の子だな。",
-  "en": "",
+  "en": "Seen like this, you're every inch a boy.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:4",
@@ -54,10 +54,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いきなり失礼な人達ですね！",
-  "en": "",
+  "en": "How rude can you people get!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:5",
@@ -66,10 +66,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "これは、ボクの母親の肖像画です！",
-  "en": "",
+  "en": "I'll have you know this is a portrait of my mother!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:6",
@@ -78,10 +78,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "あ……すまない。",
-  "en": "",
+  "en": "Oh... My apologies.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "でも……まったくよく似てる。",
-  "en": "",
+  "en": "Still... the resemblance is uncanny.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あぁ、そっくりだ。",
-  "en": "",
+  "en": "Yeah, you two are dead ringers.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "チャットの母さんは今もこんな感じなのか？",
-  "en": "",
+  "en": "So does your mom still look like this, Chat?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "まさか！[n]ちゃんと大人になってますよ。",
-  "en": "",
+  "en": "Of course not! She's a proper grown-up now.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:11",
@@ -138,10 +138,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "これが今の肖像画です。",
-  "en": "",
+  "en": "This is her current portrait.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:12",
@@ -150,10 +150,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "どうかしました？",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:13",
@@ -162,10 +162,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "これ……本当に[n]そっちの成長した姿なのか？",
-  "en": "",
+  "en": "This is... seriously that same girl all grown up?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:14",
@@ -174,10 +174,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "そうですけど？",
-  "en": "",
+  "en": "Yes, why?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:15",
@@ -186,10 +186,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "おい、チャットは葡萄酒のような子だぞ。",
-  "en": "",
+  "en": "You know, Chat reminds me of a fine wine.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:16",
@@ -198,10 +198,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ねかせておけば、すばらしいモノに……。",
-  "en": "",
+  "en": "Let her age a while, and she'll be something magnificent...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:17",
@@ -210,10 +210,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "育ててみるか。",
-  "en": "",
+  "en": "Perhaps I'll raise her myself.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:18",
@@ -222,10 +222,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:19",
@@ -234,10 +234,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "レイスって時々怖いな。",
-  "en": "",
+  "en": "Ras is kinda scary sometimes.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "49010:20",
@@ -246,9 +246,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "あぁ、怖い。",
-  "en": "",
+  "en": "Yes. Scary.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

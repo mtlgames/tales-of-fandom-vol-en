@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "せいっ、せいっ！[n]せいっ、せいっ！",
-  "en": "",
+  "en": "Hah! Hah! Hah! Hah!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ご精が出ますね。",
-  "en": "",
+  "en": "You are certainly working hard.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "修行は毎日続けることに意味があるからね。",
-  "en": "",
+  "en": "Training only means something if you keep at it every day.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、あの……今日の修行はまだ……。",
-  "en": "",
+  "en": "U-um... Is today's training not over yet...?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "何か僕に用事でも？",
-  "en": "",
+  "en": "Did you need me for something?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:6",
@@ -78,10 +78,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "えっ！？[n]い、いえ、",
-  "en": "",
+  "en": "Oh!? N-no,",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:7",
@@ -90,10 +90,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あのっ、そのっ……。",
-  "en": "",
+  "en": "um, that is, I...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:8",
@@ -102,10 +102,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレスー！[n]オレの弓、見なかったか？",
-  "en": "",
+  "en": "Hey, Cress! You seen my bow anywhere?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:9",
@@ -114,10 +114,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……おぅ、ミントいたのか？",
-  "en": "",
+  "en": "...Oh, Mint. You were here?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:10",
@@ -126,10 +126,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、し、失礼します！",
-  "en": "",
+  "en": "Ah, p-please excuse me!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:11",
@@ -138,10 +138,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……なんだありゃ？",
-  "en": "",
+  "en": "...What's with her?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81010:12",
@@ -150,9 +150,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "さあ……？",
-  "en": "",
+  "en": "I wonder...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

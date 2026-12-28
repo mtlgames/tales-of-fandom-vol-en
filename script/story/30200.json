@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "大学の地下",
-  "en": "",
+  "en": "University Basement",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:1",
@@ -31,10 +31,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "フフ……。どうした。[n]早くもギブアップか、ダ・メー探偵くん？[tab]",
-  "en": "",
+  "en": "Heh heh... What's this? Giving up already, my dear Defective Detective?",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ヒューラにヒントを聞く[n]",
-  "en": "",
+  "en": "Ask Hyura for a hint[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:3",
@@ -55,10 +55,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "この場所を立ち去る[n]",
-  "en": "",
+  "en": "Leave this place[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:4",
@@ -67,10 +67,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "足を使うことは探偵の基本だ。[tab][tab]",
-  "en": "",
+  "en": "Legwork is the foundation of detective work.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30200:5",
@@ -79,9 +79,9 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "この町をしっかりと隅から隅まで[n]調べ尽くしてみるんだな。[tab][tab]",
-  "en": "",
+  "en": "Try searching every last nook and cranny of this town.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……あ、クラースさん！",
-  "en": "",
+  "en": "...Oh, Klarth-san!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ミラルドさんを助けてあげてください。",
-  "en": "",
+  "en": "Please, go and help Mirald-san.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "どういうことだ？",
-  "en": "",
+  "en": "What do you mean?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "落とし穴にハマってしまいました。",
-  "en": "",
+  "en": "She has fallen into a pitfall trap.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なんだってぇ！？",
-  "en": "",
+  "en": "Whaaat!?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:6",
@@ -78,10 +78,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "誰がそんなヒドイことを……。",
-  "en": "",
+  "en": "Who would do such a cruel thing...?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:7",
@@ -90,10 +90,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……私のせいです。",
-  "en": "",
+  "en": "...It is my fault.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81030:8",
@@ -102,9 +102,9 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なんだとぉ！？",
-  "en": "",
+  "en": "What did you saaay!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

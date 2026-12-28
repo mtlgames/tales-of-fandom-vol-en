@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "おーほっほっほ！[n]渡る世間はカモばかり、とはこのコトね～♪",
-  "en": "",
+  "en": "Ohohoho! Just like they say, it's a world full of suckers~",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:2",
@@ -30,10 +30,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "おぉ、あなたはいつぞやの……。",
-  "en": "",
+  "en": "Ah, you're the young lady from the other day...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あら、あのときの。",
-  "en": "",
+  "en": "Oh, it's you from back then.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "その節はアップルグミをどーも♪[tab]",
-  "en": "",
+  "en": "Thanks a bunch for that Apple Gel~",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:5",
@@ -66,10 +66,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "いやいや、とんでもない。[tab][tab]",
-  "en": "",
+  "en": "Oh, not at all, not at all.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:6",
@@ -78,10 +78,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "あなたには感謝しておりますぞ。[n]あのような貴重な品をわけていただいて。",
-  "en": "",
+  "en": "It is I who am grateful, my dear. You shared such a precious item with me.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:7",
@@ -90,10 +90,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "へ……[n]あの、ビンのフタ？[tab][tab]",
-  "en": "",
+  "en": "Huh...? You mean that bottle cap?",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:8",
@@ -102,10 +102,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "ふむ。かつてセインガルド王家御用達の[n]名酒と言われた『シャトー・ルエイン』",
-  "en": "",
+  "en": "Hmm. \"Chateau Luein\", once the fine wine of the Seinegald royal house.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:9",
@@ -114,10 +114,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "その象徴とも言える黄金の王冠ですからな。[n]その価値５００万ガルドはくだりますまい。",
-  "en": "",
+  "en": "Its symbol is that golden crown cap. Worth 5 million Gald at least, my dear.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:10",
@@ -126,10 +126,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "う……そ……。[n]だってそんなことなんにも……。",
-  "en": "",
+  "en": "No... way... But you never said a word about...",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:11",
@@ -138,10 +138,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "ほっほっほ。[n]渡る世間はカモばかりですな。[tab]",
-  "en": "",
+  "en": "Ho ho ho. It's a world full of suckers, eh, my dear?",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:12",
@@ -150,10 +150,10 @@
   "actor": 5500,
   "speaker": "トーマス",
   "jp": "それでは、ごきげんよう。[tab][tab]",
-  "en": "",
+  "en": "Well then, good day to you.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:13",
@@ -162,10 +162,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:14",
@@ -174,10 +174,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "く、く、悔しい～～～！[tab][tab]",
-  "en": "",
+  "en": "Th-th-that makes me so maaad!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:15",
@@ -186,10 +186,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "何か交換するもの……するものは……と。",
-  "en": "",
+  "en": "Something to trade... Gotta find something to trade...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82070:16",
@@ -198,9 +198,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ちょ、ちょっと、おじいさん待ってーー！！",
-  "en": "",
+  "en": "H-hey, old man, wait uuup!!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

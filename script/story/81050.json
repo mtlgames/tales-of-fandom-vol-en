@@ -18,10 +18,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "村祭り行かないの？",
-  "en": "",
+  "en": "You aren't going to the village festival?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:2",
@@ -30,10 +30,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "チェスターさんから誘われてますけど",
-  "en": "",
+  "en": "Chester-san has invited me, but",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:3",
@@ -42,10 +42,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "行きません。忍者ですから。",
-  "en": "",
+  "en": "I am not going. I am a ninja.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "すずちゃん……。",
-  "en": "",
+  "en": "Suzu-chan...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:5",
@@ -66,10 +66,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "しかし！　ミントさんとの勝負に負けたら[n]行っても良いです。",
-  "en": "",
+  "en": "However! If I lose a match to you, Mint-san, I am willing to go.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:6",
@@ -78,10 +78,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "な、なぜ私が……。",
-  "en": "",
+  "en": "Wh-why me...?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81050:7",
@@ -90,9 +90,9 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "勝負！",
-  "en": "",
+  "en": "Let us fight!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

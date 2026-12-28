@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "レイゼン家前",
-  "en": "",
+  "en": "Outside Leizen Manor",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "*pant, pant*",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "証拠はゲットできなかったけど、[n]これ以上は無理みたい！[tab][tab][tab]",
-  "en": "",
+  "en": "I couldn't get the evidence, but I don't think I can do any more than this!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ロエンとかいう人が来る前に[n]キールを助け出さなくちゃ――[tab][tab]",
-  "en": "",
+  "en": "Before that Roen person shows up, I've got to rescue Keele--",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ。",
-  "en": "",
+  "en": "*pant, pant*",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "隠し部屋で証拠もゲットしたし、[n]いつまでも長居は無用ね！[tab][tab]",
-  "en": "",
+  "en": "I got the evidence from that secret room, so no need to stick around!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ロエンとかいう人が来る前に[n]キールを助け出さなくちゃ――[tab][tab]",
-  "en": "",
+  "en": "Before that Roen person shows up, I've got to rescue Keele--",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "！！！！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "!!!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "！！！！[n]ド、ドラゴン！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "!!!! A d-dragon!?",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:9",
@@ -114,10 +114,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "はあ、はあ、はあ。[n]逃がしゃしねえぞ、女ァ。[tab][tab]",
-  "en": "",
+  "en": "*pant, pant, pant* Ya ain't gettin' away, girlie.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:10",
@@ -126,10 +126,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "レイゼン卿のペットを放したとあっちゃ[n]タダじゃすまねえが……[tab][tab][tab]",
-  "en": "",
+  "en": "Settin' Lord Leizen's pet loose is gonna cost me big...",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:11",
@@ -138,10 +138,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "それでもてめえをぶっ殺せるなら[n]構やしねえ！　かかれッ！[tab][tab]",
-  "en": "",
+  "en": "but if it means killin' ya, I don't care! Get her!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30890:12",
@@ -150,9 +150,9 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "グオオオオーーーッ！[tab][tab][tab]",
-  "en": "",
+  "en": "GROOOOOAR!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

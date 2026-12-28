@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]現在",
-  "en": "",
+  "en": "Burklight House[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:2",
@@ -43,10 +43,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お断りだね。",
-  "en": "",
+  "en": "No, thanks.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:3",
@@ -55,10 +55,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おい。",
-  "en": "",
+  "en": "Hey.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:4",
@@ -67,10 +67,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふふっ……あの頃のお兄ちゃんって、[n]本当、頑固だったよね。",
-  "en": "",
+  "en": "Heehee... You were so stubborn back then, big brother.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:5",
@@ -79,10 +79,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "そうか？",
-  "en": "",
+  "en": "Was I?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:6",
@@ -91,10 +91,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "そうよ。おかげで[n]あたしがいろいろ言われたんだから。",
-  "en": "",
+  "en": "You were. And I was the one who got an earful for it.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:7",
@@ -103,10 +103,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃん、[n]いっつも村にいないんだもん。",
-  "en": "",
+  "en": "You were never, ever in the village, big brother.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:8",
@@ -115,10 +115,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "だから、あたしが一人で畑手伝って、",
-  "en": "",
+  "en": "So I was all by myself, helping out in the fields,",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:9",
@@ -127,10 +127,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "教会の奉仕活動もやって、",
-  "en": "",
+  "en": "doing volunteer work at the church,",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お裁縫も習って……。",
-  "en": "",
+  "en": "learning to sew...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:11",
@@ -151,10 +151,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おいおい、しょうがないだろ。",
-  "en": "",
+  "en": "Hey, hey, what was I supposed to do?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:12",
@@ -163,10 +163,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "俺はゴーリ親爺の狩猟隊に[n]参加してたんだからよ。",
-  "en": "",
+  "en": "I was out with Old Man Goli's hunting party, ya know.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:13",
@@ -175,10 +175,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふふ……わかってる。冗談よ。",
-  "en": "",
+  "en": "Heehee... I know. I'm only teasing.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:14",
@@ -199,10 +199,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……でもな、悪かったとは思ってるんだぜ。",
-  "en": "",
+  "en": "...Still, I do feel bad about it, ya know.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:16",
@@ -211,10 +211,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃん？",
-  "en": "",
+  "en": "Big brother?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:17",
@@ -223,10 +223,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "本当なら、村のガキどもと、もっと[n]遊ばせてやりたかったんだけどな……。",
-  "en": "",
+  "en": "What I really wanted was for ya to play more with the other village kids...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:18",
@@ -235,10 +235,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "や、やだな、冗談だっていったでしょ。",
-  "en": "",
+  "en": "S-Stop that. I said I was only teasing, didn't I?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:19",
@@ -247,10 +247,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃんが、大人の人たちに混じって[n]頑張ってくれてたの、あたし知ってるもん。",
-  "en": "",
+  "en": "I know how hard you worked for us alongside those grown-ups, big brother.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:20",
@@ -259,10 +259,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……それに、[n]クレスさんがよく声をかけてくれたし。",
-  "en": "",
+  "en": "...Besides, Cress-san talked to me a lot.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:21",
@@ -271,10 +271,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレス、か……。",
-  "en": "",
+  "en": "Cress, huh...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:22",
@@ -283,10 +283,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん。あたし、今でも覚えてるよ。",
-  "en": "",
+  "en": "Yeah. I still remember it even now.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:23",
@@ -295,10 +295,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃんとクレスさんが、[n]広場で鉢合わせした日のこと。",
-  "en": "",
+  "en": "The day you and Cress-san ran into each other, big brother.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10040:24",
@@ -307,9 +307,9 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ああ、俺も覚えてる。懐かしいぜ。",
-  "en": "",
+  "en": "Yeah, I remember it, too. Man, that takes me back.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

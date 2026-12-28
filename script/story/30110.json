@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ふたりの家",
-  "en": "",
+  "en": "Our Home",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:1",
@@ -31,10 +31,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "時間が流れるのは早いのう、ばあさんや。[tab]",
-  "en": "",
+  "en": "My, how time does fly, eh, Granny?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうですねえ、おじいさん。[tab][tab]",
-  "en": "",
+  "en": "It certainly does, Grandpa.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:3",
@@ -55,10 +55,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なあ、ひとつだけ訊ねたいんだ。",
-  "en": "",
+  "en": "Say, there's just one thing I'd like to ask you.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:4",
@@ -67,10 +67,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……後悔してはおらんか？[tab][tab]",
-  "en": "",
+  "en": "...You haven't any regrets, have you, dear?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なにをですか、おじいさん？[tab][tab]",
-  "en": "",
+  "en": "Regrets about what, Grandpa?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:6",
@@ -91,10 +91,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……ウム。",
-  "en": "",
+  "en": "...Hmm.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:7",
@@ -103,10 +103,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いや、なんでもない。なんでもないよ！[tab]",
-  "en": "",
+  "en": "No, it's nothing. Nothing at all!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:8",
@@ -115,10 +115,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "おじいさま、おばあさま、こんにちは。[tab]",
-  "en": "",
+  "en": "Grandfather, Grandmother, hello.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:9",
@@ -127,10 +127,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "遊びに来たよー！[tab][tab][tab]",
-  "en": "",
+  "en": "Meredy come to play!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:10",
@@ -139,10 +139,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ほっほっほ。よく来たのう！[tab][tab]",
-  "en": "",
+  "en": "Ho ho ho. Well, well, come in, come in!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:11",
@@ -151,10 +151,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "こちら、おみやげですぅ。[tab][tab]",
-  "en": "",
+  "en": "Here, we've brought you a little preseeent!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:12",
@@ -163,10 +163,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ありがとう、ありがとう。[tab][tab]",
-  "en": "",
+  "en": "Thank you, thank you.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:13",
@@ -175,10 +175,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なあ、外で一緒に雪だるま作るよ！[tab]",
-  "en": "",
+  "en": "Hey, come outside, make snowman together!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:14",
@@ -187,10 +187,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "よーし、よし！[n]おじいちゃん、負けないぞー。[tab][tab]",
-  "en": "",
+  "en": "All right, all right! Grandpa won't lose to you!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:15",
@@ -199,10 +199,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]キール？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Keele?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:16",
@@ -211,10 +211,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ん？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hm?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:17",
@@ -223,10 +223,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "後悔なんてしていませんよ。[n]私はなにひとつ、後悔なんて。[tab][tab]",
-  "en": "",
+  "en": "I don't have any regrets. Not a single regret in the world.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:18",
@@ -235,10 +235,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[n]ああ。そうだな。わしも、しておらん。[tab]",
-  "en": "",
+  "en": "...Ahh. I see. I don't have any either, dear.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30110:19",
@@ -247,9 +247,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "幸せな、人生じゃった……。[tab][tab]",
-  "en": "",
+  "en": "It's been... a happy life...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

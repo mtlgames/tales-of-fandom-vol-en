@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "せいっ、せいっ……。",
-  "en": "",
+  "en": "Hah! Hah...!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あ……ミント？",
-  "en": "",
+  "en": "Oh... Mint?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:3",
@@ -42,10 +42,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "こ、こんにちは。",
-  "en": "",
+  "en": "H-hello.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "汗びっしょりだよ？",
-  "en": "",
+  "en": "You're dripping with sweat, you know.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:5",
@@ -66,10 +66,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "えぇ、これは、あの……。",
-  "en": "",
+  "en": "Yes, well, this is, um...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:6",
@@ -78,10 +78,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そうか！",
-  "en": "",
+  "en": "I get it!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:7",
@@ -90,10 +90,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ミントも修行してきたんだね？[n]走り込みはキツかったろ？",
-  "en": "",
+  "en": "You've been training too, Mint? Those sprints must've been tough.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:8",
@@ -102,10 +102,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "いえ、そうではなくて！",
-  "en": "",
+  "en": "No, that isn't it!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:9",
@@ -114,10 +114,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なくて？",
-  "en": "",
+  "en": "It isn't?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:10",
@@ -126,10 +126,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "『がんばれ、がんばれ。』",
-  "en": "",
+  "en": "(You can do it. You can do it.)",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:11",
@@ -138,10 +138,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "きょ、今日はいいお天気ですよね！",
-  "en": "",
+  "en": "Th-the weather is lovely today, isn't it!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:12",
@@ -150,10 +150,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "う、うん。",
-  "en": "",
+  "en": "Y-yeah.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:13",
@@ -162,10 +162,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "お……祭り日和で……。",
-  "en": "",
+  "en": "It's p-perfect for a festival...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:14",
@@ -174,10 +174,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "『今日こそ、私から……。』",
-  "en": "",
+  "en": "(Today, for once, I'll be the one to...)",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:15",
@@ -186,10 +186,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あの、もしよかったら私と……。",
-  "en": "",
+  "en": "Um, if you would like, would you and I...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:16",
@@ -198,10 +198,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あ、そうだ。",
-  "en": "",
+  "en": "Oh, that reminds me.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:17",
@@ -210,10 +210,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "村祭り、いっしょに行かない？",
-  "en": "",
+  "en": "Would you like to go to the village festival together?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:18",
@@ -222,10 +222,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……あ……は、はい！",
-  "en": "",
+  "en": "...Ah... Y-yes!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:19",
@@ -234,10 +234,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "はぁーん、そういうわけか。[n]ミントが自分からねぇ。",
-  "en": "",
+  "en": "Ohhh, so that's what it was. Mint did it all on her own, huh?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:20",
@@ -246,10 +246,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレス、驚いただろ？",
-  "en": "",
+  "en": "Bet that surprised ya, Cress?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:21",
@@ -258,10 +258,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん、びっくりしたよ。",
-  "en": "",
+  "en": "Yeah, it sure did.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:22",
@@ -270,10 +270,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "まさかミントが[n]……自分から修行を始めるなんてさ！",
-  "en": "",
+  "en": "I never thought Mint would... start training all on her own!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81070:23",
@@ -282,9 +282,9 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "おつかれさまでした。",
-  "en": "",
+  "en": "Thank you for your hard work.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

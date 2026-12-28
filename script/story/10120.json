@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家",
-  "en": "",
+  "en": "Burklight House",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:2",
@@ -43,10 +43,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "どうしたんだよ、アミィ。元気ねえな。[n]ババア連中になんか言われたのか？",
-  "en": "",
+  "en": "What's wrong, Ami? You're down. Did those old hags say somethin' to ya?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:3",
@@ -55,10 +55,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……ううん、そうじゃないよ。",
-  "en": "",
+  "en": "...No, it's not that.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:4",
@@ -67,10 +67,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "じゃあ、なんだよ。",
-  "en": "",
+  "en": "Then what?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:5",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスたちのことを正直に話す[n]",
-  "en": "",
+  "en": "Tell him all about Cress[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:7",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスたちのことを例え話にする[n]",
-  "en": "",
+  "en": "Ask without naming Cress[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "黙っている[n]",
-  "en": "",
+  "en": "Say nothing[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:9",
@@ -127,10 +127,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん、「アニマーゴ」ってお店、[n]知ってる？",
-  "en": "",
+  "en": "Big brother, do you know a shop called Animago?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:10",
@@ -139,10 +139,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ちぇっ、そういうことかよ。",
-  "en": "",
+  "en": "Tch, so that's what this is.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:11",
@@ -151,10 +151,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "なにが？",
-  "en": "",
+  "en": "What is?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:12",
@@ -163,10 +163,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "なんでもねえよ。「アニマーゴ」だろ？[n]知ってるぜ。",
-  "en": "",
+  "en": "Nothin'. Animago, right? Yeah, I know it.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:13",
@@ -175,10 +175,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "イライザの奴、来てるだろ？[n]昼間、会ったぜ。",
-  "en": "",
+  "en": "Eliza's here, ain't she? I ran into her this afternoon.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:14",
@@ -187,10 +187,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん、イライザさんのこと[n]知ってるの？",
-  "en": "",
+  "en": "You know Eliza-san, big brother?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:15",
@@ -199,10 +199,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "まあな。おまえも、二・三度会ったことが[n]あるはずだぞ。",
-  "en": "",
+  "en": "Kinda. You oughta have met her two or three times yourself.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:16",
@@ -211,10 +211,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "前は、俺とつるんでたからな。",
-  "en": "",
+  "en": "She used to hang around with me.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:17",
@@ -223,10 +223,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "それで……見覚えがあったんだ……。",
-  "en": "",
+  "en": "So that's why... she looked familiar...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:18",
@@ -247,10 +247,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……はっ！　クレスも馬鹿な奴だよな。[n]遊ばれてることに気付かねえんだからよ。",
-  "en": "",
+  "en": "...Hah! What an idiot Cress is. Can't even see he's bein' strung along.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:20",
@@ -259,10 +259,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "え？[n]……二人のこと、知ってるの、お兄ちゃん？",
-  "en": "",
+  "en": "Huh? ...You know about those two, big brother?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:21",
@@ -271,10 +271,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "この村の連中でしらねえやつはいねえ、[n]とさ。",
-  "en": "",
+  "en": "Ain't nobody in this village who doesn't, they say.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:22",
@@ -283,10 +283,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "狩猟隊の奴がご親切に教えてくれたぜ。",
-  "en": "",
+  "en": "One of the hunters was kind enough to fill me in.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:23",
@@ -295,10 +295,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "もっとも……。[n]イライザがユークリッドの鍛冶屋の、",
-  "en": "",
+  "en": "'Course... Eliza's engaged to some guy from a smithy in Euclid,",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:24",
@@ -307,10 +307,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "何とかいう奴と婚約してることは、[n]しらねえみたいだがな。",
-  "en": "",
+  "en": "what's-his-name. They don't seem to know that part, though.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:25",
@@ -319,10 +319,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "で、でも、イライザさんからクレスさんに[n]告白したって―― ",
-  "en": "",
+  "en": "B-But Eliza-san's the one who asked Cress-san out--",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:26",
@@ -331,10 +331,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "本気じゃねえだろ。",
-  "en": "",
+  "en": "She ain't serious.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:27",
@@ -343,10 +343,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "イライザにしてみりゃ、避暑地での[n]アバンチュール、ってとこじゃねえのか？",
-  "en": "",
+  "en": "To Eliza, it's prob'ly just a little summer fling out in the country.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:28",
@@ -355,10 +355,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "そんな……クレスさん、かわいそう……。",
-  "en": "",
+  "en": "That's awful... Poor Cress-san...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:29",
@@ -367,10 +367,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ばーか。[n]本気になったクレスが馬鹿なんだよ。",
-  "en": "",
+  "en": "Dummy. Cress is the idiot for fallin' for her.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:30",
@@ -379,10 +379,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "しょせん田舎者―― ",
-  "en": "",
+  "en": "In the end, he's just a bumpkin--",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:31",
@@ -391,10 +391,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "いてえっ！",
-  "en": "",
+  "en": "Yeowch!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:32",
@@ -403,10 +403,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃんのバカっ！　お兄ちゃんだって、[n]すっかり田舎者じゃない！　ばかばか！",
-  "en": "",
+  "en": "You big dummy! You're a total bumpkin yourself! Dummy, dummy!",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:33",
@@ -427,10 +427,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ちぇっ……なんだよ。",
-  "en": "",
+  "en": "Tch... What's with her?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:35",
@@ -439,10 +439,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……ねえ、お兄ちゃん。[n]恋人同士がいてさ、",
-  "en": "",
+  "en": "...Say, big brother. Let's say there's a couple,",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:36",
@@ -451,10 +451,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "男の人が、湖に行こう、って誘っても、[n]森に行こう、って誘っても、",
-  "en": "",
+  "en": "and when the boy says let's go to the lake, or let's go to the forest,",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:37",
@@ -463,10 +463,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "女の人が、イヤだっていって、[n][tab]先に帰っちゃうっていうような仲って……。",
-  "en": "",
+  "en": "the girl says no and just goes home without him. If a couple's like that...",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:38",
@@ -475,10 +475,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "どう思う？",
-  "en": "",
+  "en": "What would you think?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:39",
@@ -487,10 +487,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ずいぶん具体的だな。[n]誰のことだよ、それ。",
-  "en": "",
+  "en": "That's awful specific. Who're ya talkin' about?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:40",
@@ -499,10 +499,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ま、まさか、アミィ、おまえ―― ",
-  "en": "",
+  "en": "D-Don't tell me, Ami, you're--",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:41",
@@ -511,10 +511,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ちがうよ！[n]いっぱんろんです！　いっぱんろん！",
-  "en": "",
+  "en": "No! I'm speaking gen-er-al-ly! Gen-er-al-ly!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:42",
@@ -523,10 +523,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "そ、そうか……ふう、驚かせるなよ。",
-  "en": "",
+  "en": "O-Oh... Phew, don't scare me like that.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:43",
@@ -535,10 +535,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "もう……それで、どう思う？",
-  "en": "",
+  "en": "Honestly... So, what do you think?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:44",
@@ -547,10 +547,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "――ま、破局間近、ってとこだな。[n]その男、近いうちに振られるぜ。",
-  "en": "",
+  "en": "--Well, I'd say they're about done. She'll be dumpin' him real soon.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:45",
@@ -559,10 +559,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさん、かわいそう……。",
-  "en": "",
+  "en": "Poor Cress-san...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:46",
@@ -571,10 +571,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "あ？　クレス？",
-  "en": "",
+  "en": "Huh? Cress?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:47",
@@ -583,10 +583,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "なんでもない！",
-  "en": "",
+  "en": "It's nothing!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:48",
@@ -607,10 +607,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ちぇっ……なんだよ。",
-  "en": "",
+  "en": "Tch... What's with her?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:50",
@@ -619,10 +619,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……なんでもない。ごちそうさま。",
-  "en": "",
+  "en": "...It's nothing. I'm done, thank you.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:51",
@@ -643,10 +643,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おい、ぜんぜん減ってねえじゃんか。",
-  "en": "",
+  "en": "Hey, you've barely touched it.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:53",
@@ -655,10 +655,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "もういいの！",
-  "en": "",
+  "en": "I've had enough!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10120:54",

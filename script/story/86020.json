@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "あ！　そのアイス、何味だ？",
-  "en": "",
+  "en": "Hey! What flavor's that ice cream?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86020:2",
@@ -30,10 +30,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "……いちご味だが？[tab]",
-  "en": "",
+  "en": "...Strawberry. What of it?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86020:3",
@@ -42,10 +42,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "頼む！[n]俺のバニラ味と取り替えてくれよ。",
-  "en": "",
+  "en": "Please, man! Trade it for my vanilla one!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86020:4",
@@ -54,10 +54,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "リリスがいちご味が好きなんだけど[n]さっき売り切れちゃったらしくてさー。",
-  "en": "",
+  "en": "Lilith loves strawberry, but I guess they just sold out, y'know?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86020:5",
@@ -66,10 +66,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "おまえの事情なぞ知らん！",
-  "en": "",
+  "en": "Your problems are no concern of mine!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86020:6",
@@ -78,9 +78,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "急いでるんだ、そこをどけ！！",
-  "en": "",
+  "en": "I'm in a hurry. Out of my way!!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

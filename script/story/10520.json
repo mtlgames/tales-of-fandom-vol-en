@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "アルベイン家[n]跡地",
-  "en": "",
+  "en": "Albane House[n]Ruins",
   "max": 17,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:2",
@@ -43,10 +43,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん、大丈夫ですか？",
-  "en": "",
+  "en": "Cress-san, are you all right?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……ごめん。",
-  "en": "",
+  "en": "...Sorry.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:4",
@@ -67,10 +67,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ここが、クレスさんのお家なんですね？",
-  "en": "",
+  "en": "This was your house, wasn't it, Cress-san?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:5",
@@ -79,10 +79,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。……不思議だな、村が襲われて、[n]まだ半月も経っていないなんて。",
-  "en": "",
+  "en": "Yeah. ...It's strange. It hasn't even been half a month since the attack.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:6",
@@ -91,10 +91,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "こうしてると、ダオスを倒したのが、[n]夢だったんじゃないかって思えてくるよ。",
-  "en": "",
+  "en": "Being here, I start to wonder if beating Dhaos was all just a dream.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:7",
@@ -103,10 +103,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "……まだ、木の焼けた臭いが残っています。",
-  "en": "",
+  "en": "...The smell of burnt wood is still in the air.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そうだね……みんな死んでしまった。",
-  "en": "",
+  "en": "Yeah, it is... Everyone's dead now.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:9",
@@ -127,10 +127,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "父さんも、母さんも、兄弟子たちも。[n]もう、帰ってこない。",
-  "en": "",
+  "en": "Father, Mother, the senior pupils. They're never coming back.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:10",
@@ -139,10 +139,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん、広場でお昼にしませんか？",
-  "en": "",
+  "en": "Cress-san, shall we have lunch in the square?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:11",
@@ -151,10 +151,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "わたし、チェスターさんを呼んで[n]きますから。",
-  "en": "",
+  "en": "I'll go and call Chester-san.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:12",
@@ -163,10 +163,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あっ、待って。チェスターは、[n]もうすこし一人にしといてあげてよ。",
-  "en": "",
+  "en": "Oh, wait. Let's leave Chester alone for a little longer.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:13",
@@ -175,10 +175,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……きっと、アミィちゃんに報告[n]してるんだと思うから。",
-  "en": "",
+  "en": "...I think he's probably reporting back to Ami-chan.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:14",
@@ -187,10 +187,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "アミィさん、て、チェスターさんの、[n]妹さん、ですよね？",
-  "en": "",
+  "en": "Ami-san is... Chester-san's little sister, isn't she?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10520:15",
@@ -199,9 +199,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

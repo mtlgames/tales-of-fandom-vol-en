@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "アンチドート！",
-  "en": "",
+  "en": "Antidote!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90023:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "悪いな、ファラ。[n]いつもいつも。",
-  "en": "",
+  "en": "Sorry, Farah. You're always doin' this for me.",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90023:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "お礼なんていいですよ、リッドさん。[n]私、これくらいしかできませんし。",
-  "en": "",
+  "en": "Please, there is no need to thank me, Reid-san. This is all I can do.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90023:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……アリかもなぁ。[n]そういうファラも。",
-  "en": "",
+  "en": "...That could work. A Farah like that.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90023:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いや……待てよ？",
-  "en": "",
+  "en": "No... wait a sec.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90023:6",
@@ -78,9 +78,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "重要戦力のファラが回復専門になったら[n]カナリきびしいんじゃねえか……。",
-  "en": "",
+  "en": "If a key fighter like Farah only does healin', we'd be in some deep trouble...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

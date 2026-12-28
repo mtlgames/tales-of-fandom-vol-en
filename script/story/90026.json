@@ -6,9 +6,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "リッドの想像[n]アーチェ風[n]チェルシー風[n]マリー風",
-  "en": "",
+  "en": "Reid's Imagination:[n]Arche Style[n]Chelsea Style[n]Mary Style",
   "max": 45,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  }
 ]

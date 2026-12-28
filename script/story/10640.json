@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "アルベイン家[n]道場",
-  "en": "",
+  "en": "Albane House[n]Dojo",
   "max": 17,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:2",
@@ -43,10 +43,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "皆、用意はいいか？",
-  "en": "",
+  "en": "Is everyone ready?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:3",
@@ -55,10 +55,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:4",
@@ -67,10 +67,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "よし、もう一度、よく聞いてもらいたい。",
-  "en": "",
+  "en": "Good. I want you all to listen closely once more.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:5",
@@ -79,10 +79,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "数日前から、森に怪しげな連中が[n]入り込んでいるらしい。",
-  "en": "",
+  "en": "It seems some shady characters entered the forest several days ago.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:6",
@@ -91,10 +91,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "何者なのか、何が目的なのか、[n]それはわからない。密猟者の可能性もある。",
-  "en": "",
+  "en": "We don't know who they are or what they want. They may be poachers.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:7",
@@ -103,10 +103,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "いずれにしても、見過ごしには出来ない。",
-  "en": "",
+  "en": "Whatever the case, we cannot let it pass.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:8",
@@ -115,10 +115,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "任せてください、師匠！",
-  "en": "",
+  "en": "Leave it to us, Master!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:9",
@@ -127,10 +127,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "アルベイン流剣術をもってすれば、[n]密猟者など、恐るるに足りませんよ！",
-  "en": "",
+  "en": "With our Albane swordsmanship, we've nothing to fear from mere poachers!",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:10",
@@ -139,10 +139,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "もちろんだ。だが、密猟者と決まったわけ[n]ではない。",
-  "en": "",
+  "en": "Of course. But we don't know for certain that they are poachers.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:11",
@@ -151,10 +151,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "凶悪な強盗団、ということもありえる。",
-  "en": "",
+  "en": "They could also be a gang of vicious robbers.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:12",
@@ -163,10 +163,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "半分は、私とともに村の警護について[n]もらう。あとの半分は、森の巡回だ。",
-  "en": "",
+  "en": "Half of you will guard the village with me. The rest will patrol the forest.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:13",
@@ -175,10 +175,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:14",
@@ -199,10 +199,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "それと……巡回組のほうには、[n]クレスを同行させることにした。",
-  "en": "",
+  "en": "Also... I've decided to have Cress go along with the patrol.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:16",
@@ -211,10 +211,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "すまないが、面倒を見てやってほしい。",
-  "en": "",
+  "en": "I'm sorry to ask, but please look after him.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:17",
@@ -223,10 +223,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "大丈夫です！[n]坊ちゃんは、我々が守ります。",
-  "en": "",
+  "en": "Leave it to us, sir! We'll protect the young master.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:18",
@@ -235,10 +235,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "頼む。ただし、自分の命をかける必要は[n]ないぞ。",
-  "en": "",
+  "en": "Thank you. But you needn't risk your own lives for him.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:19",
@@ -247,10 +247,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "クレスは自分の意志で参加を決めたのだ。[n]……わかっているな、クレス。",
-  "en": "",
+  "en": "Cress chose to join of his own free will. ...You understand, Cress?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:20",
@@ -259,10 +259,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:21",
@@ -271,10 +271,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "よし、巡回組、出発！",
-  "en": "",
+  "en": "Good. Patrol, move out!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10640:22",
@@ -283,9 +283,9 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

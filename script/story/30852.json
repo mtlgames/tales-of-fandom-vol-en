@@ -18,10 +18,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "たいしたものだ……！[n]まさか人間が空を飛べるとはな。[tab][tab]",
-  "en": "",
+  "en": "Incredible...! To think a human being could fly through the sky.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:2",
@@ -30,10 +30,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "正確に言うと[n]飛行ではなく滑空なんだけどね。[tab][tab]",
-  "en": "",
+  "en": "Well, strictly speaking, it's not flying, it's gliding.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:3",
@@ -42,10 +42,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "自力で飛んでいるわけではないから、[n]強い風が吹いたりすると――[tab][tab]",
-  "en": "",
+  "en": "She's not flying under her own power, so if a strong wind blows or something--",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:4",
@@ -54,10 +54,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "あ、あれ？[n]あれれれれ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "H-Huh? Huh-huh-huh-huhhh?",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:5",
@@ -66,10 +66,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "うわーーーーーーーー！[n]いやあああーーーーー！[tab][tab][tab]",
-  "en": "",
+  "en": "Whoaaaaaaa! Noooooooo!",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:6",
@@ -78,10 +78,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "……ああなるんだ。[tab][tab][tab]",
-  "en": "",
+  "en": "...That's what happens.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30852:7",
@@ -90,9 +90,9 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "……ままならんね。[tab][tab][tab]",
-  "en": "",
+  "en": "...Nothing's ever easy, is it?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

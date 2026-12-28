@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ファラー、[n]「週刊エターニア」買ってきたよ～。",
-  "en": "",
+  "en": "Farah! Meredy buy \"Eternia Weekly\"!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "読もう読もう！[n]えっと、今週の特集は……。",
-  "en": "",
+  "en": "Let's read it, let's read it! Um, this week's feature is...",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "「必勝！　告白テク！」",
-  "en": "",
+  "en": "\"Foolproof Ways to Confess Your Feelings!\"",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "なになに？　まず相手に、",
-  "en": "",
+  "en": "Let's see... First, you tell him,",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "「英語の単語で、どうしても[n]わからないのがあるの。教えてくれる？」",
-  "en": "",
+  "en": "\"There's an English word I just can't figure out. Can you teach me?\"",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:6",
@@ -78,10 +78,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "「スペルはね、[n]Ｌ・Ｏ・Ｖ・Ｅ！」………………。",
-  "en": "",
+  "en": "\"It's spelled... L-O-V-E!\" ......",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "うわー！　はずかしー！[n]こんなのムリだよねえ。",
-  "en": "",
+  "en": "Wow! How embarrassing! There's no way I could do this.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:8",
@@ -102,10 +102,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "レッツトラ～イ！[n]おーいリッド～！",
-  "en": "",
+  "en": "Let's tryyy! Heeey, Reid!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:9",
@@ -114,10 +114,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ちょっとメルディ！",
-  "en": "",
+  "en": "Hey, Meredy!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:10",
@@ -126,10 +126,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディ、クサバの陰からみまもってるな！[n]がんばるよ～、ファラ！",
-  "en": "",
+  "en": "Meredy watch over you from grave! Do your best, Farah!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:11",
@@ -138,10 +138,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "おっ、呼んだか？",
-  "en": "",
+  "en": "Yo, you call me?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:12",
@@ -150,10 +150,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "『こうなりゃヤケよ！[n]うん、イケる！』",
-  "en": "",
+  "en": "(Oh, I'll just go for broke! Yeah, no problem!)",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッド！　どうしても[n]解らない単語があるの！",
-  "en": "",
+  "en": "Reid! There's a word I just can't figure out!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "スペルはね、[n]エ、エル……。",
-  "en": "",
+  "en": "It's spelled... L-L...",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:15",
@@ -186,10 +186,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "オ、オー……。",
-  "en": "",
+  "en": "O-O...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:16",
@@ -198,10 +198,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "………………。",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:17",
@@ -210,10 +210,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "がんばるよ、ファラ！",
-  "en": "",
+  "en": "Do your best, Farah!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:18",
@@ -222,10 +222,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "…………、[n]ブ、ブイ、イー！！",
-  "en": "",
+  "en": "......V-V, E!!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:19",
@@ -234,10 +234,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "やたっ！",
-  "en": "",
+  "en": "Yay!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:20",
@@ -246,10 +246,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "はあ、はあ、はあ[n]……い、言ったわよ！",
-  "en": "",
+  "en": "Haah, haah, haah... I-I said it!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:21",
@@ -258,10 +258,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "………………。",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:22",
@@ -270,10 +270,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "………………。",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:23",
@@ -282,10 +282,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "…………ロベ？",
-  "en": "",
+  "en": "......Lo-vay?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90070:24",
@@ -294,9 +294,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ちっがーう！",
-  "en": "",
+  "en": "Wroooong!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

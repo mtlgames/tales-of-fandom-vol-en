@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮玄関",
-  "en": "",
+  "en": "Dorm Entrance",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:1",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮を出る場合は、[n]一階の玄関に行けばいいのね。[tab][tab]",
-  "en": "",
+  "en": "If I want to leave the dorm, I just go to the entrance on the first floor.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:2",
@@ -55,10 +55,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "一階に移動する[n]",
-  "en": "",
+  "en": "Go to the first floor[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:4",
@@ -67,10 +67,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "二階に移動する[n]",
-  "en": "",
+  "en": "Go to the second floor[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:5",
@@ -79,10 +79,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "三階に移動する[n]",
-  "en": "",
+  "en": "Go to the third floor[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:6",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "四階に移動する[n]",
-  "en": "",
+  "en": "Go to the fourth floor[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:7",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "１０１　アン・ハイダウェイ　[n]",
-  "en": "",
+  "en": "101 Anne Hideaway[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "１０２　キーファ・パッカード[n]",
-  "en": "",
+  "en": "102 Kiefer Packard[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:9",
@@ -127,10 +127,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "玄関[n]",
-  "en": "",
+  "en": "Entrance[n]",
   "max": 5,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の階に移動する[n]",
-  "en": "",
+  "en": "Go to another floor[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:11",
@@ -151,10 +151,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "２０１　グロッサ・バイロン[n]",
-  "en": "",
+  "en": "201 Grossa Byron[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:12",
@@ -163,10 +163,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "２０２　アーマンド・ゲッツ[n]",
-  "en": "",
+  "en": "202 Armand Getz[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:13",
@@ -175,10 +175,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "２０３　サンク・リサジュー[n]",
-  "en": "",
+  "en": "203 Sank Lissajous[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:14",
@@ -187,10 +187,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の階に移動する[n]",
-  "en": "",
+  "en": "Go to another floor[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:15",
@@ -199,10 +199,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "３０１ルナリア・バーンズ　　　[n]",
-  "en": "",
+  "en": "301 Lunaria Barnes[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:16",
@@ -211,10 +211,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "３０２ウィリアム・ウォーベック[n]",
-  "en": "",
+  "en": "302 William Warbeck[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:17",
@@ -223,10 +223,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "３０３アルサー・リトルトン　　[n]",
-  "en": "",
+  "en": "303 Arthur Littleton[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:18",
@@ -235,10 +235,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の階に移動する[n]",
-  "en": "",
+  "en": "Go to another floor[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:19",
@@ -247,10 +247,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "４０１　ジェイムズ・ティリー[n]",
-  "en": "",
+  "en": "401 James Tilly[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:20",
@@ -259,10 +259,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "４０２　ジャッコ・リベラ　　[n]",
-  "en": "",
+  "en": "402 Jacko Rivera[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:21",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "４０３　ミルドレッド・オデイ[n]",
-  "en": "",
+  "en": "403 Mildred O'Day[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30530:22",
@@ -283,9 +283,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "別の階に移動する[n]",
-  "en": "",
+  "en": "Go to another floor[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

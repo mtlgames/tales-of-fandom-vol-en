@@ -18,10 +18,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっぱりね、思った通り。",
-  "en": "",
+  "en": "I knew it. Just as I thought.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:2",
@@ -30,10 +30,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ふん。なんだ、村娘。",
-  "en": "",
+  "en": "Hmph. What do you want, village girl?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:3",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "村娘とはなによ。ご挨拶。",
-  "en": "",
+  "en": "\"Village girl\"? Well, that's a fine way to say hello.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:4",
@@ -54,10 +54,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "……！　ま、まさか……。[n]お前、わたしの声が聞こえるのかっ？",
-  "en": "",
+  "en": "...! C-Can it be...? You can hear my voice?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "聞こえるから話してるんでしょ。",
-  "en": "",
+  "en": "I'm talking to you, so obviously I can.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:6",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "久しぶり、ディムロス。",
-  "en": "",
+  "en": "It's been a while, Dymlos.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:7",
@@ -90,10 +90,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なぜその名を！",
-  "en": "",
+  "en": "How do you know my name!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "もう。あたしのこと、忘れちゃったの？[n]短い間だったけど、一緒にいたじゃない。",
-  "en": "",
+  "en": "Oh, come on. Did you forget me? We were together, even if it wasn't for long.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:9",
@@ -114,10 +114,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なに？　ということは、お前は……。",
-  "en": "",
+  "en": "What? Then that would make you...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "リリス・エルロン！　天下無敵の１７歳！",
-  "en": "",
+  "en": "I'm Lilith Aileron! Seventeen and simply unbeatable!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "スタンはあたしのお兄ちゃんよ。",
-  "en": "",
+  "en": "Stahn's my big brother.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:12",
@@ -150,10 +150,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "おお……！",
-  "en": "",
+  "en": "Ohh...!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっとわかってくれた？",
-  "en": "",
+  "en": "So you've finally got it?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんから、話は聞いたよ。",
-  "en": "",
+  "en": "My brother told me all about it.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:15",
@@ -186,10 +186,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ダイクロフトっていったっけ？[n]最後の戦いのこと……。",
-  "en": "",
+  "en": "Dycroft, was it? About that last battle...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:16",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "世界を救ってくれたんだよね。",
-  "en": "",
+  "en": "You saved the world for us, didn't you?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:17",
@@ -210,10 +210,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしだけの功績ではない。[n]ソーディアン全員の意志によるものだ。",
-  "en": "",
+  "en": "The credit is not mine alone. It was the will of all the Swordians.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:18",
@@ -222,10 +222,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "うんうん、それも聞いた。[n]だけど……。",
-  "en": "",
+  "en": "Yep, yep, I heard that too. But still...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:19",
@@ -234,10 +234,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっぱりあたしは、ディムロス、[n]あなたにお礼を言いたかったの。",
-  "en": "",
+  "en": "You're the one I really wanted to thank, Dymlos.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんが村に戻ってこられたのは、[n]あなたのおかげだと思う。",
-  "en": "",
+  "en": "I think it's thanks to you that my brother made it back to the village.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなたがお兄ちゃんのそばにいて、[n]お兄ちゃんを守ってくれたからだよ。",
-  "en": "",
+  "en": "Because you were there at his side, keeping him safe.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:22",
@@ -270,10 +270,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "本当に……ありがとう。",
-  "en": "",
+  "en": "Truly... thank you.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:23",
@@ -282,10 +282,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "う、その……まあ……なんだ。[n]わたしもあいつには世話になったし。",
-  "en": "",
+  "en": "Er, that is... well... you know. I owe him a great deal myself.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:24",
@@ -294,10 +294,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふふっ。",
-  "en": "",
+  "en": "Hee hee.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:25",
@@ -306,10 +306,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "で、それはそれとして。[n]あなたなんで、こんなところにいるの？",
-  "en": "",
+  "en": "So, moving right along. What are you doing in a place like this?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:26",
@@ -318,10 +318,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "おほん。つまりだな。",
-  "en": "",
+  "en": "Ahem. In short, it is like this.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:27",
@@ -330,10 +330,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "神の眼を破壊したとき、その衝撃で、[n]わたしの身は時空の狭間に滑り込んだのだ。",
-  "en": "",
+  "en": "When I shattered the Eye of Atamoni, the shock cast me into a rift in space-time.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:28",
@@ -342,10 +342,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "本来ならそのうつろな空間を、[n]永遠にさまようはずだった……。",
-  "en": "",
+  "en": "By rights, I should have drifted through that void for all eternity...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:29",
@@ -354,10 +354,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "だがそこで、スタンの声が聞こえてきた。",
-  "en": "",
+  "en": "But there, I heard Stahn's voice.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:30",
@@ -366,10 +366,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "何度も何度も、わたしの名を呼んでいたよ。",
-  "en": "",
+  "en": "Again and again and again, he was calling my name.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:31",
@@ -378,10 +378,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "その声に応えようと気を集中したら、[n]次の瞬間、ここにいたというわけだ。",
-  "en": "",
+  "en": "I focused my mind to answer him, and the next moment, here I was.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:32",
@@ -390,10 +390,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんにはもう会ったの？",
-  "en": "",
+  "en": "Have you seen my brother yet?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:33",
@@ -402,10 +402,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "いや、まだだ。",
-  "en": "",
+  "en": "No, not yet.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:34",
@@ -414,10 +414,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "なんで？　早く会いにいきなよ。[n]お兄ちゃん、すっごく喜ぶよ。",
-  "en": "",
+  "en": "Why not? Hurry up and go see him. He'll be so, so happy!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:35",
@@ -426,10 +426,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしだってそうしようと思ったさ。[n]しかしだな……。",
-  "en": "",
+  "en": "I had every intention of doing so. However...",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:36",
@@ -438,10 +438,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "スタンの奴！　こんなに呼んでいるのに、[n]まるでわたしに応えようとしない！",
-  "en": "",
+  "en": "That Stahn! I call and call, and he does not even try to answer me!",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:37",
@@ -450,10 +450,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "一週間だぞ？　わたしがここに出現して、[n]もう一週間にもなるというのにだ！",
-  "en": "",
+  "en": "A week, I tell you! A whole week has passed since I appeared here!",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:38",
@@ -462,10 +462,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "雨には降られ、カラスにはつつかれ、",
-  "en": "",
+  "en": "I have been rained on, pecked at by crows,",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:39",
@@ -474,10 +474,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "犬には埋められそうになり……。",
-  "en": "",
+  "en": "and very nearly buried by a dog...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:40",
@@ -510,10 +510,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『……昨日、またディムロスの夢を見たよ。[n]ここ一週間というもの、毎日だ』",
-  "en": "",
+  "en": "\"...Dreamt of Dymlos again last night. That's every day for a week now.\"",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:43",
@@ -522,10 +522,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『おれの名を、何度も呼ぶんだよな。[n]スタン……聞こえるか、スタン……ってさ』",
-  "en": "",
+  "en": "\"He keeps calling my name. 'Stahn... can you hear me, Stahn...?' Like that.\"",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:44",
@@ -558,10 +558,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ディムロスの声、[n]お兄ちゃんに届いてるよ……それは確か。",
-  "en": "",
+  "en": "Your voice is reaching my brother, Dymlos... That much I'm sure of.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:47",
@@ -570,10 +570,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "だったら、なぜここへ来ない？",
-  "en": "",
+  "en": "Then why does he not come here?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:48",
@@ -582,10 +582,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それは、その……。",
-  "en": "",
+  "en": "Well, that's, um...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:49",
@@ -594,10 +594,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ただの夢だと思ってるから。",
-  "en": "",
+  "en": "Because he thinks it's just a dream.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:50",
@@ -606,10 +606,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "くっそーっ！　あの万年寝ぼけ男！",
-  "en": "",
+  "en": "Blast iiit! That perpetually half-asleep oaf!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:51",
@@ -618,10 +618,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんに会って、その後はどうするの？[n]せっかくだから、身体も直したいよね。",
-  "en": "",
+  "en": "What then, once you see him? While we're at it, we should fix your body, too.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:52",
@@ -630,10 +630,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "それは……難しいな。",
-  "en": "",
+  "en": "That would be... difficult.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:53",
@@ -642,10 +642,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "どうして？",
-  "en": "",
+  "en": "How come?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:54",
@@ -654,10 +654,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "今のこの世界の技術力では、[n]ソーディアンを鍛えることはできない。",
-  "en": "",
+  "en": "With this world's present technology, a Swordian cannot be reforged.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:55",
@@ -666,10 +666,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "材料すら見つからないだろうし、[n]あったとしても、融合する術がない。",
-  "en": "",
+  "en": "You would not even find the materials, and if you did, you could not fuse them.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:56",
@@ -678,10 +678,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そんな……。",
-  "en": "",
+  "en": "Oh, no...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:57",
@@ -690,10 +690,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "なんとかならないの？",
-  "en": "",
+  "en": "Isn't there anything we can do?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:58",
@@ -702,10 +702,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "さきほど話した時空移動能力を使えば、[n]可能性がないこともないがな。",
-  "en": "",
+  "en": "With that power to cross space-time, it might not be entirely impossible.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:59",
@@ -714,10 +714,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "別の世界で原料の鉱石を手に入れて、[n]それを高位精霊の力で融合させれば……。",
-  "en": "",
+  "en": "If I could obtain the ore in another world and have a high spirit fuse it...",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:60",
@@ -726,10 +726,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "だが、しょせん夢物語だ。[n]おいそれと実行できるものではない。",
-  "en": "",
+  "en": "But that is a mere pipe dream. It is not something one can do so lightly.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20062:61",

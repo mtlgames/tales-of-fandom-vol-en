@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ファイアーボールを撃つ[n]",
-  "en": "",
+  "en": "Cast Fireball[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:1",
@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "アクアエッジを撃つ[n]",
-  "en": "",
+  "en": "Cast Aqua Edge[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ウィンドカッターを撃つ[n]",
-  "en": "",
+  "en": "Cast Wind Blade[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "火晶霊よ私に力を！[n]ファイアーボール！[tab][tab][tab]",
-  "en": "",
+  "en": "Fire Craymels, lend me strength! Fireball!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "水晶霊よ私に力を！[n]アクアエッジ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Water Craymels, lend me strength! Aqua Edge!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "風晶霊よ私に力を！[n]ウィンドカッター！[tab][tab][tab]",
-  "en": "",
+  "en": "Wind Craymels, lend me strength! Wind Blade!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:6",
@@ -78,10 +78,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "グオオオオオ――ッ！[tab][tab][tab]",
-  "en": "",
+  "en": "GROOOOOOAR!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "き、効いてないっ！？[tab][tab][tab]",
-  "en": "",
+  "en": "I-It's not working!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:8",
@@ -102,10 +102,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "キシャーーーーー！[tab][tab][tab]",
-  "en": "",
+  "en": "KSHAAAAAAA!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30892:9",
@@ -114,9 +114,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "きゃあああああああっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Eeeeeeeeeek!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

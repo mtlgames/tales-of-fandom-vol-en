@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの村[n]外れ",
-  "en": "",
+  "en": "Totus Village[n]Outskirts",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:2",
@@ -43,10 +43,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ん、んー……静かな夜だなあ……。",
-  "en": "",
+  "en": "Mm, mmm... What a quiet night...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:3",
@@ -55,10 +55,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あれ、クレスちゃん、こんな遅くに[n]なんだね、その物々しい格好は？",
-  "en": "",
+  "en": "Oh? Cress-chan, what're you doing out so late, dressed up like a soldier?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:4",
@@ -67,10 +67,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あ、こんばんは。夜の見回りです。",
-  "en": "",
+  "en": "Oh, good evening. I'm on night patrol.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:5",
@@ -79,10 +79,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "あんたみたいに、小さい子が？",
-  "en": "",
+  "en": "A little one like you, dear?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:6",
@@ -91,10 +91,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "やだなあ、僕だってもう１２ですよ。",
-  "en": "",
+  "en": "Oh, come on, I'm already twelve.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:7",
@@ -103,10 +103,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "一人前……とは言えないけど、[n]半人前以上にはなってるんですから。",
-  "en": "",
+  "en": "I can't say I'm a full-fledged man yet, but I'm more than half of one.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:8",
@@ -115,10 +115,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "それに、父さんの許可も取ってあります。",
-  "en": "",
+  "en": "Besides, my father gave me permission.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:9",
@@ -127,10 +127,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "そうかい？[n]ならいいけど……気をつけなよ。",
-  "en": "",
+  "en": "Did he, now? That's all right, then... But you be careful, dear.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:10",
@@ -139,10 +139,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はい。おばさんも、気をつけて帰って[n]くださいね。",
-  "en": "",
+  "en": "I will. You be careful going home, too, ma'am.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:11",
@@ -151,10 +151,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "はいよ。",
-  "en": "",
+  "en": "That I will.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:12",
@@ -175,10 +175,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "やっぱり、まだまだ頼りなく[n]見えるのかな……。",
-  "en": "",
+  "en": "I guess I still don't look very reliable...",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:14",
@@ -199,10 +199,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あれ？　……チェスター？　こんな夜に、[n]塀を乗り越えて、どこに行くんだ？",
-  "en": "",
+  "en": "Huh? ...Chester? Climbing over the wall at this hour? Where's he going?",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:16",
@@ -223,10 +223,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "よし、つけてみよう。",
-  "en": "",
+  "en": "All right, I'll follow him.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10680:18",

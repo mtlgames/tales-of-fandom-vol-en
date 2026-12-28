@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "チャット！！[n]お鼻が良いなー！[tab][tab][tab]",
-  "en": "",
+  "en": "Chat!! You have good nose!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:2",
@@ -30,10 +30,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ちょうど出来たトコよー。[tab][tab]",
-  "en": "",
+  "en": "Food just now ready!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:3",
@@ -42,10 +42,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "何やってるんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "What are you two doing?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:4",
@@ -54,10 +54,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "パンパカパーン！[n]アーチェとメルディの",
-  "en": "",
+  "en": "Ta-da-da-daaa! It's Arche and Meredy's",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:5",
@@ -66,10 +66,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "真夜中のお料理大会だな！[tab][tab]",
-  "en": "",
+  "en": "big midnight cooking party!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:6",
@@ -78,10 +78,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あんた、ツイてるじゃん。[n]あたし達の手料理を食べられるなんて……。",
-  "en": "",
+  "en": "Lucky you! You get to eat our home cooking...",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:7",
@@ -90,10 +90,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "チャット、喜んでるか？[tab][tab][tab]",
-  "en": "",
+  "en": "Chat, you happy?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:8",
@@ -102,10 +102,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いやボク……あまりお腹空いてない……。",
-  "en": "",
+  "en": "Well, I'm... not very hungry...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:9",
@@ -114,10 +114,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "なによー。アーチェ様の作ったものが[n]食べられないっての？[tab][tab][tab]",
-  "en": "",
+  "en": "Whaaat? You're saying you can't eat Arche-sama's cooking?",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いえ、あの……メルディさん！？[tab][tab]",
-  "en": "",
+  "en": "No, um... Meredy-san!?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:11",
@@ -138,10 +138,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "はいな♪　じゃまずはー",
-  "en": "",
+  "en": "You bet~ Then first is...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:12",
@@ -150,10 +150,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "メルディ特製やみなべからどーぞー。[tab]",
-  "en": "",
+  "en": "Meredy's special mystery hot pot! Dig iiin!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:13",
@@ -162,10 +162,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:14",
@@ -174,10 +174,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……うぎゃ、ぐぇ、",
-  "en": "",
+  "en": "...Urgh, gack,",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:15",
@@ -186,10 +186,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "おぇー。[n]この味何ですか？[tab][tab][tab]",
-  "en": "",
+  "en": "bleeegh. What is this taste?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:16",
@@ -198,10 +198,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ケーキ入れてみたよ♪　ダメか？[tab][tab]",
-  "en": "",
+  "en": "Meredy put cake in~ Is no good?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:17",
@@ -210,10 +210,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ダメー！！！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "No goood!!!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:18",
@@ -222,10 +222,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "じゃ次、あたしのも食べなさーい！[n]チーズバーガーだよ。好きでしょ？[tab]",
-  "en": "",
+  "en": "Okay, now eat miiine! It's a cheeseburger. You like those, right?",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:19",
@@ -234,10 +234,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "こ、このどろどろした物体は？[tab][tab]",
-  "en": "",
+  "en": "Wh-What's this slimy stuff?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:20",
@@ -246,10 +246,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "こんぶ。[n]栄養あるらしいから挟んでみた！",
-  "en": "",
+  "en": "Kelp. They say it's good for you, so I stuck some in!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:21",
@@ -258,10 +258,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "さ、食べて食べて。[tab][tab][tab]",
-  "en": "",
+  "en": "C'mon, eat up, eat up.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:22",
@@ -270,10 +270,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……うげ……アーチェさん的には[n]コレが美味しかったんですか？",
-  "en": "",
+  "en": "...Urp... Did this taste good to you, Arche-san?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:23",
@@ -282,10 +282,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "ううん、まだ食べてないよ。[n]毒味は怖いじゃん。[tab][tab][tab]",
-  "en": "",
+  "en": "Nah, I haven't tried it yet. I'm too scared to be the guinea pig.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62030:24",
@@ -294,9 +294,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ボクだって怖いですよ！[n]失礼します！！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Well, I'm scared, too! Excuse me!!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "クラースさん、ドラゴンは？",
-  "en": "",
+  "en": "Klarth-san, where's the dragon?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "一足遅かったな。わたしが片づけたよ。",
-  "en": "",
+  "en": "You're a step too late. I've already dealt with it.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "すごい！　どうやって倒したんですか？[n]ぜひ教えてください！",
-  "en": "",
+  "en": "Amazing! How did you beat it? Please, you have to teach me!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "後でな。",
-  "en": "",
+  "en": "Later.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "今はちょっと……。",
-  "en": "",
+  "en": "Now isn't a good...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:6",
@@ -78,10 +78,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あとといわず、今教えてください！",
-  "en": "",
+  "en": "Not later. Please teach me now!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87050:7",
@@ -90,9 +90,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "お願いします、クラースさん！",
-  "en": "",
+  "en": "I'm begging you, Klarth-san!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

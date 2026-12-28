@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "レイス！[n]アンタ、フォッグから便せんもらったろ？",
-  "en": "",
+  "en": "Ras! You got a note from Max, right?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:2",
@@ -30,10 +30,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "あぁ。しかし、もう手元にはない。[n]中を見る前に、とある人に奪われた。",
-  "en": "",
+  "en": "Yes, but it's gone. A certain someone stole it before I could look inside.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんだって！？",
-  "en": "",
+  "en": "Say what!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:4",
@@ -54,10 +54,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "情報提供料５００ガルドで、どうだい？",
-  "en": "",
+  "en": "How does an information fee of 500 Gald sound?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "払ってられっか！",
-  "en": "",
+  "en": "Like heck I'm payin' that!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:6",
@@ -78,10 +78,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ほぉ？　実力行使で情報を手に入れると？",
-  "en": "",
+  "en": "Oh? So you mean to get your information by force?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88050:7",
@@ -90,9 +90,9 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "面白い。私に勝てるかな？",
-  "en": "",
+  "en": "Interesting. Do you think you can beat me?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

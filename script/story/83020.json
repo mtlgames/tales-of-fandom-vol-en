@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "キール！",
-  "en": "",
+  "en": "Keele!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "劇の役者が不足しているの。[n]出てくれないかな？",
-  "en": "",
+  "en": "We're short of actors for a play. Won't you be in it?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "げ、劇ぃ？",
-  "en": "",
+  "en": "A p-play?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "だ、だめだ！[n]専門外だよ！　",
-  "en": "",
+  "en": "N-no way! That's outside my field!",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "他をあたってくれ。",
-  "en": "",
+  "en": "Go and ask somebody else.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "他がないから頼んでるんでしょ！[n]やって！！",
-  "en": "",
+  "en": "There isn't anybody else, that's why I'm asking you! Just do it!!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いやだ！",
-  "en": "",
+  "en": "I refuse!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83020:8",
@@ -102,9 +102,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やりなさーい！！",
-  "en": "",
+  "en": "You're doing iiit!!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

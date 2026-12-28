@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "クラース！　これなーにー？",
-  "en": "",
+  "en": "Klarth! What's thiiis?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:2",
@@ -30,10 +30,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "さっき、森の中で拾ったんだけどよ。",
-  "en": "",
+  "en": "We just found it lyin' in the woods.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ふむ、これは雷の精霊の力を利用した[n]エレキギターという楽器だ。",
-  "en": "",
+  "en": "Hm. This is an electric guitar, an instrument run by lightning spirits.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "私に貸してみなさい。",
-  "en": "",
+  "en": "Here, let me have it.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:5",
@@ -66,10 +66,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "すごいじゃん……なんかうっとり。",
-  "en": "",
+  "en": "Wow, you're amazing... I'm kinda swooning.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:6",
@@ -78,10 +78,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "アンタにそんな特技があったとはな。",
-  "en": "",
+  "en": "Never knew you had a talent like that, man.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:7",
@@ -90,10 +90,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "あら、なつかしい！",
-  "en": "",
+  "en": "Oh my, that takes me back!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:8",
@@ -102,10 +102,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ミ、ミラルド！？",
-  "en": "",
+  "en": "M-Mirald!?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:9",
@@ -114,10 +114,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "クラース、またバンドでもやるの？[n]髪立てて、ばっちりお化粧もして。",
-  "en": "",
+  "en": "Starting another band, Klarth? With the spiked hair and all that makeup?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:10",
@@ -126,10 +126,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クラースが！？",
-  "en": "",
+  "en": "Klarth did that!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:11",
@@ -138,10 +138,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "そうよ。ライブでは空中ダイブなんかも[n]やったっけ。",
-  "en": "",
+  "en": "Oh, yes. I believe he even did stage dives at his concerts.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:12",
@@ -150,10 +150,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "クラースが！？",
-  "en": "",
+  "en": "Klarth did that!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:13",
@@ -162,10 +162,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "忘れた！",
-  "en": "",
+  "en": "I've forgotten!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:14",
@@ -174,10 +174,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "またまた。クラースの縦ノリギタープレイ[n]って当時ちょっとした話題だったじゃない。",
-  "en": "",
+  "en": "Oh, come now. Klarth headbanging on guitar was quite the talk back then.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:15",
@@ -186,10 +186,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "記憶にない！",
-  "en": "",
+  "en": "I have no memory of it!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:16",
@@ -198,10 +198,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "なによ！　青春の思い出になるぞ！　なんて[n]人を勝手にマネージャーにしたくせに……。",
-  "en": "",
+  "en": "Well! You made me manager without asking, for \"memories of our youth\"...",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:17",
@@ -210,10 +210,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "ぜんぶ忘れたっていうの？",
-  "en": "",
+  "en": "You mean to say you forgot all of it?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:18",
@@ -222,10 +222,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "だぁ～もぅ！　[n]それ以上バラすなと言っとるんだ！",
-  "en": "",
+  "en": "Gaaah, enough! I'm telling you to stop spilling my secrets!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:19",
@@ -234,10 +234,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "青春の……。",
-  "en": "",
+  "en": "Memories of...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "42010:20",
@@ -246,9 +246,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "思い出だって！　くっさ～。[n]うしゃしゃしゃしゃっ。",
-  "en": "",
+  "en": "...our youth, he says! Sooo corny! Nyahaha!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

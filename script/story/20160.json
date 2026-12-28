@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ユークリッドの都",
-  "en": "",
+  "en": "City of Euclid",
   "max": 16,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20160:2",

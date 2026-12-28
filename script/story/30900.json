@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あれから三ヶ月が経ちました。[tab][tab]",
-  "en": "",
+  "en": "Three months have passed since then.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:1",
@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "私たちの知らないところで、[n]事件は静かにおしまいをむかえたようです。",
-  "en": "",
+  "en": "It seems the case quietly came to a close without us even knowing.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "何人かの教授が説明もなく、[n]ひっそりと大学を去っていきました。[tab]",
-  "en": "",
+  "en": "A number of professors silently left the university, with no explanation.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "王都インフェリアで、何人かの貴族が[n]厳しい取り調べを受けたと聞きます。[tab]",
-  "en": "",
+  "en": "In Inferia, the capital, I hear several nobles faced harsh questioning.",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:4",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "とはいえミンツはいつものとおり。[tab][tab]",
-  "en": "",
+  "en": "Still, Mintche is the same as ever.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:5",
@@ -66,10 +66,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "みんな、なにごともなかったかのように[n]のんびりと研究に励んでいます。[tab][tab]",
-  "en": "",
+  "en": "Everyone's taking it easy with their research, as if nothing ever happened.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:6",
@@ -78,10 +78,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "時々、[n]あの大冒険は夢だったんじゃないかなって[tab]",
-  "en": "",
+  "en": "Maybe that great big adventure was all just a dream.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30900:7",
@@ -90,9 +90,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "そんなふうに思うときもあります。[n]でも……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Every now and then, I find myself thinking that. But...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

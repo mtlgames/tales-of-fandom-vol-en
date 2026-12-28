@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "決まったああ！　クレス勝利！[n]前人未到の８０連勝達成だあ！",
-  "en": "",
+  "en": "It's oooover! Cress wins! An unheard-of eighty victories in a row!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "よし、次！",
-  "en": "",
+  "en": "All right, next!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あの男を止められる者は、[n]もはや誰もいないのか？",
-  "en": "",
+  "en": "Is there nobody left who can stop this man!?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "さて、次の対戦相手は・・・",
-  "en": "",
+  "en": "And now, his next opponent is...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ガルル……。",
-  "en": "",
+  "en": "Grrr...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:6",
@@ -90,10 +90,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ギャウウッ！",
-  "en": "",
+  "en": "Gyaaah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:8",
@@ -102,10 +102,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なっ、なんだ？",
-  "en": "",
+  "en": "Wh-What's this?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:9",
@@ -114,10 +114,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ごっ、ごめんなさーい。[n]ケガ、ありませんでした？",
-  "en": "",
+  "en": "S-Sorryyy! You're not hurt, are you?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:10",
@@ -126,10 +126,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ガオッ！",
-  "en": "",
+  "en": "Raaawr!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "う。やっぱり、怒ってますよね。",
-  "en": "",
+  "en": "Urk. You are mad, aren't you?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:12",
@@ -150,10 +150,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "きみ、早くそこをどいて！[n]そのモンスターは危険だ！",
-  "en": "",
+  "en": "You there, get away, quickly! That monster is dangerous!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:13",
@@ -162,10 +162,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "グアアーッ！",
-  "en": "",
+  "en": "Graaaah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃっ？",
-  "en": "",
+  "en": "Eek!?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:15",
@@ -210,10 +210,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "アオーン……。",
-  "en": "",
+  "en": "Awooo...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:18",
@@ -234,10 +234,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "こっ、これは……。[n]とんでもないハプニングが起こったぞ！",
-  "en": "",
+  "en": "Wh-What's this...!? We've got one heck of a surprise here, folks!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "し、しまった。[n]つい反射的に、手出しちゃった。",
-  "en": "",
+  "en": "O-Oops. I hit it before I could stop myself.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:21",
@@ -258,10 +258,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "状況を悪化させてどうする！",
-  "en": "",
+  "en": "Why would you make matters worse!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:22",
@@ -270,10 +270,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あの少女は、いったい何者だ？[n]出てくるなり、圧倒的な強さを見せつけた！",
-  "en": "",
+  "en": "Who on earth is that girl? She shows up out of nowhere with incredible strength!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:23",
@@ -282,10 +282,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "しかもあろうことか、[n]手に持っているのはおたまだ！",
-  "en": "",
+  "en": "And would you believe it, folks, that's a ladle in her hand!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:24",
@@ -294,10 +294,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "き、きみは……？",
-  "en": "",
+  "en": "Wh-Who are you...?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:25",
@@ -306,10 +306,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いや、これはその……。",
-  "en": "",
+  "en": "No, um, this is, well...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:26",
@@ -318,10 +318,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "…………！　そうか、わかったぞ。[n]さては貴様、ダオスの刺客だな！",
-  "en": "",
+  "en": "...! Now I see. You must be an assassin sent by Dhaos!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:27",
@@ -330,10 +330,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ダオス？",
-  "en": "",
+  "en": "Dhaos?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:28",
@@ -342,10 +342,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕の邪魔をするつもりなのだろう？[n]そうはさせない！",
-  "en": "",
+  "en": "You mean to get in my way, don't you? I won't let you!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:29",
@@ -354,10 +354,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "おおっと、クレスが臨戦態勢に入った！[n]このまま謎の少女と戦うつもりだ！",
-  "en": "",
+  "en": "Whoa! Cress takes his battle stance! He's gonna fight the mystery girl!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:30",
@@ -378,10 +378,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃっ？　",
-  "en": "",
+  "en": "Eek!?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:32",
@@ -390,10 +390,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ち、ちょっと……。",
-  "en": "",
+  "en": "W-Wait a second...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:33",
@@ -402,10 +402,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "くらえ！　時空蒼破斬！",
-  "en": "",
+  "en": "Take this! Azure Rift Slash!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:34",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃああっ！",
-  "en": "",
+  "en": "Eeeeek!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:37",
@@ -450,10 +450,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "やったか……むっ？",
-  "en": "",
+  "en": "Did I get her...? Hm!?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:38",
@@ -462,10 +462,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "えほっ、えほっ。",
-  "en": "",
+  "en": "Cough, cough!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:39",
@@ -474,10 +474,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "リリス、大丈夫か？",
-  "en": "",
+  "en": "Lilith, are you all right?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:40",
@@ -486,10 +486,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ひどいわ、いきなり攻撃するなんて。",
-  "en": "",
+  "en": "That was mean! Attacking me out of nowhere!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:41",
@@ -498,10 +498,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あの一撃を食らって、動ける？",
-  "en": "",
+  "en": "She took that blow and she can still move?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:42",
@@ -510,10 +510,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "クレス、再び構えた！",
-  "en": "",
+  "en": "Cress takes his stance once more!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:43",
@@ -522,10 +522,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やれやれ。どうあっても、[n]こっちの言い分を聞いてはくれなさそうね。",
-  "en": "",
+  "en": "Oh, boy. It looks like nothing's going to make him hear our side of it.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:44",
@@ -534,10 +534,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "よし、空間移動でここを離脱するぞ！",
-  "en": "",
+  "en": "Right, we shall warp out of here!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:45",
@@ -546,10 +546,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いや。",
-  "en": "",
+  "en": "No.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:46",
@@ -558,10 +558,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "え？",
-  "en": "",
+  "en": "What?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:47",
@@ -570,10 +570,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "このままやられっぱなしで、[n]逃げるなんてできないわ。",
-  "en": "",
+  "en": "I can't just take a beating and run away.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:48",
@@ -582,10 +582,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お返しは、[n]ちゃんとしてあげなきゃ。",
-  "en": "",
+  "en": "I've got to pay him back properly.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:49",
@@ -594,10 +594,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "やめろ！　あの剣士は強い。[n]さっきの料理勝負とはワケが違う！",
-  "en": "",
+  "en": "Stop! That swordsman is strong. This is nothing like that cooking match!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:50",
@@ -606,10 +606,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしだって、違うもん。[n]久しぶりに、全力を出す時が来たわね。",
-  "en": "",
+  "en": "Well, I'm different too! Time to go all out for the first time in ages!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:51",
@@ -618,10 +618,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ここから先は、本気モードよ！",
-  "en": "",
+  "en": "From here on, I'm getting serious!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:52",
@@ -630,10 +630,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "よし、もう一回！",
-  "en": "",
+  "en": "All right, once more!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:53",
@@ -642,10 +642,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "リリス！",
-  "en": "",
+  "en": "Lilith!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:54",
@@ -654,10 +654,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "もう、止めようったって無理だわ！[n]来るわよ！",
-  "en": "",
+  "en": "It's too late to stop me now! Here he comes!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20170:55",

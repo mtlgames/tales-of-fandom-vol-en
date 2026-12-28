@@ -7,10 +7,10 @@
    300
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "実験室",
-  "en": "",
+  "en": "Laboratory",
   "max": 6,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Haah.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「君にはついていけない」って[n]キールも退部しちゃったし……[tab][tab]",
-  "en": "",
+  "en": "\"I can't keep up with you,\" Keele said, and he went and quit the club...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだか寂しくなっちゃったな、探偵部。[tab]",
-  "en": "",
+  "en": "The Detective Club sure feels lonely these days...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "しょうがないから、[n]ひとりでいつものやつ、やるかぁ……。[tab]",
-  "en": "",
+  "en": "Oh, well. Guess I'll just have to do our usual thing all by myself...",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せーのっ",
-  "en": "",
+  "en": "Ready, go!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "真実を得るためならば、私は戦う！[tab]",
-  "en": "",
+  "en": "To reach the truth, I will fight!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:7",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:8",
@@ -115,10 +115,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:9",
@@ -127,10 +127,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……むなしい。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...I feel so empty.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:10",
@@ -151,10 +151,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "部長！[n]事件報告書の「経費」のところに[tab][tab]",
-  "en": "",
+  "en": "President! In the \"expenses\" part of the case report,",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:12",
@@ -163,10 +163,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "張り込みのときのコーヒー代も[n]入れていいんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "is it okay to put down the coffee from our stakeout, too?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:13",
@@ -175,10 +175,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "プリムラ部長～！[n]容疑者の尾行に失敗しましたぁ～！[tab]",
-  "en": "",
+  "en": "President Primulaaa! I lost the suspect I was tailiiing!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:14",
@@ -187,10 +187,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "ごめんなさい～！[tab][tab][tab]",
-  "en": "",
+  "en": "I'm so sorryyy!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:15",
@@ -199,10 +199,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――噂を聞きつけてきた新入部員たちで[n]我が探偵部は大騒ぎ。",
-  "en": "",
+  "en": "--Rumors have brought in new members, and our Detective Club is in an uproar.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:16",
@@ -211,10 +211,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "部長も楽じゃありません。[tab][tab]",
-  "en": "",
+  "en": "It's not easy being president.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:17",
@@ -235,10 +235,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "やあ、忙しそうだね、子猫ちゃん。",
-  "en": "",
+  "en": "Hey there, kitten. You look busy.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:19",
@@ -247,10 +247,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ、ダーリン！[n]もうちょっとで仕事終わるから待っててね！",
-  "en": "",
+  "en": "Oh, darling! I'm almost done with work, so wait for me, okay!?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:20",
@@ -259,10 +259,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "待ちきれないよ、子猫ちゃん！[n]ああ、君が隣にいない時間の孤独さよ！[tab]",
-  "en": "",
+  "en": "I can't wait, kitten! Ahh, how lonely is every hour without you beside me!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:21",
@@ -271,10 +271,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "心臓は鼓動をとめ、太陽さえも輝きを[n]失い色あせる……。[tab][tab][tab]",
-  "en": "",
+  "en": "My heart stops beating, and even the sun loses its shine and fades...",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:22",
@@ -283,10 +283,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "やれやれ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Good grief!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:23",
@@ -295,10 +295,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "プリムラさん、事件です！[tab][tab]",
-  "en": "",
+  "en": "Primula-san, we have a case!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:24",
@@ -307,10 +307,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あー、ゴメン。[n]私このあとキーファとデートだから。[tab]",
-  "en": "",
+  "en": "Ohhh, sorry. I've got a date with Kiefer after this.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:25",
@@ -319,10 +319,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キール、かわりにやっといて。[tab][tab]",
-  "en": "",
+  "en": "Keele, handle it for me, will you?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:26",
@@ -331,10 +331,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんで僕が……。[tab][tab][tab]",
-  "en": "",
+  "en": "Why should I...?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:27",
@@ -343,10 +343,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ふう。みんな、いつものいくぞー。[n]真実を得るためならば……！[tab][tab]",
-  "en": "",
+  "en": "*sigh* Everyone, let's do the usual. To reach the truth...!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:28",
@@ -355,10 +355,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "僕は戦うっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I will fight!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:29",
@@ -379,10 +379,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "部長！[n]事件報告書の「経費」のところに[tab][tab]",
-  "en": "",
+  "en": "President! In the \"expenses\" part of the case report,",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:31",
@@ -391,10 +391,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "張り込みのときのコーヒー代も[n]入れていいんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "is it okay to put down the coffee from our stakeout, too?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:32",
@@ -403,10 +403,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "プリムラ部長～！[n]容疑者の尾行に失敗しましたぁ～！[tab]",
-  "en": "",
+  "en": "President Primulaaa! I lost the suspect I was tailiiing!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:33",
@@ -415,10 +415,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "ごめんなさい～！[tab][tab][tab]",
-  "en": "",
+  "en": "I'm so sorryyy!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:34",
@@ -427,10 +427,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――噂を聞きつけてきた新入部員たちで[n]我が探偵部は大騒ぎ。[tab][tab][tab]",
-  "en": "",
+  "en": "--Rumors have brought in new members, and our Detective Club is in an uproar.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:35",
@@ -439,10 +439,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "部長も楽じゃありません。[tab][tab]",
-  "en": "",
+  "en": "It's not easy being president.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:36",
@@ -451,10 +451,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "やぁ。[n]名探偵も楽じゃないみたいだな。[tab][tab]",
-  "en": "",
+  "en": "Hey. It doesn't look easy being a great detective, either.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:37",
@@ -463,10 +463,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "む～。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmmph.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:38",
@@ -475,10 +475,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんかあなたと２人でやってたときのほうが[n]気楽で良かった気がするよ！[tab][tab]",
-  "en": "",
+  "en": "I feel like it was a lot nicer and easier back when it was just you and me!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:39",
@@ -487,10 +487,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "名探偵に泣き言は似合わないぞ？[tab][tab]",
-  "en": "",
+  "en": "Whining doesn't become a great detective, you know.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:40",
@@ -499,10 +499,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ところで……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "By the way...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:41",
@@ -511,10 +511,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ん？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hm?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:42",
@@ -523,10 +523,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あのときの解決料金、[n]まだもらってなかったわよね？[tab][tab]",
-  "en": "",
+  "en": "You still haven't paid me my fee for solving that case, have you?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:43",
@@ -535,10 +535,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "オイオイ！[n]僕からもふんだくる気か！？[tab][tab]",
-  "en": "",
+  "en": "Hey, now! You'd even fleece me!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:44",
@@ -547,10 +547,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あたりまえでしょ！[tab][tab][tab]",
-  "en": "",
+  "en": "Well, obviously!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:45",
@@ -559,10 +559,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ま、身内ってことで特別に[n]オマケしてあげてもいいケド。[tab][tab]",
-  "en": "",
+  "en": "But, weeell, since you're one of us, I could give you a special discount.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:46",
@@ -571,10 +571,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "助かるよ。[n]いくらだい？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "That's a relief. How much is it?",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:47",
@@ -583,10 +583,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "チュー１回。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "One little kiss.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:48",
@@ -595,10 +595,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "え？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:49",
@@ -607,10 +607,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なーんでもないっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, nothiiing!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:50",
@@ -631,10 +631,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "部長！[n]事件報告書の「経費」のところに[tab][tab]",
-  "en": "",
+  "en": "President! In the \"expenses\" part of the case report,",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:52",
@@ -643,10 +643,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "張り込みのときのコーヒー代も[n]入れていいんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "is it okay to put down the coffee from our stakeout, too?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:53",
@@ -655,10 +655,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "プリムラ部長～！[n]容疑者の尾行に失敗しましたぁ～！[tab]",
-  "en": "",
+  "en": "President Primulaaa! I lost the suspect I was tailiiing!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:54",
@@ -667,10 +667,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "ごめんなさい～！[tab][tab][tab]",
-  "en": "",
+  "en": "I'm so sorryyy!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:55",
@@ -679,10 +679,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――噂を聞きつけてきた新入部員たちで[n]我が探偵部は大騒ぎ。[tab][tab][tab]",
-  "en": "",
+  "en": "--Rumors have brought in new members, and our Detective Club is in an uproar.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:56",
@@ -691,10 +691,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "部長も楽じゃありません。[tab][tab]",
-  "en": "",
+  "en": "It's not easy being president.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:57",
@@ -703,10 +703,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ふう。これで僕もようやく、強制助手から[n]解放されるってわけだ。[tab][tab][tab]",
-  "en": "",
+  "en": "Phew. At long last, I'm free of my duties as your unwilling assistant.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:58",
@@ -715,10 +715,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――といってキールがいなくなっちゃった[n]のは残念だけど……[tab][tab][tab]",
-  "en": "",
+  "en": "--With those words, Keele was gone. It's a real shame, but...",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:59",
@@ -727,10 +727,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ガッカリしてる暇なんかありません。[tab]",
-  "en": "",
+  "en": "I've got no time to sit around feeling down.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:60",
@@ -739,10 +739,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "プリムラさん、事件です！[tab][tab]",
-  "en": "",
+  "en": "Primula-san, we have a case!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:61",
@@ -751,10 +751,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よーし！[n]みんな、いつものいくよっ！[tab][tab]",
-  "en": "",
+  "en": "All riiight! Everybody, let's do the usual!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:62",
@@ -763,10 +763,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "真実を得るためならば……！[tab][tab]",
-  "en": "",
+  "en": "To reach the truth...!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30905:63",
@@ -775,9 +775,9 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "私は戦うっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I will fight!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

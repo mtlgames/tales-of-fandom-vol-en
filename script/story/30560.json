@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ウィリアムの部屋",
-  "en": "",
+  "en": "William's Room",
   "max": 16,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:1",
@@ -18,10 +18,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "なんだよ、おまえ？[n]僕に何か用か？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Who're you? You want something with me, man?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ジャッコの使いだと嘘をつく[n]",
-  "en": "",
+  "en": "Lie and say Jacko sent me[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "正直に協力を申し出る[n]",
-  "en": "",
+  "en": "Be honest and ask to team up[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうね。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Let's see.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ジャッコの使い、って言えば[n]わかってもらえるかしら？[tab][tab]",
-  "en": "",
+  "en": "If I say that Jacko sent me, will you know what I mean?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:6",
@@ -78,10 +78,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "あ、ちょっと待って！[tab][tab][tab]",
-  "en": "",
+  "en": "Ah, wait a sec!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:7",
@@ -90,10 +90,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:8",
@@ -102,10 +102,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "う～ん、なんかワケアリっぽくは[n]あるんだけど……。[tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm, there's definitely something fishy going on, but...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私、探偵部のプリムラといいます。[n]ジャッコの事をちょっと聞きたくて――[tab]",
-  "en": "",
+  "en": "I'm Primula from the Detective Club. I'd like to ask a bit about Jacko--",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:10",
@@ -126,10 +126,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:11",
@@ -138,10 +138,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あ、ちょっと待って！[tab][tab][tab]",
-  "en": "",
+  "en": "Ah, wait a sec!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:12",
@@ -150,10 +150,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30560:13",
@@ -162,9 +162,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "う～ん、なんかワケアリっぽくは[n]あるんだけど……。[tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm, there's definitely something fishy going on, but...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

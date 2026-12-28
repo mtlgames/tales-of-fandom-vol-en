@@ -6,10 +6,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "近き者はその目に見よ、[n]遠き者は耳に聞け！[tab][tab][tab]",
-  "en": "",
+  "en": "Ye who are near, behold me! Ye who are far, lend me your ears!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:1",
@@ -18,10 +18,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "我が名はロエン・ラーモア！[n]栄光あるインフェリアの衛兵隊長だ！[tab]",
-  "en": "",
+  "en": "I am Roen Lamoa! Captain of the Imperial Guard of glorious Inferia!",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:2",
@@ -30,10 +30,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "もう安心だ、ミンツの民よ。[tab][tab]",
-  "en": "",
+  "en": "Fear no more, good people of Mintche.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:3",
@@ -42,10 +42,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "俺が来たからには、犯罪者どもに[n]でかい面はさせんぞ！[tab][tab][tab]",
-  "en": "",
+  "en": "Now that I am here, no criminal shall strut about this place!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:4",
@@ -54,10 +54,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "なぜなら俺は正義の使者、[n]ロエン・ラーモアだからだッ！[tab][tab]",
-  "en": "",
+  "en": "For I am the messenger of justice, Roen Lamoa!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:5",
@@ -66,10 +66,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "……ウム、我ながら決まったな。[n]また伝説を作ってしまった……。[tab][tab]",
-  "en": "",
+  "en": "...Mm, nailed it, if I do say so myself. Another legend is born...",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:6",
@@ -78,10 +78,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "いつかアレンデ姫のお耳に届けば[n]好感度アップ間違いなし！[tab][tab]",
-  "en": "",
+  "en": "When this reaches Princess Arende, she's sure to like me more!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:7",
@@ -90,10 +90,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "オラ、とっとと歩かんか犯罪者ども！[n]ふっふっふ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hey, get a move on, you criminals! Heh heh heh.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:8",
@@ -102,10 +102,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "うわーっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Bwaaa ha ha ha!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30645:9",
@@ -114,9 +114,9 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "その後、[n]キールの姿を見た者はいない……。[tab]",
-  "en": "",
+  "en": "And Keele was never seen again...",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

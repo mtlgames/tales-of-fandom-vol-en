@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "森[n]夜",
-  "en": "",
+  "en": "Forest[n]Night",
   "max": 5,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:2",
@@ -43,10 +43,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "しまったなあ……見失うなんて……。",
-  "en": "",
+  "en": "Oh, no... I can't believe I lost him...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:3",
@@ -55,10 +55,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "どこに行ったんだろう……。[n]こんな夜に森に入るなんて……。",
-  "en": "",
+  "en": "Where did he go...? Coming into the forest on a night like this...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:4",
@@ -67,10 +67,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "弓を持ってたけど、狩りってわけじゃ[n]なさそうだし。",
-  "en": "",
+  "en": "He had his bow with him, but it doesn't look like he's hunting.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:5",
@@ -79,10 +79,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……あれ？　奥で光ってるのは、焚き火の[n]光……？　もしかして、あそこかな。",
-  "en": "",
+  "en": "...Huh? Is that light in there... a campfire? Maybe he's over there.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:6",
@@ -115,10 +115,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスター……と、誰だ？[n]１、２、３……２０人はいるぞ。",
-  "en": "",
+  "en": "Chester... and who's that? One, two, three... There must be twenty of them.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:9",
@@ -139,10 +139,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "よーし、野郎共、よーく聞け！",
-  "en": "",
+  "en": "All right, lads, listen up good!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:11",
@@ -151,10 +151,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "夜にまぎれてじきに村を馬車が出発する。[n]今年の税金を納めるための馬車だ。",
-  "en": "",
+  "en": "This year's tax wagon leaves the village soon, under cover of night.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:12",
@@ -163,10 +163,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "たーっぷりとお宝を積んでるぜ。[n]俺たちはこいつをいただく！　夜襲だ！",
-  "en": "",
+  "en": "She's loooaded with treasure. And she's ours! We hit her tonight!",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:13",
@@ -175,10 +175,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "おおっー！！",
-  "en": "",
+  "en": "Yeaaah!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:14",
@@ -199,10 +199,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "なんだって……？",
-  "en": "",
+  "en": "They're what...?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:16",
@@ -223,10 +223,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "護衛は、アルベイン流とかいう田舎道場の[n]剣士が４人！　こっちは２２人だ。",
-  "en": "",
+  "en": "Guardin' her, four swordsmen from some country dojo, the Albane school.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:18",
@@ -235,10 +235,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "大したこたあねえ。",
-  "en": "",
+  "en": "There's twenty-two of us. Nothin' to it.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:19",
@@ -247,10 +247,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "手順はこうだ。まず、グレイの野郎が[n]御者をお得意の矢で射殺す。",
-  "en": "",
+  "en": "Here's how it goes. First, Gray picks off the driver with them arrows of his.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:20",
@@ -259,10 +259,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "そしたら、全員で襲い掛かる。[n]護衛も、御者も、村役人も、皆殺しだ！",
-  "en": "",
+  "en": "Then we all pile in. Guards, driver, village officials, kill 'em all!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:21",
@@ -271,10 +271,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "おおっー！！",
-  "en": "",
+  "en": "Yeaaah!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:22",
@@ -283,10 +283,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ま、待ってくれ！[n]話が違うぜ、クレイトンさん！",
-  "en": "",
+  "en": "W-Wait! That ain't what you told me, Clayton-san!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:23",
@@ -295,10 +295,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "誰も殺さねえっていったじゃんか！",
-  "en": "",
+  "en": "You said nobody'd get killed!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:24",
@@ -307,10 +307,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "ああ？",
-  "en": "",
+  "en": "Huh?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:25",
@@ -319,10 +319,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ぐっ、ぐあっ。",
-  "en": "",
+  "en": "Gah! Guh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:26",
@@ -331,10 +331,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "なめたこといってんじゃねえ、グレイ。",
-  "en": "",
+  "en": "Don't get smart with me, Gray.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:27",
@@ -343,10 +343,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "嫌だってんなら、この場で、[n]てめえを殺してもいいんだぜ。",
-  "en": "",
+  "en": "If ya don't like it, I can always kill ya right here and now.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:28",
@@ -355,10 +355,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "その後で、てめえの可愛い妹を、[n]ガスパルに売り飛ばしてやる。",
-  "en": "",
+  "en": "Then I'll take that cute little sister of yours and sell her off to Gaspar.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:29",
@@ -367,10 +367,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ガスパル、だと……？",
-  "en": "",
+  "en": "Gaspar...!?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:30",
@@ -379,10 +379,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "そうだ。あの、変態野郎だよ。",
-  "en": "",
+  "en": "That's right. That pervert.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:31",
@@ -391,10 +391,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "あいつがお前の妹に目をつけてたのは、[n]知ってるよなあ。",
-  "en": "",
+  "en": "Ya know he's had his eye on your sister, don't ya?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:32",
@@ -403,10 +403,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "さあ、どうする？　ここで死んで、[n]妹を地獄に落とすか？",
-  "en": "",
+  "en": "Well, what'll it be? Die here and send your sister to hell?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:33",
@@ -415,10 +415,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "それとも、俺たちに協力するか？",
-  "en": "",
+  "en": "Or are ya gonna help us out?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:34",
@@ -427,10 +427,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ん……、ぐっ……、……くそっ！",
-  "en": "",
+  "en": "Ngh... Guh... ...Dammit!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:35",
@@ -439,10 +439,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "わかったよ！",
-  "en": "",
+  "en": "All right, I'll do it!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:36",
@@ -451,10 +451,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "それでいい。",
-  "en": "",
+  "en": "That's more like it.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:37",
@@ -475,10 +475,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そんな……チェスター……。",
-  "en": "",
+  "en": "No... Chester...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:39",
@@ -487,10 +487,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ようし、野郎共！　出発だ！",
-  "en": "",
+  "en": "All right, lads! Move out!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:40",
@@ -499,10 +499,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "おおっー！！",
-  "en": "",
+  "en": "Yeaaah!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:41",
@@ -523,10 +523,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……村に戻って知らせたんじゃ、[n]きっと間に合わない。",
-  "en": "",
+  "en": "...If I go back to the village to warn them, I'll never make it in time.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:43",
@@ -535,10 +535,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あの人数を相手にするのはきついけど、[n]でも、チェスターが味方をしてくれれば……。",
-  "en": "",
+  "en": "That's a lot of men to take on. But if Chester were on my side...",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:44",
@@ -547,10 +547,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "くそっ！　どうする！？",
-  "en": "",
+  "en": "Darn it! What do I do!?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:45",
@@ -571,10 +571,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "それでもチェスターを信じる[n]",
-  "en": "",
+  "en": "Trust Chester all the same[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10690:47",
@@ -583,9 +583,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "村を守ることを第一に考える[n]",
-  "en": "",
+  "en": "Put the village's safety first[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

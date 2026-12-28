@@ -29,6 +29,52 @@ Names below are the PNG names (entry path). `-N..M` is a range.
 
 Already English: GAME OVER, END, Fin., NOW LOADING, namco.
 
+`gfx/survey.tsv` replaces this table as the checked list: every image in the archive, text or none.
+
+## Redraws (phase 6)
+`gfx/*.tsv` (rect, style, English per image) and `gfx/styles.json` drive `tools/gfx.py`: `render GROUP` writes before/after sheets
+to `gfx/out/`, `check` fails on any image that is neither redrawn nor ruled out. The build calls `gfx.edits(gfx.all_leaves())`
+and gets new bytes for each image, same size, palette and VRAM position. Byte-identical copies (0049/0, 1366/2, 1366/3) come
+with it. A key like `0021#3478` means: write at that hex offset inside leaf 0021.
+
+- **0021 and 0023 are packs** the walker does not split (name entry, drama editor). `gfx.PACKS` lists the images with text.
+- **0024** holds 27 more images, 80x52 background thumbnails, no text.
+- TIMs in 0017/6, 0051/0/0/6, 0051/0/1/6/0, 0052/1/0/6 and 0054/1/4/6 are leftovers of an older build in padding: not drawn.
+- The EXE holds only NOW LOADING.
+- Left as they are in the gallery: signatures, dates, invented scripts, and the brush emblem in 1390 (box and
+  engine badges). Notes marked UNSURE in `gfx/gallery*.tsv` are best readings of blurred handwriting.
+
+## Craymel Lab sprites (leaf 0010)
+Leaf 0010 holds the Lab's sprite records, 18 bytes each: x, y, w, h (x in VRAM pixels of the image's depth), CLUT x, CLUT y,
+16, 1, 0. The table starts at 0x1734. Widening or moving a label is an edit here, not in code. Panel layouts are lists of
+(record, x, y) halfwords ending in -1, in the EXE from 0x800FED48 to 0x800FF020.
+
+### Mission sentences (scenario mode)
+The rules text is put together from word sprites. Two sets of 24 records: 12 px in play (leaf 0010 + 0x2718, image 0011/0/86) and
+20 px on the briefing (+ 0x28C8, image 0011/0/87). Records 24 and 25 of the 20 px set are 制限時間 and 制限.
+0x8007B508 draws a sentence: mission type (0-9) in the byte at +0x128, a jump table at 0x80039D80, each fragment placed by code.
+The atlases are redrawn with English fragments whose rects are in `gfx/mission_fragments.txt`. **Phase 7** writes those rects
+into leaf 0010 and changes the drawing order to English. N is a number, [c] a colour icon:
+
+| Type | Code | Japanese | English |
+|---|---|---|---|
+| 0 | 8007B794 | 枠内を[c]の色で満たそう | Fill the frame with [c] |
+| 1 | 8007B844 | 線を越えずに / N手耐えよう | Last N moves without / crossing the line |
+| 2 | 8007B8F8 | [c]の色を反応させずに / N手耐えよう | Last N moves without / reacting [c] |
+| 3 | 8007BA6C | N連鎖しよう | Make a N -chain! |
+| 4 | 8007BAF0 | N個以上 / 同時吸込しよう | Drain N / or more at once |
+| 5 | 8007BBCC | N個以上同時吸込と / N連鎖をしよう | Drain N or more at once / and a N -chain! |
+| 6, 7 | 8007BD74 | [c]→[c]の色の順に / 反応させよう | React in order: / [c]→[c] |
+| 8 | 8007BE08 | N回 / 晶霊石を反応させよう | React stones / N times |
+| 9 | 8007BEE0 | [c][c]の色を同時に / 反応させよう | React at once: / [c][c] |
+
+Bytes 0x94 and 0x95 of the player block add 加速状態 / 闇状態 before the sentence: "Haste:" and "Dark:".
+`SCENE='lab+down,circle,200,circle,200,circle'` with circle pressed for 15,000 frames reaches type 6.
+
+### Name-entry keyboards
+0022/0 (hiragana) is redrawn as lower case and 0022/1 (katakana) as upper case, 12 columns x 5 rows of 18x16 px; the layout is in
+`gfx/keyboard.tsv`. 0022/2 already is Latin. **Phase 7** changes the character each cell types; the table was not located yet.
+
 ## Not yet covered
 - Non-TIM sprite data (entries 0007, 0009) was not swept: watch for lettering on the in-game tour (phase 8).
 - The phase 5 tour confirmed that the title credit and editor prompts survive text insertion. Inspect the rest of the online screens during graphics QA.

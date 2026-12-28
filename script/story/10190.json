@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10190:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家",
-  "en": "",
+  "en": "Burklight House",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10190:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ん……んん……朝あ……？",
-  "en": "",
+  "en": "Mm... mmm... Is it morning...?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10190:3",
@@ -67,10 +67,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "うう……頭、痛い……気持ち悪い……。",
-  "en": "",
+  "en": "Ooh... My head hurts... I feel sick...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10190:5",

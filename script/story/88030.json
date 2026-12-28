@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "メルディ！[n]キールから便せんもらっただろ？",
-  "en": "",
+  "en": "Meredy! Keele gave you a note, didn't he?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:2",
@@ -30,10 +30,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "バアエティ？",
-  "en": "",
+  "en": "Baaeti?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "返せよ！　アレ、オレんだぞ！！",
-  "en": "",
+  "en": "Give it back! That's mine!!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "バイバ！",
-  "en": "",
+  "en": "Baiba!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:5",
@@ -66,10 +66,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "リッドが言葉、わからんよー。",
-  "en": "",
+  "en": "Reid words, Meredy no understand!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "わからんよーとか言って",
-  "en": "",
+  "en": "Don't gimme that \"no understand\" stuff.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88030:7",
@@ -90,9 +90,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "とぼけんな！！",
-  "en": "",
+  "en": "Quit playin' dumb!!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

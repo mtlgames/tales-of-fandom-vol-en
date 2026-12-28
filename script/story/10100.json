@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティス[n]村外れ",
-  "en": "",
+  "en": "Totus Village[n]Outskirts",
   "max": 17,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はあ、はあ、はあ……。おばさんたちって、[n]何でああいう話が好きかなあ。――ふうっ。",
-  "en": "",
+  "en": "Haah, haah... Why do those ladies like that kind of talk so much? --Phew.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:3",
@@ -55,10 +55,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、クレスさんだ。",
-  "en": "",
+  "en": "Oh, it's Cress-san.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:4",
@@ -67,10 +67,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレ――ス、さ……ん……？",
-  "en": "",
+  "en": "Cre--ess-sa... n...?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:5",
@@ -79,10 +79,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "ほらクレス、こっち来て。[n]早く、二人っきりになりましょうよ。",
-  "en": "",
+  "en": "Come on, Cress, this way. Let's hurry and get aaall alone.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:6",
@@ -91,10 +91,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あっ、あっ。　で、でも……。",
-  "en": "",
+  "en": "Ah, ah... B-But...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:7",
@@ -103,10 +103,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "なあに、男の子でしょ？　ほらあ……。",
-  "en": "",
+  "en": "What? You're a boy, aren't you? Come ooon...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:8",
@@ -115,10 +115,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさん……と、誰……。[n]見覚えがあるけど……思い出せない……。",
-  "en": "",
+  "en": "Cress-san... and who's that? I know I've seen her... but I can't remember...",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:9",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "後をつける[n]",
-  "en": "",
+  "en": "Follow them[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:11",
@@ -151,10 +151,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "家に帰る[n]",
-  "en": "",
+  "en": "Go home[n]",
   "max": 9,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:12",
@@ -163,10 +163,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "どうしよう……でも、[n]悪い人かもしれないし……。",
-  "en": "",
+  "en": "What should I do...? But she could be a bad person...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:13",
@@ -175,10 +175,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "――神様ごめんなさい、[n]アミィは悪い子です！",
-  "en": "",
+  "en": "--I'm sorry, God. Ami is a bad girl!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:14",
@@ -199,10 +199,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あたしには、関係ないもん……。",
-  "en": "",
+  "en": "It's got nothing to do with me...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10100:16",

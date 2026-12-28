@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:0",
@@ -31,10 +31,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "なんだ、てめえは！？",
-  "en": "",
+  "en": "Who the hell are you!?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:2",
@@ -43,10 +43,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "クレス！？ ――クレイトンさん、[n]ちょっとまってくれ！",
-  "en": "",
+  "en": "Cress!? --Clayton-san, hold on a second!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:3",
@@ -55,10 +55,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "――馬鹿やろう、何しに来た。早く帰れ！[n]そして今見たことは忘れろ！",
-  "en": "",
+  "en": "--You moron, what're ya doin' here? Go home! And forget what ya saw!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:4",
@@ -67,10 +67,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスター、君は、村のみんなの役に[n]立ちたくて、一人で森に見回りに来て、",
-  "en": "",
+  "en": "Chester, you wanted to help the villagers, so you came on patrol alone,",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:5",
@@ -79,10 +79,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "それで、こいつらを見つけたんだよね。[n]そうだろ？",
-  "en": "",
+  "en": "and that's how you found these men. Isn't that right?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:6",
@@ -91,10 +91,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "なん、だと……？",
-  "en": "",
+  "en": "What... did you say...?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:7",
@@ -103,10 +103,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そうなんだろ、チェスター？",
-  "en": "",
+  "en": "That's right, isn't it, Chester?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:8",
@@ -115,10 +115,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ちっ……ふざけんな！",
-  "en": "",
+  "en": "Tch... Gimme a break!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:9",
@@ -127,10 +127,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "俺は、てめえみたいな、いい子ちゃんが[n]一番むかつくんだよ！",
-  "en": "",
+  "en": "Goody-goodies like you piss me off more than anything!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:10",
@@ -139,10 +139,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "クレイトンさん！　こいつ、[n]アルベイン道場の奴だ！",
-  "en": "",
+  "en": "Clayton-san! This guy's from the Albane dojo!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:11",
@@ -151,10 +151,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスター！",
-  "en": "",
+  "en": "Chester!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:12",
@@ -163,10 +163,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "なんだと？ なら……。",
-  "en": "",
+  "en": "He's what? Then...",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:13",
@@ -175,10 +175,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "生かしちゃおけねえなっ！",
-  "en": "",
+  "en": "he ain't leavin' here alive!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:14",
@@ -187,10 +187,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "くそ……ガキがっ！",
-  "en": "",
+  "en": "Damn... brat!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:15",
@@ -223,10 +223,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "悪人どもめ！　アルベイン流は田舎剣術[n]なんかじゃないことを、教えてやるっ！",
-  "en": "",
+  "en": "You villains! I'll show you the Albane style is no country swordplay!",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:18",
@@ -235,10 +235,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "くらえっ！　魔神剣っ！！",
-  "en": "",
+  "en": "Take this! Demon Fang!!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:19",
@@ -271,10 +271,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "ぎゃあああっ！",
-  "en": "",
+  "en": "Gyaaaaah!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:22",
@@ -283,10 +283,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "な、なんだこのガキはっ！[n]つ、強えぞ！",
-  "en": "",
+  "en": "Wh-What's with this brat!? H-He's strong!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:23",
@@ -295,10 +295,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "に、逃げろ！",
-  "en": "",
+  "en": "R-Run for it!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:24",
@@ -331,10 +331,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "逃がすかっ！",
-  "en": "",
+  "en": "You're not getting away!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:27",
@@ -355,10 +355,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ぎゃーーーーー！[n]ひーーーーー！",
-  "en": "",
+  "en": "Gyaaaaah! Eeeeek!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:29",
@@ -391,10 +391,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "つきあってらんねえぜ！",
-  "en": "",
+  "en": "I'm outta here!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:32",
@@ -415,10 +415,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "逃がすかっ、チェスター！　裏切り者っ！[n]――魔神剣っ！！",
-  "en": "",
+  "en": "You're not getting away, Chester! You traitor! --Demon Fang!!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:34",
@@ -439,10 +439,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うわああああっ！",
-  "en": "",
+  "en": "Uwaaaaah!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:36",
@@ -463,10 +463,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "はあはあはあはあ。",
-  "en": "",
+  "en": "Haah, haah, haah, haah.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:38",
@@ -475,10 +475,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "……ちくしょう……ちくしょうーっ！！",
-  "en": "",
+  "en": "...Damn it... DAMN IT!!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:39",
@@ -499,10 +499,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "馬鹿やろう！　俺のことは放っとけ！[n]殺されるぞ！",
-  "en": "",
+  "en": "You moron! Forget about me! They'll kill ya!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:41",
@@ -511,10 +511,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスター、アミィちゃんが心配してたよ。[n]御両親の命日も近いんだろ？",
-  "en": "",
+  "en": "Chester, Ami-chan's worried! It's almost your parents' memorial day, isn't it?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:42",
@@ -523,10 +523,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "君がこのままこの連中と馬車を襲ったら、[n]アミィちゃんが悲しむ。それでもいいのか？",
-  "en": "",
+  "en": "If you rob that wagon, you'll break Ami-chan's heart! Is that what you want?",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:43",
@@ -535,10 +535,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "チェスター、アミィちゃんが心配してたよ。[n]御両親の命日も近いんだろ？",
-  "en": "",
+  "en": "Chester, Ami-chan's worried! It's almost your parents' memorial day, isn't it?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:44",
@@ -547,10 +547,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "「夜光花」を摘みに行きたい、って[n]いってた。",
-  "en": "",
+  "en": "She told me she wants to go pick nightglow flowers with you.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:45",
@@ -559,10 +559,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "でも、ここでこいつらの仲間になったら、[n]もうそんなこともできないぞ。",
-  "en": "",
+  "en": "But if you join up with them now, you'll never get to do that with her.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:46",
@@ -571,10 +571,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "それでもいいのか？",
-  "en": "",
+  "en": "Is that what you want?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:47",
@@ -583,10 +583,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "よくねえよ！　そんなことは、[n]わかってんだよ！",
-  "en": "",
+  "en": "'Course not! You think I don't know that!?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:48",
@@ -595,10 +595,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "だがな、どうしろってんだよ！[n]この人数だぞ！",
-  "en": "",
+  "en": "But what am I s'posed to do!? Look how many there are!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:49",
@@ -607,10 +607,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "大したことないだろ？",
-  "en": "",
+  "en": "That's nothing, is it?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:50",
@@ -619,10 +619,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……僕と、君の二人なら。",
-  "en": "",
+  "en": "...Not for the two of us, you and me.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:51",
@@ -643,10 +643,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……へ、へへへ。",
-  "en": "",
+  "en": "...Heh, heheheh.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:53",
@@ -655,10 +655,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ばかやろうだよ、おまえは！",
-  "en": "",
+  "en": "You really are a moron, ya know that!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:54",
@@ -667,10 +667,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "悪いな、クレイトンさん。そういうわけだ。[n]俺は、抜けさせてもらうぜ。",
-  "en": "",
+  "en": "Sorry, Clayton-san. That's how it is. I'm outta this.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:55",
@@ -679,10 +679,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "あ、それから、馬車も襲わせねえから。",
-  "en": "",
+  "en": "Oh, and I ain't lettin' ya hit that wagon, either.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:56",
@@ -691,10 +691,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "ちっ……やっぱりガキはガキか。",
-  "en": "",
+  "en": "Tch... I shoulda known. A brat's just a brat.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:57",
@@ -703,10 +703,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "……かまわねえ！　てめえら、景気づけだ！[n]このガキどもをぶっ殺せ！",
-  "en": "",
+  "en": "...Fine by me! Lads, let's warm up! Kill these brats!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:58",
@@ -715,10 +715,10 @@
   "actor": 4600,
   "speaker": "クレイトン",
   "jp": "おおっー！！",
-  "en": "",
+  "en": "Yeaaah!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10691:59",

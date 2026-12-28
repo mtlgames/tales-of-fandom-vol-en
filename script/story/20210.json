@@ -18,10 +18,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "プ、プレゼントお？",
-  "en": "",
+  "en": "A p-present!?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:2",
@@ -30,10 +30,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そ。",
-  "en": "",
+  "en": "Yep.",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:3",
@@ -42,10 +42,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "誰が。",
-  "en": "",
+  "en": "Who is?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなたが。",
-  "en": "",
+  "en": "You are.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:5",
@@ -66,10 +66,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "誰の。",
-  "en": "",
+  "en": "For whom?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:6",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんの。",
-  "en": "",
+  "en": "For my big brother.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:7",
@@ -90,10 +90,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "何の。",
-  "en": "",
+  "en": "What for?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "誕生日の。",
-  "en": "",
+  "en": "For his birthday.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:9",
@@ -114,10 +114,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "プレゼントは、わたし？",
-  "en": "",
+  "en": "The present is... me?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:10",
@@ -126,10 +126,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "誕生日のプレゼントに、わたしをあげる？",
-  "en": "",
+  "en": "You are giving me away as a birthday present?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:11",
@@ -138,10 +138,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "ちょっと待て、ちょっと待て！",
-  "en": "",
+  "en": "Wait a moment. Wait just one moment!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "何よ。",
-  "en": "",
+  "en": "What?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:13",
@@ -162,10 +162,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "なんだかそのことばの響きには、[n]非常に……抵抗を感じるぞ。",
-  "en": "",
+  "en": "The sound of that is something I find... highly objectionable.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そんなことないよ。[n]ぜんぜんおかしくないって。",
-  "en": "",
+  "en": "Oh, come on. There's nothing weird about it at all.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:15",
@@ -186,10 +186,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "あのな。[n]わたしは人格的には男だぞ？",
-  "en": "",
+  "en": "Now listen. In terms of personality, I am a man, you know?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:16",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それがどうしたの？",
-  "en": "",
+  "en": "What about it?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:17",
@@ -210,10 +210,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "わからないのか？",
-  "en": "",
+  "en": "Do you not understand?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:18",
@@ -222,10 +222,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "だから、何が？",
-  "en": "",
+  "en": "Understand what?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:19",
@@ -234,10 +234,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "はあ……。",
-  "en": "",
+  "en": "Haah...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "プレゼントをどうするか、[n]決まらなくて悩んでたんだよ。",
-  "en": "",
+  "en": "I couldn't decide what to do about a present, and it was driving me crazy.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃん今度で２０才だからさ、[n]絶対喜んでもらえるものにしたかったの。[tab]",
-  "en": "",
+  "en": "My brother's turning 20, so I wanted it to be something he'd absolutely love.",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:22",
@@ -270,10 +270,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスだったら間違いないじゃない？",
-  "en": "",
+  "en": "And with you, I can't go wrong, can I, Dymlos?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:23",
@@ -282,10 +282,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ああ、あたしってほんとに兄想いの妹。",
-  "en": "",
+  "en": "Ahh, what a truly devoted little sister I am!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:24",
@@ -294,10 +294,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "それが別の理由か。なんということだ……。",
-  "en": "",
+  "en": "So that was your other reason. Good heavens...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:25",
@@ -306,10 +306,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "さ、家に帰るわよ。[n]感動の、ごたいめーん。",
-  "en": "",
+  "en": "Now, let's go home. It's time for a touching reuuunion!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:26",
@@ -318,10 +318,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "ま、待て！[n]待てというのに！",
-  "en": "",
+  "en": "W-Wait! I said wait!",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20210:27",

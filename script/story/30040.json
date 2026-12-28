@@ -6,10 +6,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "大変です！　事件です！[n]キールが捕まってしまいました！[tab][tab]",
-  "en": "",
+  "en": "This is terrible! It's a case! Keele's been arrested!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "容疑は、特級学士認定試験の問題を[n]教授の部屋から盗み出したって事。[tab]",
-  "en": "",
+  "en": "They say he stole the Master Scholar exam questions from a professor's room.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "問題が保管してある部屋に、[n]キールのペンが落ちていたというのです！[tab]",
-  "en": "",
+  "en": "They claim Keele's pen was found in the room where the questions are kept!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "過去何回か、金庫の中の試験問題に[n]誰かが触れた形跡があって気になっていたが",
-  "en": "",
+  "en": "Repeated signs of someone handling the exams in the safe had worried me,",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:4",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "まさか問題が漏洩していたとはな……。[tab]",
-  "en": "",
+  "en": "but I never dreamed that the questions had been leaked...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:5",
@@ -66,10 +66,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バカな！[n]僕はそんなことはしていない！[tab][tab]",
-  "en": "",
+  "en": "Nonsense! I did no such thing!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:6",
@@ -78,10 +78,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "それを決めるのは君ではない。[tab][tab]",
-  "en": "",
+  "en": "That is not for you to decide.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:7",
@@ -90,10 +90,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教授会で厳正な審議の上、[n]君の処遇を決めさせてもらう。[tab][tab]",
-  "en": "",
+  "en": "After due deliberation, the faculty council will decide what to do with you.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:8",
@@ -102,10 +102,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "僕の話を聞いてくれ！[n]これはなにかの間違いだーっ！[tab][tab]",
-  "en": "",
+  "en": "Listen to me! There's been some kind of mistaaake!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "連鎖的世界崩壊仮説のせいで、[n]キールの印象はすでに最悪。[tab][tab]",
-  "en": "",
+  "en": "The Chain-Reaction World Collapse Theory already ruined Keele's reputation.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "大学から追放すべきだー、なんて[n]教授たちはもともと言ってるわけで、[tab]",
-  "en": "",
+  "en": "The professors have been saying all along he should be kicked out of school,",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "このままじゃまちがいなくキールが[n]犯人って事にされちゃいます！[tab][tab]",
-  "en": "",
+  "en": "so at this rate, they're going to call Keele the culprit for sure!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でも、そうはさせない！[tab][tab][tab]",
-  "en": "",
+  "en": "But I won't let them!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:13",
@@ -162,10 +162,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "絶対にキールの無罪を証明して、[n]真犯人を捕まえてやるんだから！[tab][tab]",
-  "en": "",
+  "en": "I'm going to prove Keele's innocent and catch the real culprit, no matter what!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:14",
@@ -174,10 +174,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教授会に乗り込む[n]",
-  "en": "",
+  "en": "Storm the faculty council[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30040:15",
@@ -186,9 +186,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "キールに会って話を聞く[n]",
-  "en": "",
+  "en": "Go see Keele and hear him out[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

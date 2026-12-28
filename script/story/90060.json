@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "バンエルティア号は[n]我が曾祖父アイフリードから",
-  "en": "",
+  "en": "The Van Eltia was my great-grandfather Aifread's ship,",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "僕が正式に受け継いだ船なのです！",
-  "en": "",
+  "en": "and I am the one who officially inherited her!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "どーしたか？　リッド。",
-  "en": "",
+  "en": "What wrong, Reid?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いや……やっぱり[n]バンエルティアは翻訳されないよなぁ……。",
-  "en": "",
+  "en": "Nah... Just thinkin', \"Van Eltia\" never does get translated, huh...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "確かにそうだな……。",
-  "en": "",
+  "en": "Now that you mention it, that's true...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "おい、フォッグ。[n]「バンエルティア」はどういう意味なんだ？",
-  "en": "",
+  "en": "Hey, Max. What does \"Van Eltia\" mean?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:7",
@@ -90,10 +90,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おう！[n]アレだよ、アレ。",
-  "en": "",
+  "en": "Oh! It's that, y'know, that.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90060:8",
@@ -102,9 +102,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "おお！[n]なるほど！",
-  "en": "",
+  "en": "Ohhh! Gotcha!",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

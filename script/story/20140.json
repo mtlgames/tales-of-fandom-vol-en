@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "レグルスの丘[n]地下洞窟",
-  "en": "",
+  "en": "Regulus Knoll[n]Underground Cave",
   "max": 21,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:2",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……ここが一番奥ね。[n]何か光ってるわ。",
-  "en": "",
+  "en": "...This must be the very end. Something's glowing.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:4",
@@ -54,10 +54,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "間違いない。これぞリバヴィウス鉱。[n]わたしの刀身を再生できる、唯一の原料だ。",
-  "en": "",
+  "en": "No mistake. This is Libavius ore, the only material that can restore my blade.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "精霊さんに教わった通りね。[n]じゃ、もらっていくとしますか。",
-  "en": "",
+  "en": "It's right where we were told. Well then, let's help ourselves!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:6",
@@ -78,10 +78,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "よし。これでこの世界の用はすんだ。[n]いったんリーネに戻るぞ。",
-  "en": "",
+  "en": "Good. Our business in this world is done. Let us return to Lienea for now.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "うん。",
-  "en": "",
+  "en": "Yep.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20140:8",

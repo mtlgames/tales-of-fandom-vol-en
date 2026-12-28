@@ -18,10 +18,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "あらリオン！　おかえりなさい。[tab][tab]",
-  "en": "",
+  "en": "Oh, Leon! Welcome home.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:2",
@@ -30,10 +30,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "お約束のアレ[n]ちゃんと作ってありますからね。",
-  "en": "",
+  "en": "I've made you-know-what, just as I promised.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "アレ？",
-  "en": "",
+  "en": "You-know-what?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:4",
@@ -54,10 +54,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "えぇ、リオンの大好物！[n]特大プリンの生クリームたっぷり添えです。",
-  "en": "",
+  "en": "Yes, Leon's favorite! A giant pudding with heaps of fresh cream.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:5",
@@ -66,10 +66,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "マ、マリアン！　僕はプリンなんか……。",
-  "en": "",
+  "en": "M-Marian! I don't even like pudding...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:6",
@@ -78,10 +78,10 @@
   "actor": 2800,
   "speaker": "マリアン",
   "jp": "だいじょうぶ！　卵はリーネ製ですし[n]砂糖はジェノスで買ってきました。[tab]",
-  "en": "",
+  "en": "Don't worry! The eggs are from Lienea, and I bought the sugar in Janos.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:7",
@@ -90,10 +90,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "リオンのこだわりを知ってますもの。[tab]",
-  "en": "",
+  "en": "I know just how particular you are, Leon.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:8",
@@ -102,10 +102,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "……ありがとう。[tab][tab]",
-  "en": "",
+  "en": "...Thank you.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "むっふっふっふ。リオ～ン？[n]プリンはお嫌いなんじゃなかったの～？[tab]",
-  "en": "",
+  "en": "Heh heh heh. Oh, Leooon? I thought you hated pudding~?",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44011:10",
@@ -126,9 +126,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "うわ～！　ティアラが～！",
-  "en": "",
+  "en": "Yeeeow! My tiaraaa!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

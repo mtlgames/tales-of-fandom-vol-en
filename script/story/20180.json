@@ -18,10 +18,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "オリジン！",
-  "en": "",
+  "en": "Origin!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20180:2",

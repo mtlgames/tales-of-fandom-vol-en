@@ -6,10 +6,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ああ、なんと罪深きかな我が身！[tab][tab]",
-  "en": "",
+  "en": "Ahh, how steeped in sin I am!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:1",
@@ -18,10 +18,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "君たちの愛に溺れて、[n]俺は世界から消えてしまいたいっ！[tab]",
-  "en": "",
+  "en": "Let me drown in your love and vanish from this world!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:2",
@@ -30,10 +30,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "きゃー！[tab][tab][tab]",
-  "en": "",
+  "en": "Eeeek!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:3",
@@ -42,10 +42,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "セイファートは我々に、[n]この退屈極まる人生を呪いとして与えた。[tab]",
-  "en": "",
+  "en": "Seyfert gave us this utterly tedious life as a curse.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:4",
@@ -54,10 +54,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ならば我々は、酒と愛で人生を汚すことで、[n]セイファートに復讐を果たそうではないか！",
-  "en": "",
+  "en": "Then let us defile life with wine and love, and take our revenge on Seyfert!",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:5",
@@ -66,10 +66,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "きゃー、カッコいい～！[tab][tab][n]シルフの君～～！[tab][tab][tab]",
-  "en": "",
+  "en": "Eeeek, he's so cool! Lord of the Sylphs!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:6",
@@ -78,10 +78,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "シルフの君？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Lord of the Sylphs?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:7",
@@ -90,10 +90,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "そう。あのお方は[n]風の宮殿に住む美しき人……。[tab][tab]",
-  "en": "",
+  "en": "Yes. He is the beautiful one who dwells in the Palace of the Winds...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30600:8",
@@ -102,9 +102,9 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "私たちの手の届かない存在なの。[tab][tab]",
-  "en": "",
+  "en": "He's so far beyond the reach of girls like us.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

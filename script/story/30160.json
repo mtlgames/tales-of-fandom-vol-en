@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "繁華街",
-  "en": "",
+  "en": "Downtown",
   "max": 6,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30160:1",
@@ -18,10 +18,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "「評議会」？[n]教授会の間違いじゃないのか？[tab][tab]",
-  "en": "",
+  "en": "\"The Council\"? Don't you mean the faculty council?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30160:2",
@@ -30,9 +30,9 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "「評議会」？[n]食事会の間違いじゃないのか？[tab][tab]",
-  "en": "",
+  "en": "\"The Council\"? Don't you mean the lunch council?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

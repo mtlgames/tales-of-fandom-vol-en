@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "どしたの？　お通夜みたいだよ？[tab][tab]",
-  "en": "",
+  "en": "What's wrong? It's like a wake in here.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:2",
@@ -30,10 +30,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん！　さっきまでジョニーにさんざん[n]持ち歌を披露されて疲れたんだ。[tab][tab]",
-  "en": "",
+  "en": "Hmph! We're worn out. Karyl just put us through his entire songbook.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "それで、ジョニーさんはどこに？[tab][tab]",
-  "en": "",
+  "en": "And where is Karyl-san now?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "もう部屋に戻った。[n]夜更かしは喉に悪いそうだ。[tab][tab]",
-  "en": "",
+  "en": "He went back to his room. He says staying up late is bad for his throat.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:5",
@@ -66,10 +66,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "寝ていた我々を叩き起こしておいて[n]……まったく勝手なヤツだよ！[tab][tab]",
-  "en": "",
+  "en": "He drags us out of bed to listen... then does as he pleases!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "いいじゃない。やっと落ち着いて[n]ふたりで話せるわけでしょ？[tab][tab]",
-  "en": "",
+  "en": "What's wrong with that? Now you two can finally relax and talk, right?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:7",
@@ -90,10 +90,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "話の長いヤツとは喋りたくない。",
-  "en": "",
+  "en": "I have no wish to talk to a windbag.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんだと？　ぼくはおまえの理解力に[n]合わせて親切に説明してるだけだ！[tab]",
-  "en": "",
+  "en": "What!? I'm kindly explaining things at a level you can comprehend!",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:9",
@@ -114,10 +114,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "僕がバカだと言いたいのか！[tab][tab]",
-  "en": "",
+  "en": "Are you calling me stupid!?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "お子様だと言ったんだ。[tab][tab][tab]",
-  "en": "",
+  "en": "I'm calling you a child.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:11",
@@ -138,10 +138,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "うるさい！　この場で斬られたいか！[tab]",
-  "en": "",
+  "en": "Silence! Do you want to be cut down where you stand!?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "わあぁ！",
-  "en": "",
+  "en": "Waaah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ちょ、ちょーっと待って、待って！[tab]",
-  "en": "",
+  "en": "W-Wait, wait just a minute!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "待ちなさーい！！！　なにケンカしてんの！",
-  "en": "",
+  "en": "I said waaait!!! What are you two fighting for!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "元はと言えばアイツがふっかけてきたんだ。",
-  "en": "",
+  "en": "He's the one who picked this fight in the first place.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:16",
@@ -198,10 +198,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "キール！　最後まで買い取るコトの出来ない[n]ケンカを買うんじゃないの！[tab][tab]",
-  "en": "",
+  "en": "Keele! Don't take up a fight you can't finish!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:17",
@@ -210,10 +210,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん！　学士だか何だか知らないが[n]アイツのへ理屈には飽き飽きする！[tab]",
-  "en": "",
+  "en": "Hmph! Scholar or whatever he is, I'm sick of his quibbling!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:18",
@@ -222,10 +222,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "こら！　口ゲンカに剣を持ち出すなんて[n]卑怯でしょ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hey! Pulling a sword in an argument is just plain cowardly!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:19",
@@ -234,10 +234,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ふたりともわかった？[tab][tab][tab]",
-  "en": "",
+  "en": "Do you both understand?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:20",
@@ -246,10 +246,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmph.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:21",
@@ -258,10 +258,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "あぁ。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Yes.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:22",
@@ -270,10 +270,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ファラさん、すごい……。[tab][tab]",
-  "en": "",
+  "en": "Farah-san, you're amazing...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:23",
@@ -282,10 +282,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あっという間にあのリオンさんを！[tab]",
-  "en": "",
+  "en": "You handled even Leon-san in no time at all!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:24",
@@ -294,10 +294,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "はぁ～、疲れた。[n]男の子ってケンカばっかり！[tab][tab]",
-  "en": "",
+  "en": "Phew, I'm beat. Boys do nothing but fight!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:25",
@@ -306,10 +306,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "このテーブルにいても疲れるだけだよ。[n]次いこ、次！",
-  "en": "",
+  "en": "We'll only wear ourselves out at this table. C'mon, next one, next one!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61030:26",
@@ -318,9 +318,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "仰せのままに！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "As you command!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

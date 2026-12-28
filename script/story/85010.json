@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:2",
@@ -30,10 +30,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あの、スタンさん。[n]起きてください。",
-  "en": "",
+  "en": "Um, Stahn-san? Please wake up.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "もう朝ですよ。[n]スタンさん。",
-  "en": "",
+  "en": "It's already morning, Stahn-san.",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "やぁ～っぱり寝てる。[n]出発時間はとっくに過ぎてんのよ！",
-  "en": "",
+  "en": "I kneeew it, still asleep. We were supposed to leave ages ago!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:5",
@@ -66,10 +66,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あの、私、[n]一生懸命起こそうとしたのですが……。",
-  "en": "",
+  "en": "Um, I did try my very hardest to wake him, but...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "わかってる。[n]フィリアのせいじゃないわ。",
-  "en": "",
+  "en": "I know. It's not your fault, Philia.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:7",
@@ -90,10 +90,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "こいつを起こすには、[n]普通の方法じゃだめってことよ。",
-  "en": "",
+  "en": "It just means normal methods won't work on this guy.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:8",
@@ -102,10 +102,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ルーティさん。[n]まさか……。",
-  "en": "",
+  "en": "Rutee-san. You can't mean...",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "そう、ついにあの装置を使う日が来たのよ。",
-  "en": "",
+  "en": "Yep. The day has finally come to use that device.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:10",
@@ -126,10 +126,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "オベロン社の技術の粋を集めた[n]究極にして最強の目覚まし装置を！",
-  "en": "",
+  "en": "Oberon Corporation's finest technology, the ultimate, most powerful alarm!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:11",
@@ -138,10 +138,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "そ、そんな。[n]あれは人間には危険すぎます！",
-  "en": "",
+  "en": "Y-you mustn't! That is far too dangerous to use on a human being!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:12",
@@ -150,10 +150,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "フィリア、聞いて。",
-  "en": "",
+  "en": "Philia, listen to me.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:13",
@@ -162,10 +162,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "スタンの朝寝坊が治らない限りあたしたちも[n]常に危険に曝されることになるわ。",
-  "en": "",
+  "en": "Until Stahn's oversleeping is cured, we'll be in constant danger, too.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:14",
@@ -174,10 +174,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "だからなんとしてでも、[n]あの悪癖を矯正する必要があるの。",
-  "en": "",
+  "en": "That's why we've got to fix that nasty habit of his, whatever it takes.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:15",
@@ -186,10 +186,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "わかって……くれるわね？",
-  "en": "",
+  "en": "You understand... don't you?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85010:16",
@@ -198,9 +198,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "は、はい。",
-  "en": "",
+  "en": "Y-yes.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

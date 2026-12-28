@@ -1,0 +1,47 @@
+# Craymel Lab mission sentences: two atlases of word sprites, 12 px in play and 20 px on the briefing screen.
+# gfx/mission_fragments.txt has the rect of every fragment; docs/re/graphics.md has the ten sentence forms.
+0011/0/86	0,0,48,12	mission12
+0011/0/86	60,0,60,12	mission12
+0011/0/86	0,12,120,72	mission12
+0011/0/86	0,0,24,12	mission12	Last	clear=none align=l base=1
+0011/0/86	24,0,24,12	mission12	and a	clear=none align=l base=1
+0011/0/86	62,0,28,12	mission12	times	clear=none align=l base=1
+0011/0/86	90,0,30,12	mission12	Dark:	clear=none align=l base=1
+0011/0/86	0,12,86,12	mission12	Fill the frame with	clear=none align=l base=1
+0011/0/86	87,12,33,12	mission12	-chain!	clear=none align=l base=1
+0011/0/86	0,24,82,12	mission12	or more at once	clear=none align=l base=1
+0011/0/86	84,24,36,12	mission12	moves	clear=none align=l base=1
+0011/0/86	0,36,82,12	mission12	crossing the line	clear=none align=l base=1
+0011/0/86	84,36,36,12	mission12	Make a	clear=none align=l base=1
+0011/0/86	0,48,78,12	mission12	React in order:	clear=none align=l base=1
+0011/0/86	80,48,40,12	mission12	without	clear=none align=l base=1
+0011/0/86	0,60,78,12	mission12	React at once:	clear=none align=l base=1
+0011/0/86	80,60,40,12	mission12	reacting	clear=none align=l base=1
+0011/0/86	0,72,30,12	mission12	React	clear=none align=l base=1
+0011/0/86	30,72,34,12	mission12	stones	clear=none align=l base=1
+0011/0/86	64,72,30,12	mission12	Haste:	clear=none align=l base=1
+0011/0/86	94,72,26,12	mission12	Drain	clear=none align=l base=1
+0011/0/87	0,0,80,20	mission20
+0011/0/87	100,0,104,20	mission20
+0011/0/87	0,20,204,120	mission20
+0011/0/87	0,140,80,20	mission20
+0011/0/87	0,0,40,20	mission20	Last	clear=none align=l base=1
+0011/0/87	40,0,40,20	mission20	and a	clear=none align=l base=1
+0011/0/87	103,0,47,20	mission20	times	clear=none align=l base=1
+0011/0/87	150,0,50,20	mission20	Dark:	clear=none align=l base=1
+0011/0/87	0,20,143,20	mission20	Fill the frame with	clear=none align=l base=1
+0011/0/87	145,20,55,20	mission20	-chain!	clear=none align=l base=1
+0011/0/87	0,40,137,20	mission20	or more at once	clear=none align=l base=1
+0011/0/87	140,40,60,20	mission20	moves	clear=none align=l base=1
+0011/0/87	0,60,137,20	mission20	crossing the line	clear=none align=l base=1
+0011/0/87	140,60,60,20	mission20	Make a	clear=none align=l base=1
+0011/0/87	0,80,130,20	mission20	React in order:	clear=none align=l base=1
+0011/0/87	133,80,67,20	mission20	without	clear=none align=l base=1
+0011/0/87	0,100,130,20	mission20	React at once:	clear=none align=l base=1
+0011/0/87	133,100,67,20	mission20	reacting	clear=none align=l base=1
+0011/0/87	0,120,50,20	mission20	React	clear=none align=l base=1
+0011/0/87	50,120,57,20	mission20	stones	clear=none align=l base=1
+0011/0/87	107,120,50,20	mission20	Haste:	clear=none align=l base=1
+0011/0/87	157,120,43,20	mission20	Drain	clear=none align=l base=1
+0011/0/87	0,140,36,20	mission20	Time	clear=none align=l base=1
+0011/0/87	38,140,42,20	mission20	Limit	clear=none align=l base=1

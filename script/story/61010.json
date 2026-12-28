@@ -18,10 +18,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "男性陣がパーティーを[n]ひらいているそうです。[tab][tab][tab]",
-  "en": "",
+  "en": "It seems the men are having a party.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "へぇ！　面白そう！！[n]みんなで行ってみよ！",
-  "en": "",
+  "en": "Ooh! Sounds fun!! Let's all go see!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:3",
@@ -42,10 +42,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "わたしは遠慮します。[tab][tab][tab]",
-  "en": "",
+  "en": "I will pass.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "なんでぇ？",
-  "en": "",
+  "en": "Whyyy?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:5",
@@ -66,10 +66,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "……忍者のカンです。",
-  "en": "",
+  "en": "...Ninja's intuition.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "？　変なの。[n]じゃ、フィリアさん行こう！",
-  "en": "",
+  "en": "? Weird. Well, let's go, Philia-san!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61010:7",
@@ -90,9 +90,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "え、えぇ……。",
-  "en": "",
+  "en": "Y-Yes...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

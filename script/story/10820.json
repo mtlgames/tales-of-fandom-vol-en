@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:0",
@@ -31,10 +31,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ごちそうさまでした、チェスターさん。[n]おやすみなさい。",
-  "en": "",
+  "en": "Thank you for the meal, Chester-san. Good night.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:2",
@@ -43,10 +43,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ごちそうさま。",
-  "en": "",
+  "en": "Thanks for the meal.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:3",
@@ -55,10 +55,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おう。[n]……で、どうだったよ、クレス。",
-  "en": "",
+  "en": "Sure. ...So, how was it, Cress?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:4",
@@ -67,10 +67,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なにが？",
-  "en": "",
+  "en": "How was what?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:5",
@@ -79,10 +79,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "味だよ、味！",
-  "en": "",
+  "en": "The taste, man, the taste!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:6",
@@ -91,10 +91,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……その、よ。アミィの奴に比べて、よ。",
-  "en": "",
+  "en": "...Ya know. Next to... Ami's.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:7",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うーん……いま一歩かな。",
-  "en": "",
+  "en": "Hmm... Not quite there yet, I guess.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:9",
@@ -127,10 +127,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん！？",
-  "en": "",
+  "en": "Cress-san!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:10",
@@ -139,10 +139,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "やっぱりそうか？　俺もよ、[n]なーんか足りねえような気がするんだよな。",
-  "en": "",
+  "en": "Yeah, I figured. I had a feelin' it's missin' a little somethin', too.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:11",
@@ -151,10 +151,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "おいしかったけど、もうひとつこう、[n]パンチが足りないかな。",
-  "en": "",
+  "en": "It was good, but it could use, you know, a bit more punch.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:12",
@@ -163,10 +163,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "俺のが「正統」なんだけどな。",
-  "en": "",
+  "en": "Mine's the \"proper\" one, though.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:13",
@@ -175,10 +175,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ま、頼むぜ、クレス。",
-  "en": "",
+  "en": "Well, I'm countin' on ya, Cress.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:14",
@@ -187,10 +187,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あいつの味を覚えてんのは、[n]俺とお前だけなんだからな。",
-  "en": "",
+  "en": "You and me are the only ones who remember how hers tasted.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:15",
@@ -199,10 +199,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "でも、チェスターさんのおつくりになった[n]のが「正統」じゃないんですか？",
-  "en": "",
+  "en": "But isn't the one you make the \"proper\" one, Chester-san?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:16",
@@ -211,10 +211,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ん？　ああ……。[n]まあ、そうなんだけどよ……。",
-  "en": "",
+  "en": "Hm? Yeah... Well, I guess it is, but...",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:17",
@@ -223,10 +223,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あいつが……アミィが、この世界に生きて[n]いたんだ、って証拠みたいなものをよ、",
-  "en": "",
+  "en": "I want somethin' that proves she... that Ami was alive in this world.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:18",
@@ -235,10 +235,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "残してやりたいんだよ。",
-  "en": "",
+  "en": "I wanna leave that behind for her.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:19",
@@ -247,10 +247,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あいつの味が、バークライト家の新しい[n]「秘伝の味」になれば、後々まで残るだろ？",
-  "en": "",
+  "en": "If her curry's the new Burklight \"secret recipe,\" it'll last for ages, right?",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:20",
@@ -259,10 +259,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "それには、チェスターが結婚して子供を[n]作らなきゃな。",
-  "en": "",
+  "en": "For that, you'll have to get married and have kids, Chester.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:21",
@@ -271,10 +271,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、でも！",
-  "en": "",
+  "en": "Oh, but!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:22",
@@ -283,10 +283,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "アーチェさんなら長生きだから、[n]ずーっと長く残りますよ！",
-  "en": "",
+  "en": "Arche-san will live a long time, so it would last for ages and ages!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:23",
@@ -295,10 +295,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "な、ななな、なんでアイツの名前が[n]出てくんだよ！",
-  "en": "",
+  "en": "Wh-Wh-Why're ya bringin' HER name into this!?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:24",
@@ -307,10 +307,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "照れない照れない。",
-  "en": "",
+  "en": "Don't be shy, don't be shy.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:25",
@@ -319,10 +319,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "てっ、てめえら、さっさと帰れ！[n]すぐ帰れ！　いま帰れ！",
-  "en": "",
+  "en": "W-Why, you two, get outta here! Go home! Right now!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:26",
@@ -331,10 +331,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "きゃっ。",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:27",
@@ -343,10 +343,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "わかったわかったよ、[n]じゃあな、チェスター。",
-  "en": "",
+  "en": "Okay, okay, we're going. See you, Chester.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:28",
@@ -355,10 +355,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "おやすみなさい、チェスターさん。",
-  "en": "",
+  "en": "Good night, Chester-san.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:29",
@@ -367,10 +367,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おう。また明日な。",
-  "en": "",
+  "en": "Yeah. See ya tomorrow.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:30",
@@ -391,10 +391,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……ふう。さて、俺も寝るか。",
-  "en": "",
+  "en": "...Phew. Well, guess I'll turn in, too.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10820:32",

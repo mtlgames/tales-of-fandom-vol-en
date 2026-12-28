@@ -18,10 +18,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、チェスターさん。あの……、[n]クレスさんを村祭りに誘われました？",
-  "en": "",
+  "en": "Oh, Chester-san. Um... Did you invite Cress-san to the village festival?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:2",
@@ -30,10 +30,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "いや？今から誘いに行こうかと……。",
-  "en": "",
+  "en": "Nah. I was just on my way to ask him...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:3",
@@ -42,10 +42,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ！　そ、そうですか。",
-  "en": "",
+  "en": "Oh! I-I see.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "それでは私はここで！！",
-  "en": "",
+  "en": "Then I shall be going now!!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:5",
@@ -66,10 +66,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おい、ちょっとミント？[n]どこ行くんだよ！？",
-  "en": "",
+  "en": "Hey, hold on, Mint! Where ya goin'!?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:6",
@@ -78,10 +78,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "あ、逃げた。",
-  "en": "",
+  "en": "Ah. She ran away.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81060:7",
@@ -90,9 +90,9 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "逃がすか！",
-  "en": "",
+  "en": "Oh no, you don't!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

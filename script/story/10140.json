@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]現在",
-  "en": "",
+  "en": "Burklight House[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:2",
@@ -43,10 +43,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……ねえ、お兄ちゃん？",
-  "en": "",
+  "en": "...Say, big brother?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:3",
@@ -55,10 +55,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:4",
@@ -67,10 +67,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたしたちって、クレスさんとそんなに[n]仲良かったっけ？",
-  "en": "",
+  "en": "Were we ever that close to Cress-san?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:5",
@@ -79,10 +79,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "そういえば……。変だな、[n]アミィ、おまえなんで、",
-  "en": "",
+  "en": "Now that ya mention it... That's weird. Ami, why're you",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:6",
@@ -91,10 +91,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あんな奴の人形なんか作ってるんだ？",
-  "en": "",
+  "en": "makin' a doll of a guy like that?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:7",
@@ -103,10 +103,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "なんでだろう……？",
-  "en": "",
+  "en": "I wonder why...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:8",
@@ -115,10 +115,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……ま、いいさ。とにかく早く寝ろよ。",
-  "en": "",
+  "en": "...Well, whatever. Just hurry up and get to bed.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:9",
@@ -127,10 +127,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "俺も明日からまた、ゴーリのとこの連中を[n]率いて、狩りに出かけるんだからな。",
-  "en": "",
+  "en": "I gotta lead Goli's bunch out on another hunt startin' tomorrow.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "そうだっけ？　他の人じゃなかった？",
-  "en": "",
+  "en": "Do you? Wasn't it somebody else?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:11",
@@ -151,10 +151,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ああ？　んなことねえよ。[n]……ほら、もう火、消すぞ。",
-  "en": "",
+  "en": "Huh? No way. ...C'mon, I'm puttin' out the light.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:12",
@@ -163,10 +163,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん……お休み、お兄ちゃん。",
-  "en": "",
+  "en": "Okay... Good night, big brother.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:13",
@@ -175,10 +175,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10140:14",
@@ -199,9 +199,9 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……ふっ。",
-  "en": "",
+  "en": "...Fwoo.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

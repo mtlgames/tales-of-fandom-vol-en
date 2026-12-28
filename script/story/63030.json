@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あっちゃあ……この組み合わせですか！",
-  "en": "",
+  "en": "Uh-ohhh... So we've got this pairing!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:2",
@@ -30,10 +30,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "なんかめんどくさそー。",
-  "en": "",
+  "en": "Looks like a pain already.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "だから違う！",
-  "en": "",
+  "en": "I'm telling you, that's wrong!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ぼくの理論からいけば[n]ここは属性を変えるべきなんだ！[tab][tab]",
-  "en": "",
+  "en": "According to my theory, this is where we should change the element!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おいおい、無茶言うなよ？[n]",
-  "en": "",
+  "en": "Now, now, don't be absurd.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:6",
@@ -78,10 +78,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ここで攻撃しなくてどうする！？[tab][tab]",
-  "en": "",
+  "en": "If we don't attack here, when will we!?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そういうのを浅知恵の勇み足って言うんだ。",
-  "en": "",
+  "en": "That's what they call a half-wit rushing in.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:8",
@@ -102,10 +102,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ほぅ？　では、おまえさんみたいなのは[n]さしずめサル知恵の尻込みか？　",
-  "en": "",
+  "en": "Oh? Then I suppose you'd be a dimwit backing out?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:9",
@@ -114,10 +114,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ははははは！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hahahahaha!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "う、うるさい、うるさーい！[n]",
-  "en": "",
+  "en": "Sh-Shut up, shut uuup!",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "属性変えのカードを出すからな！[tab][tab]",
-  "en": "",
+  "en": "I'm playing an element change card!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:12",
@@ -150,10 +150,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おいおい、自棄になるなよ。[n]それでも学者か？[tab][tab][tab]",
-  "en": "",
+  "en": "Now, now, don't get desperate. And you call yourself a scholar?",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんだってぇ～！？[tab][tab][tab]",
-  "en": "",
+  "en": "What did you saaay!?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:14",
@@ -174,10 +174,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あ～、もみ合いになっております！",
-  "en": "",
+  "en": "Uh-oh, they're getting into a scuffle, folks!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:15",
@@ -186,10 +186,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "が！",
-  "en": "",
+  "en": "Buuut!",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:16",
@@ -198,10 +198,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "やっぱりチカラじゃクラースの楽勝だねぇ。",
-  "en": "",
+  "en": "When it comes to muscle, it's Klarth by a mile!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "腕力にモノを言わせるなんて！　そっちこそ[n]学問に身をおく者の風上にもおけないぞ！[tab]",
-  "en": "",
+  "en": "Resorting to brute force! You're the one who's a disgrace to scholarship!",
   "max": 80,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:18",
@@ -222,10 +222,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "目には目を、歯には歯を、[n]暴力には暴力を、だろう？[tab][tab]",
-  "en": "",
+  "en": "An eye for an eye, a tooth for a tooth, a fist for a fist, no?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:19",
@@ -234,10 +234,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "くっそぅ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Why, youuu!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:20",
@@ -246,10 +246,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "おおっと乱闘です。乱闘～♪[tab][tab]",
-  "en": "",
+  "en": "Ooh, and it's a brawl, folks! A braaawl~",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:21",
@@ -258,10 +258,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "っていうか、タイムリミット。[n]クラース・キール組は１回やすみぃ。[tab]",
-  "en": "",
+  "en": "And, um, time's up. Team Klarth and Keele loses a turn!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:22",
@@ -270,10 +270,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "へ？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Eh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63030:23",
@@ -282,9 +282,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そんなぁ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh, nooo!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

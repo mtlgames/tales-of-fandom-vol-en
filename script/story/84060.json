@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ど、どこ行くの？",
-  "en": "",
+  "en": "Wh-where are you going?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ちょっと山菜をつみに……。",
-  "en": "",
+  "en": "I was just off to pick some wild herbs...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……通せない。",
-  "en": "",
+  "en": "...I can't let you pass.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:4",
@@ -54,10 +54,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "え？",
-  "en": "",
+  "en": "Pardon?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "いくらミントの頼みでも、今[n]ここを通すわけにはいかない。",
-  "en": "",
+  "en": "Even if it's you asking, Mint, I can't let you through here right now.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:6",
@@ -78,10 +78,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "なぜ？　……隠し事ですか？",
-  "en": "",
+  "en": "But why? ...Are you hiding something?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:7",
@@ -90,10 +90,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "通してください！",
-  "en": "",
+  "en": "Please let me through!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84060:8",
@@ -102,9 +102,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ミント……ごめん！",
-  "en": "",
+  "en": "Mint... I'm sorry!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "学生さん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "You a student?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:2",
@@ -30,10 +30,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "いえ、あの、私、神殿のほうに……。",
-  "en": "",
+  "en": "No, um, I am with the temple...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:3",
@@ -42,10 +42,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "あ、じゃあ社会人かな？[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, then you got a job?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:4",
@@ -54,10 +54,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ちょっと待つですぅー！！[tab][tab]",
-  "en": "",
+  "en": "Hold it right theeere!!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:5",
@@ -66,10 +66,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ねぇねぇ彼女ってばぁ！[tab][tab][tab]",
-  "en": "",
+  "en": "Hey hey, c'mon, miss!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:6",
@@ -78,10 +78,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "いえ、ですから私は……。",
-  "en": "",
+  "en": "No, as I said, I...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "散華猛襲脚ーーーっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Flower Fury Kick!!!!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:8",
@@ -102,10 +102,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "まいりましたー！",
-  "en": "",
+  "en": "I give uuup!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:9",
@@ -114,10 +114,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ファラさん、強いですぅ。[tab][tab]",
-  "en": "",
+  "en": "Farah-san, you're sooo strong!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ん、イケる、イケる！[tab][tab][tab]",
-  "en": "",
+  "en": "Yep, no problem, no problem!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:11",
@@ -138,10 +138,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "フィリアさん、怪我はない？[tab][tab]",
-  "en": "",
+  "en": "Philia-san, are you hurt?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:12",
@@ -150,10 +150,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "はい。[n]……どちらかというと、",
-  "en": "",
+  "en": "No. ...If anything,",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:13",
@@ -162,10 +162,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あちらの怪我が心配です……。[tab][tab]",
-  "en": "",
+  "en": "it's his injuries I'm worried about...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64040:14",
@@ -174,9 +174,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あは、あはははは！　またまたぁ！[n]フィリアさんったら冗談ばっかり！[tab]",
-  "en": "",
+  "en": "Ah, ahahahaha! Oh, come on! You're such a joker, Philia-san!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

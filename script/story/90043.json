@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "…………今風呂入ってるのって[n]キールだろ？",
-  "en": "",
+  "en": "......That's Keele in the bath right now, ain't it?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90043:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そうだけど、何で分かるの？",
-  "en": "",
+  "en": "Yeah, but how can you tell?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90043:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "静かにしてると聞こえるだろ？[n]いつものアレ。",
-  "en": "",
+  "en": "If ya keep quiet, you can hear it, right? That thing he always does.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90043:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "…………ああ、アレね。",
-  "en": "",
+  "en": "......Oh, yeah, that.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90043:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "キールが木を切ーる♪[n]……ぷっ！くくく……。",
-  "en": "",
+  "en": "Keele makes the trees keel over~ ...Pfft! Heh heh heh...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90043:6",
@@ -78,9 +78,9 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なんか寒いな～[n]……湯冷めしたか？",
-  "en": "",
+  "en": "Meredy feel chilly... Get cold after bath?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

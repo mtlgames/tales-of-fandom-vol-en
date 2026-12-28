@@ -6,10 +6,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "くっ……！[n]プリムラにいったいなにが……？[tab][tab]",
-  "en": "",
+  "en": "Ngh...! What on earth has happened to Primula...?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:1",
@@ -18,10 +18,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "キール・ツァイベル。[tab][tab][tab]",
-  "en": "",
+  "en": "Keele Zeibel.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:2",
@@ -30,10 +30,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "君が行った試験問題窃盗に関して、[n]教授会が下した審査を伝えよう。[tab][tab]",
-  "en": "",
+  "en": "Hear the faculty council's verdict on your theft of the exam questions.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:3",
@@ -42,10 +42,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "……フッフッフ。顔が真っ青だぞ？[n]結論は言うまでもないかな？[tab][tab]",
-  "en": "",
+  "en": "...Heh heh heh. You've gone white as a sheet. Need I even tell you the result?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "卑怯者め。証拠を握りつぶしたな？[tab]",
-  "en": "",
+  "en": "You coward. You suppressed the evidence, didn't you?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:5",
@@ -66,10 +66,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "さぁて、なんの事かな？[tab][tab][tab]",
-  "en": "",
+  "en": "Now, whatever could you mean by that?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:6",
@@ -78,10 +78,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "さて、君の処遇だ。[tab][tab][tab]",
-  "en": "",
+  "en": "Now then, as to what will be done with you.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:7",
@@ -90,10 +90,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "今晩、王都からやってくる役人に、[tab]",
-  "en": "",
+  "en": "An official is coming from the capital tonight,",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:8",
@@ -102,10 +102,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "爆弾魔と一緒に身柄を[n]引き渡すことになった。[tab][tab][tab]",
-  "en": "",
+  "en": "and you will be handed over to him along with the bomber.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:9",
@@ -114,10 +114,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ひとつ助言しておくぞ、キール。[tab][tab]",
-  "en": "",
+  "en": "Allow me to give you one piece of advice, Keele.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:10",
@@ -126,10 +126,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "連中の取り調べは過酷だ。[n]死ぬ前にさっさと罪を認めたほうがいい。[tab]",
-  "en": "",
+  "en": "Their interrogations are brutal. Best confess your guilt before you die.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "くそっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Damn you!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30830:12",
@@ -150,9 +150,9 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ふふふふ。[n]うわーっはっはっはっは！[tab][tab]",
-  "en": "",
+  "en": "Heh heh heh heh. Bwaaa ha ha ha ha!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

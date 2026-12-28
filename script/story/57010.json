@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あたし達はどーして[n]ヒロインになれないんだろねー？[tab][tab]",
-  "en": "",
+  "en": "How come we never get to be the heroine, huh?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:2",
@@ -30,10 +30,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "けっこうカワイイのにさー。[tab][tab]",
-  "en": "",
+  "en": "We're pretty cute and all.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "料理の腕とか……。",
-  "en": "",
+  "en": "Perhaps it's a matter of cooking skills...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "胸がちっさいとダメか？",
-  "en": "",
+  "en": "Is no good if chest is small?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:5",
@@ -66,10 +66,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "じゃーねぇ、じゃーねぇ……[n]言わしてもらいますけどねー！",
-  "en": "",
+  "en": "Okay, okay, okay... Then lemme say something, too!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:6",
@@ -78,10 +78,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "トロすぎるのも問題アリだと思うしぃ、",
-  "en": "",
+  "en": "I think being a total slowpoke is a problem, tooo.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:7",
@@ -90,10 +90,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "喋り方が変なのもダメですよーだ！[tab]",
-  "en": "",
+  "en": "Talking funny is no good, either! Nyeh!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "みなさん、しょげちゃって……[n]どうかしたんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "You all look so down... Is something wrong?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:9",
@@ -114,10 +114,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "え？　いやー、ヒロインの条件を[n]考えてただけなんだけどね。[tab][tab]",
-  "en": "",
+  "en": "Huh? Nah, we were just thinking about what it takes to be a heroine.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:10",
@@ -126,10 +126,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "どーも話が妙な溝に[n]はまりこんじゃって……。",
-  "en": "",
+  "en": "And then the talk kinda got stuck in a weird rut...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ヒロインの条件？[tab][tab][tab]",
-  "en": "",
+  "en": "What it takes to be a heroine?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あっはははは！　そんなの簡単ですよ。[tab][tab]",
-  "en": "",
+  "en": "Ahahaha! Oh, that's easy!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:13",
@@ -162,10 +162,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "げ。あんた知ってんの！？[tab][tab]",
-  "en": "",
+  "en": "Whoa. You know!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はい！　私を見てください。[n]ヒロインそのものじゃないですか。[tab]",
-  "en": "",
+  "en": "Sure! Just look at me. I'm the very picture of a heroine!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:15",
@@ -186,10 +186,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "すごい自信ですね……。",
-  "en": "",
+  "en": "Such confidence...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:16",
@@ -198,10 +198,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "リリス、ヒロインか？[tab][tab][tab]",
-  "en": "",
+  "en": "Lilith is heroine?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "57010:17",
@@ -210,9 +210,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "そんな気がしてくるからこわい！[tab][tab]",
-  "en": "",
+  "en": "Scary part is, I'm starting to believe it!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

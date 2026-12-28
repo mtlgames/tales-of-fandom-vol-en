@@ -18,10 +18,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふう……。",
-  "en": "",
+  "en": "*Sigh*...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82050:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "うわ！　なに悩ましい声出して、[n]マジカルルージュなんか見つめてんのよ。",
-  "en": "",
+  "en": "Whoa! What's with the sultry sigh? And why're you gazing at a Magical Rouge?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82050:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あんた、女装癖でもあるわけ？",
-  "en": "",
+  "en": "Don't tell me you like dressing up as a woman?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82050:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "し、失敬なこと言うな！",
-  "en": "",
+  "en": "D-don't be insulting!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82050:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "むきになってる。あやしーんだ。",
-  "en": "",
+  "en": "Ooh, touchy, touchy. Now that's suspicious.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82050:6",
@@ -78,9 +78,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "もし無実だって証明したいのなら、[n]そのルージュ、よこしなさ～い！",
-  "en": "",
+  "en": "If you wanna prove you're innocent, hand over that rouuuge!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

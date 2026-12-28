@@ -18,10 +18,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いいこと思いついた！[n]それ、あたしが手伝うよ！",
-  "en": "",
+  "en": "I just had a great idea! I'll help you do it!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:2",
@@ -30,10 +30,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なっ、なんだと……？",
-  "en": "",
+  "en": "Wh-What did you say...?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:3",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしが、ディムロスを直してあげる！",
-  "en": "",
+  "en": "I'm going to fix you, Dymlos!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ああ、我ながらすばらしい思いつき！",
-  "en": "",
+  "en": "Ahh, what a brilliant idea, if I do say so myself!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:5",
@@ -66,10 +66,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "バカをいうな！　[n]そんなこと、させられるか！",
-  "en": "",
+  "en": "Don't be absurd! I could never let you do such a thing!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:6",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "なんでよー。",
-  "en": "",
+  "en": "Aww, why nooot?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:7",
@@ -90,10 +90,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "当たり前だろう。",
-  "en": "",
+  "en": "Is it not obvious?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "大丈夫だよ。あたし、強いもん。",
-  "en": "",
+  "en": "It'll be fine. I'm strong, you know.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:9",
@@ -114,10 +114,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "信用できるかっ！",
-  "en": "",
+  "en": "As if I could believe that!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ほんとだよ。あたしお兄ちゃんとケンカして",
-  "en": "",
+  "en": "It's true! All the times I've fought with my brother,",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "一度も負けたことないんだよ？",
-  "en": "",
+  "en": "I've never lost even once, you know?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:12",
@@ -150,10 +150,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "兄妹ゲンカを比較に出すなっ！",
-  "en": "",
+  "en": "Don't use sibling squabbles as your yardstick!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふーんだ。もう決めたもん。",
-  "en": "",
+  "en": "Hmph! Well, I've already made up my mind.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ぜったいぜったい、一緒に行く。",
-  "en": "",
+  "en": "I'm definitely, positively going with you!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:15",
@@ -186,10 +186,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "おい……。",
-  "en": "",
+  "en": "Now, look here...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:16",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "行くからね。",
-  "en": "",
+  "en": "I'm going.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:17",
@@ -210,10 +210,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "リリス……なぜだ？",
-  "en": "",
+  "en": "Lilith... why?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:18",
@@ -222,10 +222,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わたしへの礼のつもりというなら、[n]さっきのことばだけでもう十分だ。",
-  "en": "",
+  "en": "If this is meant as thanks to me, your words just now were more than enough.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:19",
@@ -234,10 +234,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "これ以上、迷惑をかけるわけにはいかない。",
-  "en": "",
+  "en": "I cannot trouble you any further.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "迷惑なんかじゃないよ。それに、",
-  "en": "",
+  "en": "It's no trouble at all. And besides,",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスへのお礼だけが理由でもないし。",
-  "en": "",
+  "en": "thanking you isn't my only reason, Dymlos.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:22",
@@ -270,10 +270,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なんだと？　どういう意味だ。",
-  "en": "",
+  "en": "What? What do you mean by that?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:23",
@@ -282,10 +282,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "んーと……。",
-  "en": "",
+  "en": "Weeell...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:24",
@@ -294,10 +294,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "へへ、内緒。",
-  "en": "",
+  "en": "Heh heh, it's a secret.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:25",
@@ -306,10 +306,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "却下だ。お前の身に何かあったら、[n]わたしはスタンに顔向けできなくなる。",
-  "en": "",
+  "en": "Denied. If anything happened to you, I could never face Stahn again.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:26",
@@ -318,10 +318,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスには、絶対迷惑かけないから。[n]約束する。だから、ね？",
-  "en": "",
+  "en": "I won't be any trouble to you at all, Dymlos. I promise. So, okay?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:27",
@@ -330,10 +330,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "しつこいな……。",
-  "en": "",
+  "en": "You do not give up, do you...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:28",
@@ -342,10 +342,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ねえ、お願い。[n]リリス、一生のお願いだよお～。",
-  "en": "",
+  "en": "Come on, pretty please? It's Lilith's one and only wiiish!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:29",
@@ -354,10 +354,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "うっ……。[n]こ、これは……。",
-  "en": "",
+  "en": "Urk... Wh-What is this...?",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:30",
@@ -366,10 +366,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ね？[tab]",
-  "en": "",
+  "en": "Okay?",
   "max": 5,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:31",
@@ -378,10 +378,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『リリスはただ笑っているだけなのに、[n]このすさまじいまでの圧迫感はなんだ？』",
-  "en": "",
+  "en": "(Lilith is only smiling. So what is this terrible, crushing pressure?)",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:32",
@@ -390,10 +390,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『だめだ……。[n]はね返すことが……できない』",
-  "en": "",
+  "en": "(It's no use... I cannot... fight it off...)",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:33",
@@ -402,10 +402,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスってばぁ～。",
-  "en": "",
+  "en": "Dymlos, come ooon!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:34",
@@ -414,10 +414,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "わ、わかった。",
-  "en": "",
+  "en": "A-All right.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:35",
@@ -426,10 +426,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ほんと？",
-  "en": "",
+  "en": "Really?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:36",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やったあ！",
-  "en": "",
+  "en": "Yaaay!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:37",
@@ -450,10 +450,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "『ま、負けた……こんな小娘に……』",
-  "en": "",
+  "en": "(I-I lost... to a slip of a girl...)",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:38",
@@ -462,10 +462,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "さ、そうと決まったらすぐ行こ。",
-  "en": "",
+  "en": "Okay, now that that's settled, let's get going!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:39",
@@ -474,10 +474,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "おいおい、その格好でか？[n]普段着のままではないか。",
-  "en": "",
+  "en": "Wait, wait, dressed like that? Those are just your everyday clothes.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:40",
@@ -486,10 +486,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "早く早く。",
-  "en": "",
+  "en": "Hurry, hurry!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:41",
@@ -498,10 +498,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なるほど、確かにお前はスタンの妹だよ。[n]無鉄砲なところがそっくりだ。",
-  "en": "",
+  "en": "I see. You're Stahn's sister, all right. You are every bit as reckless as he is.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:42",
@@ -510,10 +510,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "なんかいった？",
-  "en": "",
+  "en": "Did you say something?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:43",
@@ -522,10 +522,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "何でもない。",
-  "en": "",
+  "en": "Nothing at all.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:44",
@@ -534,10 +534,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "……異世界へ通じる扉を開く。[n]目をとじて、心を静かに……。",
-  "en": "",
+  "en": "...I shall open a door to another world. Close your eyes and calm your heart...",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:45",
@@ -546,10 +546,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あーっ！",
-  "en": "",
+  "en": "Aaah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:46",
@@ -558,10 +558,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "どうした？",
-  "en": "",
+  "en": "What is it?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:47",
@@ -570,10 +570,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "出かける前に、鍛冶屋さん寄っていい？[n]包丁とってこなくちゃ。",
-  "en": "",
+  "en": "Can we stop by the blacksmith's first? I've got to pick up my kitchen knife.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:48",
@@ -582,10 +582,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "緊張感のかけらもないやつだな……。",
-  "en": "",
+  "en": "You do not take any of this seriously, do you...?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20064:49",

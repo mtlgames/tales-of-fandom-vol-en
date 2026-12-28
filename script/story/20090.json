@@ -18,10 +18,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "料理は剣よりも強し。[n]料理を制するもの、世界を制す。",
-  "en": "",
+  "en": "Cooking is mightier than the sword. Rule the kitchen, rule the world!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:2",
@@ -30,10 +30,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "紳士淑女の皆さま、こんにちは。[n]ビストロシャンバールへようこそ！",
-  "en": "",
+  "en": "Ladies and gentlemen, good day to you all. Welcome to Bistro Chambard!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:3",
@@ -42,10 +42,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "今日も史上最強の料理対決！[n]たっぷり堪能していただきます！",
-  "en": "",
+  "en": "Another of history's greatest cooking duels today! Savor it to the last bite!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わたしに、まかせなさーい！",
-  "en": "",
+  "en": "Just leeeave it to me!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はあ……。",
-  "en": "",
+  "en": "Haah...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:6",
@@ -78,10 +78,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "……なぜ、こうなる。",
-  "en": "",
+  "en": "...How did it come to this?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "仕方ないでしょ。[n]あれだけ頼まれたら、断れないじゃない。",
-  "en": "",
+  "en": "What else could I do? I can't say no when they beg me like that.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:8",
@@ -102,10 +102,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "まったく、お人好しにもほどがある。[n]それがエルロン家の伝統か？",
-  "en": "",
+  "en": "Honestly, you are far too obliging. Does that run in the Aileron family?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:9",
@@ -114,10 +114,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "オーダー入ります！[n]「なつかしのペスカトーレ」！",
-  "en": "",
+  "en": "Here comes the order! \"Pescatore of Days Gone By\"!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:10",
@@ -126,10 +126,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ペスカトーレ。",
-  "en": "",
+  "en": "Pescatore.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:11",
@@ -138,10 +138,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "それでは両選手にはこれから、[n]食材集めを開始してもらいます。レディー？",
-  "en": "",
+  "en": "Both contestants will now start gathering their ingredients. Ready?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:12",
@@ -150,10 +150,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ゴーッ！",
-  "en": "",
+  "en": "Gooo!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20090:13",

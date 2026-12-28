@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]過去",
-  "en": "",
+  "en": "Burklight House[n]Past",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:2",
@@ -43,10 +43,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あの時、あたし本当に嬉しかったな。",
-  "en": "",
+  "en": "I was so happy back then.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:3",
@@ -55,10 +55,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃんとクレスさんが[n]仲良くなってくれて。",
-  "en": "",
+  "en": "Happy that you and Cress-san became friends, big brother.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:4",
@@ -67,10 +67,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "『夢、か……』",
-  "en": "",
+  "en": "(A dream, huh...)",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:5",
@@ -79,10 +79,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "もう、だいじょうぶだよね？",
-  "en": "",
+  "en": "Everything's all right now, isn't it?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:6",
@@ -91,10 +91,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "『そうだな、これは夢だ……』",
-  "en": "",
+  "en": "(Right. This is a dream...)",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:7",
@@ -103,10 +103,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたしたち、これから幸せになれるよね？",
-  "en": "",
+  "en": "We're going to be happy from now on, aren't we?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:8",
@@ -115,10 +115,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ばーか、当たり前だろ。",
-  "en": "",
+  "en": "Dummy, of course we are.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:9",
@@ -127,10 +127,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……うん。",
-  "en": "",
+  "en": "...Yeah.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……おやすみなさい、お兄ちゃん。",
-  "en": "",
+  "en": "...Good night, big brother.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:11",
@@ -151,10 +151,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ああ、ゆっくり休めよ。",
-  "en": "",
+  "en": "Yeah. Sleep tight.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:12",
@@ -175,10 +175,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "……ふっ。",
-  "en": "",
+  "en": "...Fwoo.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:14",
@@ -199,10 +199,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃん？……もう、寝ちゃったの？",
-  "en": "",
+  "en": "Big brother? ...Are you asleep already?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:16",
@@ -211,10 +211,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃん……ずっと、大好きだよ。",
-  "en": "",
+  "en": "Big brother... I'll always, always love you.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10830:17",
@@ -223,9 +223,9 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふふっ……おやすみ、お兄ちゃん……。",
-  "en": "",
+  "en": "Heehee... Good night, big brother...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

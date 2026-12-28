@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッド！　メルディ達から聞いたよ！[n]理由もなく殴りかかったらダメでしょ！",
-  "en": "",
+  "en": "Reid! Meredy and the others told me! You can't just hit people for no reason!",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88060:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "悪かったよ。ちょっと焦ってて……、[n]で、その便せんの中身、もう見ちゃったか？",
-  "en": "",
+  "en": "Sorry, I was kinda panickin'... So, uh, did you already look at that note?",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88060:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "……これが原因なんだね？",
-  "en": "",
+  "en": "...So this is what it's all about, huh?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88060:4",
@@ -54,9 +54,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あああああ！[n]見ないでくれぇぇぇ。",
-  "en": "",
+  "en": "Aaaaah! Don't look at iiit!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

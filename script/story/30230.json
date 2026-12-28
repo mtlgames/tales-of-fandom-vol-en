@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "サンクの部屋",
-  "en": "",
+  "en": "Sank's Room",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:1",
@@ -18,10 +18,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "やあ、プリムラ。[n]……おっとっと！[tab][tab][tab]",
-  "en": "",
+  "en": "Hey, Primula. ...Whoa, whoops!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]なにやってるの、サンク？[tab][tab]",
-  "en": "",
+  "en": "...What are you doing, Sank?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:3",
@@ -42,10 +42,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "いやあ、新しい発明品の[n]試験飛行をしようと思ってさ！[tab][tab]",
-  "en": "",
+  "en": "Oh, I was just about to take my new invention for a test flight!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "試験……飛行？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "A test... flight?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:5",
@@ -66,10 +66,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "風に乗って空を滑空する道具さ。[n]名づけて「バードフライヤー」！[tab][tab]",
-  "en": "",
+  "en": "It rides the wind and glides through the sky! I call it... the \"Bird Flyer\"!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:6",
@@ -78,10 +78,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "計算上では、三〇〇ランゲは滑空できる[n]はずなんだよね！[tab][tab][tab]",
-  "en": "",
+  "en": "By my calculations, it should be able to glide for 300 ranges!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]飛び降りるの、話が終わってからにして。[tab]",
-  "en": "",
+  "en": "...Save the jumping until after we've talked.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ねえ、サンク。[n]キールのことなんだけど……。[tab][tab]",
-  "en": "",
+  "en": "Hey, Sank. It's about Keele...",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:9",
@@ -114,10 +114,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "ああ、例の事件か。ひどいもんだ。[n]君のことだ、もう動きだしてるんだろ？[tab]",
-  "en": "",
+  "en": "Ah, that case. It's awful. Knowing you, you're already on the move, right?",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ウン。[n]なんとかしたいと思ってはいるんだけど。[tab]",
-  "en": "",
+  "en": "Yeah. I do want to do something about it, but...",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:11",
@@ -138,10 +138,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "これを使ってくれ。[tab][tab][tab]",
-  "en": "",
+  "en": "Here, use this.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "これは……？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What's this...?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:13",
@@ -162,10 +162,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "僕が開発した秘密兵器さ。[tab][tab]",
-  "en": "",
+  "en": "A secret weapon I developed.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:14",
@@ -174,10 +174,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "パッと見た感じ、何の変哲も無い[n]学士用の携帯時計に見えるけど。[tab][tab]",
-  "en": "",
+  "en": "At first glance, it looks like any old scholar's pocket watch, right?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:15",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ。[n]クレーメルケージがついてる……？[tab]",
-  "en": "",
+  "en": "Oh. There's a Craymel Cage on it...?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:16",
@@ -198,10 +198,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "いいところに目をつけたね！[tab][tab]",
-  "en": "",
+  "en": "You've got a sharp eye!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:17",
@@ -210,10 +210,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "風晶霊の力を借りて、これを持つ者同士[n]の遠隔会話を可能にするんだ。[tab][tab]",
-  "en": "",
+  "en": "With the Wind Craymels' help, people who carry one can talk over a distance.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:18",
@@ -222,10 +222,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "名づけて、「クレーメルトーク」！[tab]",
-  "en": "",
+  "en": "I call it... the \"Craymel Talk\"!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:19",
@@ -234,10 +234,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "すごーい！　サンクってば天才！[tab][tab]",
-  "en": "",
+  "en": "Wooow! Sank, you're a genius!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:20",
@@ -246,10 +246,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "へへへ。まあ、残念ながらアンテナがある[n]この部屋の中でしか使えないし、[tab]",
-  "en": "",
+  "en": "Heheheh. Well, sadly it only works in this room, where the antenna is,",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:21",
@@ -258,10 +258,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "時々聞こえなくなったりもするし、[n]その……軽く爆発したりね、ウン。[tab]",
-  "en": "",
+  "en": "and sometimes it cuts out, and, well... it explodes a little, yeah.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:22",
@@ -270,10 +270,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "爆発～！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "It EXPLODES!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:23",
@@ -282,10 +282,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "時々だよ時々！　乱暴に扱うと、[n]ごくまれに煙が出たり。[tab][tab][tab]",
-  "en": "",
+  "en": "Only sometimes! Handle it roughly and, once in a blue moon, it smokes a bit.",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:24",
@@ -294,10 +294,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "安心してよ、[n]ちょっと火傷するくらいの爆発だから。[tab]",
-  "en": "",
+  "en": "Relax. The explosion's only strong enough to burn you a little.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:25",
@@ -306,10 +306,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……いらない。返す。[tab][tab][tab]",
-  "en": "",
+  "en": "...No, thanks. You can have it back.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:26",
@@ -318,10 +318,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "まあまあまあまあ！[tab][tab][tab]",
-  "en": "",
+  "en": "Now, now, now, now!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:27",
@@ -330,10 +330,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "これは試作第ニ号でね、一号機は[n]キールに渡してあるんだ。つまり――[tab]",
-  "en": "",
+  "en": "This is prototype number two, see. I gave number one to Keele. Which means--",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:28",
@@ -342,10 +342,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールと会話ができるってこと！？[tab][tab]",
-  "en": "",
+  "en": "I can talk to Keele!?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:29",
@@ -354,10 +354,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "ご名答！[tab][tab][tab]",
-  "en": "",
+  "en": "Bingo!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:30",
@@ -366,10 +366,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "貸して貸して！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Gimme, gimme!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:31",
@@ -378,10 +378,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よーし、[n]さっそくキールに連絡してみよっと！[tab]",
-  "en": "",
+  "en": "All right, I'm calling up Keele right now!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:32",
@@ -390,10 +390,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:33",
@@ -402,10 +402,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……誰だ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Who is this?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:34",
@@ -414,10 +414,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "やっほー！[n]私だよ。プリムラだよ！[tab][tab][tab]",
-  "en": "",
+  "en": "Yoo-hoo! It's me. Primula!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:35",
@@ -426,10 +426,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "プリムラ！？　いったいどうして――[tab]",
-  "en": "",
+  "en": "Primula!? How on earth did you--",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:36",
@@ -438,10 +438,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "細かい話はあとあと！[tab][tab][tab]",
-  "en": "",
+  "en": "I'll fill you in on the details later!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:37",
@@ -450,10 +450,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたがなんて言おうと、私、[n]事件を調べることにしたから！[tab][tab]",
-  "en": "",
+  "en": "No matter what you say, I've decided to investigate this case!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:38",
@@ -462,10 +462,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "よせ！[n]この事件はおそらく――[tab][tab][tab]",
-  "en": "",
+  "en": "Don't! This case is most likely the work of--",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:39",
@@ -474,10 +474,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「評議会」のしわざ、でしょ？[tab][tab]",
-  "en": "",
+  "en": "\"The Council,\" right?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:40",
@@ -486,10 +486,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:41",
@@ -498,10 +498,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "お礼はいらないわよ。[tab][tab][tab]",
-  "en": "",
+  "en": "No need to thank me.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:42",
@@ -510,10 +510,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『本来ならば謎でもなんでもない事柄が[n]重要視されているような状態が[tab][tab]",
-  "en": "",
+  "en": "\"When something that's no mystery at all is treated as important...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:43",
@@ -522,10 +522,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "不健全で、不愉快なだけだ』[tab][tab]",
-  "en": "",
+  "en": "...I find it unhealthy, and unpleasant. That's all.\"",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:44",
@@ -534,10 +534,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:45",
@@ -546,10 +546,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……ふん、勝手にしろ。[tab][tab][tab]",
-  "en": "",
+  "en": "...Hmph. Do as you like.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:46",
@@ -558,10 +558,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "了解！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Roger!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:47",
@@ -570,10 +570,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "何かあったら僕に連絡してくれ。[n]アドバイスができるかもしれない。[tab]",
-  "en": "",
+  "en": "If anything happens, contact me. I may be able to give you some advice.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:48",
@@ -582,10 +582,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ＯＫ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "OK!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30230:49",
@@ -594,9 +594,9 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "がんばってキールを助けてやってくれ！[tab]",
-  "en": "",
+  "en": "Good luck! Do what you can to save Keele!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -6,10 +6,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "　　　　　　「プリムラの一生」[n]　　　　　　　　　　完",
-  "en": "",
+  "en": "\"The Life of Primula\"[n]The End",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30120:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うわー！[n]こんなことで時間浪費してどうするのよ！[tab]",
-  "en": "",
+  "en": "Waaah! What am I doing, wasting time on stuff like this!",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30120:2",
@@ -30,9 +30,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "急いで町に出て情報収集よ！[tab][tab]",
-  "en": "",
+  "en": "I've gotta get out into town and gather information, and fast!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

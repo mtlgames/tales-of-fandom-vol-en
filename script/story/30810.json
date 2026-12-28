@@ -6,10 +6,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――どきなさいよ！[tab][tab][tab]",
-  "en": "",
+  "en": "--Get out of my way!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:1",
@@ -18,10 +18,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "帰りたまえ！",
-  "en": "",
+  "en": "Run along home, miss!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "アンタのせいで教授会が[n]終わっちゃって[tab][tab][tab][tab]",
-  "en": "",
+  "en": "If you hold me up until the faculty council is over",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールが有罪になったら、[n]一生恨んでやるからね！[tab][tab][tab]",
-  "en": "",
+  "en": "and Keele's found guilty, I'll hate you for the rest of my life!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:4",
@@ -54,10 +54,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "なんと言おうがダメ！[tab][tab][tab]",
-  "en": "",
+  "en": "Say what you like, no means no!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:5",
@@ -66,10 +66,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "教授会が終わるまで、[n]部屋には一歩も入れられん。[tab][tab]",
-  "en": "",
+  "en": "You're not setting one foot in that room until the faculty council is over.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "一瞬でいいから！[n]ねっ、ねっ、ねっ！？[tab][tab][tab]",
-  "en": "",
+  "en": "Just for a second! Please, please, pleeease!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:7",
@@ -90,10 +90,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "なんの騒ぎだ、バカモノが。[tab][tab]",
-  "en": "",
+  "en": "What is all this commotion, you fools?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:8",
@@ -102,10 +102,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "アルジェント教授。[n]申し訳ございません。[tab][tab][tab]",
-  "en": "",
+  "en": "Professor Argento. My sincerest apologies, sir.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うわー！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Waaah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "も、もしかして教授会、[n]もう終わっちゃったんですか！？[tab][tab]",
-  "en": "",
+  "en": "D-Don't tell me the faculty council's already over!?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:11",
@@ -138,10 +138,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "いや。最終審議の前に[n]休憩をとることになってな。[tab][tab]",
-  "en": "",
+  "en": "No. We decided to take a recess before the final deliberation.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よ、よかったぁ～～！[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, th-thank goooodness!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:13",
@@ -162,10 +162,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "一体どうしたというのだね？[tab][tab]",
-  "en": "",
+  "en": "Now, what in the world is the matter, young lady?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは無罪です！[n]証拠を手に入れました！[tab][tab][tab]",
-  "en": "",
+  "en": "Keele is innocent! I've got my hands on evidence!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:15",
@@ -186,10 +186,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "……なに？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...What?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "実は――[tab][tab][tab][tab]",
-  "en": "",
+  "en": "You see--",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――というわけで、[tab][tab][tab]",
-  "en": "",
+  "en": "--And so, that's the story.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "試験問題漏洩の陰には「評議会」という[n]犯罪組織が関わっているんです。[tab][tab]",
-  "en": "",
+  "en": "There's a crime ring called \"the Council\" behind the exam leak.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:19",
@@ -234,10 +234,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは罪を被せられただけなんです！[tab]",
-  "en": "",
+  "en": "Keele's just been framed!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:20",
@@ -246,10 +246,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ウムム。[tab][tab][tab]",
-  "en": "",
+  "en": "Hrmmm.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:21",
@@ -258,10 +258,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ここだけの話だが、[n]風晶霊学のディルソーネ教授が[tab][tab]",
-  "en": "",
+  "en": "Between ourselves, I hear that Professor Dilsone of the Wind Craymel department",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:22",
@@ -270,10 +270,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "怪しげな連中と付き合っているという[n]情報を耳にしていてな。[tab][tab][tab]",
-  "en": "",
+  "en": "has been keeping company with some rather suspicious characters.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:23",
@@ -282,10 +282,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "これは叡智の殿堂最大の危機だ！[tab][tab]",
-  "en": "",
+  "en": "This is the gravest crisis our hall of wisdom has ever faced!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:24",
@@ -294,10 +294,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "よくぞ調べてくれた、プリムラ君！[tab]",
-  "en": "",
+  "en": "You have done well to uncover this, Primula-kun!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:25",
@@ -306,10 +306,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは無罪放免ですよね！？[tab][tab]",
-  "en": "",
+  "en": "So Keele's cleared of all charges, right!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:26",
@@ -318,10 +318,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "ウム！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmph, indeed!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:27",
@@ -330,10 +330,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "その問題用紙があれば[n]当然そうなるだろうな。[tab][tab][tab]",
-  "en": "",
+  "en": "With that exam paper, that would naturally be the outcome.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:28",
@@ -342,10 +342,10 @@
   "actor": 1400,
   "speaker": "アルジェント",
   "jp": "少し預かっても構わないかな？[tab][tab]",
-  "en": "",
+  "en": "Would you mind if I held on to it for a little while?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:29",
@@ -354,10 +354,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ハイ！　お願いします！[tab][tab][tab]",
-  "en": "",
+  "en": "Yes, sir! Please do!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:30",
@@ -366,10 +366,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "――諸君、緊急事態だ。[n]休憩を終わりにして審議に戻るぞ！[tab]",
-  "en": "",
+  "en": "--Gentlemen, we have an emergency. Recess is over, back to deliberations!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30810:31",
@@ -378,9 +378,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……ふう。間一髪！[tab][tab][tab]",
-  "en": "",
+  "en": "...Phew. Just in the nick of time!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

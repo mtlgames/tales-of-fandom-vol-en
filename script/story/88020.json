@@ -18,10 +18,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "キール！[n]これくらいの紙、見なかったか？",
-  "en": "",
+  "en": "Keele! You seen a piece of paper about this big?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88020:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "これくらい、などとあいまいに聞かれても[n]ぼくには返答しかねるな。",
-  "en": "",
+  "en": "I can hardly answer a question as vague as \"about this big\".",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88020:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "おまえと遊んでる場合じゃねぇんだよ！",
-  "en": "",
+  "en": "I ain't got time to play around with ya!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88020:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "び、便せんのことか？",
-  "en": "",
+  "en": "D-do you mean that note?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88020:5",
@@ -66,9 +66,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ソレだよ！　返しやがれ！",
-  "en": "",
+  "en": "That's the one! Give it back!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キール・ツァイベルだな！？[tab][tab]",
-  "en": "",
+  "en": "You're Keele Zeibel, aren't you!?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30030:1",
@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あァ？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "What?",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30030:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "試験問題漏洩の件で話を聞かせてもらおう。",
-  "en": "",
+  "en": "We'd like to hear what you know about the exam leak.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30030:3",
@@ -42,9 +42,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "な、なんだって！？[tab][tab][tab]",
-  "en": "",
+  "en": "Wh-What did you say!?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

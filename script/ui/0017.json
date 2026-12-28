@@ -6,10 +6,10 @@
    76
   ],
   "jp": "入力する",
-  "en": "",
+  "en": "Enter",
   "max": 8,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/1@4",
@@ -18,10 +18,10 @@
    76
   ],
   "jp": "接続する",
-  "en": "",
+  "en": "Connect",
   "max": 8,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/2@4",
@@ -30,10 +30,10 @@
    76
   ],
   "jp": "接続しない",
-  "en": "",
+  "en": "Cancel",
   "max": 10,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/3@4",
@@ -42,10 +42,10 @@
    88
   ],
   "jp": "ｉモード接続",
-  "en": "",
+  "en": "i-mode Connection",
   "max": 12,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/4@4",
@@ -54,10 +54,10 @@
    100
   ],
   "jp": "ユーザーＩＤとパスワードを入力してくださ",
-  "en": "",
+  "en": "Enter your User ID and password to",
   "max": 40,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/5@4",
@@ -66,10 +66,10 @@
    88
   ],
   "jp": "い。",
-  "en": "",
+  "en": "connect.",
   "max": 4,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/6@4",
@@ -78,10 +78,10 @@
    112
   ],
   "jp": "まだユーザーＩＤをお持ちでない方は携帯電",
-  "en": "",
+  "en": "If you do not have a User ID yet, visit",
   "max": 40,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/7@4",
@@ -90,10 +90,10 @@
    124
   ],
   "jp": "話から以下のアドレスにアクセスして、ユー",
-  "en": "",
+  "en": "the address below on a mobile phone",
   "max": 40,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0017/0/8@4",
@@ -102,9 +102,9 @@
    136
   ],
   "jp": "ザー登録を行ってください。",
-  "en": "",
+  "en": "and register.",
   "max": 26,
   "box": "login",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "たっ、大変だ！[n]味マスター２号が敗れた！",
-  "en": "",
+  "en": "T-Terrible news! Taste Master No. 2 has been defeated!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20082:2",
@@ -30,10 +30,10 @@
   "actor": 3100,
   "speaker": "味マスター１号",
   "jp": "なんですって？　相手は？",
-  "en": "",
+  "en": "What did you say!? By whom?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20082:3",
@@ -54,10 +54,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "君のときと同じだ。[n]ラシュアンからやってきた、あの……。",
-  "en": "",
+  "en": "The same one who beat you. That girl who came from Rasheans, the...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20082:5",
@@ -66,10 +66,10 @@
   "actor": 3100,
   "speaker": "味マスター１号",
   "jp": "なんてこと！　またあの娘？[n]緑の悪魔が、またしても勝ったというの？",
-  "en": "",
+  "en": "Good heavens! That girl again? The Green Devil has won yet another match!?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20082:6",

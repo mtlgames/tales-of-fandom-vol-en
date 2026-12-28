@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85040:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "暑さでダメなら寒さでいくか……。",
-  "en": "",
+  "en": "If heat's no good, let's try cold...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85040:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "そーれ！",
-  "en": "",
+  "en": "There!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85040:4",
@@ -54,10 +54,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "白き御手にて、[n]清れつなる棺を下さん！",
-  "en": "",
+  "en": "By my white hands, I grant thee a casket pure and cold!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85040:5",
@@ -66,9 +66,9 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐはっ！",
-  "en": "",
+  "en": "Gwah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

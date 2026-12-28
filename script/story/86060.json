@@ -18,10 +18,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What now?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86060:2",
@@ -30,10 +30,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんの敵討ちです。",
-  "en": "",
+  "en": "I'm here to avenge my big brother!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86060:3",
@@ -42,10 +42,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "私が勝ったら戦利品をいただきますよ。",
-  "en": "",
+  "en": "If I win, I'll be taking the spoils.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86060:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "敵討ち？[n]……本当はアイスが欲しいだけだろ？",
-  "en": "",
+  "en": "Avenge him? ...You just want the ice cream, don't you?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86060:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……えへ。バレちゃいましたー？",
-  "en": "",
+  "en": "...Tee-hee. You saw right through me?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86060:6",
@@ -78,9 +78,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "どいつもこいつも！！[tab]",
-  "en": "",
+  "en": "Every last one of you!!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "フンフフンフン～♪[n]エッグベア香草焼きは火加減が命！[tab]",
-  "en": "",
+  "en": "Hm-hm-hmmm~ The secret to herb-roasted Egg Bear is all in the heat!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うりゃ！[n]うりゃうりゃうりゃ！[tab][tab][tab]",
-  "en": "",
+  "en": "Hiyah! Hiyah, hiyah, hiyah!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふう。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Phew.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "材料費結構高くついたけど、[n]ま、おめでたい出所祝いだもんね！[tab]",
-  "en": "",
+  "en": "The ingredients weren't cheap, but it's a party for getting out of jail!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あ……出所っていうのは変かな？[n]えへへ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh... is \"getting out of jail\" a weird way to put it? Eheheh.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ん？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hm?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "すみませーん。[n]キールさんからのお届けものですけど～。[tab]",
-  "en": "",
+  "en": "Excuse meee. Deliveryyy! It's from Keele-san.",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "アレレ？[n]クレーメルトークが……？[tab][tab]",
-  "en": "",
+  "en": "Huh? Is that the Craymel Talk...?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:9",
@@ -114,10 +114,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ドアを先に開ける[n]",
-  "en": "",
+  "en": "Open the door first[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:10",
@@ -126,10 +126,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレーメルトークに出る[n]",
-  "en": "",
+  "en": "Answer the Craymel Talk[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はいはいはいはい。[n]ちょっとお待ちくださいね～。[tab][tab]",
-  "en": "",
+  "en": "Coming, coming, coming! Just one moment, pleeease!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "お待たせしました……[n]きゃあっ！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Sorry to keep you waiting... Eeeek!?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:13",
@@ -162,10 +162,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はい。プリムラです。[tab][tab][tab]",
-  "en": "",
+  "en": "Hello. Primula speaking.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:14",
@@ -174,10 +174,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "――聞こえるか！　僕だ！[tab][tab]",
-  "en": "",
+  "en": "--Can you hear me!? It's me!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:15",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふわー。[n]サンクの部屋を離れると音が――[tab][tab]",
-  "en": "",
+  "en": "Whoa. When I'm away from Sank's room, the sound gets all--",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:16",
@@ -198,10 +198,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "捜査はどうなってるんだ！[n]もう教授会は終わってしまったぞ！[tab]",
-  "en": "",
+  "en": "What's going on with the investigation!? The faculty council's already over!",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "どうなってるもなにも、もう解決よ。[tab]",
-  "en": "",
+  "en": "What do you mean, what's going on? It's already solved.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それよりあなた、いまどこにいるの？[n]早くしないと料理が冷めちゃうよー。[tab]",
-  "en": "",
+  "en": "Never mind that, where are you right now? Hurry up, or dinner'll get cold!",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:19",
@@ -234,10 +234,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なにを言っているんだ！？[n]僕はまだ実験室に監禁されたままだ！[tab]",
-  "en": "",
+  "en": "What are you talking about!? I'm still locked up in the laboratory!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:20",
@@ -246,10 +246,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "えーっ！？　なんで！？[n]証拠の試験用紙、渡しておいたのに！[tab]",
-  "en": "",
+  "en": "Whaaat!? Why!? I handed over the exam paper as evidence!",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:21",
@@ -258,10 +258,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "渡した？　[n]誰に渡したんだ！？[tab][tab][tab]",
-  "en": "",
+  "en": "Handed it over? To whom!?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:22",
@@ -270,10 +270,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ア、アルジェント教授に……。[tab][tab]",
-  "en": "",
+  "en": "T-To Professor Argento...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:23",
@@ -282,10 +282,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "やられた！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "We've been had!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:24",
@@ -294,10 +294,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "証拠が教授会に渡っていないとなると[n]考えられるのはただひとつ！[tab][tab]",
-  "en": "",
+  "en": "If the faculty council never got the evidence, there's only one explanation!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:25",
@@ -306,10 +306,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "教授もきっとグルなんだ！[tab][tab]",
-  "en": "",
+  "en": "The professor must be in on it, too!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:26",
@@ -318,10 +318,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "えーーーーっ！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whaaaaat!?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:27",
@@ -330,10 +330,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "きゃーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Eeeeek!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30820:28",
@@ -342,9 +342,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "プリムラ！？[n]プリムラーーッ！[tab][tab][tab]",
-  "en": "",
+  "en": "Primula!? Primulaaa!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

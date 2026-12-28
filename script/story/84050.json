@@ -18,10 +18,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "クラース！　しっかりして！！",
-  "en": "",
+  "en": "Klarth! Hang in there!!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84050:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あの……僕……。",
-  "en": "",
+  "en": "Um... I...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84050:3",
@@ -42,10 +42,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "覚悟はいい？",
-  "en": "",
+  "en": "Are you prepared for this?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84050:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "勘弁してくださいよ。元はといえば……。",
-  "en": "",
+  "en": "Please, have mercy. If you think about how it started...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84050:5",
@@ -66,10 +66,10 @@
   "actor": 4200,
   "speaker": "ミラルド",
   "jp": "問答無用！[n]クラースの敵討ち！",
-  "en": "",
+  "en": "No excuses! This is for Klarth!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84050:6",
@@ -78,9 +78,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なんでそうなるんですか！？",
-  "en": "",
+  "en": "How did it come to this!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

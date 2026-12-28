@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "クラース、どこ行くの？[n]もうすぐ夕飯でしょ。",
-  "en": "",
+  "en": "Where ya goin', Klarth? It's almost dinnertime.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87020:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "わたしは抜きだ。[n]お前たちだけで済ませてくれ。",
-  "en": "",
+  "en": "Count me out. The rest of you go ahead without me.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87020:3",
@@ -42,10 +42,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "なにいってんの。[n]あんた、今日の当番でしょうが。",
-  "en": "",
+  "en": "What're you talking about? You're on dinner duty today, duh!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87020:4",
@@ -54,10 +54,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "さぼろうったって、そうはいかないわよ！",
-  "en": "",
+  "en": "If you think you're gonna skip out, you've got another think coming!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87020:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "いや、これには理由が……。",
-  "en": "",
+  "en": "No, there's a good reason for this...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87020:6",
@@ -78,9 +78,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "問答無用！",
-  "en": "",
+  "en": "No excuses!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "氷晶霊の山",
-  "en": "",
+  "en": "Mt. Celsius",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:1",
@@ -30,10 +30,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "聞いた話だと、この雪山の山頂に、[n]究極のトマトがあるらしいけど……。",
-  "en": "",
+  "en": "From what I heard, the ultimate tomato's at the top of this snowy mountain...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:3",
@@ -42,10 +42,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "この気候で育つのか？[n]常識では考えがたい。さすが異世界だな。",
-  "en": "",
+  "en": "Would one grow in such cold? It defies reason. Truly, this is another world.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あっ。",
-  "en": "",
+  "en": "Ah!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "味マスターさん？",
-  "en": "",
+  "en": "Taste Master-san?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:6",
@@ -102,10 +102,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ま、またお会いしましたね。",
-  "en": "",
+  "en": "S-So we meet again.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:9",
@@ -114,10 +114,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そ、そうね。",
-  "en": "",
+  "en": "Y-Yes, so we do.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "こ、この山に何かご用でも？",
-  "en": "",
+  "en": "D-Do you have some business on this mountain?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "え、ええ。[n]大したことじゃないんだけど……。",
-  "en": "",
+  "en": "W-Well, yes. It's nothing very important, but...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:12",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "も、もしかして……。",
-  "en": "",
+  "en": "Y-You don't mean...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:14",
@@ -174,10 +174,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あ、あなたの目的も……。",
-  "en": "",
+  "en": "A-Are you here for the...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:15",
@@ -186,10 +186,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "……トマト？",
-  "en": "",
+  "en": "...Tomatoes?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:16",
@@ -198,10 +198,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "…………ぷっ、",
-  "en": "",
+  "en": "......Pfft!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:17",
@@ -210,10 +210,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あははは！",
-  "en": "",
+  "en": "Ahahaha!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:18",
@@ -222,10 +222,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "まさか、同じ食材に目をつけるとはね。",
-  "en": "",
+  "en": "Who'd have thought we'd go after the very same ingredient?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:19",
@@ -234,10 +234,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わたしも驚きました。",
-  "en": "",
+  "en": "I'm surprised, too.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:20",
@@ -246,10 +246,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "さすが、味マスターさんですね！",
-  "en": "",
+  "en": "You really are something, Taste Master-san!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:21",
@@ -258,10 +258,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ふゆトマトはわたしだけの、[n]秘密兵器にしようと思ってたけど……。",
-  "en": "",
+  "en": "I was going to keep the Winter Tomatoes as my own secret weapon, but...",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:22",
@@ -270,10 +270,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "こうなったらとことん、[n]フェアにいきましょう！　こっちです！",
-  "en": "",
+  "en": "In that case, let's make this fair all the way! It's over here!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:23",
@@ -306,10 +306,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "セルシウス～。",
-  "en": "",
+  "en": "Celsius! Yoo-hooo!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:26",
@@ -318,10 +318,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "なに？",
-  "en": "",
+  "en": "What is it?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:27",
@@ -330,10 +330,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あなたのトマト、[n]この人の分ももらっていい？",
-  "en": "",
+  "en": "Could I get some of your tomatoes for her, too?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:28",
@@ -342,10 +342,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あれは、精霊の一種だ。",
-  "en": "",
+  "en": "That is a kind of spirit.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:29",
@@ -354,10 +354,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "え？　ということは、[n]あの人がディムロスを直せるの？",
-  "en": "",
+  "en": "Huh? You mean she can fix you, Dymlos?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:30",
@@ -366,10 +366,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "わたしは観賞用として、[n]ふゆトマトを育てているのに。",
-  "en": "",
+  "en": "I grow my Winter Tomatoes for display.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:31",
@@ -378,10 +378,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "美をめでるどころか、食すなんて。",
-  "en": "",
+  "en": "And you would eat them, rather than admire their beauty.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:32",
@@ -390,10 +390,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "人間の感覚は、わからないわね。",
-  "en": "",
+  "en": "I do not understand how humans think.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:33",
@@ -402,10 +402,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あはは……。",
-  "en": "",
+  "en": "Ahaha...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:34",
@@ -414,10 +414,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "まあいいわ。[n]好きなだけ、持っていきなさい。",
-  "en": "",
+  "en": "Oh, very well. Take as many as you like.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:35",
@@ -426,10 +426,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ありがと！[n]よかったですね、味マスターさん！",
-  "en": "",
+  "en": "Thanks! Isn't that great, Taste Master-san?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:36",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あ、はい。",
-  "en": "",
+  "en": "Oh, yes.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:37",
@@ -450,10 +450,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "どうも。",
-  "en": "",
+  "en": "Thank you.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:38",
@@ -486,10 +486,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "それじゃ、帰りましょうか。",
-  "en": "",
+  "en": "Well, shall we head back?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:41",
@@ -498,10 +498,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "そこのあなた。",
-  "en": "",
+  "en": "You, there.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:42",
@@ -510,10 +510,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしですか？",
-  "en": "",
+  "en": "Do you mean me?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:43",
@@ -522,10 +522,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "そう。[n]あなた、面白いものを持っているわね。",
-  "en": "",
+  "en": "Yes. That is an interesting thing you carry.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:44",
@@ -534,10 +534,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "お初にお目にかかります。[n]偉大なる氷の精霊よ。",
-  "en": "",
+  "en": "It is an honor to meet you for the first time, O great spirit of ice.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:45",
@@ -546,10 +546,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "晶霊よ。この世界では、[n]我らはそう呼ばれている。",
-  "en": "",
+  "en": "Craymel. That is what we are called in this world.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:46",
@@ -558,10 +558,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "失礼いたしました、晶霊よ。[n]質問をひとつ、よろしいでしょうか？",
-  "en": "",
+  "en": "Forgive me, O Craymel. Might I be permitted to ask one question?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:47",
@@ -570,10 +570,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "許します。",
-  "en": "",
+  "en": "You may.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:48",
@@ -582,10 +582,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "私は自分の身を再生する術を求め、[n]異世界よりやってまいりました。",
-  "en": "",
+  "en": "I have come from another world, seeking the means to restore my body.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:49",
@@ -594,10 +594,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "この地のどこかに、[n]私の探す金属があるはずなのです。",
-  "en": "",
+  "en": "Somewhere in this land, there should be the metal for which I search.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:50",
@@ -606,10 +606,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ご存知であれば、[n]どうか教えていただきたい。",
-  "en": "",
+  "en": "If you know of it, I beg you to tell me.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:51",
@@ -630,10 +630,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "ここより対面にあるところ。[n]レグルスの丘と呼ばれる場所へ行きなさい。",
-  "en": "",
+  "en": "Go to the land that lies opposite this one, to the place called Regulus Knoll.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:53",
@@ -642,10 +642,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "詳しくは、そこのファラに聞くといい。[n]そこに、あなたの求めるものがあります。",
-  "en": "",
+  "en": "For details, ask Farah here. You will find what you seek in that place.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:54",
@@ -654,10 +654,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "レグルスの丘ですね。わかりました。[n]感謝いたします。",
-  "en": "",
+  "en": "Regulus Knoll. I understand. You have my gratitude.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:55",
@@ -666,10 +666,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "だが、たとえ金属を手に入れたとしても、[n]この世界で剣に加工することはできません。",
-  "en": "",
+  "en": "Yet even with the metal in hand, no one in this world can work it into a sword.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:56",
@@ -678,10 +678,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "あなたはさらに、[n]別の世界をおとなう必要があります。",
-  "en": "",
+  "en": "You must journey to yet another world.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:57",
@@ -690,10 +690,10 @@
   "actor": 5300,
   "speaker": "セルシウス",
   "jp": "旅の終えんは、[n]すぐには訪れないと知りなさい。",
-  "en": "",
+  "en": "Know that the end of your journey will not come swiftly.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:58",
@@ -702,10 +702,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ご助言、しかと心に刻みます。[n]氷の晶霊よ。",
-  "en": "",
+  "en": "I shall engrave your counsel upon my heart, O Craymel of ice.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:59",
@@ -738,10 +738,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ふゆトマトが手に入って、よかったですね！",
-  "en": "",
+  "en": "I'm so glad you got your Winter Tomatoes!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:62",
@@ -750,10 +750,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなたのおかげよ。ありがと。",
-  "en": "",
+  "en": "It's all thanks to you. I appreciate it.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:63",
@@ -762,10 +762,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "これでまったく同じ材料を使って、[n]勝負することになりますね。",
-  "en": "",
+  "en": "So now we'll be competing with the exact same ingredients.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:64",
@@ -774,10 +774,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ええ。あとは純粋に、[n]お互いの技を競い合うのみ。",
-  "en": "",
+  "en": "Yes. From here on, it's purely a contest of skill against skill.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:65",
@@ -786,10 +786,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わたし、負けませんよ。",
-  "en": "",
+  "en": "I'm not going to lose, you know.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:66",
@@ -798,10 +798,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "こちらこそ。",
-  "en": "",
+  "en": "Neither am I.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:67",
@@ -810,10 +810,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "全力でお相手させていただくわ。",
-  "en": "",
+  "en": "I'll be giving you everything I've got.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:68",
@@ -822,10 +822,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "スポ根やるのは勝手だけどよ……。[n]何もここじゃなくてもいいだろ？",
-  "en": "",
+  "en": "Do your big sports drama if ya want... but does it gotta be here?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:69",
@@ -834,10 +834,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "見ろ。[n]すっかりキールが凍っちまったぞ。",
-  "en": "",
+  "en": "Look. Keele's gone and frozen solid.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20110:70",

@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリア",
-  "en": "",
+  "en": "Cafeteria",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ぷはー！　満腹満腹～！[tab][tab][tab]",
-  "en": "",
+  "en": "Pwaaah! I'm so, so stuffed!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:2",
@@ -43,10 +43,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君は本当によく食べるなあ。[tab][tab]",
-  "en": "",
+  "en": "You really do love to eat, don't you?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたが少食過ぎるの！[n]好き嫌いいってると大きくなれないよ！[tab]",
-  "en": "",
+  "en": "You just don't eat enough! If you're that picky, you'll never grow big!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:4",
@@ -67,10 +67,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ふふふ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Heh heh heh.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:5",
@@ -79,10 +79,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕と結婚する人は料理のしがいがあって[n]退屈しないんじゃないかな。[tab][tab]",
-  "en": "",
+  "en": "Cooking for me will be such a challenge, my future wife will never be bored.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたみたいな変人、[n]だれもお婿にもらってくれないよ！[tab]",
-  "en": "",
+  "en": "Nobody's ever gonna take an oddball like you for a husband!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:7",
@@ -103,10 +103,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[tab]",
-  "en": "",
+  "en": "...",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:8",
@@ -115,10 +115,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君は……どうなんだい？[tab][tab][tab]",
-  "en": "",
+  "en": "What about... you?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:9",
@@ -127,10 +127,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……えっ！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Huh!?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "町の中で情報収集[n]",
-  "en": "",
+  "en": "Gather information in town[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30080:11",
@@ -151,9 +151,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "さらにもう少し現実逃避[n]",
-  "en": "",
+  "en": "Escape reality even further[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

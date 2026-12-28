@@ -18,10 +18,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "これが『古代ドワーフ語研究序説』。[n]間違いない、本物だ。",
-  "en": "",
+  "en": "\"Introduction to Ancient Dwarven\". No doubt about it, it's the real thing.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "……悪いな、すずちゃん。",
-  "en": "",
+  "en": "...Sorry about this, Suzu-chan.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:3",
@@ -42,10 +42,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "いえ、よく見たらその本は、[n]おじいさまのほしいのとは別物でした。",
-  "en": "",
+  "en": "Do not be. On closer inspection, it is not the book my grandfather wants.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "そ、そうか。",
-  "en": "",
+  "en": "I-is that so?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:5",
@@ -66,10 +66,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "おや、本から何か落ちましたよ。[n]しおり……？",
-  "en": "",
+  "en": "Oh. Something fell out of the book. A bookmark...?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:6",
@@ -78,10 +78,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おっと……。",
-  "en": "",
+  "en": "Whoops...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:7",
@@ -90,10 +90,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "すずちゃん、帰ろう。",
-  "en": "",
+  "en": "Suzu-chan, let's go home.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:8",
@@ -102,10 +102,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "本は買わないのですか？",
-  "en": "",
+  "en": "Are you not buying the book?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:9",
@@ -114,10 +114,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ああ。必要なくなった。",
-  "en": "",
+  "en": "No. I don't need it anymore.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87070:10",
@@ -126,9 +126,9 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "もういい。もういいんだ。",
-  "en": "",
+  "en": "It's all right. It's all right now.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

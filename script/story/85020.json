@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85020:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "それじゃ、いっくわよ～。",
-  "en": "",
+  "en": "All right, here we gooo.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85020:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "えいっ！",
-  "en": "",
+  "en": "Hi-yah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85020:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "あ～さだよ～、おっきるがいいな～！",
-  "en": "",
+  "en": "It mooorning! Wake uuup, okaaay~?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85020:5",
@@ -66,10 +66,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "クィッキー[n]ク、ク、ク、クィッキー！",
-  "en": "",
+  "en": "Quickie! Qui-qui-qui-quickie!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85020:6",
@@ -78,9 +78,9 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "んが？",
-  "en": "",
+  "en": "Ngah?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

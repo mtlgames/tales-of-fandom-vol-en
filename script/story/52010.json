@@ -18,10 +18,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "クィッキーはそもそも実験動物らしいな。",
-  "en": "",
+  "en": "I hear Quickie was originally a lab animal.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:2",
@@ -30,10 +30,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（んだよぅ）",
-  "en": "",
+  "en": "(What's it to ya?)",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "はいな。",
-  "en": "",
+  "en": "You bet!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ふつうポットラビッチヌスは[n]実験に使われるよ。",
-  "en": "",
+  "en": "Potrabbitus normally used in experiments.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:5",
@@ -66,10 +66,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "でもたまに……レッドソディかけて[n]食べる珍味愛好家もいるけどな。",
-  "en": "",
+  "en": "But sometimes... gourmets put Red Satay on and eat as rare treat.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:6",
@@ -78,10 +78,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ほう……珍味？",
-  "en": "",
+  "en": "Oh...? A rare treat?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:7",
@@ -90,10 +90,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（ひぇーーーっ。そんな目でみないで！）",
-  "en": "",
+  "en": "(Eeeek! Don't look at me like that!)",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:8",
@@ -102,10 +102,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "あ、あのな！　レイス！[n]だけどクィッキーはきっとマズイよ！",
-  "en": "",
+  "en": "U-Um! Ras! But Quickie must taste very bad!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:9",
@@ -114,10 +114,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "爪も伸びっぱなしだし、[n]耳の後ろが汚れてるしな。",
-  "en": "",
+  "en": "Claws all long, and behind ears is dirty.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:10",
@@ -126,10 +126,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（あ、そんなことまでバラさないで！）",
-  "en": "",
+  "en": "(Hey, don't tell him stuff like that!)",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:11",
@@ -138,10 +138,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "あと！　よくオナラもするよー。",
-  "en": "",
+  "en": "Also! Quickie fart a lot.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:12",
@@ -150,10 +150,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "コレがとっても信じられないほど",
-  "en": "",
+  "en": "Is so very, very unbelievable...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:13",
@@ -162,10 +162,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "臭いな！",
-  "en": "",
+  "en": "Stinky!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:14",
@@ -174,10 +174,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（むごい！）",
-  "en": "",
+  "en": "(How cruel!)",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "52010:15",
@@ -186,9 +186,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……クィッキーが泣いてるぞ。",
-  "en": "",
+  "en": "...Quickie is crying.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

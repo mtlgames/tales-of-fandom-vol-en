@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリア",
-  "en": "",
+  "en": "Cafeteria",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:1",
@@ -18,10 +18,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "「評議会」……。[n]なんか聞いたことあるような気が。[tab]",
-  "en": "",
+  "en": "\"The Council\"... I feel like I've heard that somewhere.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:2",
@@ -30,10 +30,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "う～ん……。[n]思い出せないなあ、ゴメン！[tab][tab]",
-  "en": "",
+  "en": "Hmmm... Nope, can't remember. Sorry!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリア",
-  "en": "",
+  "en": "Cafeteria",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:4",
@@ -54,10 +54,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "思い出したわ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I remember now!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:5",
@@ -66,10 +66,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "そういえばこの前、町の中で[n]喧嘩があったとき、柄の悪いほうが",
-  "en": "",
+  "en": "There was a fight in town the other day, and the shady-looking guy went,",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:6",
@@ -78,10 +78,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "俺とやるってことは「評議会」とやるって[n]事だ。覚悟はできてるんだろうな！って。",
-  "en": "",
+  "en": "\"Mess with me and you mess with 'the Council'! Hope you're ready for that!\"",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "その男、名前はわからない！？[tab][tab]",
-  "en": "",
+  "en": "That man, do you know his name!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:8",
@@ -102,10 +102,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "風晶霊学科の生徒よ。[n]え～と……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "He's a student in the Wind Craymel department. Ummm...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:9",
@@ -114,10 +114,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "たしかジャッジだかジャッドだか[n]そんな名前だったような気がする。[tab]",
-  "en": "",
+  "en": "I think it was Jag or Jad or something like that.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Thank you!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:11",
@@ -138,10 +138,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリア",
-  "en": "",
+  "en": "Cafeteria",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:12",
@@ -150,10 +150,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "う～ん、う～ん。[n]誰かがその名前、言ってたような。[tab]",
-  "en": "",
+  "en": "Hmmm, hmmm. I feel like somebody was saying that name.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30170:13",
@@ -162,9 +162,9 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "もうちょっとあとで来てくれる？[tab][tab]",
-  "en": "",
+  "en": "Could you come back a bit later?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

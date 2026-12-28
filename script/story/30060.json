@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミンツ大学前",
-  "en": "",
+  "en": "Outside Mintche University",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30060:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ひどいよ。[n]せっかく心配してあげたのにさ。[tab][tab]",
-  "en": "",
+  "en": "That was so mean. And here I was, all worried about him, too.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30060:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "*sigh*",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30060:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「あのとき」からもう一年経つのに、[n]キール、全然心開いてくれない。[tab][tab]",
-  "en": "",
+  "en": "It's been a whole year since \"that day,\" and Keele still won't open up to me.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30060:4",
@@ -54,9 +54,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私、嫌われてるのかな……。[tab][tab]",
-  "en": "",
+  "en": "Does he... hate me?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

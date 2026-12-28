@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "いやっほー！[n]飛んだ飛んだ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Yahoooo! I'm flying, I'm flying!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30851:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "私、空を飛んでるんだー！[tab][tab]",
-  "en": "",
+  "en": "I'm really flying through the sky!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30851:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "よーし、行くぞー！[n]目標、レイゼン卿の館の中枢部！[tab][tab]",
-  "en": "",
+  "en": "All right, here I gooo! Target: the heart of Lord Leizen's manor!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30851:4",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うりゃうりゃうりゃうりゃー！[tab][tab]",
-  "en": "",
+  "en": "Hiyah-yah-yah-yaaah!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30851:5",

@@ -1,0 +1,48 @@
+# Gallery 1: entries 1367-1384 (1374 is in gallery0). Method as gfx/gallery0.tsv.
+# UNSURE 1372: the metal is read as copper; the character could also be steel
+1372	248,160,44,20	note	Copper	clear=paper size=13
+1372	151,270,35,17	note	Leather	clear=paper size=12 min=0.75
+1372	390,91,72,32	note	Woven|wool yarn	clear=paper size=13
+1372	415,157,54,28	note	Beads and|glass tubes	clear=paper size=12
+# UNSURE 1373: the small note by the arrow is barely legible, read as "push"
+1373	208,273,32,13	note	Push	clear=paper size=12
+# UNSURE 1373: the note by the second tip sketch is barely legible; meaning taken from context
+1373	214,325,56,36	note	The inside|comes out|with it	clear=paper size=11
+# UNSURE 1373: the note by the pendant sketch is barely legible; meaning taken from context
+1373	378,232,50,55	note	Keep a|memento|inside, as|a treasure?	clear=paper size=11
+1373	477,329,64,45	note	Floats in two|liquids of|different density	clear=paper size=11
+1375	150,346,88,45	note	Orz|Earring	clear=paper size=22
+# the circled numbers of the original are too small to keep their places; typed as 1. 2. 3.
+1376	177,398,158,45	note	1. After startup, ENG particles|come off the generator fins|on the Craymel Cage legs (like|the Van Eltia's ENG ducts).	clear=paper size=11 min=0.75 align=l
+1376	335,397,159,32	note	2. After rising, the legs unfold at a set|height. Light from the thigh lenses|interferes at 3 points; space-time wavers.	clear=paper size=11 min=0.75 align=l
+1376	335,430,159,13	note	3. Maybe detach the legs on landing?	clear=paper size=11 align=l
+1377	336,137,152,30	note	To better withstand vertical G-loads,|the seat is angled by default.	clear=paper size=12 align=l
+1377	428,265,65,15	note	Protective suit	clear=paper size=12 align=l
+1377	428,285,65,17	note	Overkill (lol)?	clear=paper size=12 align=l
+# the old underline (row 238) goes with the lettering and is redrawn by the rect below it
+1378	374,224,144,16	note		clear=paper
+1378	374,224,144,14	note	Meredy's Magic Item	clear=none size=14
+1378	376,238,140,1	note		clear=#202020
+1378	160,408,134,36	note	To join it to a Craymel Cage,|Meredy and Keele each|take the cap off one end.	clear=paper size=11 align=l
+1378	378,418,108,14	note	Folds up for carrying	clear=paper size=12
+# UNSURE 1379: the first word of the note is read as シリンジ (syringe); the small type is blurred
+1379	284,192,150,42	note	For the syringe: inject Keele's|Craymels, remove the Cage and|twirl it. Like a baton twirler?	clear=paper size=12 align=l
+1379	346,242,148,16	note	The light parasol forms just ahead.	clear=paper size=12 align=l
+1380	240,264,127,24	note	Quickie Proposal 1	clear=left size=18 fill=#ffffff
+1381	111,244,84,40	note	At rest, it may|even stand on|its tail.	clear=paper size=12
+1381	202,218,108,62	note	Strong front legs|(well, the hind legs|have withered), so|it's great at tail-|balanced handstands.|Also a threat pose.	clear=paper size=11
+1381	468,194,88,28	note	Doubles as|a scarf.	clear=paper size=12
+1381	522,351,100,28	note	Or guarding|with its tail.	clear=paper size=12
+1382	518,200,92,32	note	Well, Meredy is|just a stand-in here.	clear=paper size=12
+# the two arrows are redrawn as 1px lines beside the notes
+1382	156,236,128,26	note		clear=paper
+1382	174,262,82,15	note		clear=paper
+1382	177,224,103,34	note	When running or|pouncing, its tail|is a third leg.	clear=none size=11 align=l
+1382	164,235,10,1	note		clear=#404040
+1382	165,234,2,1	note		clear=#404040
+1382	165,236,2,1	note		clear=#404040
+1382	187,262,68,36	note	Normally it|patters on just|its front legs.	clear=none size=11 align=l valign=t
+1382	181,265,1,9	note		clear=#404040
+1382	180,266,3,1	note		clear=#404040
+1382	272,432,86,17	note	This is nice too.	clear=paper size=13 fill=#205870
+1384	78,322,144,24	note	Quickie Proposal 2	clear=left size=18 fill=#ffffff

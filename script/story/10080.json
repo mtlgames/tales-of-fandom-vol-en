@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]現在",
-  "en": "",
+  "en": "Burklight House[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:2",
@@ -43,10 +43,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "そういやあ、あったなあ……そんなこと。",
-  "en": "",
+  "en": "Oh yeah, that did happen, didn't it... All that stuff.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:3",
@@ -55,10 +55,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……うん。",
-  "en": "",
+  "en": "...Yeah.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:4",
@@ -67,10 +67,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "でもよ、クレスといやあ、あれだよな？",
-  "en": "",
+  "en": "But when it comes to Cress, there's that other thing, right?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:5",
@@ -79,10 +79,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "え？　なに？",
-  "en": "",
+  "en": "Huh? What thing?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:6",
@@ -91,10 +91,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "おいおい、とぼけるなよ。ありゃあ、[n]確か、キルト作りの帰りだったっけ？",
-  "en": "",
+  "en": "Hey, hey, don't play dumb. You were on your way home from quiltin', right?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:7",
@@ -103,10 +103,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……アミィは見た！　衝撃の現場！",
-  "en": "",
+  "en": "...Ami saw it all! The shocking scene!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:8",
@@ -115,10 +115,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃんっ！",
-  "en": "",
+  "en": "Big brother!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:9",
@@ -127,10 +127,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "っと！[tab]待った待った、[n]枕、投げんのは禁止。な？",
-  "en": "",
+  "en": "Whoa! Hold it, hold it! No throwin' pillows. Okay?",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "知らないっ！",
-  "en": "",
+  "en": "I'm not listening!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:11",
@@ -151,10 +151,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うぷっ！",
-  "en": "",
+  "en": "Mmph!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10080:12",

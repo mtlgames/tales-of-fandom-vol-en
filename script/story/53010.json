@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "せいっ、はっ、飛燕連天脚！[tab][tab]",
-  "en": "",
+  "en": "Hiyah! Hah! Swallow Kick!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ファラのヤツ、まーた修行してるぜ。[tab]",
-  "en": "",
+  "en": "Farah's at it again with the trainin'.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:3",
@@ -42,10 +42,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ、ソレ邪魔じゃねぇのか？",
-  "en": "",
+  "en": "Oh! Ain't that in the way?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:4",
@@ -54,10 +54,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "ソレだよ。[n]そのあのばっさばっさしてる……。",
-  "en": "",
+  "en": "That, I say! That there flappy, floppy...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:5",
@@ -66,10 +66,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "スカートですね？[tab][tab][tab]",
-  "en": "",
+  "en": "Her skirt, you mean?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:6",
@@ -78,10 +78,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "そう、ソレ！",
-  "en": "",
+  "en": "Yeah, that!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:7",
@@ -90,10 +90,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "俺さまが短くしてやるぞぅ。[tab][tab]",
-  "en": "",
+  "en": "The great Max'll shorten it for ya!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:8",
@@ -102,10 +102,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ちょっと勝手なこと言わないで！",
-  "en": "",
+  "en": "Hey, don't go deciding that for me!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:9",
@@ -114,10 +114,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "脚出すなんて、恥ずかしいよ。",
-  "en": "",
+  "en": "I can't show my legs. It's embarrassing!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:10",
@@ -126,10 +126,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "んじゃ、ズボンにすりゃいいんじゃねぇか？[n]オレのおさがりやろっか？[tab][tab]",
-  "en": "",
+  "en": "Then why not wear pants? Want my hand-me-downs?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:11",
@@ -138,10 +138,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やだぁ！　ズボンなんか履いちゃったら[n]恥じらいなくしそう……。",
-  "en": "",
+  "en": "No way! If I wore pants, I feel like I'd lose all my modesty...",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:12",
@@ -150,10 +150,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あっ、ファラ！[n]左斜め後ろからキラービーが！[tab][tab]",
-  "en": "",
+  "en": "Whoa, Farah! Killer Bee, behind you to the left!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "さぁ、来い！",
-  "en": "",
+  "en": "All right, bring it on!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "散華猛襲脚ーーーー！！",
-  "en": "",
+  "en": "Flower Fury Kick!!!!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "53010:15",
@@ -186,9 +186,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……恥じらいがあったらアレは出来ないと思いますがね。",
-  "en": "",
+  "en": "...If she had any modesty, I doubt she could do that.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

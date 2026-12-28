@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "えーと、えーっと……どうしようかな？[tab]",
-  "en": "",
+  "en": "Um, ummm... What should I do?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "まだぁ？",
-  "en": "",
+  "en": "You done yet?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "え？　あの、もうちょっと……。",
-  "en": "",
+  "en": "Huh? Um, just a little longer...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ったく、何をそんなに悩んでんの？[n]ほら、これでいいじゃない。はい出して！[tab]",
-  "en": "",
+  "en": "Sheesh, what's so hard? Look, this one's fine. There, play it!",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あ、それは……。",
-  "en": "",
+  "en": "Oh, that one's...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:6",
@@ -78,10 +78,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "おっとぉ！　ルーティが[n]いきなりダブルのカードを出しましたぁ！[tab]",
-  "en": "",
+  "en": "Whoa! Rutee plays a Double card right off the bat, folks!",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:7",
@@ -90,10 +90,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ルーティさん……もったいないよ。",
-  "en": "",
+  "en": "Rutee-san... That's such a waste,",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:8",
@@ -102,10 +102,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ダブルカード出しちゃうなんて。[tab][tab]",
-  "en": "",
+  "en": "playing a Double card now.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "何よ？　ダブルカードって？[tab][tab]",
-  "en": "",
+  "en": "Huh? What's a Double card?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:10",
@@ -126,10 +126,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "……ダブルカードは同じ属性のカードを[n]もう１枚出したい時に使うんだ。[tab][tab]",
-  "en": "",
+  "en": "...You save a Double card for playing two cards of one element.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:11",
@@ -138,10 +138,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "むやみと出すのはもったいない……。",
-  "en": "",
+  "en": "It's a waste to just throw it out there...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:12",
@@ -150,10 +150,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "まあまあ、いいじゃない。[n]たかが遊びでしょ？[tab][tab][tab]",
-  "en": "",
+  "en": "There, there, who cares? It's only a game, right?",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:13",
@@ -162,10 +162,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "そーそー、遊びだよ！　[n]優勝商品には",
-  "en": "",
+  "en": "Yep, yep, just a game! But the winners do get",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:14",
@@ -174,10 +174,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "レンズ１００枚用意してあるけどね！[tab]",
-  "en": "",
+  "en": "a hundred Lenses, all ready and waiting!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:15",
@@ -186,10 +186,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ぬぁんですってぇ！？[tab][tab][tab]",
-  "en": "",
+  "en": "SAY WHAAAT!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:16",
@@ -198,10 +198,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ちょっとクレス！　本気でいくわよ！[tab]",
-  "en": "",
+  "en": "Hey, Cress! Time to get serious!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:17",
@@ -210,10 +210,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕はずっと本気だったけど……。",
-  "en": "",
+  "en": "I've been serious the whole time...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63020:18",
@@ -222,9 +222,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "クレスはミントのありがたさを[n]実感している模様でぇっす！[tab][tab]",
-  "en": "",
+  "en": "Looks like Cress is realizing just how good he has it with Mint, folks!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

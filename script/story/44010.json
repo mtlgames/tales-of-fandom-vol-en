@@ -18,10 +18,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "はぁー！　ここんとこ戦闘が[n]続いたからなんか疲れちゃった！[tab][tab]",
-  "en": "",
+  "en": "Haaah! It's been one fight after another. I'm beat!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:2",
@@ -30,10 +30,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "疲れた体には甘いものが良いそうです。[tab]",
-  "en": "",
+  "en": "They say sweet things are good for a tired body.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "じゃ、さっきの屋台に行かない？[n]手作りプリンが売ってたわよ♪[tab][tab]",
-  "en": "",
+  "en": "So how about that food stall? They had homemade pudding~",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あたし、プリンってわりと好き！[tab][tab]",
-  "en": "",
+  "en": "I kinda like pudding!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:5",
@@ -66,10 +66,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "私も好きですわ。[tab][tab][tab]",
-  "en": "",
+  "en": "I am fond of it, too.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "やっぱり！　美味しいよね！！[n]リオンもそう思うでしょ？[tab][tab]",
-  "en": "",
+  "en": "I knew it! It's so good, right!? Don't you think so, too, Leon?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:7",
@@ -90,10 +90,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "……思わん！　あんな甘ったるいモノ[n]子供の食い物だ。[tab][tab][tab]",
-  "en": "",
+  "en": "...I do not! That sickly sweet stuff is food for children.",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:8",
@@ -102,10 +102,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "自分だって子供じゃないの。[tab][tab]",
-  "en": "",
+  "en": "Look who's talking. You're a kid yourself.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:9",
@@ -114,10 +114,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "なんだと！　僕はプリンなんか[n]もう何年も口にしていない！！[tab][tab]",
-  "en": "",
+  "en": "What!? I haven't touched pudding in years!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:10",
@@ -126,10 +126,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "匂いをかいだだけで不愉快になる！[n]だいたいプリンを食うヤツにロクな――。",
-  "en": "",
+  "en": "The mere smell of it disgusts me! Anyone who eats pudding is a worthless--",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:11",
@@ -138,10 +138,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "はいはいはいはい。わかったわよ。[tab]",
-  "en": "",
+  "en": "Yeah, yeah, yeah. We get it.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "44010:12",
@@ -150,9 +150,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "では、プリン以外の何か甘いものを[n]探しましょうか。",
-  "en": "",
+  "en": "Then let us look for something sweet other than pudding.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

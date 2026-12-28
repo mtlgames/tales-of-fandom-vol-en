@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ふぅ……もう限界だ。僕の身が保たない。[n]そろそろチェスターに山を降りてもらおう。",
-  "en": "",
+  "en": "Phew... I can't take any more. It's time Chester came down from there.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84070:2",
@@ -30,10 +30,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスターのヤツ、どこで特訓してるんだ？",
-  "en": "",
+  "en": "Where on earth is Chester doing his training?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84070:3",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うぉーっ！",
-  "en": "",
+  "en": "Whoooaaa!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84070:5",
@@ -66,9 +66,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "こっちか？",
-  "en": "",
+  "en": "Over there?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -6,10 +6,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "くすん。ありがとう。[tab][tab][tab]",
-  "en": "",
+  "en": "*sniff* Thank you.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "このまま入学金が見つからなかったら、[n]私、どうすればいいかって……ぐすっ。[tab]",
-  "en": "",
+  "en": "If my admission fee hadn't turned up, I don't know what I'd have... *sob*",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "本当にありがとう！[n]このお礼はいつか必ず――[tab][tab]",
-  "en": "",
+  "en": "Thank you so, so much! I'll pay you back for this someday, I prom--",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "礼なんて必要ない。[tab][tab][tab]",
-  "en": "",
+  "en": "There's no need to thank me.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "偶然通りがかって、思いついたことを[n]指摘したまでだ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I just happened to be passing by, and pointed out what came to mind.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうかー！　私はてっきり、[n]お母さんが名前を書いたパンツを[tab][tab]",
-  "en": "",
+  "en": "Oh, is that it! And here I was sure it was because I saw that your mom",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私に見られたからだとばかり――[tab][tab]",
-  "en": "",
+  "en": "writes your name on your underpants--",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うわー！[tab]",
-  "en": "",
+  "en": "Waaah!",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "黙れっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Quiet!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:9",
@@ -114,10 +114,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "ん？[tab]パンツ？[tab]",
-  "en": "",
+  "en": "Huh? Underpants?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なんでもない！[tab]",
-  "en": "",
+  "en": "It's nothing!",
   "max": 15,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "その、パンを作ったら焦げて……。[tab]",
-  "en": "",
+  "en": "Uh, pans! I burned some pans...",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "あー……なんでもないんだ！[n]忘れてくれ、サンク！[tab][tab][tab]",
-  "en": "",
+  "en": "Ahh... It's nothing, really! Forget it, Sank!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "さ、さあて、帰って勉強でも――　",
-  "en": "",
+  "en": "W-Well then, I'd better go home and study--",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:14",
@@ -174,10 +174,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うわっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whoa!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いたたた……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ow, ow, ow...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ぷっ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Pfft!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "わ、笑うなっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "D-Don't laugh!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あははははは。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ahahahahaha.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:19",
@@ -234,10 +234,10 @@
   "actor": 1700,
   "speaker": "サンク",
   "jp": "はははははは。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hahahahahaha.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30061:20",

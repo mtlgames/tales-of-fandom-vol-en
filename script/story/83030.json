@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "フォッグ！",
-  "en": "",
+  "en": "Max!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "劇の役者が不足しているの。[n]手伝ってくれない？",
-  "en": "",
+  "en": "We're short of actors for a play. Won't you help us out?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:3",
@@ -42,10 +42,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ、主役だな？",
-  "en": "",
+  "en": "Oh, I'm the star, right?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "え……それは……どうかな？",
-  "en": "",
+  "en": "Huh...? Well... I don't know about that.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:5",
@@ -66,10 +66,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ？　アレだぞ、アレ。",
-  "en": "",
+  "en": "Oh? It's that, y'know, that.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:6",
@@ -78,10 +78,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "主役じゃなきゃやらんぞぅ。",
-  "en": "",
+  "en": "If I ain't the star, I ain't doin' it!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "無理言わないで！",
-  "en": "",
+  "en": "Don't ask for the impossible!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83030:8",
@@ -102,9 +102,9 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！　なぜ無理なんだぁ！",
-  "en": "",
+  "en": "Oh! And why's it impossible!?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

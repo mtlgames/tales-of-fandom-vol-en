@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "プリムラの部屋",
-  "en": "",
+  "en": "Primula's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30220:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ん？　ポストになにか入ってる……。[tab]",
-  "en": "",
+  "en": "Hm? There's something in my mailbox...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30220:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「学生寮居住者一覧表」。[tab][tab]",
-  "en": "",
+  "en": "\"Dorm Resident List.\"",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30220:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なにかの役に立つかもしれないな。[n]一応持ち歩いておこうかな！[tab][tab]",
-  "en": "",
+  "en": "This might come in handy. I'd better carry it with me, just in case!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30220:4",
@@ -54,9 +54,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ひとやすみするにはまだ早いわ。[tab][tab]",
-  "en": "",
+  "en": "It's too early to take a break.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

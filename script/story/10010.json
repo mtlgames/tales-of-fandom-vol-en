@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]現在",
-  "en": "",
+  "en": "Burklight House[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:2",
@@ -43,10 +43,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……アミィ、起きてたのか？",
-  "en": "",
+  "en": "...Ami, you still up?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:3",
@@ -55,10 +55,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あ、お兄ちゃん。",
-  "en": "",
+  "en": "Oh, big brother.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:4",
@@ -67,10 +67,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん……もう寝るよ。",
-  "en": "",
+  "en": "Yeah... I'm just going to bed.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:5",
@@ -79,10 +79,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "まだ作ってたのか？",
-  "en": "",
+  "en": "Still workin' on that thing?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:6",
@@ -91,10 +91,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレスの誕生日は明日だぞ。[n]間に合うのかよ？",
-  "en": "",
+  "en": "Cress's birthday is tomorrow, ya know. You gonna make it in time?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:7",
@@ -103,10 +103,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "大丈夫だよ。",
-  "en": "",
+  "en": "I'll be fine.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:8",
@@ -115,10 +115,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……お兄ちゃん、",
-  "en": "",
+  "en": "...Big brother,",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:9",
@@ -127,10 +127,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "明日、クレスさんと狩りに行くんでしょ？",
-  "en": "",
+  "en": "you're going hunting with Cress-san tomorrow, right?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:10",
@@ -139,10 +139,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "帰って来るまでには完成させるもん。",
-  "en": "",
+  "en": "I'll have it finished before you two get back.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:11",
@@ -163,10 +163,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "もう、５年も経ったんだね。",
-  "en": "",
+  "en": "It's been five whole years now, huh?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:13",
@@ -175,10 +175,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あ？",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:14",
@@ -187,10 +187,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたしとお兄ちゃんがトーティスに来て、[n]もう５年も経ったんだなーって。",
-  "en": "",
+  "en": "Since you and I came to Totus. I was just thinking, it's been five years.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:15",
@@ -199,10 +199,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "なんだよ、急に。",
-  "en": "",
+  "en": "Where'd that come from?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:16",
@@ -211,10 +211,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "大変だったけど、楽しかったなー、って。",
-  "en": "",
+  "en": "I was thinking how it was hard, but it was fun, too.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:17",
@@ -223,10 +223,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……お兄ちゃんには苦労させられました。",
-  "en": "",
+  "en": "...You've certainly been quite a handful, big brother.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:18",
@@ -235,10 +235,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おいおい、母さんみたいな口利くなよ。",
-  "en": "",
+  "en": "Hey, hey, don't go talkin' like Mom.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:19",
@@ -247,10 +247,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふふ……。",
-  "en": "",
+  "en": "Heehee...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:20",
@@ -259,10 +259,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ねえ、お兄ちゃん、あたしたち、[n]ここで大人になっていくんだよね？",
-  "en": "",
+  "en": "Say, big brother? You and I are going to grow up here, aren't we?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:21",
@@ -271,10 +271,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたし、ここが大好き。",
-  "en": "",
+  "en": "I love it here.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:22",
@@ -283,10 +283,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ユークリッドにはパパとママの思い出が[n]あるけど、この村の方が好き。",
-  "en": "",
+  "en": "I have memories of Papa and Mama in Euclid, but I like this village better.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:23",
@@ -295,10 +295,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたし、きっとここで結婚して、",
-  "en": "",
+  "en": "I just know I'll get married here,",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:24",
@@ -307,10 +307,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "たくさんの子供に囲まれて、",
-  "en": "",
+  "en": "and have lots and lots of children around me,",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:25",
@@ -319,10 +319,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "それで、幸せなおばあちゃんになるの。",
-  "en": "",
+  "en": "and then I'll be a happy old granny.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:26",
@@ -331,10 +331,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレスとか？",
-  "en": "",
+  "en": "What, with Cress?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:27",
@@ -343,10 +343,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "や、やだ……そんなの、わかんないよ。",
-  "en": "",
+  "en": "S-Stop it... How should I know?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:28",
@@ -355,10 +355,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あ、でもお兄ちゃんは、きっとずーっと[n]独身ね。素直さんじゃないから。",
-  "en": "",
+  "en": "But you'll stay single forever, big brother. You can't say what you feel.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:29",
@@ -367,10 +367,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "バーカ。",
-  "en": "",
+  "en": "Dummy.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:30",
@@ -379,10 +379,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "兄ちゃんはな、これでももてるんだぜ。",
-  "en": "",
+  "en": "I'll have ya know your big brother's popular with the girls.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:31",
@@ -391,10 +391,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "えー、嘘ばっかり。",
-  "en": "",
+  "en": "Ohhh, what a fib.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:32",
@@ -403,10 +403,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "タマネギが食べられなーいなんて、",
-  "en": "",
+  "en": "Someone who whines, \"I caaan't eat onions,\"",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:33",
@@ -415,10 +415,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "子供みたいなこと言ってる人のところにくる[n]お嫁さんなんかいませんよー。",
-  "en": "",
+  "en": "just like a little kid is never, ever going to find himself a bride!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:34",
@@ -427,10 +427,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "うるせえ！ お前！ 早く寝ろ！",
-  "en": "",
+  "en": "Shut up, you! Get to bed already!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:35",
@@ -439,10 +439,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "やん！",
-  "en": "",
+  "en": "Eek!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:36",
@@ -463,10 +463,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "はっ、はっ、はっ……。[n]まったく……。",
-  "en": "",
+  "en": "Huff, huff, huff... Sheesh...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:38",
@@ -475,10 +475,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ふふ……ねえ、お兄ちゃん、覚えてる？",
-  "en": "",
+  "en": "Heehee... Say, big brother, do you remember?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:39",
@@ -487,10 +487,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたしたちがこの村で暮らし始めた[n]日のこと。",
-  "en": "",
+  "en": "The day we first came to live in this village.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:40",
@@ -499,10 +499,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ん？　ああ、憶えてるよ。[n]春の……あったかい日だったよな。",
-  "en": "",
+  "en": "Hm? Yeah, I remember. It was spring... A nice, warm day, wasn't it?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:41",
@@ -511,10 +511,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん……あったかい日だったよ。",
-  "en": "",
+  "en": "Yeah... It was a nice, warm day.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10010:42",
@@ -523,9 +523,9 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "五年、か……。",
-  "en": "",
+  "en": "Five years, huh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

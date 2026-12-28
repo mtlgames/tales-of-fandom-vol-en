@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮",
-  "en": "",
+  "en": "Student Dorm",
   "max": 6,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:1",
@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "自分の部屋に行く[n]",
-  "en": "",
+  "en": "Go to my room[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "サンクの部屋に行く[n]",
-  "en": "",
+  "en": "Go to Sank's room[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮以外の場所に移動[n]",
-  "en": "",
+  "en": "Leave the student dorm[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうだ。キールの友達のサンクなら[n]なにか手伝ってくれるかもしれない！[tab]",
-  "en": "",
+  "en": "I know! Keele's friend Sank might help me out somehow!",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でも……。[n]サンクの部屋ってどこだっけ？[tab][tab]",
-  "en": "",
+  "en": "But... where was Sank's room, again?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:6",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "う～ん。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "誰がどこの部屋に住んでるのか、[n]リストみたいなものが無いとわからないな。",
-  "en": "",
+  "en": "I'll never know who lives where without some kind of list.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "サンクの部屋は……２０３号室ね。[tab]",
-  "en": "",
+  "en": "Sank's room is... number 203.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30210:10",
@@ -126,9 +126,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "サンクの部屋は……２０３号室ね。[tab]",
-  "en": "",
+  "en": "Sank's room is... number 203.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

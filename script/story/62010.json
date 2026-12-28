@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "すずさん[n]もう眠ってしまったのですか？[tab][tab]",
-  "en": "",
+  "en": "Suzu-san, are you asleep already?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62010:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "すぅすぅ……。",
-  "en": "",
+  "en": "Zzz... zzz...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62010:3",
@@ -42,10 +42,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……まったく。子供は困りますね。",
-  "en": "",
+  "en": "...Honestly. Children are such trouble.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62010:4",
@@ -54,10 +54,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "夜はこれからだというのに。[tab][tab]",
-  "en": "",
+  "en": "And the night has only just begun.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62010:5",
@@ -66,9 +66,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "……他の部屋はどうなってるんでしょう？[tab][tab]",
-  "en": "",
+  "en": "...I wonder what's going on in the other rooms?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

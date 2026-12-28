@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "どれ出そっか？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Which one should we play?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:2",
@@ -30,10 +30,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、勝手にしろ。",
-  "en": "",
+  "en": "Hmph. Do as you like.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あらら、ご機嫌ななめ？[tab][tab][tab]",
-  "en": "",
+  "en": "Uh-oh, are you in a bad mood?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "人を子供扱いするな！[tab][tab][tab]",
-  "en": "",
+  "en": "Don't treat me like a child!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ごめん、ごめん。[n][tab]で、どうしよっか？[tab][tab][tab]",
-  "en": "",
+  "en": "Sorry, sorry. So, what'll we do?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:6",
@@ -78,10 +78,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "だから！　おまえが決めろ。[tab][tab]",
-  "en": "",
+  "en": "I told you! You decide.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やだ！　せっかくふたりで組んでるんだし[n]相談しようよ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "No way! We're a team, so let's talk it over.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:8",
@@ -102,10 +102,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、単なる遊びだろ。くだらんな。",
-  "en": "",
+  "en": "Hmph. It's just a game. Ridiculous.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:9",
@@ -114,10 +114,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "遊びでも勝てたら嬉しいじゃない？[n]ね？　がんばろうよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Even if it's a game, winning feels good, right? Come on, let's try hard!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:10",
@@ -126,10 +126,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "……ふ、ふん……。",
-  "en": "",
+  "en": "...H-Hmph...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:11",
@@ -138,10 +138,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "プリズムのカードでも出せばいいだろ。[tab]",
-  "en": "",
+  "en": "Just play a Prism card or something.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:12",
@@ -150,10 +150,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わかった。じゃ、コレ出しまーす。[n]",
-  "en": "",
+  "en": "Got it. Okay, we'll play this!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "イケる、イケる！　ね？",
-  "en": "",
+  "en": "No problem, no problem! Right?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:14",
@@ -174,10 +174,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "あ、あぁ……。",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:15",
@@ -186,10 +186,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あらら？　意外とうまくいってんじゃん。[n]……ちぇっ、つまんないのぉ。[tab][tab]",
-  "en": "",
+  "en": "Huh? They're getting along pretty well. ...Pfft, how boring.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:16",
@@ -198,10 +198,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "大体リオンって、[n]マリアンとかファラとか",
-  "en": "",
+  "en": "I mean, look at Leon with Marian and Farah...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63040:17",
@@ -210,9 +210,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "母性本能まるだしのタイプに弱すぎだね！",
-  "en": "",
+  "en": "He's such a sucker for girls who mother him!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

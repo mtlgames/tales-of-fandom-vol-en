@@ -6,10 +6,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ほ、本気なのかい、プリムラ？[tab][tab]",
-  "en": "",
+  "en": "A-Are you serious about this, Primula?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:1",
@@ -18,10 +18,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "あなたが弱気になってどうするの！[tab]",
-  "en": "",
+  "en": "What good does it do if you get cold feet!?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:2",
@@ -30,10 +30,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "乙女の命を預けるんですから、[n]設計者がちゃんと責任持ちなさいよ！[tab]",
-  "en": "",
+  "en": "A maiden's trusting you with her life! You designed it, so take responsibility!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:3",
@@ -42,10 +42,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "とはいっても、[n]結局一回もテストしてないし。[tab][tab]",
-  "en": "",
+  "en": "Yeah, but the thing is, we've never tested it. Not even once.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:4",
@@ -54,10 +54,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ま、最後は運試しとなればですね、[n]家具セット当てた私の強運があるある！[tab]",
-  "en": "",
+  "en": "Hey, if it all comes down to luck, I've got tons! I won a furniture set!",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:5",
@@ -66,10 +66,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "……よぉし、いくよ……！[tab][tab]",
-  "en": "",
+  "en": "...Okay, here goes...!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:6",
@@ -78,10 +78,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "なぁ、子猫ちゃん。[n]こいつぁ一体……？[tab][tab][tab]",
-  "en": "",
+  "en": "Say, kitten. What in the world is this thing...?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30850:7",
@@ -90,9 +90,9 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "――「バード・フライヤー」！[tab][tab]",
-  "en": "",
+  "en": "--The \"Bird Flyer\"!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

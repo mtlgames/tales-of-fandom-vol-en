@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "はぁ～、食った、食った！",
-  "en": "",
+  "en": "Haaah, I'm stuffed, I'm stuffed!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "美味しかったですね。",
-  "en": "",
+  "en": "That was delicious.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:3",
@@ -42,10 +42,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "それなりに値段の張るものばかりだからな。",
-  "en": "",
+  "en": "Well, it was all fairly expensive fare.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ちょっと失礼。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "'Scuse us a sec.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:5",
@@ -66,10 +66,10 @@
   "actor": 5800,
   "speaker": "女性２",
   "jp": "会計お願いしますね。[tab][tab][tab]",
-  "en": "",
+  "en": "Here's your bill. Whenever you're ready.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:6",
@@ -78,10 +78,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ふむ、どれどれ……？[n]",
-  "en": "",
+  "en": "Hm, let's have a look...?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:7",
@@ -90,10 +90,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "う。",
-  "en": "",
+  "en": "Urk.",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どしたんだよ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What's wrong?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……うわ、高ぇ！[tab][tab][tab]",
-  "en": "",
+  "en": "...Whoa, that's steep!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "４人で割るといくらですか？[n]えぇと、えぇと……。",
-  "en": "",
+  "en": "What is it split four ways? Let's see, let's see...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:11",
@@ -138,10 +138,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ひとりにつき４１２３．３３３３……[n]ガルドだ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "That's 4123.3333... Gald apiece.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:12",
@@ -150,10 +150,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "暗算早いですね！[tab][tab][tab]",
-  "en": "",
+  "en": "You're quick at mental arithmetic!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:13",
@@ -162,10 +162,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "根っからの商人だからな。[tab][tab]",
-  "en": "",
+  "en": "That's 'cause he's a merchant to the core.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:14",
@@ -174,10 +174,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "んじゃ、みんな４１２０ガルドずつな。[tab]",
-  "en": "",
+  "en": "Okay, 4120 Gald each, everybody.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:15",
@@ -186,10 +186,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "違うぞ、リッド。[n]４１２３．３３３３……ガルドだ。[tab]",
-  "en": "",
+  "en": "Wrong, Reid. It's 4123.3333... Gald.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:16",
@@ -198,10 +198,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いいんだよ、端数は切り捨てで。[tab][tab]",
-  "en": "",
+  "en": "It's fine, just drop the extra.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:17",
@@ -210,10 +210,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "リッドさん、男らしいですね！[tab][tab]",
-  "en": "",
+  "en": "Reid-san, how manly of you!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:18",
@@ -222,10 +222,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "違うぞ、チャット。[n]私は何もケチで言ってるんじゃない。",
-  "en": "",
+  "en": "Wrong, Chat. I'm not saying this because I'm stingy.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:19",
@@ -234,10 +234,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "１ガルドに笑う者は１ガルドに泣くという[n]古い商人のことわざがあってだな……。",
-  "en": "",
+  "en": "An old merchants' saying goes, \"Laugh at 1 Gald, weep over 1 Gald\"...",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:20",
@@ -246,10 +246,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……へいへい、わかったよ。[n]んじゃ、４１２３ガルドずつな。[tab][tab]",
-  "en": "",
+  "en": "...Yeah, yeah, I got it. 4123 Gald each, then.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:21",
@@ -258,10 +258,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どした？　ふたりとも……。",
-  "en": "",
+  "en": "What's up with you two...?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:22",
@@ -270,10 +270,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "すみません。今ちょうど手持ちが……。",
-  "en": "",
+  "en": "I'm sorry. I'm a bit short on cash just now...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:23",
@@ -282,10 +282,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "まいった、まいった。[n]私も全然足らんぞ。[tab][tab]",
-  "en": "",
+  "en": "Well, well, what a pickle. I don't have nearly enough, either.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:24",
@@ -294,10 +294,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "おい、マジかよ！？[n]仕方ねぇなぁ……先に外出ててくれ。[tab]",
-  "en": "",
+  "en": "Hey, for real!? Guess I got no choice... Go wait outside, you two.",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:25",
@@ -306,10 +306,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "申し訳ないです。[tab][tab][tab]",
-  "en": "",
+  "en": "I'm terribly sorry.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:26",
@@ -318,10 +318,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "恩にきるよ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I'm in your debt.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:27",
@@ -330,10 +330,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あ、ルーティ！　ちょうど良かった。[n]",
-  "en": "",
+  "en": "Oh, Rutee! Perfect timing.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:28",
@@ -342,10 +342,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "みんなの支払いが……。",
-  "en": "",
+  "en": "Everybody's bill is...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:29",
@@ -354,10 +354,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あー！　ちょっとどいてどいてぇ！[n]アーチェが酔っぱらっちゃって大変なのぉ！",
-  "en": "",
+  "en": "Ahhh! Out of the way! Arche's drunk, and it's a disaster!",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:30",
@@ -366,10 +366,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "う～ん、う～ん……。",
-  "en": "",
+  "en": "Ughhh, ughhh...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:31",
@@ -378,10 +378,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いやいや、それはそれで、あのお金……。",
-  "en": "",
+  "en": "Wait, wait, that's one thing, but, uh, the money...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:32",
@@ -390,10 +390,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "アンタ、酔ってる友達を放っておける？[n]あたしには出来ない！　出来ないわ！！[tab]",
-  "en": "",
+  "en": "Could you abandon a drunk friend? I can't! I just can't do it!!",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:33",
@@ -402,10 +402,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "お金より何より、まずは人命救助！[n]そう思わない！？[tab][tab][tab]",
-  "en": "",
+  "en": "Never mind money! Saving a life comes first! Don't you agree!?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:34",
@@ -414,10 +414,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "え？　あ、あぁ。まぁ……。",
-  "en": "",
+  "en": "Huh? Y-Yeah. I guess...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:35",
@@ -426,10 +426,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "だったらどいてちょーだい！！[n]",
-  "en": "",
+  "en": "Then get out of the waaay!!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:36",
@@ -438,10 +438,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "はーはいはい、道あけてねぇ。[tab][tab][tab]",
-  "en": "",
+  "en": "Okay, okay, coming through, people!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:37",
@@ -450,10 +450,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "え？　ちょっと？[tab][tab][tab]",
-  "en": "",
+  "en": "Huh? Hey, wait a sec!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:38",
@@ -462,10 +462,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あっ、ごめんごめん、忘れてた！[tab][tab]",
-  "en": "",
+  "en": "Oh, sorry, sorry, I forgot!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:39",
@@ -474,10 +474,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ルーティ……。",
-  "en": "",
+  "en": "Rutee...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:40",
@@ -486,10 +486,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "はいコレ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Here you go!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:41",
@@ -498,10 +498,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "アーチェの分の伝票。ついでに払っといて。",
-  "en": "",
+  "en": "Arche's bill. Pay it while you're at it, will ya?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:42",
@@ -510,10 +510,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なっ！　おい！　聞いてねぇぞー！！[tab][tab]",
-  "en": "",
+  "en": "Wha--! Hey! Nobody told me about thiiis!!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:43",
@@ -522,10 +522,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……ダマされたか、オレ？",
-  "en": "",
+  "en": "...Did I just get conned?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:44",
@@ -534,10 +534,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ、肩落ちてんぞ。どした？[tab][tab]",
-  "en": "",
+  "en": "Oh, look at them droopy shoulders. What's up?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:45",
@@ -546,10 +546,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ど～したもこ～したも……、[n]オレ、金が……。",
-  "en": "",
+  "en": "Whaddaya mean, what's up...? I'm, uh... The money...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:46",
@@ -558,10 +558,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ？　金がないのか？[tab][tab][tab]",
-  "en": "",
+  "en": "Oh? You got no money?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:47",
@@ -570,10 +570,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "ぐわはははは！　任せとけぃ！[n]ちょうど俺さま達も会計するトコよ。[tab]",
-  "en": "",
+  "en": "Gwahahaha! Leave it to me! We were just about to pay up ourselves!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:48",
@@ -582,10 +582,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "みんないっぺんに面倒みてやるぜ！[tab][tab]",
-  "en": "",
+  "en": "I'll take care of the whole lot of ya in one go!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:49",
@@ -594,10 +594,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ホントか？　さすがリーダー！！",
-  "en": "",
+  "en": "For real? That's our leader for ya!!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:50",
@@ -606,10 +606,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh yeah!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:51",
@@ -618,10 +618,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "…………おぅ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "......Oh?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:52",
@@ -630,10 +630,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "お金ないのか？[tab][tab][tab]",
-  "en": "",
+  "en": "No have money?",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:53",
@@ -642,10 +642,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ？　そ、そんなハズは……。",
-  "en": "",
+  "en": "Oh? Th-that can't be right...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:54",
@@ -654,10 +654,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あ！　フォッグさん、[n]さきほど、",
-  "en": "",
+  "en": "Oh my! Max-san, just a while ago,",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:55",
@@ -666,10 +666,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "私といっしょに通りすがりの老人に施しを……。",
-  "en": "",
+  "en": "you and I gave alms to that old man who was passing by...",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:56",
@@ -678,10 +678,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "施しって……？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Gave alms...?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:57",
@@ -690,10 +690,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "フォッグもフィリアも有り金ぜーんぶ[n]あげちゃったな♪[tab][tab][tab]",
-  "en": "",
+  "en": "Max and Philia give away every last bit of money, yes~",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:58",
@@ -702,10 +702,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "そんなあ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Aw, c'mon!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:59",
@@ -714,10 +714,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "じゃあ、これ……この全員分、[n]オレとメルディで払うのか！？[tab][tab]",
-  "en": "",
+  "en": "Then this... For this whole crowd, it's just me and Meredy payin'!?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:60",
@@ -726,10 +726,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ウ ワエム ムイティ スプンエク！[n]（＊私、喋れません）",
-  "en": "",
+  "en": "U waem muiti spunek![n](*I can't speak.)",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:61",
@@ -738,10 +738,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "リッドが言葉ぜーんぜん！　わからんな。[tab]",
-  "en": "",
+  "en": "Reid words, Meredy no understand! Not one bit!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65010:62",
@@ -750,9 +750,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あ、ずりぃ！",
-  "en": "",
+  "en": "Hey, no fair!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

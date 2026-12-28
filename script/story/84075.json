@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスター？",
-  "en": "",
+  "en": "Chester?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:2",
@@ -30,10 +30,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "お、クレスか。",
-  "en": "",
+  "en": "Oh, hey, Cress.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:3",
@@ -42,10 +42,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "すっげぇぞ、ここ！",
-  "en": "",
+  "en": "This place is freakin' amazing!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なにしてんだ？",
-  "en": "",
+  "en": "What are you doing?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:5",
@@ -66,10 +66,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "しぃぃぃぃぃぃ！",
-  "en": "",
+  "en": "Shhhhhhhhh!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:6",
@@ -78,10 +78,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "弓の稽古じゃなかったのか？[tab]",
-  "en": "",
+  "en": "Weren't you practicing your archery?",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:7",
@@ -90,10 +90,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "だますつもりはなかったんだけど[n]クレスが勝手に勘違いするからよぅ……。",
-  "en": "",
+  "en": "Wasn't tryin' to fool ya, Cress. You got the wrong idea all by yourself...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:8",
@@ -102,10 +102,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "本当はなにしてたんだよ？　いったい！？",
-  "en": "",
+  "en": "Then what were you really doing? Tell me!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:9",
@@ -114,10 +114,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "へへへ……穴場を見つけたんだ。",
-  "en": "",
+  "en": "Heh heh heh... I found myself a sweet little spot.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:10",
@@ -126,10 +126,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ここから湯気にまぎれてこっそりと……。",
-  "en": "",
+  "en": "Hide in the steam here, and ya can sneak a...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:11",
@@ -138,10 +138,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "のぞきか！？",
-  "en": "",
+  "en": "You're peeping!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:12",
@@ -150,10 +150,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "しぃぃぃぃぃぃ！",
-  "en": "",
+  "en": "Shhhhhhhhh!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:13",
@@ -162,10 +162,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスター……おまえって本当に……。",
-  "en": "",
+  "en": "Chester... You really are...",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84075:14",
@@ -174,9 +174,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "スケベ大魔王ーーーーー！！！！[tab]",
-  "en": "",
+  "en": "THE DARK LORD OF PERVERTS!!!!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

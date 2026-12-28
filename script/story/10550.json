@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの村[n]広場",
-  "en": "",
+  "en": "Totus Village[n]Square",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:2",
@@ -43,10 +43,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ゴーリ。",
-  "en": "",
+  "en": "Goli.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:3",
@@ -55,10 +55,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "やあ、アルベイン。",
-  "en": "",
+  "en": "Well now, Albane.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:4",
@@ -67,10 +67,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "あの子たちか？[n]バークライト夫妻の遺児というのは。",
-  "en": "",
+  "en": "Is that them? The children the Burklights left behind?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:5",
@@ -79,10 +79,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "ああ。苦労したらしくてな、兄の方は[n]偏屈なところがあるが、弓の腕は立つ。",
-  "en": "",
+  "en": "Aye. They've had it rough. The brother's a prickly one, but a fine archer.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:6",
@@ -91,10 +91,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "妹の方は、一通りの家事や裁縫は[n]こなせるそうだ。",
-  "en": "",
+  "en": "The sister can manage all the usual housework and sewing, they say.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:7",
@@ -103,10 +103,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "家で預かろうと思ったんだが、[n]どうしてもイヤだというのでな、",
-  "en": "",
+  "en": "I'd meant to take them in myself, but they wouldn't hear of it, so",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:8",
@@ -115,10 +115,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "夫妻の別荘に住まわせようと思う。[n]構わんだろう？",
-  "en": "",
+  "en": "I'll have them live in the couple's country house. You don't mind, eh?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:9",
@@ -127,10 +127,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "それはいいが……。",
-  "en": "",
+  "en": "That's fine, but...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:10",
@@ -139,10 +139,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "決まりだな。[n]――二人とも、こっちにおいで！",
-  "en": "",
+  "en": "That settles it. --You two, come on over here!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:11",
@@ -163,10 +163,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "さ、挨拶をしなさい。",
-  "en": "",
+  "en": "Go on, say your hellos.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:13",
@@ -175,10 +175,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "アミィ・バークライトです！",
-  "en": "",
+  "en": "I'm Ami Burklight!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:14",
@@ -187,10 +187,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "今日からお世話になります！",
-  "en": "",
+  "en": "Thank you for taking us in, starting today!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:15",
@@ -199,10 +199,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃんともども、[n]どうかよろしくお願いいたします！",
-  "en": "",
+  "en": "Please be good to me and my big brother!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:16",
@@ -223,10 +223,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……ちっ。",
-  "en": "",
+  "en": "...Tch.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:18",
@@ -235,10 +235,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん！",
-  "en": "",
+  "en": "Big brother!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:19",
@@ -247,10 +247,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "こら！",
-  "en": "",
+  "en": "Hey, now!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:20",
@@ -259,10 +259,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "……ほら、クレス。[n]おまえもご挨拶をしなさい。",
-  "en": "",
+  "en": "...Go on, Cress. You should introduce yourself, too.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:21",
@@ -271,10 +271,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん！",
-  "en": "",
+  "en": "Okay!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:22",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "積極的に前に出て友達宣言[n]",
-  "en": "",
+  "en": "Step up and offer friendship[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:24",
@@ -307,10 +307,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "簡単によろしく、と挨拶する[n]",
-  "en": "",
+  "en": "Keep your greeting simple[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:25",
@@ -319,10 +319,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "改まって挨拶する[n]",
-  "en": "",
+  "en": "Greet them formally[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:26",
@@ -331,10 +331,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ようこそ、トーティス村へ！[n]僕、クレス・アルベイン！",
-  "en": "",
+  "en": "Welcome to Totus Village! I'm Cress Albane!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:27",
@@ -343,10 +343,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "君がチェスターだよね？",
-  "en": "",
+  "en": "You're Chester, right?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:28",
@@ -355,10 +355,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "同じくらいの年の子が来るって聞いて、[n]僕、楽しみにしてたんだ！",
-  "en": "",
+  "en": "I heard a boy my age was coming. I couldn't wait to meet you!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:29",
@@ -367,10 +367,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……楽しみ、だ？",
-  "en": "",
+  "en": "...Couldn't wait, huh?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:30",
@@ -379,10 +379,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おい、言っておくぜ。",
-  "en": "",
+  "en": "Hey, let's get one thing straight.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:31",
@@ -391,10 +391,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "俺は、お前みたいな、おぼっちゃんと[n]仲良くするつもりなんかねえ。",
-  "en": "",
+  "en": "I ain't got no plans to make nice with some pampered brat like you.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:32",
@@ -403,10 +403,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……お兄ちゃんっ！",
-  "en": "",
+  "en": "...Big brother!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:33",
@@ -415,10 +415,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "――ごめんなさい！[n]お兄ちゃんたら、いつもこうで……。",
-  "en": "",
+  "en": "--I'm so sorry! My big brother is always like this...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:34",
@@ -427,10 +427,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃんはこんなこと言ってますけど、[n]ぜひ、仲良くしてください。",
-  "en": "",
+  "en": "He may say things like that, but please, do be friends with us.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:35",
@@ -439,10 +439,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん！",
-  "en": "",
+  "en": "Sure!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:36",
@@ -463,10 +463,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "僕、クレス・アルベイン！　よろしく！",
-  "en": "",
+  "en": "I'm Cress Albane! Nice to meet you!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:38",
@@ -475,10 +475,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はい、よろしくお願いします。",
-  "en": "",
+  "en": "Yes, it's nice to meet you, too.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:39",
@@ -487,10 +487,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃんとも仲良くしてあげてください。",
-  "en": "",
+  "en": "Please be friends with my big brother, too.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:40",
@@ -499,10 +499,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん！",
-  "en": "",
+  "en": "Sure!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:41",
@@ -511,10 +511,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……ちっ。うざってえ。",
-  "en": "",
+  "en": "...Tch. What a pain.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:42",
@@ -535,10 +535,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "よ、よろしく！",
-  "en": "",
+  "en": "P-Pleased to meet you!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:44",
@@ -547,10 +547,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……ちっ、誰が握手なんかするかよ。",
-  "en": "",
+  "en": "...Tch. Like I'm gonna shake your hand.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:45",
@@ -559,10 +559,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そ、そう……。",
-  "en": "",
+  "en": "O-Oh, okay...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:46",
@@ -571,10 +571,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ご、ごめんなさい！",
-  "en": "",
+  "en": "I-I'm so sorry!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:47",
@@ -583,10 +583,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "――おにいちゃんの馬鹿！",
-  "en": "",
+  "en": "--You dummy, big brother!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:48",
@@ -595,10 +595,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "なんだと？",
-  "en": "",
+  "en": "What'd ya say?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:49",
@@ -607,10 +607,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あ、いいよ！　気にしないで！",
-  "en": "",
+  "en": "Oh, it's fine! Don't worry about it!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:50",
@@ -631,10 +631,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "よーし！　みんな！　今日から二人は[n]新しくこの村の住民となった！",
-  "en": "",
+  "en": "All right, everyone! As of today, these two are members of our village!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:52",
@@ -643,10 +643,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "互いに助け合い、より良い村にしていこう！[n]では、解散！",
-  "en": "",
+  "en": "Let us help one another and make this a better village! Dismissed!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:53",
@@ -667,10 +667,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "さあ、おまえたち、[n]家に案内してやろう。",
-  "en": "",
+  "en": "Come along, you two. I'll show you to your house.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:55",
@@ -679,10 +679,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "寝るぐらいは出来るように[n]掃除をしたほうがいい。",
-  "en": "",
+  "en": "Best give it a cleaning, so you can sleep there at least.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:56",
@@ -691,10 +691,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "僕も手伝うよ！",
-  "en": "",
+  "en": "I'll help, too!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:57",
@@ -703,10 +703,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "クレス、お前は駄目だ。[n]父さんと一緒に帰るんだ。",
-  "en": "",
+  "en": "Not you, Cress. You're coming home with your father.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:58",
@@ -715,10 +715,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "今日は、司祭様がいらっしゃる日だろう？",
-  "en": "",
+  "en": "Today is the day the priest visits, isn't it?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:59",
@@ -727,10 +727,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はーい。",
-  "en": "",
+  "en": "Okaaay.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:60",
@@ -739,10 +739,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "じゃあ、ゴーリ、後は頼む。",
-  "en": "",
+  "en": "Goli, I'll leave the rest to you.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10550:61",
@@ -751,9 +751,9 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ああ、任せておけ。",
-  "en": "",
+  "en": "Aye, leave it to me.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

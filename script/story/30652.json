@@ -6,10 +6,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "なんだい、君は？[n]勉強の邪魔だ、帰ってくれ！[tab][tab]",
-  "en": "",
+  "en": "And who are you? I'm trying to study here. Go away!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:1",
@@ -18,10 +18,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "黒体の異変は吉兆だというのが[n]セイファート教会の公式見解だけど……。[tab]",
-  "en": "",
+  "en": "Officially, the Church of Seyfert calls the Dark Dome's change a good omen...",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:2",
@@ -30,10 +30,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "僕はちょっと変だと思うんだ。[tab][tab]",
-  "en": "",
+  "en": "But me, I think there's something off about it.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:3",
@@ -42,10 +42,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "まあ、表立ってケチつけるほど[n]バカじゃないけどね……[tab][tab][tab]",
-  "en": "",
+  "en": "Not that I'm dumb enough to go picking holes in it out loud...",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:4",
@@ -54,10 +54,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "噂だけど、試験問題が金で買えるらしいぜ？",
-  "en": "",
+  "en": "It's just a rumor, but they say you can buy the exam questions, man.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:5",
@@ -66,10 +66,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "誰に頼めばいいのか、わかったら僕にも[n]教えてくれよ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "If you find out who to ask, let me in on it, will ya!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:6",
@@ -78,10 +78,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "ラシュアンを知っているかい？[n]メチャクチャ田舎なんだぜ。[tab][tab]",
-  "en": "",
+  "en": "Ever heard of Rasheans? It's crazy far out in the sticks, man.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:7",
@@ -90,10 +90,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "死ぬまでに一回でいいから[n]大晶霊とあってみたいなぁ。[tab][tab]",
-  "en": "",
+  "en": "Just once before I die, I'd love to meet a Greater Craymel.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:8",
@@ -102,10 +102,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "君も大晶霊ウンディーネのファンクラブに[n]入会しないか！？[tab]",
-  "en": "",
+  "en": "Why don't you join the Greater Craymel Undine fan club, too!?",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:9",
@@ -114,10 +114,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "イフリートのイメージカラーは赤！[n]試験に出るぞ！[tab]",
-  "en": "",
+  "en": "Efreet's signature color is red! That'll be on the exam!",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:10",
@@ -126,10 +126,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "隣の部屋のヤツが犯人だよ！[n]昨日も遅くまで酒飲んで大騒ぎしてたし！[tab]",
-  "en": "",
+  "en": "The guy next door did it! He was up late drinking and partying last night, too!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:11",
@@ -138,10 +138,10 @@
   "actor": 1200,
   "speaker": "ウィリアム",
   "jp": "キール？　アイツ、感じ悪いよね……。[tab]",
-  "en": "",
+  "en": "Keele? That guy's got a lousy attitude, y'know...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:12",
@@ -150,10 +150,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに動いても時間の無駄だわ。[tab]",
-  "en": "",
+  "en": "Running around at random is just a waste of time.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:13",
@@ -162,10 +162,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちゃんと考えて行動しなくちゃ[n]名探偵の名が泣くわ！[tab][tab][tab]",
-  "en": "",
+  "en": "I've gotta think before I act, or I can't call myself a great detective!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに動いても無意味だわ！[tab]",
-  "en": "",
+  "en": "Running around at random is pointless!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:15",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "[tab]ここはよーく考えて……考えて……[n]考えて……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I need to think this through... Think... Think...",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "プリムラ。僕は実は……。[tab][tab][tab]",
-  "en": "",
+  "en": "Primula. The truth is, I'm...",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "セレスティアから来た[n]セレスティア王子なんだ！[tab][tab]",
-  "en": "",
+  "en": "I'm the prince of Celestia, come all the way from Celestia!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:18",
@@ -222,10 +222,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "えーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whaaat!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:19",
@@ -234,10 +234,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……はっ？！",
-  "en": "",
+  "en": "...Huh!?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:20",
@@ -246,10 +246,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "また無意味な妄想に逃げてしまった……。[tab]",
-  "en": "",
+  "en": "I escaped into another pointless fantasy...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30652:21",
@@ -258,9 +258,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "ジェイムズの部屋",
-  "en": "",
+  "en": "James's Room",
   "max": 16,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  }
 ]

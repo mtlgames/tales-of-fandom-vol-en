@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "なあなあキール！",
-  "en": "",
+  "en": "Hey, hey, Keele!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……どうした？[n]そんなに嬉しそうに？",
-  "en": "",
+  "en": "...What's going on? Why are you so happy?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディな！[n]インフェリア語覚えたい！",
-  "en": "",
+  "en": "You know what? Meredy want to learn Inferian!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "……だから、本を借りてきた！",
-  "en": "",
+  "en": "...So Meredy borrow a book!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ふむ……、それはいいことだが、[n]……何故僕のところに来たんだ？",
-  "en": "",
+  "en": "Hmm... That's all well and good, but... why did you come to me?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:6",
@@ -78,10 +78,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "う～ん、本を借りたのはいいんだけど……、[n]やっぱりメルディにはちょっと難しい。",
-  "en": "",
+  "en": "Wellll, Meredy borrow a book, but... it's a little hard for Meredy.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:7",
@@ -90,10 +90,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "だから、まずはキールに読んでもらって、[n]その後にメルディが読む！",
-  "en": "",
+  "en": "So first Keele read it out loud, and then Meredy read it!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そんなの……、[n]ファラやリッドでもいいじゃないか。",
-  "en": "",
+  "en": "You could've asked... Farah or Reid to do that.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:9",
@@ -114,10 +114,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ダメっ！[n]キールに読んでほしいのっ！！",
-  "en": "",
+  "en": "No! Meredy want Keele to read it!!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:10",
@@ -126,10 +126,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ええっっ！！？",
-  "en": "",
+  "en": "Whaaat!!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "『……こ、これはいわゆる[n]アレですか！！？？（謎）』",
-  "en": "",
+  "en": "(...I-is this what they call one of \"those\" things!!???? (mystery))",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "しょ……。　しょうがない……。[n]ほら、本を貸せ。",
-  "en": "",
+  "en": "I... I suppose I have no choice... Here, let me have the book.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:13",
@@ -162,10 +162,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "わいーーる！！　ありがとキール！！[n]……はいっ！！",
-  "en": "",
+  "en": "Hweel!! Thank you, Keele!! ...Here!!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:14",
@@ -174,10 +174,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………ふむ。",
-  "en": "",
+  "en": "......Hmm.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "って、これは絵本じゃないかっ！！",
-  "en": "",
+  "en": "Wait, this is a picture book!!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:16",
@@ -198,10 +198,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディはこういう方がいいの～♪",
-  "en": "",
+  "en": "Meredy like this kind better~",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ま……、[n]この際しょうがないか……。",
-  "en": "",
+  "en": "Well... I suppose it'll have to do...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:18",
@@ -222,10 +222,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "じゃあ……、[n]僕の後についてくるんだぞ？",
-  "en": "",
+  "en": "All right... You repeat after me, okay?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:19",
@@ -234,10 +234,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "はいな！！！",
-  "en": "",
+  "en": "You bet!!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:20",
@@ -246,10 +246,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "むかしむかし……、[n]あるところに……、",
-  "en": "",
+  "en": "Once upon a time... in a certain place...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:21",
@@ -258,10 +258,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "むかしむかし……、[n]あるところに……、",
-  "en": "",
+  "en": "Once upon a time... in a certain place...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:22",
@@ -270,10 +270,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "おじいさんとおばあさんが[n]すんでいました。",
-  "en": "",
+  "en": "There was an old man who loved his wife.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:23",
@@ -282,10 +282,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "おじいさんがおばあさんを[n]ふんでいました♪",
-  "en": "",
+  "en": "There was an old man who shoved his wife~",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:24",
@@ -294,10 +294,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "踏むなっ！！！",
-  "en": "",
+  "en": "No shoving!!!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:25",
@@ -306,10 +306,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "……あらら、[n]うっかりうっかり。",
-  "en": "",
+  "en": "...Oh dear, oopsie, oopsie.",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:26",
@@ -318,10 +318,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……と、とりあえず[n]仕切りなおして……。",
-  "en": "",
+  "en": "...A-anyway, let's start again...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:27",
@@ -330,10 +330,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "おじいさんは[n]やまへしばかりに……。",
-  "en": "",
+  "en": "The old man went to the mountain to gather sticks...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:28",
@@ -342,10 +342,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "おじいさんは[n]やまへしばかれに……。",
-  "en": "",
+  "en": "The old man went to the mountain to get hit with sticks...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90010:29",
@@ -354,9 +354,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "しばくなっ！！！",
-  "en": "",
+  "en": "No hitting!!!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

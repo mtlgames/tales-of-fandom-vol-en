@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "同時にファイアーボールを撃つ[n]",
-  "en": "",
+  "en": "Cast Fireball together[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:1",
@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "同時にアクアエッジを撃つ[n]",
-  "en": "",
+  "en": "Cast Aqua Edge together[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "同時にウィンドカッターを撃つ[n]",
-  "en": "",
+  "en": "Cast Wind Blade together[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "火晶霊よ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Fire Craymels!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕たちに力を！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Lend us strength!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:5",
@@ -66,10 +66,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ファイアーボール！[tab][tab][tab]",
-  "en": "",
+  "en": "Fireball!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:6",
@@ -78,10 +78,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ギャアアアアアッ！[tab][tab][tab]",
-  "en": "",
+  "en": "GYAAAAAARGH!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:7",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "よし、効いている！[n]このままいくぞ！",
-  "en": "",
+  "en": "Good, it's working! Let's keep this up!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うんっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Yeah!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "水晶霊よ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Water Craymels!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕たちに力を！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Lend us strength!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "アクアエッジ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Aqua Edge!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:13",
@@ -162,10 +162,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ギャアアアアアッ！[tab][tab]",
-  "en": "",
+  "en": "GYAAAAAARGH!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:14",
@@ -186,10 +186,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "効いてるわ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "It's working!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:16",
@@ -198,10 +198,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "油断するな、[n]間髪入れずにいくぞ！[tab][tab][tab]",
-  "en": "",
+  "en": "Don't let your guard down! We strike again without delay!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:17",
@@ -210,10 +210,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "風晶霊よ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Wind Craymels!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:18",
@@ -222,10 +222,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "僕たちに力を！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Lend us strength!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:19",
@@ -234,10 +234,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ウィンドカッター！[tab][tab][tab]",
-  "en": "",
+  "en": "Wind Blade!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:20",
@@ -246,10 +246,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ギャアアアアアッ！[tab][tab][tab]",
-  "en": "",
+  "en": "GYAAAAAARGH!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:21",
@@ -270,10 +270,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "よしっ！",
-  "en": "",
+  "en": "Excellent!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:23",
@@ -282,10 +282,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "よし、もう一発いくぞ！[tab][tab][tab]",
-  "en": "",
+  "en": "Good, one more time!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:24",
@@ -294,10 +294,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……プリムラ？[n]プリムラっ！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Primula? Primula!?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:25",
@@ -306,10 +306,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ、はあ。[n]ご、ごめんね。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "*pant, pant, pant* I-I'm sorry.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:26",
@@ -318,10 +318,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私、もうダメみたい……。[tab][tab]",
-  "en": "",
+  "en": "I don't think I can go on...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:27",
@@ -330,10 +330,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "しっかりしろ！[n]しっかりするんだプリムラ！[tab][tab]",
-  "en": "",
+  "en": "Stay with me! Hold on, Primula!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:28",
@@ -342,10 +342,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私はいいから、早く逃げて。",
-  "en": "",
+  "en": "Don't worry about me. Hurry and run.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:29",
@@ -354,10 +354,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたひとりじゃアイツには……。[tab]",
-  "en": "",
+  "en": "On your own, you're no match for that thing...",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:30",
@@ -366,10 +366,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "逃げるものか！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I am not running!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:31",
@@ -378,10 +378,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君は、僕のために戦ってくれた！[n]今度は、僕が君のために戦う番だ！[tab]",
-  "en": "",
+  "en": "You fought for me! Now it's my turn to fight for you!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:32",
@@ -390,10 +390,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ギシャアアアアアーーッ！[tab]",
-  "en": "",
+  "en": "GRSHAAAAAAAAA!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:33",
@@ -402,10 +402,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うっ……！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ugh...!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:34",
@@ -414,10 +414,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "こ、怖くなんかないぞ！[tab][tab][tab]",
-  "en": "",
+  "en": "I-I'm not afraid of you!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:35",
@@ -426,10 +426,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ア、アクア――なにっ！[tab]",
-  "en": "",
+  "en": "A-Aqua-- What!?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:36",
@@ -438,10 +438,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "我が水の癒しにて[n]汝を守らん。",
-  "en": "",
+  "en": "With the healing of my waters, I shall protect thee.",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:37",
@@ -450,10 +450,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うう……うおおおおおおっ！[tab][tab]",
-  "en": "",
+  "en": "Ugh... Raaaaaaaah!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30894:38",
@@ -462,9 +462,9 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ギャアアアアアアアアッ！[tab][tab]",
-  "en": "",
+  "en": "GYAAAAAAAAAAARGH!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

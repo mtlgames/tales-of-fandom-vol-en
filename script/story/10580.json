@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:2",
@@ -43,10 +43,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "イライザ、さん？[n]……あの、その方は、どういう？",
-  "en": "",
+  "en": "Eliza-san...? ...Um, and she would be...?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "僕の初めての恋人――なのかなあ？",
-  "en": "",
+  "en": "My very first girlfriend--I guess you could say?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:4",
@@ -67,10 +67,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "そ、そうですか……。",
-  "en": "",
+  "en": "I-I see...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:5",
@@ -91,10 +91,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、あの！　それで、チェスターさんとは、[n]それからすぐ仲良くなれたのですか？",
-  "en": "",
+  "en": "U-Um! So, did you and Chester-san become friends soon after that?",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:7",
@@ -103,10 +103,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ううん。チェスターは、ほら、ああだから。",
-  "en": "",
+  "en": "Nope. You know how Chester is.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "アミィちゃんとは、[n]すぐに仲良くなれたんだけどね。",
-  "en": "",
+  "en": "Ami-chan and I became friends right away, though.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:9",
@@ -127,10 +127,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスターは、いい顔しなかったなあ。",
-  "en": "",
+  "en": "Chester didn't look too happy about it.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10580:10",
@@ -139,9 +139,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そういえば、あの時も……。",
-  "en": "",
+  "en": "Come to think of it, there was that time, too...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

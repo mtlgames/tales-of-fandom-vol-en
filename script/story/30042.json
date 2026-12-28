@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:0",
@@ -19,10 +19,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ねぇん。隊長さん？[tab][n]私ね、いま、彼氏募集中なの～。[tab][tab]",
-  "en": "",
+  "en": "Heyyy there, Captain? You know, I'm looking for a boyfriend right nowww...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "隊長さんみたいなガッシリ系、[n]プリムラ結構ストライク、みたいな～？[tab]",
-  "en": "",
+  "en": "And big, burly guys like you are, like, totally Primula's type, y'knowww?",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:2",
@@ -43,10 +43,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "君、帰りなさい。[tab][tab][tab]",
-  "en": "",
+  "en": "Go home, miss.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちょっと！　なによその態度！[tab][tab]",
-  "en": "",
+  "en": "Hey! What's with that attitude!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "女の子に対して失礼だとは思わないの！？[tab]",
-  "en": "",
+  "en": "Don't you think that's rude to say to a girl!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:5",
@@ -79,10 +79,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "いいから子供は帰った帰った！[tab][tab]",
-  "en": "",
+  "en": "Enough. Run along home, kid!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "こらっ！[n]少しは動揺したようなそぶりくらい……。[tab]",
-  "en": "",
+  "en": "Hey! You could at least pretend to be a little flustered...",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:7",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "離せーーーー！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Let gooooo!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:8",
@@ -127,10 +127,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うりゃー。[tab][tab][tab]",
-  "en": "",
+  "en": "Hiyaaa.",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:10",
@@ -139,10 +139,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せやー。[tab][tab][tab]",
-  "en": "",
+  "en": "Take thaaat.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:11",
@@ -151,10 +151,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "とおー。[tab][tab][tab]",
-  "en": "",
+  "en": "Hyaaah.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:12",
@@ -163,10 +163,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "……なにやってるんだね、君は？[tab][tab]",
-  "en": "",
+  "en": "...What do you think you're doing, miss?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:13",
@@ -175,10 +175,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ、はあ……。[n]か、か弱い乙女にはちょっと厳しいわね。[tab]",
-  "en": "",
+  "en": "*pant, pant* Th-That's a bit much for a delicate maiden...",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:14",
@@ -187,10 +187,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "おい、君。何の用だ？[tab][tab][tab]",
-  "en": "",
+  "en": "Hey, you. What do you want?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:15",
@@ -199,10 +199,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールと話をしたいんですけど……。[tab]",
-  "en": "",
+  "en": "I'd like to talk to Keele...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:16",
@@ -211,10 +211,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "ダメだダメだ！[n]実験室から一歩も出すなといわれている。[tab]",
-  "en": "",
+  "en": "No means no! I'm under orders not to let him take one step out of the laboratory.",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:17",
@@ -223,10 +223,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "じゃあ、私が中に入るということで。[tab]",
-  "en": "",
+  "en": "Then how about if I go in instead?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:18",
@@ -235,10 +235,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "ダメダメ！　とにかく面会謝絶だ！[tab]",
-  "en": "",
+  "en": "No, no! He's not allowed visitors, period!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:19",
@@ -259,10 +259,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "外壁をよじ登って窓から侵入する[n]",
-  "en": "",
+  "en": "Climb up, sneak in a window[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:21",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "お色気で警備隊長を悩殺する[n]",
-  "en": "",
+  "en": "Seduce the security captain[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "警備隊長のみぞおちにパンチ！[n]",
-  "en": "",
+  "en": "Gut-punch security captain![n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教授会に乗り込む[n]",
-  "en": "",
+  "en": "Storm the faculty council[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:24",
@@ -307,10 +307,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "外壁をよじ登って窓から侵入する[n]",
-  "en": "",
+  "en": "Climb up, sneak in a window[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:25",
@@ -319,10 +319,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "警備隊長のみぞおちにパンチ！[n]",
-  "en": "",
+  "en": "Gut-punch security captain![n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:26",
@@ -331,10 +331,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教授会に乗りこむ[n]",
-  "en": "",
+  "en": "Storm the faculty council[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:27",
@@ -343,10 +343,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "外壁をよじ登って窓から侵入する[n]",
-  "en": "",
+  "en": "Climb up, sneak in a window[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30042:28",
@@ -355,9 +355,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "お色気で警備隊長を悩殺する[n]",
-  "en": "",
+  "en": "Seduce the security captain[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

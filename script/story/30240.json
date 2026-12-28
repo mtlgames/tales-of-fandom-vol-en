@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミンツ大学前",
-  "en": "",
+  "en": "Outside Mintche University",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30240:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "手がかりはゲットしたわ。[n]まずは「喧嘩していた男」を探そう。[tab]",
-  "en": "",
+  "en": "I've got my lead. First, I'll look for \"the man who was in the fight.\"",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30240:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに部屋を回ると[n]名探偵ポイントが下がっちゃう。[tab][tab]",
-  "en": "",
+  "en": "If I go around the rooms at random, my Great Detective Points will drop.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30240:3",
@@ -42,9 +42,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "気をつけないとな……。[tab][tab][tab]",
-  "en": "",
+  "en": "I've gotta be careful...",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

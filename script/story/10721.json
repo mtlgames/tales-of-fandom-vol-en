@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10721:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "わあ！　「夜光花」！[n]これ、クレスさんが……？",
-  "en": "",
+  "en": "Wow! Nightglow flowers! Cress-san, did you...?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10721:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "僕とチェスターで摘んできたんだ。[n]ご両親のご命日、今日なんだって？",
-  "en": "",
+  "en": "Chester and I picked them. Today's your parents' memorial day, isn't it?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10721:3",
@@ -55,9 +55,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "はい……。",
-  "en": "",
+  "en": "Yes...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

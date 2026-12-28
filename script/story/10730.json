@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:0",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "アミィちゃんは、本当にいい子だったよ。",
-  "en": "",
+  "en": "Ami-chan really was a good girl.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:4",
@@ -67,10 +67,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "黒騎士団が襲ってきたとき、僕やチェスター[n]が村にいたら何かが変わっていたのか……。",
-  "en": "",
+  "en": "If Chester and I had been here when the black knights attacked...",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:5",
@@ -79,10 +79,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "それはわからない。",
-  "en": "",
+  "en": "I don't know if anything would have been different.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:6",
@@ -91,10 +91,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "もしかしたら、って思いは、一生消えないと[n]思う。",
-  "en": "",
+  "en": "I think I'll be asking myself \"what if\" for the rest of my life.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:7",
@@ -103,10 +103,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん……。",
-  "en": "",
+  "en": "Cress-san...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "でも、いまから過去を変えるわけには[n]行かない。",
-  "en": "",
+  "en": "But we can't go and change the past now.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:9",
@@ -127,10 +127,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そんな事をしたら、僕らが守った未来が、[n]どう変わるかわからない。",
-  "en": "",
+  "en": "If we did, there's no telling how the future we protected might change.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:10",
@@ -139,10 +139,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "だから……。",
-  "en": "",
+  "en": "So...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:11",
@@ -151,10 +151,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん、わかっています。[n]わたしは、大丈夫ですから。",
-  "en": "",
+  "en": "Cress-san, I understand. I will be all right.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:12",
@@ -163,10 +163,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ねえ、ミント。",
-  "en": "",
+  "en": "Say, Mint?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:13",
@@ -175,10 +175,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "この村の再建の方針が決まったら、[n]いっしょに出かけないか？",
-  "en": "",
+  "en": "Once we've decided how to rebuild the village, would you go somewhere with me?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:14",
@@ -187,10 +187,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "どちらへ、ですか？",
-  "en": "",
+  "en": "Where to?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:15",
@@ -199,10 +199,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ミントの家。荷物を運ばなきゃならない[n]だろ？",
-  "en": "",
+  "en": "Your house, Mint. We need to bring your things here, don't we?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:16",
@@ -211,10 +211,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ミントも、この村の一員なんだから。",
-  "en": "",
+  "en": "After all, Mint, you're part of the village now, too.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:17",
@@ -223,10 +223,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "クレスさん……。",
-  "en": "",
+  "en": "Cress-san...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:18",
@@ -247,10 +247,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ほ、ほら！　僕たちはもう、[n]家族みたいなもんだし！",
-  "en": "",
+  "en": "I-I mean! We're practically family already!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:20",
@@ -259,10 +259,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "夫婦、の間違いじゃねえのか？",
-  "en": "",
+  "en": "Don't ya mean husband and wife?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:21",
@@ -271,10 +271,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:22",
@@ -283,10 +283,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "な、ななななにいってんだよ、チェスター！",
-  "en": "",
+  "en": "Wh-Wh-Wh-What are you saying, Chester!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:23",
@@ -295,10 +295,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "いまさら、なに照れてんだよ。",
-  "en": "",
+  "en": "What're ya gettin' embarrassed for at this point?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:24",
@@ -307,10 +307,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "とりあえず、飯にしようぜ、飯。[n]まずは、それからだ。",
-  "en": "",
+  "en": "Anyway, let's eat. Food comes first.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:25",
@@ -319,10 +319,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "今日は俺が作ってやるよ。バークライト家[n]秘伝、「マーボカレー」をな。",
-  "en": "",
+  "en": "I'm cookin' today. The secret Burklight family recipe, Mabo Curry.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:26",
@@ -331,10 +331,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスター……。",
-  "en": "",
+  "en": "Chester...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:27",
@@ -343,10 +343,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "残すんじゃねえぞ？　わかってるよな？",
-  "en": "",
+  "en": "Don't ya leave a single bite, got it?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:28",
@@ -355,10 +355,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ああ！",
-  "en": "",
+  "en": "Sure!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:29",
@@ -367,10 +367,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:30",
@@ -379,10 +379,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "よーし、いい返事だ。楽しみに待ってな。",
-  "en": "",
+  "en": "Aaall right, that's what I like to hear. Sit tight, it'll be worth it.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:31",
@@ -403,10 +403,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ミント、僕らも始めようか。",
-  "en": "",
+  "en": "Mint, shall we get started, too?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:33",
@@ -415,10 +415,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "はい……わたしたちの、村、ですものね。",
-  "en": "",
+  "en": "Yes... It is our... our village, after all.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:34",
@@ -427,10 +427,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:35",
@@ -439,10 +439,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "さ、行こう！",
-  "en": "",
+  "en": "Come on, let's go!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:36",
@@ -451,10 +451,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10730:37",

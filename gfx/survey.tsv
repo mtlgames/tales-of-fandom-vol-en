@@ -1,0 +1,216 @@
+# Every image in TOF.BIN, looked at one by one in phase 6: leaf (a regular expression), text or none, what it shows.
+0000	none	font strip, Latin letters and digits
+000[124]/\d+	none	boxes, balloons, battle effects; PAUSE is English
+0002/8	none	theatre stage
+0003/([0-6]|14)	none	boxes, arrows; END is English
+0003/([7-9]|1[0-3])	text	sound-effect lettering of the story
+0006/(\d|[1-5]\d|6[0-4]|69)	none	backgrounds and event pictures; GAME OVER, END and Fin. are English
+0006/6[5-8]	text	story title cards
+0008/\d+	none	drama backgrounds; END is English
+0011/0/(\d|10|1[3-9]|2[0-4]|30|3[345]|44|52|54|6[126]|72|85|88|98|99|101)	none	Craymels, digits, icons, frames
+0011/0/(1[12]|2[5-9]|3[126789]|4[0-356789]|5[013]|5[5-9]|60|6[345789]|7[0134-9]|8[0-4679]|9[0-7]|100|10[2-8])	text	Craymel Lab menus, panels, names, missions
+0011/[12]/\d+	none	Lab frames and pipes
+0012/\d+	none	Greater Craymels
+001[34]/[01]	text	win, lose, success, failed
+0015/[0-7]	text	Lab online banners
+0015/8	none	talesweb.com address
+0016/[01]	none	Lab backgrounds
+0017/2/([0-5]|8|9|1[01])	none	window parts, talesweb.com address
+0017/2/[67]	text	User ID and Password
+(0020|0049/0|1366)/2/([0-6]|9)	none	character watermarks, English Tales of Fandom logo
+(0020|0049/0|1366)/2/([78]|1[01])	text	slanted mode logos
+(0020|0049/0|1366)/3/\d	text	button prompts
+(0020|0049/0)/[45]/\d	text	title banners, previous and next
+(0020|0049/0|1366)/6/\d	none	NOW LOADING, talesweb.com address, digits
+0021#\w+	text	name entry: key help, password, user ID
+0022/[01]	text	kana keyboards, redrawn as lower and upper case
+0022/2	none	Latin letters, digits and signs
+0023#\w+	text	drama editor: title, prompts, sound-effect thumbnails
+0049/1/\d	none	character heads
+0050/0/0/2/[0134]	none	English title logo, PRESS START BUTTON, copyright lines
+0050/0/0/2/2	text	character designers' credit
+0051/0/0/2/0	none	English title logo
+0051/0/0/2/[1-6]	text	mode menu
+0051/0/[1-5]/2/\d	none	window parts
+0052/1/0/2/\d	text	Face Venture menu
+0054/1/[0-3]/2/\d	none	window parts
+0054/1/4/2/([0-5]|8|9|1[01])	none	window parts, talesweb.com address
+0054/1/4/2/[67]	text	User ID and Password
+1363	none	Namco logo
+1364/([5-6]|1[345])	text	opening movie logos
+1364/([0-4]|[7-9]|1[0-2]|1[6-9])	none	characters, English logo parts
+1365/([0-3]|[5-9]|1\d|2[01])	none	gallery frames and thumbnails
+1365/4	text	gallery menu
+1374	text	Seyfert Key notes
+1387	text	Keele's Observatory notes
+1491	text	name plate, Inomata
+1367	none	no writing
+1368	none	no writing
+1369	none	Latin copyright line only
+1370	none	no writing
+1371	none	no writing
+1372	text	notes: 皮, 銅, 毛糸のおりもの, ビーズとガラス管
+1373	text	notes: おすと, 比重のちがう2種類の液体の中でういている, ...
+1375	text	notes: オージェのピアス
+1376	text	notes: 始動後、クレーメルケイジ内包型脚部の...
+1377	text	notes: 椅子は斜め向きがデフォルト, 防護服, やりすぎ(笑)?
+1378	text	notes: メルディのマジックアイテム, 持ち運び時は折りたたみ可, ...
+1379	text	notes: シリンジはキールの晶霊を注入後..., 光のパラソルは...
+1380	text	notes: クイッキー 案1
+1381	text	notes: 通常待機時は..., マフラー代わりになります, ...
+1382	text	notes: 走ったり飛び掛かったりする時は..., こーんなのもグー, ...
+1383	none	no writing
+1384	text	notes: クイッキー 案2
+1385	text	handwritten design notes on Inferian buildings (all redrawn)
+1386	text	notes on the old well in Rasheans
+1388	text	Morle village notes
+1389	text	Bistro Chambard notes
+1390	text	Craymel Express labels; the brush emblem (box and engine badges) is illegible artwork, left
+1391	text	Balir's house, Luishka village notes
+1392	text	Balir Castle label (NO1 is Latin, left)
+1393	none	CG landscape, no writing
+1394	none	CG sky, no writing
+1395	none	CG landscape, no writing
+1396	none	CG mountain and ring, no writing
+1397	none	CG aerial view, no writing
+1398	none	CG fortress, no writing
+1399	none	CG mountains, no writing
+1400	none	CG ship at anchor, no writing
+1401	none	CG Van Eltia, no writing
+1402	none	CG Van Eltia, no writing
+1403	none	CG Van Eltia, no writing
+1404	none	CG castle, no writing
+1405	none	ornamental painting, no writing
+1406	none	diagram of the universe in the game's invented script only
+1407	none	CG Van Eltia, no writing
+1408	none	CG Van Eltia, no writing
+1409	none	CG Van Eltia, no writing
+1410	none	CG Van Eltia, no writing
+1411	text	Van Eltia interior 1: gun seat
+1412	text	Van Eltia interior 2: radar
+1413	text	Van Eltia interior 3: steering gear
+1414	text	Van Eltia interior 4: Craymel Cage sockets
+1415	text	submarine labels
+1416	text	submarine cockpit and meter labels (dial glyphs are invented script, left)
+1417	text	flying boat labels
+1418	none	character line art, no writing
+1419	none	character line art, no writing
+1420	none	character line art, no writing
+1421	none	character line art, no writing
+1422	none	character line art, no writing
+1423	none	character line art, no writing
+1424	none	character line art, no writing
+1425	none	no writing (line art)
+1426	none	no writing (line art)
+1427	none	no writing (line art)
+1428	none	no writing (line art)
+1429	none	no writing (line art)
+1430	none	no writing (line art)
+1431	none	no writing (line art)
+1432	none	only a cut-off Latin "Book" mark
+1433	text	layout notes: cut title, "BG? in 3DCG", hand-off note, two half-hidden notes on the yellow line
+1434	none	no writing
+1435	none	no writing
+1436	text	"dark room" note and cel match mark; "C-t" and "Book" are Latin
+1437	none	no writing (line art)
+1438	none	no writing
+1439	text	lamp, cel and effect notes
+1440	none	no writing
+1441	none	no writing
+1442	none	no writing
+1443	none	no writing
+1444	none	no writing
+1445	none	no writing
+1446	none	no writing
+1447	none	no writing
+1448	none	no writing
+1449	text	Aifread colour notes
+1450	none	no writing
+1451	none	no writing
+1452	text	"Reid as a child No. 2" label (date left)
+1453	text	young Reid costume colour notes
+1454	text	Farah winter wear design 1 notes
+1455	text	Farah winter wear design 2 notes
+1456	text	Farah hair ornament notes
+1457	text	title 'Farah rough plan 2' and design remarks
+1458	none	no writing
+1459	text	vertical remark: he's skinny
+1460	text	colour and garment notes for Keele's winter cloak
+1461	text	title and remarks on Keele's coat rough 2
+1462	text	Keele's staff: title and design notes
+1463	text	name, 'back', hem remark
+1464	text	title, colour and garment notes for Meredy's coat
+1465	text	name Chat and remark at the bag (date left)
+1466	text	name Chat and garment notes
+1467	none	no writing
+1468	text	name Max and cloak notes (date and fax header left)
+1469	none	no writing (colour-keyed animation drawing)
+1470	none	no writing (colour-keyed animation drawing)
+1471	none	no writing (colour-keyed animation drawing)
+1472	none	no writing (colour-keyed animation drawing)
+1473	none	no writing (colour-keyed animation drawing)
+1474	none	no writing (colour-keyed animation drawing)
+1475	none	no writing (colour-keyed animation drawing)
+1476	none	no writing (colour-keyed animation drawing)
+1477	none	no writing (colour-keyed animation drawing)
+1478	none	no writing (colour-keyed animation drawing)
+1479	none	no writing (colour-keyed animation drawing)
+1480	none	no writing (colour-keyed animation drawing)
+1481	none	no writing
+1482	none	no writing
+1483	none	no writing
+1484	none	no writing
+1485	none	no writing
+1486	none	no writing
+1487	none	signature only
+1488	none	signature only
+1489	none	signature only
+1490	none	Latin logo and signature only
+1492	none	no writing
+1493	none	no writing
+1494	none	tiny signature plate only
+1495	text	handwritten note beside Stahn's sword
+1496	none	no writing
+1497	none	no writing
+1498	text	two costume notes on Philia
+1499	text	Khang reference notes (the artist's name under the speech bubble stays)
+1500	text	Belserius reference notes
+1501	none	no writing
+1502	none	no writing
+1503	none	no writing
+1504	none	no writing
+1505	none	no writing
+1506	none	no writing
+1507	none	no writing
+1508	none	no writing
+1509	none	no writing
+1510	none	no writing
+1511	none	no writing
+1512	none	no writing
+1513	none	no writing
+1514	none	no writing
+1515	none	no writing
+1516	none	no writing
+1517	none	no writing
+1518	none	no writing
+1519	none	no writing
+1520	none	no writing
+1521	none	no writing
+1522	none	no writing
+1523	none	no writing
+1524	none	no writing
+1525	none	no writing
+1526	none	no writing
+1527	none	no writing
+1528	none	no writing
+1529	none	no writing
+1530	none	no writing
+1531	none	no writing
+1532	none	no writing
+1533	text	'glove' label on Cress's arm detail
+1534	none	no writing
+1535	none	no writing
+1536	none	no writing
+1537	none	no writing
+1538	text	ninja sword note
+1539	none	no writing

@@ -18,10 +18,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "すずちゃん、その本は？[tab]",
-  "en": "",
+  "en": "Suzu-chan, what is that book?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87060:2",
@@ -30,10 +30,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "おじいさまに、[n]買ってくるように言われたのです。",
-  "en": "",
+  "en": "My grandfather told me to buy it for him.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87060:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "頼む、わたしにそれを譲ってくれ！",
-  "en": "",
+  "en": "Please, let me have it!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87060:4",
@@ -54,10 +54,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "それはできかねます。[n]いいつけにそむくことになりますから。",
-  "en": "",
+  "en": "That I cannot do. I would be disobeying his orders.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87060:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "わたしにはその本が必要なんだ！",
-  "en": "",
+  "en": "I need that book!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87060:6",
@@ -78,9 +78,9 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "なるほど。ならば勝負ですね。",
-  "en": "",
+  "en": "I see. Then we must fight for it.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『これは……。 やめろ……。[n]",
-  "en": "",
+  "en": "(This is... No... Stop it...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "こんなのは見たくない……』",
-  "en": "",
+  "en": "I don't want to see this...)",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:3",
@@ -55,10 +55,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『ぐっ、なんてことを！[n]こんな子供まで殺すことはないだろう！』",
-  "en": "",
+  "en": "\"Ngh, how could you!? There was no need to kill a child, too!\"",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:4",
@@ -67,10 +67,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『皆殺しにしろ、とのマルス隊長の[n]ご命令だ！　逆らうのか！』",
-  "en": "",
+  "en": "\"Captain Mars's orders are to kill them all! Are you defying him!?\"",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:5",
@@ -91,10 +91,10 @@
   "actor": 6600,
   "speaker": "",
   "jp": "お人形……クレスさん、[n]喜んでくれるかなあ……。",
-  "en": "",
+  "en": "My doll... I wonder if Cress-san will like it...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:7",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "くそっ！……これのどこが盗賊の村なんだ！[n]何もないじゃないか！",
-  "en": "",
+  "en": "Damn it! ...How is this a village of thieves!? There's nothing here!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "おい、撤退だ！　急げ！",
-  "en": "",
+  "en": "Hey, we're pulling out! Move!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:9",
@@ -127,10 +127,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "いくぞ！　そんなガキは捨て置け！",
-  "en": "",
+  "en": "Let's go! Leave the brat where she is!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "くっ……。",
-  "en": "",
+  "en": "Ngh...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:11",
@@ -163,10 +163,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "喜んでくれるよね……。[n]お兄ちゃんも、そう……思うでしょ……。",
-  "en": "",
+  "en": "He'll like it, won't he...? You think so, too... don't you, big brother...?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:13",
@@ -187,10 +187,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "なんか……寒いな……。",
-  "en": "",
+  "en": "It's kind of... cold...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:15",
@@ -199,10 +199,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "お兄ちゃんも……クレスさんも……。[n]風邪……ひかないと……いい……な……。",
-  "en": "",
+  "en": "I hope big brother... and Cress-san... don't... catch cold...",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:16",
@@ -211,10 +211,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "とっても……さむ……ぃ……。",
-  "en": "",
+  "en": "It's... so... cold...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10840:17",
@@ -235,9 +235,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "アミィーっ！！",
-  "en": "",
+  "en": "AMIII!!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

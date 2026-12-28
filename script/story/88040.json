@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "フォッグ！[n]メルディから聞いたけどアンタが便せんを？",
-  "en": "",
+  "en": "Max! Meredy says you're the one with the note?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88040:2",
@@ -30,10 +30,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ？",
-  "en": "",
+  "en": "Oh?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88040:3",
@@ -42,10 +42,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "ぐわはははは！",
-  "en": "",
+  "en": "Gwahahaha!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88040:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "な、なんで笑うんだよ。[n]インフェリアの文字読めるのか？",
-  "en": "",
+  "en": "Wh-why're you laughin'? Can you read Inferian?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88040:5",
@@ -66,10 +66,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "アレのソレか？[n]おーぅ、アレはよ……。",
-  "en": "",
+  "en": "That thing about that? Ohhh, that thing's, y'know...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88040:6",
@@ -78,9 +78,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "うわあああああ！[n]それ以上言うなーーーー！！",
-  "en": "",
+  "en": "Waaaaaah! Don't say another wooord!!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

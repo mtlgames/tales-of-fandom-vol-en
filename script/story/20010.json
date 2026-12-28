@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグモード：ＯＮ",
-  "en": "",
+  "en": "Debug Mode: ON",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:1",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『我が名はディムロス。[n]お前が手にしている剣だ』",
-  "en": "",
+  "en": "\"My name is Dymlos. I am the sword you hold in your hand.\"",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『け、剣がしゃべった……？』",
-  "en": "",
+  "en": "\"Th-The sword just talked...?\"",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:4",
@@ -78,10 +78,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『わたしはお前に力を貸そう。[n]だからお前も、わたしを信じろ』",
-  "en": "",
+  "en": "\"I shall lend you my strength. So you, too, must trust in me.\"",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:7",
@@ -90,10 +90,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『わ、わかった……』",
-  "en": "",
+  "en": "\"O-Okay...\"",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:8",
@@ -126,10 +126,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『コアクリスタルを共鳴振動させ、[n]神の眼を連鎖的に破壊する！』",
-  "en": "",
+  "en": "\"Resonating core crystals will shatter the Eye of Atamoni in a chain reaction!\"",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:11",
@@ -138,10 +138,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『待てよ！[n]そんなことしたら、お前は……』",
-  "en": "",
+  "en": "\"Hold on! If you do that, you'll...\"",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:12",
@@ -174,10 +174,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『急げ！　もう時間がないのだ。[n]世界が破壊し尽くされてもいいのか！』",
-  "en": "",
+  "en": "\"Hurry! There is no time left. Do you want to see the world destroyed!?\"",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:15",
@@ -186,10 +186,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『だけど！』",
-  "en": "",
+  "en": "\"But, Dymlos!\"",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:16",
@@ -222,10 +222,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "『世界の行く末は、お前たちが決めるんだ。[n]いい未来を、作ってくれよ』",
-  "en": "",
+  "en": "\"The world's fate lies with all of you. Build a good future, won't you?\"",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:19",
@@ -234,10 +234,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『ああ、約束する……』",
-  "en": "",
+  "en": "\"Yeah, I promise...\"",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:20",
@@ -246,10 +246,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『さらばだ、スタン！』",
-  "en": "",
+  "en": "\"Farewell, Stahn!\"",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:21",
@@ -258,10 +258,10 @@
   "actor": 2900,
   "speaker": "ディムロス",
   "jp": "『ディムロス！　ディムローーーース！』",
-  "en": "",
+  "en": "\"Dymlos! Dymlooooos!\"",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:22",
@@ -282,10 +282,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "スタン……。[n]",
-  "en": "",
+  "en": "Stahn...",
   "max": 13,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:24",
@@ -294,10 +294,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "聞こえるか、スタン……。[n]",
-  "en": "",
+  "en": "Can you hear me, Stahn...?",
   "max": 25,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:25",
@@ -306,10 +306,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "聞こえるか、わたしの声が……。[n]",
-  "en": "",
+  "en": "Can you hear my voice...?",
   "max": 31,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20010:26",
@@ -318,9 +318,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "わたしの……。[n]",
-  "en": "",
+  "en": "My voice...",
   "max": 15,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  }
 ]

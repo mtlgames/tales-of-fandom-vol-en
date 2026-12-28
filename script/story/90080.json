@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッド～。パンツだして。[n]洗濯してあげる♪",
-  "en": "",
+  "en": "Oh, Reid! Hand over your underpants. I'll wash them for you~",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90080:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "い……いいよ別に。",
-  "en": "",
+  "en": "N-nah... I'm good.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90080:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "も～～！！　何てれてるのぉ！[n]早く出して！！",
-  "en": "",
+  "en": "Oh, come ooon!! What are you being shy about!? Hurry up and hand them over!!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90080:4",
@@ -54,9 +54,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "わかったよ……。ほら！",
-  "en": "",
+  "en": "All right, already... Here!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

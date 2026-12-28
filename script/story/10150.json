@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家[n]現在",
-  "en": "",
+  "en": "Burklight House[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:2",
@@ -43,10 +43,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "風が出てきたな……。",
-  "en": "",
+  "en": "Wind's pickin' up...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:3",
@@ -55,10 +55,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん。……ねえ、お兄ちゃん。あれから、[n]クレスさん、どうしたか知ってる？",
-  "en": "",
+  "en": "Yeah. ...Say, big brother, do you know how it went for Cress-san after that?",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:4",
@@ -67,10 +67,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ん？　ああ……。[n]自然消滅、ってやつらしいぜ。",
-  "en": "",
+  "en": "Hm? Oh... Seems it just kinda fizzled out.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:5",
@@ -79,10 +79,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "イライザのやつも[n]あれきり村に来なくなったしな。",
-  "en": "",
+  "en": "And Eliza never came back to the village again, either.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:6",
@@ -91,10 +91,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "クレスさんは、訪ねて行ったりしなかった[n]のかなあ。",
-  "en": "",
+  "en": "I wonder if Cress-san ever went to visit her.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:7",
@@ -103,10 +103,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "修行、修行でずっと村にいるからな。",
-  "en": "",
+  "en": "He's always in the village. It's trainin', trainin', trainin' with him.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:8",
@@ -115,10 +115,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "クレスは鈍いけどよ、さすがに、[n]もう終わったんだってのはわかってるよ。",
-  "en": "",
+  "en": "Cress may be slow, but even he knows by now that it's over.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:9",
@@ -127,10 +127,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "そっか……。",
-  "en": "",
+  "en": "I see...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:10",
@@ -139,10 +139,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "そうだ。",
-  "en": "",
+  "en": "That's right.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:11",
@@ -151,10 +151,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "そういえば、[n]ずっと聞こうと思ってたんだけど。",
-  "en": "",
+  "en": "That reminds me. There's something I've always wanted to ask you.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:12",
@@ -163,10 +163,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "なんだよ。",
-  "en": "",
+  "en": "What's that?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:13",
@@ -175,10 +175,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "ほら、確か、イライザさんのことがあって、[n]しばらくして……。",
-  "en": "",
+  "en": "You know, I think it was a while after all that with Eliza-san...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:14",
@@ -187,10 +187,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "お兄ちゃん、様子がおかしかったじゃない？[n]あの時、なにがあったの？",
-  "en": "",
+  "en": "You were acting strange, weren't you, big brother? What happened back then?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:15",
@@ -199,10 +199,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あ？　な、何もねえよ。あ、あははは。",
-  "en": "",
+  "en": "Huh? N-Nothin' happened. Ah, ahahaha.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:16",
@@ -211,10 +211,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うそ。",
-  "en": "",
+  "en": "Liar.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:17",
@@ -223,10 +223,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "だって、パパとママの命日がもうすぐだね、[n]今年はどうしようか、って聞いても、",
-  "en": "",
+  "en": "Papa and Mama's memorial day was coming up. I'd ask what we should do,",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:18",
@@ -235,10 +235,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "うん、とか、まあ、とかしか[n]返事してくれなかったじゃない。",
-  "en": "",
+  "en": "and all you'd ever say was \"Yeah,\" or \"I guess.\"",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:19",
@@ -247,10 +247,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "いっつも自分から[n]あれしようこれしようって言って、",
-  "en": "",
+  "en": "You're always the one who says let's do this, let's do that,",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:20",
@@ -259,10 +259,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "あたしを励ましてくれるのに……変だった。",
-  "en": "",
+  "en": "just to cheer me up... You were strange.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:21",
@@ -271,10 +271,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "そ、そうか、な？",
-  "en": "",
+  "en": "W-Was I?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:22",
@@ -283,10 +283,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "うん。なにかあったの、って聞いても、[n]心配するな、って言うばっかりなんだもん。",
-  "en": "",
+  "en": "Yes. I'd ask if something was wrong, and you'd just say, \"Don't worry.\"",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:23",
@@ -295,10 +295,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ははは……。",
-  "en": "",
+  "en": "Hahaha...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:24",
@@ -307,10 +307,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "悪い。",
-  "en": "",
+  "en": "Sorry.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:25",
@@ -331,10 +331,10 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "……そんな時にね、",
-  "en": "",
+  "en": "...And right about then,",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10150:27",
@@ -343,9 +343,9 @@
   "actor": 3700,
   "speaker": "アミィ",
   "jp": "クレスさんが声をかけてくれたんだ。[n]あたし、今でも、はっきりと憶えてるよ。",
-  "en": "",
+  "en": "Cress-san came and talked to me. I still remember it so clearly.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

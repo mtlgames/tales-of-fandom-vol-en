@@ -18,10 +18,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "しおりには、こう書かれていました。",
-  "en": "",
+  "en": "This is what was written on the bookmark.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:2",
@@ -30,10 +30,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "『ハッピーバースデー・クラース。[n]　アセリア暦４２０３年　ミラルド』",
-  "en": "",
+  "en": "\"Happy Birthday, Klarth.[n]Year 4203, Aselia Calendar. Mirald\"",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:3",
@@ -42,10 +42,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "なるほど、そういうことだったんですね。",
-  "en": "",
+  "en": "I see. So that is how it was.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おほん！",
-  "en": "",
+  "en": "Ahem!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ゆくゆくわたしのものになるのなら、[n]今あわてる必要もないからな。",
-  "en": "",
+  "en": "If it's going to be mine someday, there's no need to rush for it now.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:6",
@@ -78,10 +78,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ミラルドさんに本をもらったほうが、[n]喜びも大きいでしょうしね。",
-  "en": "",
+  "en": "And it will make you much happier to receive it from Mirald-san.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:7",
@@ -90,10 +90,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "わたしは別に、どちらでもいいんだぞ。[n]ただ、ミラルドが……。",
-  "en": "",
+  "en": "It's all the same to me, you know. It's just that Mirald...",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:8",
@@ -102,10 +102,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "クラースさんが動揺しています。",
-  "en": "",
+  "en": "Klarth-san is flustered.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87075:9",
@@ -114,9 +114,9 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ふたりとも、相手のことを、[n]本当に思いやっているんですよ。",
-  "en": "",
+  "en": "The two of them truly do care for each other.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

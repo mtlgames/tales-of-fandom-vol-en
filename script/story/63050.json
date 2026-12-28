@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "一方こちらは……っと、[n]うしゃしゃしゃ！",
-  "en": "",
+  "en": "And meanwhile, over here... Nyahaha!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:2",
@@ -30,10 +30,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "でっかいのとちっこいのが並んでますね。[tab]",
-  "en": "",
+  "en": "We've got a great big one and an itty-bitty one, side by side.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:3",
@@ -42,10 +42,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おーぅ？　さっぱりわからねぇなぁ！[n]なんでこのカードはダメなんだ？[tab][tab]",
-  "en": "",
+  "en": "Oooh? Makes no sense to me! Why can't I play this card?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:4",
@@ -54,10 +54,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "ですから……こちらが水属性。",
-  "en": "",
+  "en": "As I said... this one is the water element.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:5",
@@ -66,10 +66,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "あそこに出ているのは火属性。[tab][tab]",
-  "en": "",
+  "en": "The one on the table is the fire element.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:6",
@@ -78,10 +78,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "属性の違うカードは出せないんです。[tab]",
-  "en": "",
+  "en": "You cannot play a card of a different element.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:7",
@@ -90,10 +90,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！　水と火か！！[n]そりゃたしかにアレだ！[tab][tab][tab]",
-  "en": "",
+  "en": "Oh! Water and fire, eh!! Well, sure, that's that!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:8",
@@ -102,10 +102,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "はい！　ちがいますよね？[tab][tab]",
-  "en": "",
+  "en": "Yes! They are different, are they not?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:9",
@@ -114,10 +114,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:10",
@@ -126,10 +126,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "……で、どっちのカードが火だ？[tab][tab]",
-  "en": "",
+  "en": "...So, which card's the fire one?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:11",
@@ -138,10 +138,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "…………。[tab]",
-  "en": "",
+  "en": "...",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:12",
@@ -150,10 +150,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あはははは！[n]すずちゃん、大ピーンチ！[tab][tab]",
-  "en": "",
+  "en": "Ahahahaha! Suzu-chan's in big trouble!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:13",
@@ -162,10 +162,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "まさに忍ぶ者と書いて忍者！[n]忍耐力を試されてまぁっす！！[tab]",
-  "en": "",
+  "en": "The \"nin\" in ninja means \"endure,\" and boy, is she being tested!!",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:14",
@@ -174,10 +174,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ、ま、いっか。[n]俺さまがテキトーに出しとくぜぃ！[tab]",
-  "en": "",
+  "en": "Oh, well, whatever. The great Max'll just play any old card!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:15",
@@ -186,10 +186,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "でっかいのがおもむろに出した[n]カードは……おおおおおっ！？[tab][tab]",
-  "en": "",
+  "en": "And the card the big guy casually plays is... Whoooa!?",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:16",
@@ -198,10 +198,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "ダブルのカードです！[tab][tab][tab]",
-  "en": "",
+  "en": "It's a Double card!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:17",
@@ -210,10 +210,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "惜しげなく出したのには何か作戦が[n]あるのでしょうか？　あるはずなーい！[tab]",
-  "en": "",
+  "en": "Is there a plan behind throwing it out so freely? No waaay!",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:18",
@@ -222,10 +222,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "あ、じゃあコレを。[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, then this one.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:19",
@@ -234,10 +234,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅよ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh yeah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:20",
@@ -246,10 +246,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "すかさず攻撃カード！　いい感じぃ。[tab]",
-  "en": "",
+  "en": "And right away, an attack card! Lookin' goood!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:21",
@@ -258,10 +258,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "……攻撃がまわってぇ……あ！[tab][tab]",
-  "en": "",
+  "en": "...The attack goes around, aaand... Oh!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:22",
@@ -270,10 +270,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "クラース・キール組、大打撃！！[tab]",
-  "en": "",
+  "en": "Team Klarth and Keele takes heavy damage!!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:23",
@@ -282,10 +282,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "またわたし達の番が来ましたよ。[tab][tab]",
-  "en": "",
+  "en": "It is our turn again.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:24",
@@ -294,10 +294,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "お、そうか？　ほいよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, yeah? Here ya go.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:25",
@@ -306,10 +306,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "チェンジです！　チェンジで[n]流れを変えました！！[tab][tab][tab]",
-  "en": "",
+  "en": "It's a Change! They've changed the flow of the game with a Change!!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:26",
@@ -318,10 +318,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "……あ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Ah.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:27",
@@ -330,10 +330,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ、ピンチか？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Oh, we in trouble?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:28",
@@ -342,10 +342,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "いえ……ウィスです！！[tab][tab][tab]",
-  "en": "",
+  "en": "No... Wis!!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63050:29",
@@ -354,9 +354,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "フォッグ・すず組、王手でぇっす！！[tab]",
-  "en": "",
+  "en": "Team Max and Suzu are one move away from victory, folks!!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

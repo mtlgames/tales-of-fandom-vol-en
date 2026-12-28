@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "リッド全治三ヶ月……。",
-  "en": "",
+  "en": "Reid: three months to recover...",
   "max": 22,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90092:1",
@@ -18,9 +18,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "おしまい",
-  "en": "",
+  "en": "The End",
   "max": 8,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  }
 ]

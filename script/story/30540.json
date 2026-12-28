@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:0",
@@ -19,10 +19,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ジャッコはいないみたいね……。[n]本当はこんなのマズイんだけど――[tab][tab]",
-  "en": "",
+  "en": "Looks like Jacko's not in... I really shouldn't be doing this, but--",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:1",
@@ -31,10 +31,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "時間がないからゴメンナサイ、と。[tab]",
-  "en": "",
+  "en": "I'm out of time, so, sorryyy!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ジャッコの部屋",
-  "en": "",
+  "en": "Jacko's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ゴメンナサイついでに、[n]ちょっくら調べさせてもらうわよ。[tab]",
-  "en": "",
+  "en": "And while I'm being sorry, I'll just have a teensy look around.",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いつ帰ってくるかわからないから[n]手早く、手早く……ね。[tab][tab][tab]",
-  "en": "",
+  "en": "No telling when he'll be back, so let's make it quick, quick.",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:5",
@@ -79,10 +79,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "机を調べる[n]",
-  "en": "",
+  "en": "Search the desk[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:6",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ベッドを調べる[n]",
-  "en": "",
+  "en": "Search the bed[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:7",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "本棚を調べる[n]",
-  "en": "",
+  "en": "Search the bookshelf[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "床を調べる[n]",
-  "en": "",
+  "en": "Search the floor[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:9",
@@ -127,10 +127,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:10",
@@ -139,10 +139,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ゴチャゴチャした机ね……。[n]なにがなんだかさっぱり。[tab][tab]",
-  "en": "",
+  "en": "What a messy desk... I can't make heads or tails of it.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:11",
@@ -151,10 +151,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "完璧に調べるには相当時間がいるわね。[tab]",
-  "en": "",
+  "en": "It'd take me ages to search it properly.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:12",
@@ -163,10 +163,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:13",
@@ -175,10 +175,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "時間がかかりすぎるわ。",
-  "en": "",
+  "en": "This would take way too long.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:14",
@@ -187,10 +187,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "もっと簡単に調べられる場所から[n]先に調べるべきね。[tab][tab][tab]",
-  "en": "",
+  "en": "I should start with someplace that's easier to search.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:15",
@@ -199,10 +199,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:16",
@@ -211,10 +211,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "とりあえず何もないわね。[tab][tab]",
-  "en": "",
+  "en": "Nothing here, for now.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:17",
@@ -223,10 +223,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだかすっぱい匂いが……。",
-  "en": "",
+  "en": "Something smells kinda sour...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:18",
@@ -235,10 +235,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "男子の部屋ってフケツでいやね！[tab][tab]",
-  "en": "",
+  "en": "Boys' rooms are so filthy! Yuck!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:19",
@@ -247,10 +247,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:20",
@@ -259,10 +259,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "やっぱり何もないみたい。[n]すっぱい匂いだけね、ウン。[tab][tab]",
-  "en": "",
+  "en": "Yep, still nothing. Nothing but that sour smell.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:21",
@@ -271,10 +271,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:22",
@@ -283,10 +283,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ミンツの学生のくせに本棚スカスカ。[tab]",
-  "en": "",
+  "en": "He's a Mintche student, and his bookshelf's practically empty.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:23",
@@ -295,10 +295,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "この程度なら本のあいだを調べても、[n]たいした時間はかからないわね。[tab][tab]",
-  "en": "",
+  "en": "With this few, checking between the books won't take me long at all.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:24",
@@ -307,10 +307,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "さて……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Let's see...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:25",
@@ -319,10 +319,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あっ！　変な紙が挟んである！[n]",
-  "en": "",
+  "en": "Ah! There's a weird piece of paper stuck in here!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:26",
@@ -331,10 +331,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なになに……[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What's this, what's this...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:27",
@@ -343,10 +343,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『未徴収者リスト。[tab][tab][tab]",
-  "en": "",
+  "en": "\"Uncollected List.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:28",
@@ -355,10 +355,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "Ｗ・Ｗ[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "W.W.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:29",
@@ -367,10 +367,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "Ａ・Ｈ[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "A.H.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:30",
@@ -379,10 +379,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "Ａ・Ｌ』[tab][tab][tab][tab]",
-  "en": "",
+  "en": "A.L.\"",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:31",
@@ -391,10 +391,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだろう、コレ……？[tab][tab][tab]",
-  "en": "",
+  "en": "What could this be...?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:32",
@@ -403,10 +403,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:33",
@@ -415,10 +415,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "ん～？　鍵かけ忘れたか？[tab][tab]",
-  "en": "",
+  "en": "Huhhh? Did I forget to lock up?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:34",
@@ -427,10 +427,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:35",
@@ -439,10 +439,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:36",
@@ -451,10 +451,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:37",
@@ -463,10 +463,10 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "気のせいか。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Must be my imagination.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:38",
@@ -475,10 +475,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よいしょ、よいしょ……！[tab]",
-  "en": "",
+  "en": "Heave-ho, heave-ho...!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:39",
@@ -487,10 +487,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふう、間一髪！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Phew, that was close!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:40",
@@ -499,10 +499,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それにしても私、[n]なんだか窓にぶら下がってばっかりね。[tab]",
-  "en": "",
+  "en": "Come to think of it, I sure spend a lot of time hanging from windows.",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:41",
@@ -511,10 +511,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "床は床よね。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Well, a floor's a floor.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30540:42",
@@ -523,9 +523,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "時間がないのにこんなところを[n]調べている場合じゃないわね。[tab][tab]",
-  "en": "",
+  "en": "I'm short on time! I can't waste it searching a place like this.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

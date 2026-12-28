@@ -7,10 +7,10 @@
    300
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:0",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "犯人は私たちに「ゲーム」を挑んだ。[tab]",
-  "en": "",
+  "en": "The culprit challenged us to a \"game.\"",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "つまり、「ルール」とも呼ぶべき法則が[n]必ずどこかに隠されているはず！[tab][tab]",
-  "en": "",
+  "en": "So there must be a pattern, some kind of \"rule,\" hidden here somewhere!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "たとえば……あの壁のカレンダー！[tab]",
-  "en": "",
+  "en": "For example... the calendar on that wall!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "カレンダーが可憐だー、[n]なんちゃってー……。[tab][tab][tab]",
-  "en": "",
+  "en": "That calendar... I bet its days are numbered! Just kidding...",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:5",
@@ -79,10 +79,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……もっとセンスのいい[n]ダジャレが聞きたいね。[tab][tab][tab]",
-  "en": "",
+  "en": "...I'd prefer a pun in better taste.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:6",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "このライン、赤いわね……。[tab][tab]",
-  "en": "",
+  "en": "This wire's red, isn't it...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:8",
@@ -115,10 +115,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "赤いな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "It's red.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:9",
@@ -127,10 +127,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そしてこのラインは青い……。[tab][tab]",
-  "en": "",
+  "en": "And this wire's blue...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:10",
@@ -139,10 +139,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "青いな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "It's blue.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:11",
@@ -151,10 +151,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "言ってみただけ。[tab][tab][tab]",
-  "en": "",
+  "en": "I'm just saying.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:12",
@@ -163,10 +163,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……うむ。[n]早くしないと爆発するぞ？[tab][tab]",
-  "en": "",
+  "en": "...Hmm. It'll explode if you don't hurry, you know.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:13",
@@ -175,10 +175,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あたりを見回してヒントを探す[n]",
-  "en": "",
+  "en": "Look around for a hint[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:14",
@@ -187,10 +187,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "爆弾を調べてヒントがないか探す[n]",
-  "en": "",
+  "en": "Check the bomb for a hint[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:15",
@@ -199,10 +199,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:16",
@@ -211,10 +211,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "青いラインを切る[n]",
-  "en": "",
+  "en": "Cut the blue wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:17",
@@ -223,10 +223,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "爆弾を調べてヒントがないか探す[n]",
-  "en": "",
+  "en": "Check the bomb for a hint[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:18",
@@ -235,10 +235,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:19",
@@ -247,10 +247,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "青いラインを切る[n]",
-  "en": "",
+  "en": "Cut the blue wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:20",
@@ -259,10 +259,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:21",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "青いラインを切る[n]",
-  "en": "",
+  "en": "Cut the blue wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "あたりを見回してヒントを探す[n]",
-  "en": "",
+  "en": "Look around for a hint[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:24",
@@ -307,10 +307,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "青いラインを切る[n]",
-  "en": "",
+  "en": "Cut the blue wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:25",
@@ -319,10 +319,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "赤いラインを切る[n]",
-  "en": "",
+  "en": "Cut the red wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:26",
@@ -331,10 +331,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "青いラインを切る[n]",
-  "en": "",
+  "en": "Cut the blue wire[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:27",
@@ -343,10 +343,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "決めた。こっちを切るわ！[tab][tab]",
-  "en": "",
+  "en": "I've decided. I'm cutting this one!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:28",
@@ -355,10 +355,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "おい、こ、根拠をいいたまえ！[tab][tab]",
-  "en": "",
+  "en": "Wait, y-your reasons! Do state your reasons!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:29",
@@ -367,10 +367,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "根拠は……いろいろよ。[tab][tab]",
-  "en": "",
+  "en": "My reasons are... this and that.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:30",
@@ -379,10 +379,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "い、いろいろとはなんだッ！？[tab]",
-  "en": "",
+  "en": "Wh-What do you mean, \"this and that\"!?",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:31",
@@ -391,10 +391,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いろいろはいろいろよ！[n]ゴチャゴチャうるさいなあ、[tab][tab]",
-  "en": "",
+  "en": "This and that means this and that! Quit your yapping!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:32",
@@ -403,10 +403,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "切ればわかるんだから少し黙ってて！[tab]",
-  "en": "",
+  "en": "We'll know once I cut it, so zip it for a sec!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:33",
@@ -415,10 +415,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "キール！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Keele!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:34",
@@ -427,10 +427,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "運に頼るしかないんだから[n]しかたがないだろう。覚悟を決めろ。[tab]",
-  "en": "",
+  "en": "Luck is all we have to rely on, so what else can we do? Brace yourself.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:35",
@@ -439,10 +439,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "ううっ……。[tab][tab][tab]",
-  "en": "",
+  "en": "Nngh...",
   "max": 15,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:36",
@@ -451,10 +451,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "いくわよ……！[tab][tab][tab]",
-  "en": "",
+  "en": "Here goes...!",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:37",
@@ -463,10 +463,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:38",
@@ -475,10 +475,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:39",
@@ -487,10 +487,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:40",
@@ -499,10 +499,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "このラインを……切るっ！[tab][tab]",
-  "en": "",
+  "en": "I'm cutting... this wire!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:41",
@@ -511,10 +511,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "――やめろ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "--Stop!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:42",
@@ -523,10 +523,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "も～っ！[n]どきなさいよ、邪魔しないでっ！[tab][tab]",
-  "en": "",
+  "en": "Aww, come onnn! Move it, you're in my way!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:43",
@@ -535,10 +535,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "よせっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Stop!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:44",
@@ -547,10 +547,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "家具セットを当てた私の強運を[n]信じなさいってば！[tab][tab][tab]",
-  "en": "",
+  "en": "Trust in my luck, will you! I won that furniture set, remember!?",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:45",
@@ -559,10 +559,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "やめろーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Stooop!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:46",
@@ -571,10 +571,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うるさいっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Shut up!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:47",
@@ -583,10 +583,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "切るな！[n]そ、それを切ったら爆発するッ！[tab][tab]",
-  "en": "",
+  "en": "Don't cut it! C-Cut that and it'll explode!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:48",
@@ -595,10 +595,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……はい？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Excuse me?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:49",
@@ -607,10 +607,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "――正解は赤でも青でもなく、[n]いま僕が切ったこの……黒いラインだ。[tab]",
-  "en": "",
+  "en": "--Not red, and not blue. The answer is the one I just cut... the black wire.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:50",
@@ -619,10 +619,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "最初からわかっていたことだがな。[tab]",
-  "en": "",
+  "en": "Of course, I knew that from the start.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:51",
@@ -631,10 +631,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キール？[n]それって……どういう……？[tab][tab]",
-  "en": "",
+  "en": "Keele? What... do you mean by that...?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:52",
@@ -643,10 +643,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "犯人――「姿なき晶霊術士」が[n]ゲームを挑んでいたのはこの僕だ。[tab]",
-  "en": "",
+  "en": "The culprit, the \"Unseen Craymel Mage,\" was challenging me to this game.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:53",
@@ -655,10 +655,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ところが今回、僕は推理を途中で放棄し、[n]判断を他人に預けてしまった。[tab][tab]",
-  "en": "",
+  "en": "But this time, I quit reasoning midway and left the decision to another.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:54",
@@ -667,10 +667,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ゲームのプレイヤーが変わるという[n]予想外の展開に、犯人はボロを出した。[tab]",
-  "en": "",
+  "en": "Thrown by a sudden change of player, the culprit slipped up.",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:55",
@@ -679,10 +679,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "……そうだな、ヒューラ？[tab][tab]",
-  "en": "",
+  "en": "...Isn't that right, Hyura?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:56",
@@ -691,10 +691,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "くっ……！　",
-  "en": "",
+  "en": "Ngh...!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:57",
@@ -703,10 +703,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ま、まさか！？[tab][tab][tab]",
-  "en": "",
+  "en": "N-No way!?",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:58",
@@ -715,10 +715,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ヒューラ・ヴェルミリオン。[n]「姿なき晶霊術士」は……君だッ！[tab]",
-  "en": "",
+  "en": "Hyura Vermillion. The \"Unseen Craymel Mage\"... is you!",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:59",
@@ -727,10 +727,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "動くな！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Don't move!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:60",
@@ -739,10 +739,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "ヒューラ・ヴェルミリオン、[n]時計塔爆破の容疑で逮捕する！[tab][tab]",
-  "en": "",
+  "en": "Hyura Vermillion, you're under arrest for bombing the clock tower!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:61",
@@ -751,10 +751,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "……ふっ。どうやら私の負けらしいな、[n]キール・ツァイベル。[tab][tab][tab]",
-  "en": "",
+  "en": "...Heh. It would seem I've lost, Keele Zeibel.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:62",
@@ -763,10 +763,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ど、どうして……。[tab][tab][tab]",
-  "en": "",
+  "en": "B-But why...?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:63",
@@ -775,10 +775,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ミンツいちの名探偵のあなたが……？[tab]",
-  "en": "",
+  "en": "You're the greatest detective in all of Mintche...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:64",
@@ -787,10 +787,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "若き名探偵の噂を聞いてね。[tab][tab]",
-  "en": "",
+  "en": "I heard the rumors of a brilliant young detective.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:65",
@@ -799,10 +799,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "試してみたくなった。私か、お前か。[n]どちらの頭脳が上なのかを、な。[tab][tab]",
-  "en": "",
+  "en": "And I wished to test him. You or I, which of us has the finer mind?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:66",
@@ -811,10 +811,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんてヤツなの！[tab][tab][tab]",
-  "en": "",
+  "en": "What an awful guy!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:67",
@@ -823,10 +823,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "人生はゲームだ。それに勝利する事が[n]私の生きる意味なのだよ！[tab][tab]",
-  "en": "",
+  "en": "Life is a game. And winning it is my whole reason for living!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:68",
@@ -835,10 +835,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "ふふふ。キール。[n]これで終わりと思うな。[tab][tab][tab]",
-  "en": "",
+  "en": "Heh heh heh. Keele. Do not think that this is the end.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:69",
@@ -847,10 +847,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "いつか、おまえより私が優れている事を[n]証明してみせる。ふっふっふ……[tab][tab]",
-  "en": "",
+  "en": "One day I shall prove that I am your superior. Heh heh heh...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:70",
@@ -859,10 +859,10 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "はーっはっはっは！[tab][tab][tab]",
-  "en": "",
+  "en": "Haaah hah hah hah!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:71",
@@ -871,10 +871,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "どもーっ！[n]新聞部のルナリアです！[tab][tab][tab]",
-  "en": "",
+  "en": "Hi, hiii! I'm Lunaria from the newspaper club!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:72",
@@ -883,10 +883,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "例の「姿なき晶霊術士」事件、[n]いま解決したんですよね！？[tab][tab]",
-  "en": "",
+  "en": "You just solved the \"Unseen Craymel Mage\" case, didn't you!?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:73",
@@ -895,10 +895,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "詳しいおはなしを聞かせてください！[tab]",
-  "en": "",
+  "en": "Please, give me all the details!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:74",
@@ -907,10 +907,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ああ……。[n]探偵は僕じゃない。そっちだ。[tab][tab]",
-  "en": "",
+  "en": "Ah... I'm not the detective. She is.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:75",
@@ -919,10 +919,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "またまたお手柄ですね、[n]プリムラさん！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Another triumph for you, Primula-san!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:76",
@@ -931,10 +931,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あー……。　",
-  "en": "",
+  "en": "Uhhh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:77",
@@ -943,10 +943,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ま、まあ、余裕ですよ、今回も！[tab][tab]",
-  "en": "",
+  "en": "W-Well, you know, it was a piece of cake, as usual!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:78",
@@ -955,10 +955,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "要するにアレです。その……。[n]真実は常にひとつ？[tab][tab][tab]",
-  "en": "",
+  "en": "What I mean is... uh... One truth always prevails?",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30015:79",
@@ -967,9 +967,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あは、あははははははは！[tab][tab]",
-  "en": "",
+  "en": "Aha, ahahahahahaha!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

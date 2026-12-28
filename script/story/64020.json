@@ -18,10 +18,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、くだらんな！",
-  "en": "",
+  "en": "Hmph. Ridiculous!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:2",
@@ -30,10 +30,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "そんな泣き落としにダマされてこの……。",
-  "en": "",
+  "en": "To think you'd fall for a sob story like that and buy this...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:3",
@@ -42,10 +42,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "「ダンディセット」！[tab][tab][tab]",
-  "en": "",
+  "en": "\"Dandy Set\"!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "を買ってしまうとは……[n]情けないぞ！",
-  "en": "",
+  "en": "...of all things... You're pathetic!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "すみません……。",
-  "en": "",
+  "en": "I'm sorry...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:6",
@@ -78,10 +78,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "すみません……。",
-  "en": "",
+  "en": "I'm sorry...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64020:7",
@@ -90,9 +90,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "すみません……。",
-  "en": "",
+  "en": "I'm sorry...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

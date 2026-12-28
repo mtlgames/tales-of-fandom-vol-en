@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教会裏の林",
-  "en": "",
+  "en": "Grove Behind[n]the Church",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:2",
@@ -43,10 +43,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "ほら、クレス……。",
-  "en": "",
+  "en": "Come on, Cress...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:3",
@@ -55,10 +55,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "ん……。",
-  "en": "",
+  "en": "Mmm...",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:4",
@@ -67,10 +67,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "だ、だめだよ、イライザ、こんなこと……。[n]それも、こんなところで……。",
-  "en": "",
+  "en": "W-We can't, Eliza, not this... And not in a place like this...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:5",
@@ -79,10 +79,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "教会の裏手っていう、背徳的な場所だから[n]いいんじゃない。",
-  "en": "",
+  "en": "Right behind the church. It's so forbidden. That's what makes it good.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:6",
@@ -91,10 +91,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "ほらあ……。",
-  "en": "",
+  "en": "Come ooon...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:7",
@@ -103,10 +103,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "んー。",
-  "en": "",
+  "en": "Mmmm.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:8",
@@ -115,10 +115,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "や、やっぱり、まずいよ……。",
-  "en": "",
+  "en": "I-I really don't think we should...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:9",
@@ -139,10 +139,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "なにさ、意気地なし。",
-  "en": "",
+  "en": "Ugh, you big chicken.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:11",
@@ -151,10 +151,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ご、ごめん。",
-  "en": "",
+  "en": "S-Sorry.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:12",
@@ -163,10 +163,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あーあ……。",
-  "en": "",
+  "en": "Haaah...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:13",
@@ -175,10 +175,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "こーんなつまんない男だってわかってたら、[n]告白なんかしなかったのにな。",
-  "en": "",
+  "en": "If I'd known you were such a booore, I never would've asked you out.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:14",
@@ -187,10 +187,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……ごめん。",
-  "en": "",
+  "en": "...Sorry.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:15",
@@ -199,10 +199,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "もう！ それ！[n]いちいち謝るのやめてよね！",
-  "en": "",
+  "en": "Ugh! That! Would you stop apologizing every single time!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:16",
@@ -211,10 +211,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "三ヶ月ぶりにあった恋人に、[n]気の効いた台詞のひとつくらい言ったら？",
-  "en": "",
+  "en": "Your girlfriend's here after three months. Can't you say something clever?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:17",
@@ -223,10 +223,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "……ごめん。",
-  "en": "",
+  "en": "...Sorry.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:18",
@@ -235,10 +235,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そ、そうだ！明日、湖に行こうよ！[n]大きな魚がさ―― ",
-  "en": "",
+  "en": "I-I know! Let's go to the lake tomorrow! There are these big fish--",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:19",
@@ -247,10 +247,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "また湖？　イ・ヤ。",
-  "en": "",
+  "en": "The lake again? No. Way.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:20",
@@ -259,10 +259,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "じ、じゃあ、森に行こうよ！",
-  "en": "",
+  "en": "Th-Then let's go to the forest!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:21",
@@ -271,10 +271,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あの大きな木の広場で、お弁当を食べて、[n]それから―― ",
-  "en": "",
+  "en": "We could have lunch in the clearing with the big tree, and then--",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:22",
@@ -283,10 +283,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "枯れ木なんか、見たくないわ。",
-  "en": "",
+  "en": "I don't want to look at some dead tree.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:23",
@@ -295,10 +295,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そ、そう……。",
-  "en": "",
+  "en": "O-Oh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:24",
@@ -307,10 +307,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "……もう、いいわよ。",
-  "en": "",
+  "en": "...Just forget it.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:25",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あっ……。",
-  "en": "",
+  "en": "Ah...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:28",
@@ -355,10 +355,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "あら、あんた―― ",
-  "en": "",
+  "en": "Oh? You're--",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:29",
@@ -367,10 +367,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "イライザ、待ってよ！",
-  "en": "",
+  "en": "Eliza, wait!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:30",
@@ -379,10 +379,10 @@
   "actor": 4700,
   "speaker": "イライザ",
   "jp": "ふん……。",
-  "en": "",
+  "en": "Hmph...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:31",
@@ -403,10 +403,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あ、アミィちゃん……。[n]は…、はは……、まいったな……。",
-  "en": "",
+  "en": "Oh, Ami-chan... Ha... haha... This is awkward...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:33",
@@ -415,10 +415,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、あの……こんにちは……。",
-  "en": "",
+  "en": "U-Um... Hello...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:34",
@@ -439,10 +439,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ごらんの通りさ。情けないよね？",
-  "en": "",
+  "en": "Well, you saw. Pretty pathetic, huh?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:36",
@@ -451,10 +451,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "アミィちゃんは聞いたことあるかな？[n]ユークリッドの「アニマーゴ商会」って店。",
-  "en": "",
+  "en": "Ami-chan, do you know the Animago Trading Company? It's a shop in Euclid.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:37",
@@ -463,10 +463,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "彼女はそこの子でさ、[n]ときどき、この村に父親と商売に来てて、",
-  "en": "",
+  "en": "Her family owns it. Sometimes she comes here with her father on business,",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:38",
@@ -475,10 +475,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "それで知り合ったんだ。",
-  "en": "",
+  "en": "and that's how we met.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:39",
@@ -487,10 +487,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "でも、やっぱり都会の子だよね。",
-  "en": "",
+  "en": "But she really is a city girl, you know?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:40",
@@ -499,10 +499,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "僕みたいな田舎の子は、[n]つまんないんだろうな。",
-  "en": "",
+  "en": "I guess a country boy like me is just boring to her.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:41",
@@ -511,10 +511,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "都会の子ってのはさ、やっぱり―― ",
-  "en": "",
+  "en": "City girls really are--",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:42",
@@ -523,10 +523,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ユークリッドに住んでたからじゃないです！",
-  "en": "",
+  "en": "It's not because she lived in Euclid!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:43",
@@ -535,10 +535,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:44",
@@ -547,10 +547,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……どこに住んでたかなんて、[n]関係ないです。",
-  "en": "",
+  "en": "...Where you've lived has nothing to do with it.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:45",
@@ -559,10 +559,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はは……そ、そうだよね。[n]僕が、情けないのが悪いんだもんな。",
-  "en": "",
+  "en": "Haha... Y-Yeah, you're right. It's my own fault for being so pathetic.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:46",
@@ -571,10 +571,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "えっ？　そ、そうじゃなくて―― ",
-  "en": "",
+  "en": "Huh? N-No, that's not what I--",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:47",
@@ -583,10 +583,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ごめんね、アミィちゃん。それじゃ……。",
-  "en": "",
+  "en": "I'm sorry, Ami-chan. Bye...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:48",
@@ -607,10 +607,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "クレスさん！",
-  "en": "",
+  "en": "Cress-san!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10110:50",
@@ -619,9 +619,9 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……そんなことが、言いたかったんじゃ[n]ないのに。クレスさん……。",
-  "en": "",
+  "en": "...That's not what I was trying to say. Cress-san...",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ようやく、ユークリッドに着いたぞ。[n]さて。古本屋は、と。",
-  "en": "",
+  "en": "Euclid at last. Now then, that bookshop should be...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87040:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "うわあ！　闘技場のドラゴンが、[n]逃げ出した！",
-  "en": "",
+  "en": "Aaagh! The dragon from the arena got loose!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87040:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "きゃああ！",
-  "en": "",
+  "en": "Eeeeek!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87040:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ドラゴンだと？",
-  "en": "",
+  "en": "A dragon, you say?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87040:5",
@@ -66,10 +66,10 @@
   "actor": 5400,
   "speaker": "ドラゴン",
   "jp": "ガウウッ！",
-  "en": "",
+  "en": "Graaawr!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87040:6",
@@ -78,9 +78,9 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なんでこうなるんだ……。",
-  "en": "",
+  "en": "How did it come to this...?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

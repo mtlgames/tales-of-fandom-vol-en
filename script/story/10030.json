@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "バークライト家",
-  "en": "",
+  "en": "Burklight House",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ごほっごほっ。",
-  "en": "",
+  "en": "Koff, koff!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:3",
@@ -55,10 +55,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "大丈夫か、アミィ！？",
-  "en": "",
+  "en": "You okay, Ami!?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:4",
@@ -67,10 +67,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ごほっ……だいじょうぶ。",
-  "en": "",
+  "en": "Koff... I'm okay.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:5",
@@ -79,10 +79,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ちょっとほこりっぽかっただけだから。",
-  "en": "",
+  "en": "It was just a little dusty, that's all.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:6",
@@ -91,10 +91,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "心配しないで、お兄ちゃん。",
-  "en": "",
+  "en": "Don't worry about me, big brother.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:7",
@@ -115,10 +115,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "長いこと掃除をしておらんかったからな。",
-  "en": "",
+  "en": "It's gone a good long while without a cleaning.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:9",
@@ -139,10 +139,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "掃除道具がどこにあるかは、[n]お前たちの方が詳しいだろう。",
-  "en": "",
+  "en": "You two know better than I do where the brooms and such are kept.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:11",
@@ -151,10 +151,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "チェスター、狩猟隊は三日後に出発だ。[n]それまでに準備を済ませておけよ。",
-  "en": "",
+  "en": "Chester, the hunting party sets out in three days. Be ready by then, eh?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:12",
@@ -163,10 +163,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "アミィは、あとで教会に行きなさい。[n]仕事を紹介してくれるから。",
-  "en": "",
+  "en": "Ami, go by the church later. They'll find some work for you.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:13",
@@ -175,10 +175,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:14",
@@ -187,10 +187,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "しっかりやれよ。",
-  "en": "",
+  "en": "Mind you work hard.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:15",
@@ -223,10 +223,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "えらそうにしやがって。",
-  "en": "",
+  "en": "Actin' all high and mighty.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:18",
@@ -235,10 +235,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……アミィ。[n][tab]村の連中に愛想を振り撒いたりするな。",
-  "en": "",
+  "en": "...Ami. Don't go bein' all friendly to these village folk.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:19",
@@ -247,10 +247,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "つけこまれるぞ。",
-  "en": "",
+  "en": "They'll take advantage of ya.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:20",
@@ -259,10 +259,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "えらそうにしやがって。[n]……アミィ、気を許すなよ。",
-  "en": "",
+  "en": "Actin' all high and mighty. ...Ami, don't let your guard down.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:21",
@@ -271,10 +271,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "親切な振りをしてても、どうせ、いいように[n]こき使ってやろうって考えてるに違いねえ。",
-  "en": "",
+  "en": "They act all nice, but I bet they're just lookin' to work us to the bone.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:22",
@@ -283,10 +283,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "えらそうにしやがって。[n]……アミィ、こんな田舎に染まるなよ。",
-  "en": "",
+  "en": "Actin' all high and mighty. ...Ami, don't let this hick town rub off on ya.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:23",
@@ -295,10 +295,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "俺たちは、都会の人間なんだ。[n]ここの連中とは違うんだ。",
-  "en": "",
+  "en": "We're city people. We ain't like the folks around here.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:24",
@@ -307,10 +307,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "えらそうにしやがって。",
-  "en": "",
+  "en": "Actin' all high and mighty.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:25",
@@ -319,10 +319,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……アミィ、[n]あんな連中と口きくんじゃねえぞ。",
-  "en": "",
+  "en": "...Ami, don't you go talkin' to that bunch.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:26",
@@ -331,10 +331,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん、そんなこと言っちゃ駄目だよ。[n]ユークリッドに、お家、もうないんだから。",
-  "en": "",
+  "en": "You can't say that, big brother. We don't have a home in Euclid anymore.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:27",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "頑張って、皆と仲良くならなきゃ。",
-  "en": "",
+  "en": "We have to try hard and make friends with everybody.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10030:28",
@@ -355,9 +355,9 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "けっ。お断りだね。",
-  "en": "",
+  "en": "Hmph. No, thanks.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

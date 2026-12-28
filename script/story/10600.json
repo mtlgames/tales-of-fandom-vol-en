@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの橋[n]現在",
-  "en": "",
+  "en": "Totus Bridge[n]Present",
   "max": 19,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:2",
@@ -43,10 +43,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "アミィちゃんには、みっともないところ[n]ばっかり見られちゃってさ。まいったよ。",
-  "en": "",
+  "en": "Ami-chan only ever saw me making a fool of myself. It was the worst.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:3",
@@ -55,10 +55,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ははは……。",
-  "en": "",
+  "en": "Hahaha...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:4",
@@ -79,10 +79,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あっ、でも、一番みっともなかったのは、[n]やっぱりイライザとのことだろうな。",
-  "en": "",
+  "en": "Oh, but I guess I made the biggest fool of myself over Eliza.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:6",
@@ -103,10 +103,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "イ、イライザさん、ですか？",
-  "en": "",
+  "en": "E-Eliza-san...?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:8",
@@ -115,10 +115,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:9",
@@ -139,10 +139,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "お付き合い、なさってたんですよね……？",
-  "en": "",
+  "en": "You two were... seeing each other, weren't you...?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:11",
@@ -151,10 +151,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "いちおう、ね。",
-  "en": "",
+  "en": "Sort of, I guess.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:12",
@@ -163,10 +163,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "彼女は、ユークリッドの商人の家の子で、",
-  "en": "",
+  "en": "She was from a merchant family in Euclid,",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10600:13",
@@ -175,9 +175,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ときどき村に行商に来る父親に[n]ついてきてたんだ。",
-  "en": "",
+  "en": "and sometimes she'd come along when her father came to the village to trade.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

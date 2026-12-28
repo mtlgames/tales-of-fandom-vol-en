@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "……しかたないわ。",
-  "en": "",
+  "en": "...No choice, then.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "最後の手段よ！",
-  "en": "",
+  "en": "It's time for my last resort!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ねぇん……スタンさん。[n]おきてぇ。",
-  "en": "",
+  "en": "Ooooh, Stahn-san... Wake uuup.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "お姉さんと、気持ちいいこと、[n]し、ま、しょ？",
-  "en": "",
+  "en": "How about you and I do something that feels... real... good?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:6",
@@ -78,10 +78,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85060:7",
@@ -90,9 +90,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ちょっと、スターン！",
-  "en": "",
+  "en": "Hey, Staaahn!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ねぇ、今度みんなで演劇やるんだ。",
-  "en": "",
+  "en": "Hey, we're all putting on a play soon.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83050:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "レイスも出演してくれない？",
-  "en": "",
+  "en": "Won't you be in it too, Ras?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83050:3",
@@ -42,10 +42,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ふむ……、[n]どうせ出るなら完ぺきを期したいものだな。",
-  "en": "",
+  "en": "Hmm... If I'm to appear at all, I'd like to aim for perfection.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83050:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "それはステキな心構えね……。",
-  "en": "",
+  "en": "Now that's a wonderful attitude...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83050:5",
@@ -66,9 +66,9 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "って[n]サインの練習から入ってどうすんのー！",
-  "en": "",
+  "en": "Wait, why are you starting with autograph practiiice!?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

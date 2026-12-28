@@ -18,10 +18,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！　なぜおまえはアレなんだ！？[tab]",
-  "en": "",
+  "en": "Oh! Why are you like that!?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:2",
@@ -30,10 +30,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "はあ？　さっぱりわからんぞ。[tab][tab]",
-  "en": "",
+  "en": "Huh? I haven't the faintest idea what you mean.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あ、あぁ、えーっと気にしないでください。[n]フォッグには通訳がいないと……。[tab]",
-  "en": "",
+  "en": "Oh, um, please don't mind him. Max needs an interpreter...",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:4",
@@ -54,10 +54,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "だ・か・ら！　惚れた女と一緒にいながら[n]結婚しねぇっていうのはアレだぞ、アレ。[tab]",
-  "en": "",
+  "en": "I'm! Sayin'! Bein' with a gal ya love but not marryin' her is, y'know, that!",
   "max": 78,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:5",
@@ -66,10 +66,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "男のワガママよ。[tab][tab][tab]",
-  "en": "",
+  "en": "A man bein' selfish!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:6",
@@ -78,10 +78,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "それは、私とミラルドの問題だ。",
-  "en": "",
+  "en": "That is between Mirald and me.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:7",
@@ -90,10 +90,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おまえには関係なかろう。[tab][tab]",
-  "en": "",
+  "en": "It is no concern of yours.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:8",
@@ -102,10 +102,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おーぅ？",
-  "en": "",
+  "en": "Oooh?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:9",
@@ -114,10 +114,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "フォッグさん、人はさまざまな形態で[n]愛をまっとうしようとなさいます。[tab]",
-  "en": "",
+  "en": "Max-san, people have many different ways of staying true to their love.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:10",
@@ -126,10 +126,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "女性のほうでも結婚とは別の暮らし方を[n]望む方がいるかもしれません。[tab][tab]",
-  "en": "",
+  "en": "Some women, too, may prefer a life without marriage.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:11",
@@ -138,10 +138,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "その通り！[n]結婚だけがすべてだと思うなよ。[tab][tab]",
-  "en": "",
+  "en": "Exactly! Don't think that marriage is all there is.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:12",
@@ -150,10 +150,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "お……ぅ。",
-  "en": "",
+  "en": "Oh...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わっ、めずらしい！[n]フォッグが黙っちゃったよ。[tab][tab]",
-  "en": "",
+  "en": "Wow, that's rare! Max actually went quiet.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:14",
@@ -174,10 +174,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "たしかにそうかもな。[n]結婚して終わりってわけにはな……。",
-  "en": "",
+  "en": "Maybe you're right. It ain't over just 'cause ya get married...",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:15",
@@ -186,10 +186,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "お、おい！　これはこれで気味悪いぞ。[n]さっきまでの威勢はどうした？",
-  "en": "",
+  "en": "H-Hey! Now this is eerie in its own way. Where did all that bluster go?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:16",
@@ -198,10 +198,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "フォッグの奥さん、行方不明中なんだ……。",
-  "en": "",
+  "en": "Max's wife is missing...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:17",
@@ -210,10 +210,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "本当ですか！？",
-  "en": "",
+  "en": "Is that true!?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:18",
@@ -222,10 +222,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "そうとは知らずに私、[n]差し出がましい意見を……。",
-  "en": "",
+  "en": "I had no idea, and I went and offered such presumptuous opinions...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:19",
@@ -234,10 +234,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "おまえさんのせいじゃないさ。",
-  "en": "",
+  "en": "It isn't your fault.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:20",
@@ -246,10 +246,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "……飲むか？",
-  "en": "",
+  "en": "...Care for a drink?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:21",
@@ -258,10 +258,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ？　……。",
-  "en": "",
+  "en": "Oh? ...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:22",
@@ -270,10 +270,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ！　飲み明かそうぜ。ぐわはははは！[tab]",
-  "en": "",
+  "en": "Oh! Let's drink till dawn! Gwahahaha!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:23",
@@ -282,10 +282,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あの……私達は……。",
-  "en": "",
+  "en": "Um... What about us...?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:24",
@@ -294,10 +294,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "男同士で盛り上がってるみたいだから[n]次のテーブルいこっか。[tab][tab][tab]",
-  "en": "",
+  "en": "The men are having fun by themselves, so let's try the next table.",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61020:25",
@@ -306,9 +306,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "はい……。",
-  "en": "",
+  "en": "Yes...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

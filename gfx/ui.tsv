@@ -1,0 +1,103 @@
+# Menus, title logos, buttons, name entry, title cards, sound-effect lettering
+# top menu
+0051/0/0/2/1	all	venture	Face Venture
+0051/0/0/2/2	all	drama	Face|Drama
+0051/0/0/2/3	all	lab	Craymel Lab
+0051/0/0/2/4	all	gallery	Gallery
+0051/0/0/2/5	all	option	Options
+0051/0/0/2/6	all	menu_white	Select a|mode
+# Face Venture menu; the TM mark at the right edge stays
+0052/1/0/2/0	0,0,242,67	venture	Face Venture	size=40
+0052/1/0/2/0	242,0,14,46	venture		
+0052/1/0/2/1	all	jewel	Jeweled Memories
+0052/1/0/2/2	0,0,58,32	lilith_y	Lilith	align=r size=16
+0052/1/0/2/2	58,0,134,32	lilith	Does Her Best!	align=l size=16 dx=3
+0052/1/0/2/3	0,0,192,19	detective	Craymel Detective!	size=19
+0052/1/0/2/3	0,19,192,13	detective_sub	~ Keele Zeibel's Last Case? ~
+0052/1/0/2/4	all	thin_white	Back to Top Menu
+# Face Drama
+0020/4/0	0,0,124,56	drama	Face|Drama	align=l
+0020/4/0	124,0,20,48	drama
+0020/4/1	0,0,116,56	drama
+0020/4/1	116,0,20,46	drama
+0020/4/1	0,0,136,43	drama	Face Drama	clear=none valign=t
+0020/4/1	0,38,116,18	drama_sub	Online	clear=none
+0020/4/2	all	jewel	Jeweled Memories
+0020/4/3	0,0,78,35	lilith_y	Lilith	align=r size=21.5
+0020/4/3	78,0,178,35	lilith	Does Her Best!	align=l size=21.5 dx=4
+0020/4/4	0,0,256,27	detective	Craymel Detective!
+0020/4/4	0,27,256,17	detective_sub	~ Keele Zeibel's Last Case? ~	size=15
+0020/3/0	16,0,24,17	prompt	Back	align=l
+0020/3/1	16,0,48,17	prompt	Disconnect	align=l
+0020/3/2	16,0,24,17	prompt	OK	align=l
+0020/3/4	16,0,24,17	prompt	Find	align=l
+0020/3/5	16,0,24,17	prompt	Hide	align=l
+0020/5/0	0,32,32,16	prompt	Prev
+0020/5/1	0,32,32,16	prompt	Next
+0020/2/7	all	venture_tile	Face|Venture	angle=45
+0020/2/8	all	drama_tile	Face|Drama	angle=45
+0020/2/10	all	mark_tile	Face|Venture	angle=45
+0020/2/11	all	mark_tile	Face|Drama	angle=45
+0017/2/6	all	gold	User ID	align=l
+0017/2/7	all	gold	Password	align=l
+# name entry
+0021#3478	0,0,22,14	keyn_green	Kanji	
+0021#3478	54,0,24,14	keyn_red	Enter	
+0021#3478	92,0,28,14	key_blue	Back	align=l
+0021#3478	0,16,30,14	key_pink	Keep
+0021#3478	43,16,24,14	keyn_pink	Delete	
+0021#3478	92,16,28,14	key_blue	Back	align=l
+0021#3c38	0,0,44,13	key_help	Range
+0021#3c38	0,13,44,13	key_help	Choose
+0021#3c38	0,26,44,13	key_help	Input
+0021#3fd4	0,12,64,12	key_help	Letters
+0021#3fd4	0,36,64,12	key_help	Zone
+0021#3fd4	34,8,30,4	key_help		
+0021#3fd4	34,32,30,4	key_help		
+0021#5a04	0,0,88,20	gold	Password	align=l
+0021#5a04	0,20,88,20	gold	User ID	align=l
+0021#63a4	0,0,22,13	key_green	OK
+0023#5c	all	editor_title	Face Drama Settings
+0023#6f8	15,0,25,16	prompt	OK	align=l
+0023#6f8	55,0,25,16	prompt	Back	align=l
+0023#9b8	15,0,25,16	prompt	Menu	align=l
+# sound-effect lettering: story size, then the drama editor's thumbnails
+0003/7	all	sfx_crack	CRACK!
+0003/8	all	sfx_slash	SLASH!
+0003/9	all	sfx_crash	CRASH!
+0003/10	all	sfx_boom	KABOOM!
+0003/11	all	sfx_rumble	RUMBLE...
+0003/12	0,0,128,32	sfx_fire	FWOOOSH	fill=#ffffff,#f03008,#a00000
+0003/12	0,32,128,32	sfx_fire	FWOOOSH	fill=#400000,#c01000,#ffb020
+0003/12	0,64,128,32	sfx_fire	FWOOOSH	fill=#c01000,#ff9010,#ffff90
+0003/12	0,96,128,32	sfx_fire	FWOOOSH	fill=#ffb020,#a00000,#ffe060
+0003/13	all	sfx_thud	THUD
+0023#2708	all	sfx_crack	CRACK!
+0023#2bc8	all	sfx_slash	SLASH!
+0023#3088	all	sfx_crash	CRASH!
+0023#3548	all	sfx_boom	KABOOM!
+0023#3a08	all	sfx_rumble	RUMBLE...
+0023#3ec8	all	sfx_fire	FWOOOSH
+0023#4388	all	sfx_thud	THUD
+# story title cards
+0006/65	20,78,280,42	jewel	Jeweled Memories
+0006/65	60,120,200,26	card_sub	Ami's Story
+0006/66	20,78,280,42	jewel	Jeweled Memories
+0006/66	60,120,200,26	card_sub	Cress's Story
+0006/67	20,12,280,33	detective	Craymel Detective!	size=30
+0006/67	20,45,280,20	detective_sub	~ Keele Zeibel's Last Case? ~	size=16
+0006/68	30,82,84,44	lilith_y	Lilith	align=r size=25
+0006/68	114,82,186,44	lilith	Does Her Best!	align=l size=25 dx=5
+# gallery and credits screens
+1364/5	all	allstar	All-Star
+1364/6	all	allstar	Dream Team-Up!!
+1364/13	all	lab	Craymel Lab
+1364/14	0,0,242,67	venture	Face Venture	size=40
+1364/14	242,0,14,46	venture		
+1364/15	0,0,124,56	drama	Face|Drama	align=l
+1364/15	124,0,20,48	drama
+1365/4	0,0,86,16	rainbow_l	Gallery
+1365/4	86,0,106,16	rainbow_r	Top Menu
+0050/0/0/2/2	all	credit	©Mutsumi Inomata  ©Kosuke Fujishima
+0054/1/4/2/6	all	gold	User ID	align=l
+0054/1/4/2/7	all	gold	Password	align=l

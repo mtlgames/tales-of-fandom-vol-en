@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "スタンさんっていいね。[n]なんかいつもやる気みなぎっててさ。[tab]",
-  "en": "",
+  "en": "Stahn-san's great, isn't he? He's always so full of drive.",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ありゃ単なる熱血バカよ。[n]振り回されるこっちにとっちゃ迷惑なだけ。",
-  "en": "",
+  "en": "He's just a hotheaded idiot. It's a pain for those of us he drags around.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "少しはリッドの落ち着きを[n]見習ってほしいわ。",
-  "en": "",
+  "en": "I wish he'd take a cue from Reid and calm down a little.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "リッドは落ち着いてるんじゃなくて[n]単にモノグサで腰が重いんだよね。[tab]",
-  "en": "",
+  "en": "Reid isn't calm. He's just lazy and takes forever to get moving.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あーぁ……やっぱり隣の芝生は[n]青く見えるものなのかなぁ？[tab][tab]",
-  "en": "",
+  "en": "Ahhh... I guess the grass really is always greener on the other side.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ミントもそう？",
-  "en": "",
+  "en": "You feel that way, too, Mint?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:7",
@@ -90,10 +90,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "あ、私は……みなさん素敵だと思いますが、",
-  "en": "",
+  "en": "Oh, I... I think they are all wonderful, but...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:8",
@@ -102,10 +102,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "やはり……クレスさんが……。",
-  "en": "",
+  "en": "for me, it is still... Cress-san...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ちょーっと待ったぁ！[n]",
-  "en": "",
+  "en": "Hooold it right there!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:10",
@@ -126,10 +126,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あのダジャレ大魔神が一番ってわけ！？[tab]",
-  "en": "",
+  "en": "You're saying that Dark Lord of Puns is the best one!?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:11",
@@ -138,10 +138,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ス、スタンだってわりといいヤツよ？[n]純朴だし、底抜けにやさしいし……。",
-  "en": "",
+  "en": "S-Stahn's a pretty good guy, too! He's pure-hearted, and kind to a fault...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:12",
@@ -150,10 +150,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あ！　やさしいのはリッドだよ！[n]",
-  "en": "",
+  "en": "Hey! Reid's the kind one!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:13",
@@ -162,10 +162,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ふだんはぶっきらぼうだけどさ[tab][tab]",
-  "en": "",
+  "en": "He may be gruff most of the time,",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "肝心な時はいつもちゃーんと見ててくれて[n]それに剣の腕は天才的で……。",
-  "en": "",
+  "en": "but he always looks out for me when it counts, and he's a sword genius...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:15",
@@ -186,10 +186,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "剣といえば、スタンなの！！[tab][tab]",
-  "en": "",
+  "en": "If we're talking swords, Stahn's the one!!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "60010:16",
@@ -198,9 +198,9 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "みなさん……やっぱり、[n]自分の芝生が一番なんじゃありませんか。[tab]",
-  "en": "",
+  "en": "Everyone... So your own lawn is the greenest after all.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

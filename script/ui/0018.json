@@ -3,216 +3,216 @@
   "id": "0018@104",
   "ptr": 4,
   "jp": "ｉモードに接続しています。[cr][n]",
-  "en": "",
+  "en": "Connecting to i-mode.[n]",
   "max": 28,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@132",
   "ptr": 8,
   "jp": "ｉモード圏外です。[cr][n]",
-  "en": "",
+  "en": "Outside the i-mode service area.[n]",
   "max": 20,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@152",
   "ptr": 12,
   "jp": "ｉモード未契約です。[cr][n]",
-  "en": "",
+  "en": "You are not subscribed to i-mode.[n]",
   "max": 22,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@174",
   "ptr": 16,
   "jp": "しばらくお待ちください。[cr][n]",
-  "en": "",
+  "en": "Please wait.[n]",
   "max": 26,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@200",
   "ptr": 20,
   "jp": "ダイヤルロック中です。[cr][n]",
-  "en": "",
+  "en": "Dial lock is on.[n]",
   "max": 24,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@224",
   "ptr": 24,
   "jp": "ｉモードロック中です。[cr][n]",
-  "en": "",
+  "en": "i-mode lock is on.[n]",
   "max": 24,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@248",
   "ptr": 28,
   "jp": "ｉモードが中断されました。[cr][n]（ＴＩＭＥＯＵＴ）[cr][n]",
-  "en": "",
+  "en": "i-mode was interrupted.[n](TIMEOUT)[n]",
   "max": 48,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@296",
   "ptr": 32,
   "jp": "ｉモードが中断されました。[cr][n]",
-  "en": "",
+  "en": "i-mode was interrupted.[n]",
   "max": 28,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@324",
   "ptr": 36,
   "jp": "データが不正です。[cr][n]",
-  "en": "",
+  "en": "The data is invalid.[n]",
   "max": 20,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@344",
   "ptr": 40,
   "jp": "メールが届いています。[cr][n]",
-  "en": "",
+  "en": "You have mail.[n]",
   "max": 24,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@368",
   "ptr": 44,
   "jp": "圏外です。[cr][n]",
-  "en": "",
+  "en": "Out of range.[n]",
   "max": 12,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@380",
   "ptr": 48,
   "jp": "ｉモードに接続できません。[cr][n]",
-  "en": "",
+  "en": "Cannot connect to i-mode.[n]",
   "max": 28,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@408",
   "ptr": 52,
   "jp": "ユーザーＩＤまたはパスワードが間違ってい[cr][n]ます。[cr][n]ユーザーＩＤはテイルズオブファンダム・オ[cr][n]ンラインから最初に来たメールに記載されて[cr][n]います。まだユーザーＩＤをお持ちでない場[cr][n]合は、ｉモード携帯電話から下記ＵＲＬにア[cr][n]クセスし、ユーザー登録を行ってください。[cr][n]",
-  "en": "",
+  "en": "The User ID or password is[n]incorrect.[n]Your User ID is in the first email you[n]received from Tales of Fandom Online.[n]If you do not have a User ID yet, visit[n]the URL below on an i-mode phone and[n]register as a user.[n]",
   "max": 260,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@668",
   "ptr": 56,
   "jp": "携帯電話接続ケーブル（ドコモｉモード[cr][n]携帯電話対応）が接続されていません。[cr][n]",
-  "en": "",
+  "en": "The cable for DoCoMo i-mode phones[n]is not connected.[n]",
   "max": 76,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@744",
   "ptr": 60,
   "jp": "通話中あるいは音声着信がありました。[cr][n]",
-  "en": "",
+  "en": "A call is in progress or coming in.[n]",
   "max": 38,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@782",
   "ptr": 64,
   "jp": "現在、本ソフトのネットワークサービスは行[cr][n]っておりません。[cr][n]詳しくはナムコ・ワンダーページをご覧くだ[cr][n]さい。ナムコ・ワンダーページのＵＲＬは、[cr][n]パッケージの裏に記載されています。[cr][n]",
-  "en": "",
+  "en": "The network service for this game[n]is not available at present.[n]For details, see the Namco Wonder Page.[n]The URL of the Namco Wonder Page[n]is printed on the back[n]of the package.[n]",
   "max": 180,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@962",
   "ptr": 68,
   "jp": "この記録は既に更新されています。同じプレ[cr][n]イヤーの新しい記録をリプレイします。[cr][n]",
-  "en": "",
+  "en": "This record has already been updated.[n]Replaying the same player's new record.[n]",
   "max": 80,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1042",
   "ptr": 72,
   "jp": "ｉモードを通して、この記録のリプレイを[cr][n]ダウンロードします。よろしいですか？[cr][n]",
-  "en": "",
+  "en": "The replay of this record will be[n]downloaded through i-mode.[n]Is that all right?[n]",
   "max": 78,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1120",
   "ptr": 76,
   "jp": "ランキングに登録されました。[cr][n]",
-  "en": "",
+  "en": "Your record is now in the Ranking.[n]",
   "max": 30,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1150",
   "ptr": 80,
   "jp": "最大受信データサイズを超えたので[cr][n]中断しました。[cr][n]",
-  "en": "",
+  "en": "Transfer stopped. The data exceeded the[n]download limit.[n]",
   "max": 50,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1200",
   "ptr": 84,
   "jp": "作品に含まれる文章のなかに、不適切と思わ[cr][n]れる箇所が見つかりました。表現を変えるな[cr][n]ど修正したうえで、再度投稿してください。[cr][n]",
-  "en": "",
+  "en": "Some of the text in your drama was found[n]to be inappropriate.[n]Please change the wording and[n]submit it again.[n]",
   "max": 126,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1326",
   "ptr": 88,
   "jp": "サーバーとの接続に失敗しました。[cr][n]",
-  "en": "",
+  "en": "Failed to connect to the server.[n]",
   "max": 34,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1360",
   "ptr": 92,
   "jp": "新作カオドラが１０００作を越えてしまった[cr][n]ため、ただいま投稿の受付を中止しています。[cr][n]サーバーとの接続に失敗しました。[cr][n]",
-  "en": "",
+  "en": "There are over 1,000 new Face Dramas,[n]so submissions are closed for now.[n]Failed to connect to the server.[n]",
   "max": 120,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0018@1480",
   "ptr": 96,
   "jp": "新作カオドラが１０００作を越えてしまった[cr][n]ため、ただいま投稿の受付を中止しています。[cr][n]",
-  "en": "",
+  "en": "There are over 1,000 new Face Dramas,[n]so submissions are closed for now.[n]",
   "max": 86,
   "box": "imode",
-  "status": "todo"
+  "status": "done"
  }
 ]

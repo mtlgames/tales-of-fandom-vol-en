@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ほいほい行くよぅ！[n]ファイアーボール！！",
-  "en": "",
+  "en": "Okey-dokey, here I gooo! Fireball!!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "てへ、やっちゃいましたぁ☆[n]（アーチェ風）",
-  "en": "",
+  "en": "Tee-hee, oopsie, look what I did~[n](Arche style)",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ちょっと違うよな……。",
-  "en": "",
+  "en": "That ain't quite it...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "レイス様！！[n]私もお役に立ちますぅ☆（チェルシー風）",
-  "en": "",
+  "en": "Ras-sama!! I'll be a big help, toooo~[n](Chelsea style)",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……こんなファラいらん！！",
-  "en": "",
+  "en": "...I don't want a Farah like this!!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "斬っ！！[n]（モンスターを一刀両断）",
-  "en": "",
+  "en": "Slash!![n](Cuts a monster clean in two)",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "……ふぅ。危なかったな。[n]（マリー風）",
-  "en": "",
+  "en": "...Phew. That was close.[n](Mary style)",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "怖いわ！！",
-  "en": "",
+  "en": "That's scary!!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ファラ……。[n]オレはそのままのお前でいいと思うな……。",
-  "en": "",
+  "en": "Farah... I think you're fine just the way you are...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そう？　ありがと、リッド。[n]なんか元気出たよ！！",
-  "en": "",
+  "en": "Really? Thanks, Reid. I feel a lot better now!!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90027:11",
@@ -138,9 +138,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……ホッ。",
-  "en": "",
+  "en": "...Phew.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

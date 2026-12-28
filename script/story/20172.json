@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "もう後がないわ。[n]今度攻撃を受けたら、負ける。",
-  "en": "",
+  "en": "There's no more room for mistakes. One more hit and I lose.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:2",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "きゃああああっ！",
-  "en": "",
+  "en": "Eeeeeeek!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:5",
@@ -79,10 +79,10 @@
    2436
   ],
   "jp": "リリスのガッツ",
-  "en": "",
+  "en": "Lilith's Guts",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:6",
@@ -103,10 +103,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "鳳凰天駆！",
-  "en": "",
+  "en": "Rising Phoenix!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:8",
@@ -127,10 +127,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "上段で防御[n]",
-  "en": "",
+  "en": "Guard high[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "中段で防御[n]",
-  "en": "",
+  "en": "Guard middle[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:11",
@@ -151,10 +151,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "下段で防御[n]",
-  "en": "",
+  "en": "Guard low[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:12",
@@ -175,10 +175,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "よしっ！　ガード成功！",
-  "en": "",
+  "en": "Yes! I blocked it!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:14",
@@ -211,10 +211,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Eeek!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:17",
@@ -247,10 +247,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "虎牙破斬！",
-  "en": "",
+  "en": "Tiger Blade!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:20",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "上段で防御[n]",
-  "en": "",
+  "en": "Guard high[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "中段で防御[n]",
-  "en": "",
+  "en": "Guard middle[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "下段で防御[n]",
-  "en": "",
+  "en": "Guard low[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:24",
@@ -319,10 +319,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "よしっ！　ガード成功！",
-  "en": "",
+  "en": "Yes! I blocked it!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:26",
@@ -355,10 +355,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Eeek!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:29",
@@ -391,10 +391,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "魔神剣！",
-  "en": "",
+  "en": "Demon Fang!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:32",
@@ -415,10 +415,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "上段で防御[n]",
-  "en": "",
+  "en": "Guard high[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:34",
@@ -427,10 +427,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "中段で防御[n]",
-  "en": "",
+  "en": "Guard middle[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:35",
@@ -439,10 +439,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "下段で防御[n]",
-  "en": "",
+  "en": "Guard low[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:36",
@@ -463,10 +463,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "しまった、読まれたか！",
-  "en": "",
+  "en": "No! She read me!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:38",
@@ -499,10 +499,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Eeek!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:41",
@@ -523,10 +523,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神十連撃[n]",
-  "en": "",
+  "en": "Thunder Fist Barrage[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:43",
@@ -535,10 +535,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神拳[n]",
-  "en": "",
+  "en": "Thunder Fist[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:44",
@@ -547,10 +547,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "魔神剣[n]",
-  "en": "",
+  "en": "Demon Fang[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:45",
@@ -571,10 +571,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "雷神十連撃！",
-  "en": "",
+  "en": "Thunder Fist Barrage!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:47",
@@ -607,10 +607,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うわあっ！",
-  "en": "",
+  "en": "Uwaaah!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:50",
@@ -643,10 +643,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "相手の攻撃が見えるぞ！",
-  "en": "",
+  "en": "I can see her attacks coming!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:53",
@@ -679,10 +679,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "雷神拳！",
-  "en": "",
+  "en": "Thunder Fist!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:56",
@@ -715,10 +715,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うわあっ！",
-  "en": "",
+  "en": "Uwaaah!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:59",
@@ -751,10 +751,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "しまった！",
-  "en": "",
+  "en": "Oh no!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:62",
@@ -787,10 +787,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "魔神剣！",
-  "en": "",
+  "en": "Demon Fang!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:65",
@@ -823,10 +823,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "うわあっ！",
-  "en": "",
+  "en": "Uwaaah!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:68",
@@ -847,10 +847,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "相手の攻撃が見えるぞ！",
-  "en": "",
+  "en": "I can see her attacks coming!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:70",
@@ -883,10 +883,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "くそ、追いつめられた。[n]もう一歩も退けない！",
-  "en": "",
+  "en": "Ngh, I'm cornered. I can't back up another step!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:73",
@@ -919,10 +919,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "驚いた。まさかリリスに、[n]あれほどの実力があったとは。",
-  "en": "",
+  "en": "I am astonished. I never imagined that Lilith was this capable.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:76",
@@ -931,10 +931,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あいつ、素質的には、[n]スタンをしのぐかもしれん。",
-  "en": "",
+  "en": "In raw talent, the girl may even surpass Stahn.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:77",
@@ -967,10 +967,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "はあっ！",
-  "en": "",
+  "en": "Haaah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:80",
@@ -979,10 +979,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "なんのっ！",
-  "en": "",
+  "en": "Not a chance!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:81",
@@ -1015,10 +1015,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "だが悲しいかな、わたしにはわかる。[n]相手の剣士のほうが、技量は上だ。",
-  "en": "",
+  "en": "But, sad to say, I can tell. Her foe is the more skilled swordsman.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:84",
@@ -1027,10 +1027,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "これまで踏んできた場数の差が、[n]如実に影響している。",
-  "en": "",
+  "en": "The gap in battle experience between them is showing all too clearly.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:85",
@@ -1063,10 +1063,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そこだっ！",
-  "en": "",
+  "en": "There!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:88",
@@ -1075,10 +1075,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あっ！",
-  "en": "",
+  "en": "Ah!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:89",
@@ -1111,10 +1111,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "剣士の攻撃が、確実にヒットし始めた。[n]リリスはもう、限界だ。これ以上は……。",
-  "en": "",
+  "en": "His attacks have begun to land. Lilith is at her limit. Any more than this...",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:92",
@@ -1147,10 +1147,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はあ……はあ……はあ……。",
-  "en": "",
+  "en": "Haah... haah... haah...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:95",
@@ -1159,10 +1159,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "よし、追いつめたぞ。",
-  "en": "",
+  "en": "Good, I have her cornered.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:96",
@@ -1171,10 +1171,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "リリーーーース！",
-  "en": "",
+  "en": "Liliiiiith!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:97",
@@ -1183,10 +1183,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:98",
@@ -1195,10 +1195,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "もういい。やめろ。",
-  "en": "",
+  "en": "That is enough. Stop this.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:99",
@@ -1207,10 +1207,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なんだ？　この柄だけの剣は……。",
-  "en": "",
+  "en": "What? This sword, it's nothing but a hilt...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:100",
@@ -1219,10 +1219,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス……。",
-  "en": "",
+  "en": "Dymlos...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:101",
@@ -1231,10 +1231,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "お前はよく頑張った。今戦いをやめても、[n]誰もお前を非難する者はいない。",
-  "en": "",
+  "en": "You fought well. No one would blame you if you stopped the fight now.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:102",
@@ -1243,10 +1243,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ここはおたまを引け。",
-  "en": "",
+  "en": "For now, lower your ladle.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:103",
@@ -1255,10 +1255,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いやよ。そこをどいて。",
-  "en": "",
+  "en": "No way. Get out of my way.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:104",
@@ -1267,10 +1267,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "できん。",
-  "en": "",
+  "en": "I cannot.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:105",
@@ -1279,10 +1279,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス。",
-  "en": "",
+  "en": "Dymlos.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:106",
@@ -1291,10 +1291,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "得意のお願い攻撃も、今回ばかりはダメだ。[n]絶対聞かんぞ。",
-  "en": "",
+  "en": "Your trusty \"please\" attack won't work, not this time. I will not listen.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:107",
@@ -1303,10 +1303,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふう……。",
-  "en": "",
+  "en": "Haaah...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:108",
@@ -1315,10 +1315,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なっ？",
-  "en": "",
+  "en": "What!?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:109",
@@ -1327,10 +1327,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "おおっと！　謎の少女、両手をだらり！[n]戦意喪失か？",
-  "en": "",
+  "en": "Whoa! The mystery girl lets both arms hang! Has she lost the will to fight!?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20172:110",

@@ -6,10 +6,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "むにゃむにゃ……うーん。",
-  "en": "",
+  "en": "Mumble, mumble... Mmm...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:1",
@@ -18,10 +18,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "眠りが浅くなってきたわ。[n]もうひとおしね。[tab]",
-  "en": "",
+  "en": "He's not sleeping so deeply now. One more push should do it.",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:2",
@@ -30,10 +30,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "んー、うるさいなあ……。",
-  "en": "",
+  "en": "Mmm, quit makin' such a racket...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:3",
@@ -42,10 +42,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "静かに寝かせてくれよ……。",
-  "en": "",
+  "en": "Lemme sleep in peace, wouldja...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:4",
@@ -54,10 +54,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐおー。",
-  "en": "",
+  "en": "Snooore.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ますますひどくなっちゃった。[n]起こし方を間違えたみたい。",
-  "en": "",
+  "en": "Now he's even further gone. I guess that was the wrong way to wake him.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:label",
@@ -79,10 +79,10 @@
    2412
   ],
   "jp": "リリスのガッツ",
-  "en": "",
+  "en": "Lilith's Guts",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:6",
@@ -91,10 +91,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "スタンの部屋",
-  "en": "",
+  "en": "Stahn's Room",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:7",
@@ -115,10 +115,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃん、朝よ。はやく起きて。",
-  "en": "",
+  "en": "Big brother, it's morning. Hurry and get up.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:9",
@@ -127,10 +127,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐおー、ぐおー。",
-  "en": "",
+  "en": "Snooore... Snooore...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:10",
@@ -139,10 +139,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんてば。",
-  "en": "",
+  "en": "Come on, big brother.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:11",
@@ -151,10 +151,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐおー、ぐおー。",
-  "en": "",
+  "en": "Snooore... Snooore...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:12",
@@ -163,10 +163,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "…………。",
-  "en": "",
+  "en": "...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:13",
@@ -175,10 +175,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……ふう。",
-  "en": "",
+  "en": "...Haah.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:14",
@@ -187,10 +187,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "これくらいで起きるなら、苦労しないよね。",
-  "en": "",
+  "en": "If that was enough to wake him, my life would be so easy.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:15",
@@ -199,10 +199,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃんだもの。[n]さて、今日も朝のひと仕事、始めるか！",
-  "en": "",
+  "en": "This is my brother, after all. Well, time to start the morning's first chore!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:16",
@@ -211,10 +211,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……どうやって起こそうかな？",
-  "en": "",
+  "en": "...Now, how should I wake him up?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:17",
@@ -235,10 +235,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "すー……すー……。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:19",
@@ -247,10 +247,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐおー……ぐおー……。",
-  "en": "",
+  "en": "Snooore... Snooore...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:20",
@@ -259,10 +259,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "がああー……。",
-  "en": "",
+  "en": "Gwaaaah...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:21",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "耳元で名前を呼ぶ[n]",
-  "en": "",
+  "en": "Call to him in his ear[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "大声で何度も叫ぶ[n]",
-  "en": "",
+  "en": "Shout at him over and over[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ベッドに飛び乗る[n]",
-  "en": "",
+  "en": "Jump onto the bed[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:24",
@@ -319,10 +319,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃん、起きて。ね？[n]おねがい。",
-  "en": "",
+  "en": "Wake up, big brother. Okay? Pretty please.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:26",
@@ -331,10 +331,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃーん、朝よー！",
-  "en": "",
+  "en": "Big brotherrr, it's morniiing!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:27",
@@ -343,10 +343,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "せーのっ！",
-  "en": "",
+  "en": "Ready, set... go!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:28",
@@ -355,10 +355,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐえっ！",
-  "en": "",
+  "en": "Gweh!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:29",
@@ -367,10 +367,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ん～……。",
-  "en": "",
+  "en": "Mmm...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:30",
@@ -379,10 +379,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ふあ～ああ。",
-  "en": "",
+  "en": "Yaaawn...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:31",
@@ -391,10 +391,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "あ……リリス。おはよ。",
-  "en": "",
+  "en": "Oh... Lilith. Mornin'.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:32",
@@ -403,10 +403,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "おはよう、お兄ちゃん。",
-  "en": "",
+  "en": "Good morning, big brother.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:33",
@@ -415,10 +415,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "毎朝起こしてもらって、悪いなー。",
-  "en": "",
+  "en": "Sorry you've gotta wake me up every single morning.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:34",
@@ -427,10 +427,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "でも、今日はすぐに起きられただろう？",
-  "en": "",
+  "en": "But hey, I got up right away today, didn't I?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:35",
@@ -439,10 +439,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ほんとにそう思ってる？",
-  "en": "",
+  "en": "Do you honestly believe that?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:36",
@@ -451,10 +451,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "う……違うのか？",
-  "en": "",
+  "en": "Uh... you mean I didn't?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:37",
@@ -463,10 +463,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はあ。もういいわ。",
-  "en": "",
+  "en": "Haah. Oh, never mind.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:38",
@@ -475,10 +475,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いつものことだしね。",
-  "en": "",
+  "en": "It's the same as always, anyway.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:39",
@@ -487,10 +487,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "さ、早く顔洗ってきて。",
-  "en": "",
+  "en": "Now hurry up and go wash your face.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:40",
@@ -499,10 +499,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "おじいちゃん、おなかすかせてるわ。",
-  "en": "",
+  "en": "Grandpa's waiting, and he's hungry.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:41",
@@ -523,10 +523,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "次はどうしてくれようかしら。[n]えーと……。",
-  "en": "",
+  "en": "Now, what shall I do to him next? Let's see...",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:43",
@@ -535,10 +535,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ん～……。",
-  "en": "",
+  "en": "Mmm...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:44",
@@ -547,10 +547,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ふあ～ああ。",
-  "en": "",
+  "en": "Yaaawn...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:45",
@@ -559,10 +559,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あら、ひとりでに起きちゃった。",
-  "en": "",
+  "en": "Oh. He woke up all by himself.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:46",
@@ -571,10 +571,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "おはよ、リリス。[n]ん？　なんだか疲れた顔してないか？",
-  "en": "",
+  "en": "Mornin', Lilith. Huh? You're lookin' kinda worn out.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:47",
@@ -583,10 +583,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "まあね。",
-  "en": "",
+  "en": "You could say that.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:48",
@@ -595,10 +595,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "だめだめ、ちゃんと眠らなきゃ。",
-  "en": "",
+  "en": "No, no, you've gotta get your sleep.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:49",
@@ -607,10 +607,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "そんなことじゃ、美容に悪いぞー。",
-  "en": "",
+  "en": "That's bad for your beauty, y'know.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:50",
@@ -619,10 +619,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "さてと。顔洗ってこようかな。",
-  "en": "",
+  "en": "Well, guess I'll go wash my face.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:51",
@@ -631,10 +631,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "…………。",
-  "en": "",
+  "en": "...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:52",
@@ -655,10 +655,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『何なのよ、この負け気分……』",
-  "en": "",
+  "en": "(Why do I feel like I just lost...?)",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:54",
@@ -667,10 +667,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『不覚だわ……』",
-  "en": "",
+  "en": "(I let my guard down...)",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20030:55",

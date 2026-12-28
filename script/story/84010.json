@@ -18,10 +18,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "チェスター、山登りか？",
-  "en": "",
+  "en": "Going hiking up the mountain, Chester?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:2",
@@ -30,10 +30,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……あ、あぁ……ちょっとな。",
-  "en": "",
+  "en": "...Y-yeah... Just for a bit.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:3",
@@ -42,10 +42,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "いいなぁ！",
-  "en": "",
+  "en": "That sounds great!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:4",
@@ -54,10 +54,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "よし、僕も付き合うよ。",
-  "en": "",
+  "en": "All right, I'll come along with you.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:5",
@@ -66,10 +66,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あ！　クレス！[n]ちょっと待ってくれ。",
-  "en": "",
+  "en": "Whoa! Cress! Hold on a sec.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:6",
@@ -78,10 +78,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "どうした？",
-  "en": "",
+  "en": "What's wrong?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:7",
@@ -90,10 +90,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……悪いけどオレ、[n]誰にも見られたくないんだよ。",
-  "en": "",
+  "en": "...Sorry, man, but I don't want anybody seein' me.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:8",
@@ -102,10 +102,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "女共はもちろん、他ならぬおまえにもな。",
-  "en": "",
+  "en": "Not the girls, of course, and not even you, of all people.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:9",
@@ -114,10 +114,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "山で何かやるのか？",
-  "en": "",
+  "en": "Are you going to do something up there?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:10",
@@ -126,10 +126,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ふっ、",
-  "en": "",
+  "en": "Heh.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:11",
@@ -138,10 +138,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "水面下でもがく足は見せたくない",
-  "en": "",
+  "en": "A swan don't let ya see its feet kickin' away under the water.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:12",
@@ -150,10 +150,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "……そういう気持ち、男ならわかるだろ？",
-  "en": "",
+  "en": "...You're a man, so you know the feelin', right?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:13",
@@ -162,10 +162,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "弓の訓練か！！",
-  "en": "",
+  "en": "Archery training!!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:14",
@@ -174,10 +174,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "そうかぁ……わかった！",
-  "en": "",
+  "en": "So that's it... I understand!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:15",
@@ -186,10 +186,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ひとりで思うぞんぶん特訓してこいよ。[n]山には誰も入らせないようにしとくからさ。",
-  "en": "",
+  "en": "Go train alone to your heart's content. I'll keep everyone off the mountain.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:16",
@@ -198,10 +198,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ありがたい！[n]じゃあな！　幸運を祈っといてくれ。",
-  "en": "",
+  "en": "You're a lifesaver! See ya! Wish me luck, man.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84010:17",
@@ -210,9 +210,9 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "がんばれよー。",
-  "en": "",
+  "en": "Good luck!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

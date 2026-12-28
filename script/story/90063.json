@@ -18,10 +18,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ファラ～！[n]アレの発進準備はいいか？",
-  "en": "",
+  "en": "Farah! Is That ready for launch?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "うん！[n]イケる、イケる！",
-  "en": "",
+  "en": "Yep! No problem, no problem!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:3",
@@ -42,10 +42,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "各部異常なし！[n]アレは順調だ。",
-  "en": "",
+  "en": "All sections normal! That is in good order.",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "おぉ！[n]いいぞ、アレ！",
-  "en": "",
+  "en": "Whoa! Lookin' good, That!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:5",
@@ -66,10 +66,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "よっしゃぁー、[n]アレ、発進！！",
-  "en": "",
+  "en": "All riiight! That, launch!!",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:6",
@@ -78,10 +78,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "クィッキ～！",
-  "en": "",
+  "en": "Quickieee!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90063:7",
@@ -90,9 +90,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "だからアレじゃなくて[n]バンエルティア号だってばぁ～！",
-  "en": "",
+  "en": "I keep telling youuu, it's not That, it's the Van Eltia!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

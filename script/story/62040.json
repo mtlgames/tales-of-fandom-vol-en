@@ -18,10 +18,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "えーっと……[n]これは特売で３割引き、と。[tab]",
-  "en": "",
+  "en": "Let's see... This was on sale, 30% off.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:2",
@@ -30,10 +30,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ルーティさん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Rutee-san?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あの時、手元には６００ガルドあったから。",
-  "en": "",
+  "en": "I had 600 Gald on me at the time, so...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:4",
@@ -54,10 +54,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ルーティさん……[tab][n]暗がりでいったい何を？[tab][tab][tab]",
-  "en": "",
+  "en": "Rutee-san... What on earth are you doing in the dark?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "うっさい！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Shut up!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:6",
@@ -78,10 +78,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ひっ！",
-  "en": "",
+  "en": "Eek!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:7",
@@ -90,10 +90,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "６００引く……えーっとなんだっけ？[tab]",
-  "en": "",
+  "en": "600 minus... uh, what was it?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:8",
@@ -102,10 +102,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あーもう！[n]",
-  "en": "",
+  "en": "Oh, come on!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あんたが口挟むから[n]わかんなくなっちゃった！",
-  "en": "",
+  "en": "You butted in and made me lose count!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "す、すみません。でも何してるんですか？[tab]",
-  "en": "",
+  "en": "S-Sorry. But what are you doing?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:11",
@@ -138,10 +138,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "お金の計算に決まってるでしょーが！[n]収入以上の支出をしてたら、身の破滅よ。[tab]",
-  "en": "",
+  "en": "My accounts, obviously! Spend more than you make and you're finished!",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:12",
@@ -150,10 +150,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "は、はぁ……ご立派ですね。[tab][tab]",
-  "en": "",
+  "en": "I-I see... How admirable.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:13",
@@ -162,10 +162,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "そう思う？　[n]んじゃ、あんたも手伝いなさい。",
-  "en": "",
+  "en": "You think so? Then you can help.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:14",
@@ -174,10 +174,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "願いましては[n]５ガルドなーり８ガルドなーり。",
-  "en": "",
+  "en": "Ready? Add 5 Gald, add 8 Gald...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:15",
@@ -186,10 +186,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "あ、あの、ボク、暗算苦手で……。",
-  "en": "",
+  "en": "Um, uh, I'm bad at mental arithmetic...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:16",
@@ -198,10 +198,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "逃がさないわよぉ。[n]ホラさっさと計算する！",
-  "en": "",
+  "en": "You're not getting awaaay. C'mon, start adding!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:17",
@@ -210,10 +210,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あたしが徹底的に鍛えてあげるわ！[tab]",
-  "en": "",
+  "en": "I'll drill you till you drop!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62040:18",
@@ -222,9 +222,9 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "ひぃぃぃぃぃ！",
-  "en": "",
+  "en": "Eeeeeek!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

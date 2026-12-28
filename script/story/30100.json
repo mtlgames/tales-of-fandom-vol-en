@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "海岸",
-  "en": "",
+  "en": "Beach",
   "max": 4,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:1",
@@ -31,10 +31,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "待て～！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Wait for meee!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:2",
@@ -43,10 +43,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "こっちこっちー！[n]早くしないと逃げちゃうわよー！[tab][tab]",
-  "en": "",
+  "en": "Over here, over heeere! Better hurry, or I'll get away!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:3",
@@ -55,10 +55,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "あははは！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ahahaha!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "うふふふ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Teeheehee!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:5",
@@ -79,10 +79,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "町の中で情報収集[n]",
-  "en": "",
+  "en": "Gather information in town[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30100:6",
@@ -91,9 +91,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "最後まで現実逃避[n]",
-  "en": "",
+  "en": "Escape reality to the very end[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "はぁああ……、[n]だめか。[tab]",
-  "en": "",
+  "en": "Haaah... It's no use.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "諦めましょう、ルーティさん。[n]無理なんです、スタンさんを起こすなんて。",
-  "en": "",
+  "en": "Let us give up, Rutee-san. Waking Stahn-san simply cannot be done.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:4",
@@ -54,10 +54,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "きっと、神の御力をもってしても[n]無理なんですわ。",
-  "en": "",
+  "en": "I'm afraid even the power of God would not be enough.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:5",
@@ -66,10 +66,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "そ、そうね。[n]やれるだけのことはやったわ。",
-  "en": "",
+  "en": "Y-you're right. We did everything we could.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "でも、相手が悪かった。[n]諦めるしか……。",
-  "en": "",
+  "en": "But we were up against the wrong guy. All we can do is give...",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ちゃん、起きて。",
-  "en": "",
+  "en": "Wake up, big brother.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:8",
@@ -102,10 +102,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:9",
@@ -114,10 +114,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "無理、無理。",
-  "en": "",
+  "en": "Forget it, forget it.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:10",
@@ -126,10 +126,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "何言ったって起きやしないわよ。",
-  "en": "",
+  "en": "He won't wake up, no matter what you say.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:11",
@@ -138,10 +138,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あたし達がどんだけ苦労したことか……。",
-  "en": "",
+  "en": "You have no idea what we went through...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お兄ぃちゃん、朝ご飯できたわよー！",
-  "en": "",
+  "en": "Big brotherrr! Breakfast is readyyy!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:14",
@@ -174,10 +174,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "んほっ！",
-  "en": "",
+  "en": "Mmhoh!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:15",
@@ -186,10 +186,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "め、めし？",
-  "en": "",
+  "en": "F-food?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:16",
@@ -198,10 +198,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あたしの色気は食い気に負けるわけね。",
-  "en": "",
+  "en": "So my charms lose to breakfast.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:17",
@@ -210,10 +210,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "くっくっくっく……。",
-  "en": "",
+  "en": "Heh heh heh heh...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:18",
@@ -222,10 +222,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ル、ルーティさん？　ルーティさん！[n]しっかりしてください！！",
-  "en": "",
+  "en": "R-Rutee-san? Rutee-san! Please, pull yourself together!!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85070:19",
@@ -234,9 +234,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "スタンのアホーーーー！！！",
-  "en": "",
+  "en": "STAHN, YOU MOROOOON!!!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

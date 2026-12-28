@@ -18,10 +18,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "爪竜連牙斬！",
-  "en": "",
+  "en": "Dragon Swarm!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:2",
@@ -30,10 +30,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "空牙昇竜脚！",
-  "en": "",
+  "en": "Rising Dragon Kick!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:3",
@@ -42,10 +42,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "チェルシー！　とどめを頼む！",
-  "en": "",
+  "en": "Chelsea! Finish it off!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:4",
@@ -54,10 +54,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "もう矢がありませーん！",
-  "en": "",
+  "en": "I'm all out of arrooows!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:5",
@@ -66,10 +66,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ここは私が！[n]フィリアボム！",
-  "en": "",
+  "en": "Allow me! Philia Bomb!",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:6",
@@ -78,10 +78,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "なぜとどめを刺さない？[n]磨き込まれた矢が１本残ってるじゃないか！",
-  "en": "",
+  "en": "Why didn't you finish it? You have one arrow left, all nicely polished!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:7",
@@ -90,10 +90,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "これは戦闘用の矢じゃないんですぅ。[tab]",
-  "en": "",
+  "en": "But this one isn't for fightiiing.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:8",
@@ -102,10 +102,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "じゃあ、何の矢なんだい？[tab][tab]",
-  "en": "",
+  "en": "Then what's it for?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:9",
@@ -114,10 +114,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "これはぁ、矢尻にベルベーヌの汁を[n]かけて作ったおまじない用の矢ですよぉ。[tab]",
-  "en": "",
+  "en": "It's a charm arrow! I put Verbena juice on the tiiip!",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:10",
@@ -126,10 +126,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "どんなおまじないなんですか？[tab][tab]",
-  "en": "",
+  "en": "What sort of charm is it?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:11",
@@ -138,10 +138,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "えへ。内緒ですけど、この矢で好きな人を[n]射つと想いが通じるんですぅ。[tab][tab]",
-  "en": "",
+  "en": "Tee-hee. It's a secret, but if you shoot the one you love, he'll love you baaack!",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:12",
@@ -150,10 +150,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "……ウッドロウさまぁ♪",
-  "en": "",
+  "en": "...Oh, Garr-samaaa~",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "46010:13",
@@ -162,9 +162,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "死ぬぞ？",
-  "en": "",
+  "en": "He'd die, you know.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

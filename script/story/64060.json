@@ -18,10 +18,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "リオンさん、聞いてくださいよ！[tab][tab]",
-  "en": "",
+  "en": "Leon-san, listen to thiiis!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:2",
@@ -30,10 +30,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "女の子達はみんな強くって……。",
-  "en": "",
+  "en": "All the girls are so strong, and...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:3",
@@ -42,10 +42,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ん？　何か隠してませんか？[tab][tab]",
-  "en": "",
+  "en": "Hm? Are you hiding something?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:4",
@@ -54,10 +54,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "べ、べつに。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "N-Not really.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:5",
@@ -66,10 +66,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "……怪しいですぅ！[tab][tab][tab]",
-  "en": "",
+  "en": "...That's fishyyy!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:6",
@@ -78,10 +78,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "わっ！　貴様、何をする！[tab]",
-  "en": "",
+  "en": "Wha--! You wretch, what are you doing!?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:7",
@@ -90,10 +90,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "なんだコレ？",
-  "en": "",
+  "en": "What's this?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:8",
@@ -102,10 +102,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "「１０日間であなたも見違えるほどイイ男」",
-  "en": "",
+  "en": "\"A Hunk You Won't Recognize in 10 Days!\"",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:9",
@@ -114,10 +114,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "「男の魅力を最大限に引き出す[n]ダンディセット」……ん？[tab][tab]",
-  "en": "",
+  "en": "\"The Dandy Set: Bring Out a Man's Full Charm\"... Hm?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:10",
@@ -126,10 +126,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "リオンさんコレ返してきたんじゃ……？[tab][tab]",
-  "en": "",
+  "en": "Leon-san, didn't you go give this back...?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:11",
@@ -138,10 +138,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "たしかに返したぞ！　しかしだな[n]身だしなみは男の礼儀として……。",
-  "en": "",
+  "en": "I did return it! But, you see, a gentleman must look presentable, so...",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:12",
@@ -150,10 +150,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "また、買わされちゃったんですね？[tab]",
-  "en": "",
+  "en": "So he made you buy another one?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:13",
@@ -162,10 +162,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "……案外リオンさんってカワイイですぅ。[tab]",
-  "en": "",
+  "en": "...You're actually pretty cuuute, Leon-san.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64060:14",
@@ -174,9 +174,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "うるさい！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Silence!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

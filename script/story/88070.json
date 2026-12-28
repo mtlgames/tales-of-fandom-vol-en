@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……助かった。",
-  "en": "",
+  "en": "...Safe.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "スキあり！",
-  "en": "",
+  "en": "You let your guard down!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "見ちゃうもんね！",
-  "en": "",
+  "en": "I'm gonna take a peek!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:4",
@@ -54,10 +54,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あああぁぁぁぁぁ……。",
-  "en": "",
+  "en": "Aaaaaaaaah...",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "食べたいものリスト……ハンバーガー、",
-  "en": "",
+  "en": "Stuff I wanna eat... Hamburgers,",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ステーキ、",
-  "en": "",
+  "en": "steak,",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:7",
@@ -90,10 +90,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "肉うどん……何コレ？",
-  "en": "",
+  "en": "udon with meat... What is this?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あ、あれ？　そっちの便せんか……、[n]よかった。",
-  "en": "",
+  "en": "H-huh? Oh, it was the other note... Phew.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:9",
@@ -114,10 +114,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "どうかしましたか？",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:10",
@@ -126,10 +126,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "こんなモノを、リッドが必死になって[n]奪おうとするんだもん。",
-  "en": "",
+  "en": "Reid was fighting tooth and nail to get back this silly thing.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:11",
@@ -138,10 +138,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "こんなモノって言うなよ！[n]日々食欲があるってのはいいコトなんだぜ。",
-  "en": "",
+  "en": "Hey, it ain't silly! Havin' an appetite every day's a good thing, y'know.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:12",
@@ -150,10 +150,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "はいはい。なんか疲れちゃった。[tab]",
-  "en": "",
+  "en": "Yeah, yeah. Boy, I'm beat.",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:13",
@@ -162,10 +162,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "オレはたくさん肉を食って",
-  "en": "",
+  "en": "\"I'll eat lots of meat,",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:14",
@@ -174,10 +174,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "大きくなってそしてファラをお嫁さんに。",
-  "en": "",
+  "en": "grow up big, and make Farah my bride.\"",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:15",
@@ -186,10 +186,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "だあああああああ！",
-  "en": "",
+  "en": "Gaaaaaaah!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:16",
@@ -198,10 +198,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "チャット、インフェリアの文字読めんのか？",
-  "en": "",
+  "en": "Chat, you can read Inferian!?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:17",
@@ -210,10 +210,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "キールさんにもらった辞書を頼りに。",
-  "en": "",
+  "en": "With the help of the dictionary Keele-san gave me.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:18",
@@ -222,10 +222,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "こ、この手紙はだな、すっげえ子供の頃[n]書いたから……。",
-  "en": "",
+  "en": "Th-this letter's, uh... I wrote it when I was just a real little kid, so...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:19",
@@ -234,10 +234,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いいモノ読ませていただきました。",
-  "en": "",
+  "en": "Thank you for the delightful read.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:20",
@@ -246,10 +246,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あ、キャプテン？　キャプテ～ン！",
-  "en": "",
+  "en": "Uh, Captain? Captaaain!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88070:21",
@@ -258,9 +258,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "オレ、何でもしますよー。",
-  "en": "",
+  "en": "I'll do anything you saaay!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

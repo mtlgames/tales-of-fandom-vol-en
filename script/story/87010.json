@@ -18,10 +18,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "こっ、これは！",
-  "en": "",
+  "en": "Th-this is...!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "どうなさったのですか？　クラースさん。",
-  "en": "",
+  "en": "What is the matter, Klarth-san?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ユークリッドの古本屋から、[n]最新のカタログを取り寄せたんだが……。",
-  "en": "",
+  "en": "I sent for the latest catalog from a used bookshop in Euclid, and...",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なんと、あの『古代ドワーフ語研究序説』が[n]売りに出されている！",
-  "en": "",
+  "en": "Would you believe it? \"Introduction to Ancient Dwarven\" is up for sale!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:5",
@@ -66,10 +66,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "珍しい本なのですか？",
-  "en": "",
+  "en": "Is it a rare book?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:6",
@@ -78,10 +78,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "幻中の幻といわれた、[n]大変、貴重なものだよ。",
-  "en": "",
+  "en": "It's so rare, it's the stuff of legend. An immensely valuable work.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:7",
@@ -90,10 +90,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "はるか昔に出版されて、わたしの時代ですら[n]世界に数冊しか残っていないとされていた。",
-  "en": "",
+  "en": "It's so old that even in my day, only a few copies were left in the world.",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:8",
@@ -102,10 +102,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "そうなんですか……。",
-  "en": "",
+  "en": "I see...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:9",
@@ -114,10 +114,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "以前、さんざん手を尽くして探したのだが、[n]まったく見つけることができなくてな。",
-  "en": "",
+  "en": "I once tried everything I could to find it, but it was nowhere to be had.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:10",
@@ -126,10 +126,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "それがまさか、[n]こんな未来世界で現れるなんて。",
-  "en": "",
+  "en": "To think it would turn up here, in this future age.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:11",
@@ -138,10 +138,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "なあミント、物は相談だが……。",
-  "en": "",
+  "en": "Say, Mint, I have a favor to ask...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:12",
@@ -150,10 +150,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "ユークリッドへ行かれるのですね。[n]わかりました。",
-  "en": "",
+  "en": "You wish to go to Euclid, don't you? I understand.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:13",
@@ -162,10 +162,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "みんなには、[n]急用ができたといっておきます。",
-  "en": "",
+  "en": "I shall tell everyone that you were called away on urgent business.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:14",
@@ -174,10 +174,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "すまない。なるべく早く戻るから。",
-  "en": "",
+  "en": "I'm sorry. I'll be back as soon as I can.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87010:15",
@@ -186,9 +186,9 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "いってらっしゃい。[n]お気をつけて。",
-  "en": "",
+  "en": "Have a safe trip. Please take care.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

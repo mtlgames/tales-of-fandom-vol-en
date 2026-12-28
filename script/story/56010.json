@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "おーい！[n]とっときの極意書を持ってきてやったぞぅ。",
-  "en": "",
+  "en": "Heeey! I've brought you a secret manual, a real treasure!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:2",
@@ -30,10 +30,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なに？[n]……「真の主役になる方法」？[tab][tab]",
-  "en": "",
+  "en": "What's this? ...\"How to Become a True Hero\"?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:3",
@@ -42,10 +42,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "そのとおり！[n]私ふくめて君達みんなカッコイイ！[tab]",
-  "en": "",
+  "en": "Precisely! All of us here are handsome, myself included!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:4",
@@ -54,10 +54,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "恐ろしく鈍いヤツ！　寝起きの悪いヤツ！[n]食い意地の張ったヤツ！[tab][tab][tab]",
-  "en": "",
+  "en": "But the heroes? One's hopelessly dense, one can't wake up, one's a glutton!",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:5",
@@ -66,10 +66,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "そんな困ったヤツらに主人公を[n]まかせておくのは悔しいじゃないか！？[tab]",
-  "en": "",
+  "en": "Isn't it galling to leave the hero's role to such a troublesome lot!?",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:6",
@@ -78,10 +78,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "た、たしかにそうだな。",
-  "en": "",
+  "en": "Y-You do have a point.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:7",
@@ -90,10 +90,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "たまにはオレ達が主役になったっていいか……。",
-  "en": "",
+  "en": "Guess it wouldn't hurt if we got the lead once in a while...",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:8",
@@ -102,10 +102,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "ふん、その方法とやらを聞こうじゃないか。",
-  "en": "",
+  "en": "Hmph. Then let's hear this method of yours.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:9",
@@ -114,10 +114,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ではいくぞ。[tab][tab][tab]",
-  "en": "",
+  "en": "Then here we go.",
   "max": 15,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:10",
@@ -126,10 +126,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "方法その１。[n]主人公は歌って踊れる芸人であるべし！[tab]",
-  "en": "",
+  "en": "Rule number one: a hero must be an entertainer who can sing and dance!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "げ、芸人？",
-  "en": "",
+  "en": "A-An entertainer?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:12",
@@ -150,10 +150,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "方法その２。[n]主人公は衣装に命をかけるべし！[tab][tab]",
-  "en": "",
+  "en": "Rule number two: a hero must stake his life on his costumes!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:13",
@@ -162,10 +162,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "なんか偏ってねぇか？[tab][tab][tab]",
-  "en": "",
+  "en": "Ain't this kinda one-sided?",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:14",
@@ -174,10 +174,10 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "おい！　この本の著者は誰だ？[tab][tab]",
-  "en": "",
+  "en": "Hey! Who wrote this book?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:15",
@@ -186,10 +186,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "えーっと……。",
-  "en": "",
+  "en": "Let me see...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:16",
@@ -198,10 +198,10 @@
   "actor": 3500,
   "speaker": "クラース",
   "jp": "ジョニー＝シデンと書いてあるな。[tab]",
-  "en": "",
+  "en": "It says Karyl Sheeden.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "56010:17",
@@ -210,9 +210,9 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "やっぱり……。",
-  "en": "",
+  "en": "I knew it...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

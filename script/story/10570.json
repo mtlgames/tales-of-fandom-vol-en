@@ -7,10 +7,10 @@
    124
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10570:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ふう……さーてと！　イライザに、[n]あの兄妹の事を教えてあげなきゃ！",
-  "en": "",
+  "en": "Phew... Well, now! I've got to tell Eliza about the brother and sister!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10570:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "びんせん、びんせん。",
-  "en": "",
+  "en": "Letter paper, letter paper.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10570:3",
@@ -67,10 +67,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "イライザ・シュタインさま。",
-  "en": "",
+  "en": "Dear Miss Eliza Stein,",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10570:5",
@@ -79,9 +79,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "今日、村に新しい仲間が[n]ユークリッドから……。",
-  "en": "",
+  "en": "Today, some new friends came to the village from Euclid...",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

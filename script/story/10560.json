@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:0",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "アルベイン家",
-  "en": "",
+  "en": "Albane House",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:2",
@@ -43,10 +43,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "おかえりなさい。[n]司祭様がいらしてますよ。",
-  "en": "",
+  "en": "Welcome home. The priest is here.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:3",
@@ -55,10 +55,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:4",
@@ -67,10 +67,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "クレス、父さんはこれから司祭様と、[n]あの兄妹のことで話がある。",
-  "en": "",
+  "en": "Cress, I'm going to talk with the priest about the brother and sister.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:5",
@@ -79,10 +79,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "お前も一緒に聞きなさい。",
-  "en": "",
+  "en": "You should listen, too.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:6",
@@ -103,10 +103,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "一緒に話を聞く[n]",
-  "en": "",
+  "en": "Stay and listen[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:8",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "聞かない[n]",
-  "en": "",
+  "en": "Don't listen[n]",
   "max": 9,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:9",
@@ -127,10 +127,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はい、父さん。",
-  "en": "",
+  "en": "Yes, Father.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:10",
@@ -151,10 +151,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "司祭様、先程、ゴーリがバークライト夫妻の[n]遺児をユークリッドから連れ帰りました。",
-  "en": "",
+  "en": "Father, Goli has just brought the Burklights' orphans back from Euclid.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:12",
@@ -163,10 +163,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "二人とも、元気な子のようですね。[n]先程、ちらりと姿を見ました。",
-  "en": "",
+  "en": "They both seem to be lively children. I caught a glimpse of them earlier.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:13",
@@ -175,10 +175,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "流行病などにかかっていないことは、[n]都の役場の方でも保障しています。",
-  "en": "",
+  "en": "The capital's officials assure us they carry no contagious disease.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:14",
@@ -187,10 +187,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ただし、心の方はわかりません。",
-  "en": "",
+  "en": "How they are inside, however, we cannot say.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:15",
@@ -199,10 +199,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "その辺りのご指導を、司祭様にお願いしたい[n]のですが。",
-  "en": "",
+  "en": "I'd like to ask you to give them guidance in that regard, Father.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:16",
@@ -211,10 +211,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "私に出来ることがあれば、ご協力いたし[n]ましょう。",
-  "en": "",
+  "en": "If there is anything I can do, I shall gladly help.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:17",
@@ -223,10 +223,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "聖レニオス様も歓迎してくださいます[n]でしょう。",
-  "en": "",
+  "en": "I am certain that Saint Lenios will welcome them as well.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:18",
@@ -235,10 +235,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:19",
@@ -247,10 +247,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "しかし、アルベインさん、",
-  "en": "",
+  "en": "However, Albane-san,",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:20",
@@ -259,10 +259,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "あの年頃の子供に一番大切なのは、[n]友達です。",
-  "en": "",
+  "en": "what children of that age need most is a friend.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:21",
@@ -271,10 +271,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "――そうは思いませんか、クレス君。",
-  "en": "",
+  "en": "--Do you not think so, Cress-kun?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:22",
@@ -283,10 +283,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん！",
-  "en": "",
+  "en": "Yeah!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:23",
@@ -295,10 +295,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "僕も、一緒に狩りに行ける友達が[n]ほしかったんだ！",
-  "en": "",
+  "en": "I've always wanted a friend to go hunting with!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:24",
@@ -307,10 +307,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "クレス、司祭様になんて口の利き方[n]するの。",
-  "en": "",
+  "en": "Cress, that is no way to speak to the priest.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:25",
@@ -319,10 +319,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "あ、ごめんなさい！",
-  "en": "",
+  "en": "Oh, I'm sorry!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:26",
@@ -331,10 +331,10 @@
   "actor": 4800,
   "speaker": "司祭",
   "jp": "いいのですよ。[n]――仲良くなれるといいですね、クレス君。",
-  "en": "",
+  "en": "It is quite all right. --I do hope you will be good friends, Cress-kun.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:27",
@@ -343,10 +343,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, Father!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:28",
@@ -367,10 +367,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "でも……大丈夫なんでしょうか？[n]クレスが悪い影響を受けたりとかは……。",
-  "en": "",
+  "en": "Still... will it really be all right? If they're a bad influence on Cress...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:30",
@@ -379,10 +379,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "男の子の方は気難しそうだが、[n]ゴーリが鍛えなおしてくれるだろう。",
-  "en": "",
+  "en": "The boy seems difficult, but Goli will straighten him out.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:31",
@@ -391,10 +391,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "あの子は弓の腕が相当立つらしい。[n]狩猟隊に入れると言っていた。",
-  "en": "",
+  "en": "He's quite the archer, I hear. Goli says he'll join the hunting party.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:32",
@@ -403,10 +403,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "いいなあ……僕も行きたい！",
-  "en": "",
+  "en": "Lucky... I want to go, too!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:33",
@@ -415,10 +415,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "クレス、遊びではないんですよ。[n]いけません。",
-  "en": "",
+  "en": "Cress, it is not a game. You may not.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:34",
@@ -427,10 +427,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "――でも、あなた。チェスターという子は、[n]まだ１２なのでしょう？",
-  "en": "",
+  "en": "--But, dear, this boy Chester is still only twelve, isn't he?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:35",
@@ -439,10 +439,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "どうしても金銭的援助を受けたくないと[n]言うのだから、仕方あるまい。",
-  "en": "",
+  "en": "He flatly refuses to accept any money from us, so there's no other way.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:36",
@@ -451,10 +451,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ゴーリも賃金に色をつけるわけには行かない[n]といっているしな。",
-  "en": "",
+  "en": "And Goli says he can't pad the boy's wages, either.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:37",
@@ -463,10 +463,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "代わりに、妹の方の賃金を上乗せするよう、[n]手配してある。",
-  "en": "",
+  "en": "Instead, I've arranged for the sister's wages to be raised.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:38",
@@ -475,10 +475,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "お前も、何か買い物とか、",
-  "en": "",
+  "en": "And you, if you have any shopping",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:39",
@@ -487,10 +487,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "何かあの娘に手伝えることがあったら[n]手伝わせてやってくれ。",
-  "en": "",
+  "en": "or anything else that girl could help with, please let her lend a hand.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:40",
@@ -499,10 +499,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "それは構いませんけど……。",
-  "en": "",
+  "en": "I don't mind that at all, but...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:41",
@@ -511,10 +511,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "なに、大丈夫。[n]二人とも、根は悪い人間ではないさ。",
-  "en": "",
+  "en": "Don't worry, it'll be fine. They're not bad people at heart, either of them.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:42",
@@ -523,10 +523,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そうだよ、母さん！　大丈夫だって！",
-  "en": "",
+  "en": "That's right, Mother! It'll be fine!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:43",
@@ -535,10 +535,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "ふ、ふ、ふっ[n]ふう。",
-  "en": "",
+  "en": "Hee hee hee... Haah.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:44",
@@ -547,10 +547,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "父さん、もう部屋に行っていい？[n]僕、やることがあるんだ。",
-  "en": "",
+  "en": "Father, can I go to my room now? There's something I have to do.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:45",
@@ -559,10 +559,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ああ、いいぞ。",
-  "en": "",
+  "en": "Yes, go ahead.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:46",
@@ -571,10 +571,10 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "父さんたちは、もう少し司祭様とお話を[n]するから、あまり騒ぐんじゃないぞ。",
-  "en": "",
+  "en": "We'll be talking with the priest a while longer, so don't make a racket.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:47",
@@ -583,10 +583,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "はーい！",
-  "en": "",
+  "en": "Okaaay!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:48",
@@ -607,10 +607,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ごめん、僕、やることがあるんだ！",
-  "en": "",
+  "en": "Sorry, there's something I have to do!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:50",
@@ -619,10 +619,10 @@
   "actor": 4500,
   "speaker": "マリア",
   "jp": "こら、クレス！",
-  "en": "",
+  "en": "Cress! Come back here!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10560:51",
@@ -631,9 +631,9 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "後で聞くよ！　後で！",
-  "en": "",
+  "en": "I'll hear about it later! Later!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

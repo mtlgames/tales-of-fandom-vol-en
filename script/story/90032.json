@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "……まあ、[n]なんとかなりそうですね。",
-  "en": "",
+  "en": "...Well, it looks like they'll[n]manage somehow.",
   "max": 35,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90032:1",
@@ -18,9 +18,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "ただ……。",
-  "en": "",
+  "en": "However...",
   "max": 10,
   "box": "caption",
-  "status": "todo"
+  "status": "done"
  }
 ]

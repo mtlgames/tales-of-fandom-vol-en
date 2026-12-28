@@ -18,10 +18,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "はぁい！　みなさんお待たせいたしました！テイルズ杯争奪ウィス決定戦でえっす！[tab]",
-  "en": "",
+  "en": "Hiii! Thanks for waiting, everybody! It's the Tales Cup Wis Championship!",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63010:2",
@@ -30,10 +30,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "各組の様子はこのアーチェさんがしっかり[n]中継しちゃうからお聞き逃しなく～♪[tab]",
-  "en": "",
+  "en": "Your very own Arche-san's got the play-by-play, so don't miss a thing~",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63010:3",
@@ -42,9 +42,9 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "えーと、まずはクレス・ルーティ組からね。",
-  "en": "",
+  "en": "Let's see, first up is Team Cress and Rutee.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

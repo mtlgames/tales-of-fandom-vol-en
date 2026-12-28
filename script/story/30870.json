@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "レイゼン家廊下",
-  "en": "",
+  "en": "Leizen Manor Hallway",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "火事を起こして警備の混乱を招く。",
-  "en": "",
+  "en": "Start a fire, and throw the guards into confusion.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "まさに完璧な作戦よね！[tab][tab][tab]",
-  "en": "",
+  "en": "Now that's what I call a perfect plan!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "近くのドアを開ける[n]",
-  "en": "",
+  "en": "Open a nearby door[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:4",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "このまま廊下を進む[n]",
-  "en": "",
+  "en": "Keep going down the hallway[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ずいぶん長い廊下ね。[tab][tab][tab]",
-  "en": "",
+  "en": "This is one long hallway.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだか迷っちゃいそう……",
-  "en": "",
+  "en": "I feel like I could get lost in here...",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "って、結構すでに迷ってたりして。[tab]",
-  "en": "",
+  "en": "Or maybe I'm already pretty lost.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あははは！[n]ま、そんなワケないけどさ！[tab][tab]",
-  "en": "",
+  "en": "Ahahaha! Nah, no way!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:9",
@@ -114,10 +114,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "近くのドアを開ける[n]",
-  "en": "",
+  "en": "Open a nearby door[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30870:10",
@@ -126,9 +126,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "このまま廊下を進む[n]",
-  "en": "",
+  "en": "Keep going down the hallway[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

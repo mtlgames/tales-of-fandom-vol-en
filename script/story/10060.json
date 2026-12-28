@@ -7,10 +7,10 @@
    124
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:0",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ゴーリの家[n]裏庭",
-  "en": "",
+  "en": "Goli's House[n]Backyard",
   "max": 15,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:3",
@@ -55,10 +55,10 @@
   "actor": 4400,
   "speaker": "ゴーリ",
   "jp": "いやいや、今度の狩りも大猟とは！[n]わしは嬉しいぞ！",
-  "en": "",
+  "en": "Well, well, another fine haul! Does this old heart good, it does!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:4",
@@ -67,10 +67,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "腕のいいのが入りましたからね。",
-  "en": "",
+  "en": "That's 'cause we got ourselves a good hand.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:5",
@@ -79,10 +79,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "実際、大したもんですよ、[n]チェスターの奴は。",
-  "en": "",
+  "en": "Truth is, that Chester's really somethin'.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:6",
@@ -91,10 +91,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "まったくだ。ボアの急所を、[n]一矢でズドン！　だからな。",
-  "en": "",
+  "en": "Sure is. One arrow, bam! Smack in the boar's vitals.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:7",
@@ -103,10 +103,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "まったく、末恐ろしいガキだぜ。",
-  "en": "",
+  "en": "I tell ya, the kid's gonna be a holy terror one day.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:8",
@@ -115,10 +115,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "俺たちもうかうかしてられねえな！",
-  "en": "",
+  "en": "Us fellas can't go slackin' off, neither!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:9",
@@ -127,10 +127,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "気がついたら、全員、こいつに[n]こき使われてるなんて事になりかねねえゃ。",
-  "en": "",
+  "en": "Next thing ya know, he'll be the one bossin' the whole lot of us around.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:10",
@@ -139,10 +139,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "そりゃ、おまえだけだろ！　へたくそ！",
-  "en": "",
+  "en": "That'd just be you! Ya lousy shot!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:11",
@@ -151,10 +151,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "そうだぞ。せめて、止まっている的には[n]当てられるくらいになれ。",
-  "en": "",
+  "en": "That's right. At least learn to hit a target that's standing still.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:12",
@@ -163,10 +163,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "そりゃねえよ、隊長～。",
-  "en": "",
+  "en": "Aw, that ain't fair, Captaaain.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:13",
@@ -175,10 +175,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "わははは……。",
-  "en": "",
+  "en": "Wahahaha...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:14",
@@ -199,10 +199,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "さあさあ、みんな、[n]どんどん食べてくださいね！",
-  "en": "",
+  "en": "Come on, everyone, eat up, eat up!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:16",
@@ -211,10 +211,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "おかわり、たくさんありますから！",
-  "en": "",
+  "en": "There's plenty more for seconds!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:17",
@@ -223,10 +223,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "おおー。 そりゃ、嬉しいねえ。",
-  "en": "",
+  "en": "Ohhh, now that's what I like to hear.",
   "max": 29,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:18",
@@ -235,10 +235,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ところでアミィちゃん、",
-  "en": "",
+  "en": "By the way, Ami-chan,",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:19",
@@ -247,10 +247,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "この、ものすごーくうめえ料理は、[n]なんてえんだい？",
-  "en": "",
+  "en": "what d'ya call this here crazy-good grub?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:20",
@@ -259,10 +259,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "おう、俺も知りてえや。辛えんだけど、[n]それだけじゃねえんだよなあ……。",
-  "en": "",
+  "en": "Yeah, I wanna know, too. It's spicy, but there's more to it than that...",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:21",
@@ -271,10 +271,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "なんかこう、後を引くってえか……くそっ！[n]うまく言えねえや。",
-  "en": "",
+  "en": "It's like, one bite just makes ya want another... Dang! I can't put it right.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:22",
@@ -283,10 +283,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "……本当にうまい飯は",
-  "en": "",
+  "en": "...When food's really good,",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:23",
@@ -295,10 +295,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "言葉になんかできるもんじゃねえよ。",
-  "en": "",
+  "en": "ya can't put it into words.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:24",
@@ -307,10 +307,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "一言、うまい、でいいだろ。",
-  "en": "",
+  "en": "Just say it's good and leave it at that.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:25",
@@ -319,10 +319,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お兄ちゃん！",
-  "en": "",
+  "en": "Big brother!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:26",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "――あ、あのー、この料理はですね、",
-  "en": "",
+  "en": "--Um, y-you see, this dish is",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:28",
@@ -355,10 +355,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "バークライト家の家庭料理で、[n]マーボカレー、って言うんです。",
-  "en": "",
+  "en": "a Burklight family recipe. It's called Mabo Curry.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:29",
@@ -367,10 +367,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "作り方は家族以外には秘密です。",
-  "en": "",
+  "en": "Only family is allowed to know the recipe.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:30",
@@ -379,10 +379,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "じゃあ、俺、アミィちゃんと[n]結婚しちゃおうかなあ。",
-  "en": "",
+  "en": "Then maybe I oughta go and marry Ami-chan.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:31",
@@ -403,10 +403,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おまえが俺の弟になるだって？[n]ごめんだね。",
-  "en": "",
+  "en": "You, my little brother? Forget it.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:33",
@@ -415,10 +415,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "んだと！",
-  "en": "",
+  "en": "What'd ya say!?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:34",
@@ -427,10 +427,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "チェスター、そういうことじゃないだろ？",
-  "en": "",
+  "en": "Chester, that ain't the point here, is it?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:35",
@@ -439,10 +439,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "問題は、子供と結婚しようと考える、[n]この変態野郎をどうするか、だ。",
-  "en": "",
+  "en": "Question is, what do we do with a pervert who'd marry a kid?",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:36",
@@ -451,10 +451,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "た、隊長、冗談ですって！",
-  "en": "",
+  "en": "C-Captain, I was only jokin'!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:37",
@@ -463,10 +463,10 @@
   "actor": 5900,
   "speaker": "隊長",
   "jp": "……おまえ、馬鹿か？[n]んなこたあ、判ってる。",
-  "en": "",
+  "en": "...You an idiot? I know that.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:38",
@@ -475,10 +475,10 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "ひ、ひでえや。",
-  "en": "",
+  "en": "Th-That's just mean.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10060:39",
@@ -487,9 +487,9 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "わははは……。",
-  "en": "",
+  "en": "Wahahaha...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

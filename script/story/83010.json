@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あのう……。",
-  "en": "",
+  "en": "Um, excuse me...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "何かお悩みのようですけど、[n]どうか、したんですか？",
-  "en": "",
+  "en": "You look like something's bothering you. Is anything wrong?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:3",
@@ -42,10 +42,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あ、いえ……。",
-  "en": "",
+  "en": "Oh, no...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:4",
@@ -54,10 +54,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "孤児院のことでちょっと……。",
-  "en": "",
+  "en": "It's just a small matter with the orphanage...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "孤児院？",
-  "en": "",
+  "en": "The orphanage?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:6",
@@ -78,10 +78,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わたしでよかったら、力になりますよ！",
-  "en": "",
+  "en": "If there's anything I can do, I'll help!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:7",
@@ -90,10 +90,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "で、でも……、[n]ご迷惑をおかけするわけには参りませんわ。",
-  "en": "",
+  "en": "B-but... I couldn't possibly trouble you with this.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:8",
@@ -102,10 +102,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "なぁに言ってるんですか。[n]困ったときはお互いさま！",
-  "en": "",
+  "en": "Oh, don't be silly. We all need a hand sometimes!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:9",
@@ -114,10 +114,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ぜひ、事情を聞かせてください！[tab]",
-  "en": "",
+  "en": "C'mon, tell me all about it!",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:10",
@@ -126,10 +126,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "は、はい。",
-  "en": "",
+  "en": "V-very well.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:11",
@@ -138,10 +138,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あの……実は、[n]孤児院で毎年の恒例になっている",
-  "en": "",
+  "en": "Um... You see, every year at the orphanage,",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:12",
@@ -150,10 +150,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ボランティアによる演劇公演を[n]今年も予定していたのですけれど、",
-  "en": "",
+  "en": "volunteers put on a play. We had planned one for this year as well,",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:13",
@@ -162,10 +162,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "肝心の役者さんが集まらないのです。",
-  "en": "",
+  "en": "but I'm afraid we haven't been able to gather the actors we need.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:14",
@@ -174,10 +174,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "なぁんだ、そんなことですか。",
-  "en": "",
+  "en": "Oh, is that all?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:15",
@@ -186,10 +186,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "役者さんを集めればいいんですね？",
-  "en": "",
+  "en": "So you just need someone to round up some actors, right?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:16",
@@ -198,10 +198,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:17",
@@ -210,10 +210,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "５人ほど……。",
-  "en": "",
+  "en": "About five of them...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:18",
@@ -222,10 +222,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "５人……ですか。",
-  "en": "",
+  "en": "Five... huh.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:19",
@@ -234,10 +234,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "無理ですよね、やっぱり。",
-  "en": "",
+  "en": "It is impossible after all, isn't it?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:20",
@@ -246,10 +246,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そ、そんなことないです。",
-  "en": "",
+  "en": "N-no, it's not.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:21",
@@ -258,10 +258,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "イケる、イケる！",
-  "en": "",
+  "en": "No problem, no problem!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:22",
@@ -270,10 +270,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ちょっと待っててくださいね！",
-  "en": "",
+  "en": "Just wait right here, okay?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83010:23",
@@ -282,9 +282,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "あ……。",
-  "en": "",
+  "en": "Oh...",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

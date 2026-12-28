@@ -6,10 +6,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふふ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hehehe...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールって頭がいいし超然としてるから[n]付き合いにくい感じがするけど、[tab][tab]",
-  "en": "",
+  "en": "Keele's so smart and aloof that he seems like he'd be hard to get along with,",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そんなことないんだよね。[tab][tab]",
-  "en": "",
+  "en": "but he's really not like that.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ホントはおっちょこちょいで、優しいところもあって……。[tab][tab]",
-  "en": "",
+  "en": "He's actually kind of a klutz, and he's got his sweet side, too...",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:4",
@@ -54,10 +54,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……もしかして……。[tab][tab][tab]",
-  "en": "",
+  "en": "...Wait a minute...",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは私を巻き込まないように[n]『余計なことをするな』って……。[tab]",
-  "en": "",
+  "en": "Maybe Keele said \"Don't go meddling\" to keep me from getting dragged in...",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:7",
@@ -90,10 +90,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:8",
@@ -102,10 +102,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よしっ！[n]こんなところでイジイジしてられない！[tab]",
-  "en": "",
+  "en": "All right! I can't sit around here moping!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:9",
@@ -114,10 +114,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "前向きなのが私のいいとこじゃない！[tab]",
-  "en": "",
+  "en": "Looking on the bright side is what I'm good at!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "考えて！[n]考えるのよプリムラ！[tab][tab][tab]",
-  "en": "",
+  "en": "Think! Think, Primula!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:11",
@@ -138,10 +138,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "こんなとき、キールならどうするかって！[tab]",
-  "en": "",
+  "en": "What would Keele do at a time like this!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:12",
@@ -162,10 +162,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "部屋にこもって考える[n]",
-  "en": "",
+  "en": "Hole up in my room and think[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30062:14",
@@ -174,9 +174,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "町の中で情報収集をする[n]",
-  "en": "",
+  "en": "Gather information around town[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

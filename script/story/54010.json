@@ -18,10 +18,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "リッドさんの腰のポシェットには[n]何が入ってるんですか？[tab][tab][tab]",
-  "en": "",
+  "en": "Reid-san, what do you keep in that pouch on your hip?",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ん？　いろいろ入ってるぜ。[tab][tab]",
-  "en": "",
+  "en": "Hm? All kinds of stuff.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ナイフだろ、ロープだろ、毛皮の切れ端に、[n]忘れちゃいけない干し肉っと。[tab][tab]",
-  "en": "",
+  "en": "Knife, rope, scraps of fur, and can't forget the jerky.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:4",
@@ -54,10 +54,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "その赤いひもは？　チョーカーか？[tab]",
-  "en": "",
+  "en": "And that red cord? A choker?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:5",
@@ -66,10 +66,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……あぁ、母さんの形見だ。[tab][tab]",
-  "en": "",
+  "en": "...Oh. That's a keepsake from my mom.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "父さんとの約束でさ、将来、[n]結婚を申し込む時に相手に渡せって……。[tab]",
-  "en": "",
+  "en": "I promised Dad I'd give it to the girl when I propose someday...",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:7",
@@ -90,10 +90,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "へぇ、ロマンチックな約束だな。[tab][tab]",
-  "en": "",
+  "en": "My, what a romantic promise.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:8",
@@ -102,10 +102,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "で、なぜ持ち歩いているんだい？[tab][tab]",
-  "en": "",
+  "en": "So, why do you carry it around with you?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:9",
@@ -114,10 +114,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "そ、そりゃ……。",
-  "en": "",
+  "en": "W-Well, that's...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "いつでもあげられるように、ですか？[tab]",
-  "en": "",
+  "en": "So you can give it to her at any time?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:11",
@@ -138,10 +138,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "な、な、なにが！？　誰に？[tab][tab]",
-  "en": "",
+  "en": "Wh-Wh-What!? Give it to who?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:12",
@@ -150,10 +150,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "しかし、つねに一緒にいると逆に[n]なかなかきっかけがつかめないものだ。[tab]",
-  "en": "",
+  "en": "Still, when you're always together, it's hard to find the right moment.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:13",
@@ -162,10 +162,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "大変ですね。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "That must be tough.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:14",
@@ -174,10 +174,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "ふむ、がんばれよ。",
-  "en": "",
+  "en": "Indeed. Good luck.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "54010:15",
@@ -186,9 +186,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "だから何をだよ！？",
-  "en": "",
+  "en": "Good luck with what!?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

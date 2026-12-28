@@ -7,10 +7,10 @@
    3148
   ],
   "jp": "リリスのガッツ",
-  "en": "",
+  "en": "Lilith's Guts",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:0",
@@ -31,10 +31,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "両選手が戦いの場へと戻って参りました！",
-  "en": "",
+  "en": "Both contestants have returned to the field of battle!",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:2",
@@ -43,10 +43,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "いよいよ、勝負は待ったなし。",
-  "en": "",
+  "en": "At long last, the match is about to begin.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:3",
@@ -55,10 +55,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "おふたりとも、よろしいですね？",
-  "en": "",
+  "en": "Are you both ready?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:4",
@@ -67,10 +67,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:5",
@@ -79,10 +79,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "それでは！　ペスカトーレ対決、[n]始めさせていただきます！",
-  "en": "",
+  "en": "Then let the pescatore duel... begin!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:6",
@@ -91,10 +91,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ゲストの方に、お話をうかがいます。[n]なぜ、昔の味でなければならないのですか？",
-  "en": "",
+  "en": "Let us speak with our guest. Why must it be the taste of days gone by?",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:7",
@@ -103,10 +103,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "あの女、すげえな。",
-  "en": "",
+  "en": "That girl's somethin' else.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:8",
@@ -115,10 +115,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あんな速いみじん切り、見たことねえぞ。",
-  "en": "",
+  "en": "I ain't never seen anybody mince that fast.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:9",
@@ -127,10 +127,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ファラも負けていないぞ。[n]気合いの入りかたは、今までで一番だ。",
-  "en": "",
+  "en": "Farah's holding her own. I've never seen her this fired up before.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:10",
@@ -139,10 +139,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "それでいて、動きにはまったくムダがない。[n]舞うがごとき、優雅な包丁さばきだ。",
-  "en": "",
+  "en": "And yet, not one motion is wasted. Such elegant knife work, like a dance.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:11",
@@ -151,10 +151,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "のっけから、目まぐるしい攻防だぜ……。",
-  "en": "",
+  "en": "They're goin' at it at a dizzyin' pace right from the get-go...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:12",
@@ -175,10 +175,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "まず「ミルク」をいためる[n]",
-  "en": "",
+  "en": "First, fry the \"Milk\"[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:14",
@@ -187,10 +187,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "まず「たまねぎ」をいためる[n]",
-  "en": "",
+  "en": "First, fry the \"Onion\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:15",
@@ -199,10 +199,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "まず「レタス」をいためる[n]",
-  "en": "",
+  "en": "First, fry the \"Lettuce\"[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:16",
@@ -223,10 +223,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ペスカトーレには、[n]どのような思い出があるのですか？",
-  "en": "",
+  "en": "What memories does pescatore hold for you?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:18",
@@ -247,10 +247,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグ「セルシウス」[n]",
-  "en": "",
+  "en": "Debug \"Celsius\"[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:20",
@@ -259,10 +259,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグ「ボブおじさん」[n]",
-  "en": "",
+  "en": "Debug \"Uncle Bob\"[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:21",
@@ -271,10 +271,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "デバッグ「食材店のトマト」[n]",
-  "en": "",
+  "en": "Debug \"Store Tomatoes\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:22",
@@ -283,10 +283,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「レモン」[n]",
-  "en": "",
+  "en": "Next, the \"Lemon\"[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:23",
@@ -295,10 +295,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「ボブおじさんのトマト」[n]",
-  "en": "",
+  "en": "Next, \"Uncle Bob's Tomatoes\"[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:24",
@@ -307,10 +307,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「ベアのにく」[n]",
-  "en": "",
+  "en": "Next, the \"Bear Meat\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:25",
@@ -319,10 +319,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「レモン」[n]",
-  "en": "",
+  "en": "Next, the \"Lemon\"[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:26",
@@ -331,10 +331,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「ふゆトマト」[n]",
-  "en": "",
+  "en": "Next, the \"Winter Tomatoes\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:27",
@@ -343,10 +343,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「ベアのにく」[n]",
-  "en": "",
+  "en": "Next, the \"Bear Meat\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:28",
@@ -355,10 +355,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「レモン」[n]",
-  "en": "",
+  "en": "Next, the \"Lemon\"[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:29",
@@ -367,10 +367,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「トマト」[n]",
-  "en": "",
+  "en": "Next, the \"Tomatoes\"[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:30",
@@ -379,10 +379,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "次は「ベアのにく」[n]",
-  "en": "",
+  "en": "Next, the \"Bear Meat\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:31",
@@ -403,10 +403,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ハイレベルな戦いが繰り広げられています！",
-  "en": "",
+  "en": "What a masterful battle we have unfolding here!",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:33",
@@ -415,10 +415,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "両選手とも、まったく退く構えなし。",
-  "en": "",
+  "en": "Neither contestant shows the slightest sign of backing down.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:34",
@@ -427,10 +427,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "これは、すごい。[n]間違いなく、歴史に残る一戦だ！",
-  "en": "",
+  "en": "This is incredible. Without a doubt, this match will go down in history!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:35",
@@ -439,10 +439,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どっちが作る料理も、うめーんだろうな。[n]想像しただけで、腹が鳴りそうだ。",
-  "en": "",
+  "en": "Both their dishes gotta be tasty. Just thinkin' about it's makin' my gut growl.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:36",
@@ -463,10 +463,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "さらに加えるのは「パスタ」[n]",
-  "en": "",
+  "en": "Now add the \"Pasta\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:38",
@@ -475,10 +475,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "さらに加えるのは「ライス」[n]",
-  "en": "",
+  "en": "Now add the \"Rice\"[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:39",
@@ -487,10 +487,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "さらに加えるのは「ブレッド」[n]",
-  "en": "",
+  "en": "Now add the \"Bread\"[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:40",
@@ -511,10 +511,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "キール、気づいたか？　いつのまにか、[n]会場内がしんと静まり返っている。",
-  "en": "",
+  "en": "Notice that, Keele? The whole place has gone dead quiet.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:42",
@@ -523,10 +523,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ああ。[n]皆が固唾を飲んで見守っているんだ。",
-  "en": "",
+  "en": "Indeed. Everyone is watching with bated breath.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:43",
@@ -535,10 +535,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "息詰まる、とはまさにこのことだな。",
-  "en": "",
+  "en": "This is precisely what they mean by breathless suspense.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:44",
@@ -547,10 +547,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いよいよ、クライマックスか……。",
-  "en": "",
+  "en": "So it's finally time for the big finish...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:45",
@@ -571,10 +571,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "仕上げは「まぐろ」[n]",
-  "en": "",
+  "en": "Finish with the \"Tuna\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:47",
@@ -583,10 +583,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "仕上げは「ポテト」[n]",
-  "en": "",
+  "en": "Finish with the \"Potato\"[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:48",
@@ -595,10 +595,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "仕上げは「いか」[n]",
-  "en": "",
+  "en": "Finish with the \"Squid\"[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:49",
@@ -619,10 +619,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "間もなく、終了となります。",
-  "en": "",
+  "en": "Time is almost up!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:51",
@@ -655,10 +655,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "鐘が鳴らされました。[n]これより、試食へ移ります。",
-  "en": "",
+  "en": "And there goes the bell! We now move on to the tasting.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:54",
@@ -667,10 +667,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "どっちが勝ったと思う？",
-  "en": "",
+  "en": "Who d'ya think won?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:55",
@@ -679,10 +679,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "わからない。[n]接戦であることは、確かだが。",
-  "en": "",
+  "en": "I can't tell. It was certainly a close contest, though.",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:56",
@@ -691,10 +691,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "果たして栄光をつかむのは、どちらか？[n]味マスターか、それとも挑戦者か！",
-  "en": "",
+  "en": "Who shall seize the glory? The Taste Master, or the challenger!?",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:57",
@@ -727,10 +727,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "お……。[n]おいしーーーーーーーーーっ！",
-  "en": "",
+  "en": "It's... It's deliiiiiicious!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:60",
@@ -763,10 +763,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "味マスター！",
-  "en": "",
+  "en": "The Taste Master!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:63",
@@ -775,10 +775,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やったあ！",
-  "en": "",
+  "en": "Yaaay!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:64",
@@ -787,10 +787,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "激闘を制したのは味マスター！[n]味マスターの勝ちです！",
-  "en": "",
+  "en": "A fierce battle, and the Taste Master takes it! The Taste Master wins!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:65",
@@ -799,10 +799,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ビストロシャンバール最後の牙城が、[n]意地を見せました。",
-  "en": "",
+  "en": "The last bastion of Bistro Chambard has shown us its pride!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:66",
@@ -811,10 +811,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "よかったな、リリス。",
-  "en": "",
+  "en": "Well done, Lilith.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:67",
@@ -823,10 +823,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "うん。おじさんが丹精こめて作った、[n]あのトマトのおかげだよ。",
-  "en": "",
+  "en": "Yep. It's all thanks to those tomatoes Uncle Bob put his heart into growing.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:68",
@@ -835,10 +835,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "味マスターさん。",
-  "en": "",
+  "en": "Taste Master-san.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:69",
@@ -847,10 +847,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "えーと、確か……ファラ、さん。",
-  "en": "",
+  "en": "Um, it was... Farah-san, right?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:70",
@@ -859,10 +859,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "おめでとう。わたしも自信あったんだけど、[n]かなわなかったみたいです。",
-  "en": "",
+  "en": "Congratulations. I was pretty confident too, but I guess I was no match for you.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:71",
@@ -871,10 +871,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "判定、ドロー！",
-  "en": "",
+  "en": "The verdict is... a draw!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:72",
@@ -883,10 +883,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふう。引き分けかあ。",
-  "en": "",
+  "en": "Haah. A tie, huh?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:73",
@@ -895,10 +895,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "残念だったな。",
-  "en": "",
+  "en": "That is a pity.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:74",
@@ -907,10 +907,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "死闘の末に勝者なし！[n]ある意味、順当な結末かもしれません。",
-  "en": "",
+  "en": "A fight to the death, and no victor! In a way, perhaps it was bound to end so.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:75",
@@ -919,10 +919,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "達人ふたりによるペスカトーレ勝負は、[n]まったく互角の結果に終わりました。",
-  "en": "",
+  "en": "The pescatore duel between two masters has ended in a perfect tie!",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:76",
@@ -931,10 +931,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "味マスターさん。",
-  "en": "",
+  "en": "Taste Master-san.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:77",
@@ -943,10 +943,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "えーと、確か……ファラ、さん。",
-  "en": "",
+  "en": "Um, it was... Farah-san, right?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:78",
@@ -955,10 +955,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "決着、つきませんでしたね。",
-  "en": "",
+  "en": "I guess we didn't settle it.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:79",
@@ -967,10 +967,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ええ。でもふゆトマトがなかったら、[n]きっとあなたが勝ったと思うわ。",
-  "en": "",
+  "en": "No. But if you hadn't shared your Winter Tomatoes, I'm sure you'd have won.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:80",
@@ -979,10 +979,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そんな。",
-  "en": "",
+  "en": "Oh, no, not at all.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:81",
@@ -991,10 +991,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "正々堂々、戦ってくれてありがとう。",
-  "en": "",
+  "en": "Thank you for fighting me fair and square.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:82",
@@ -1003,10 +1003,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わたしこそ……。",
-  "en": "",
+  "en": "I should be thanking you...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:83",
@@ -1015,10 +1015,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "勝者！　挑戦者ファラ！",
-  "en": "",
+  "en": "The winner! Our challenger, Farah!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:84",
@@ -1027,10 +1027,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やったあー！",
-  "en": "",
+  "en": "Yaaay, I did it!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:85",
@@ -1039,10 +1039,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふう。負けちゃった。",
-  "en": "",
+  "en": "Haah. I lost.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:86",
@@ -1051,10 +1051,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あんなに頑張ったのに、残念だったな。",
-  "en": "",
+  "en": "A pity, after you tried so hard.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:87",
@@ -1063,10 +1063,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "仕方ないわ。あの人のほうが、[n]実力が上だったのよ。",
-  "en": "",
+  "en": "Oh, well. She was just the better cook.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:88",
@@ -1075,10 +1075,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "さてと。ここの支配人にいわれたこと、[n]やらなくっちゃ。",
-  "en": "",
+  "en": "Now then. I'd better do what the manager here asked me to.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:89",
@@ -1087,10 +1087,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "味マスター……さん？",
-  "en": "",
+  "en": "Taste Master... -san?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:90",
@@ -1099,10 +1099,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしの負けね。インフェリア料理界で、[n]もっとも権威のある称号をあげる。",
-  "en": "",
+  "en": "You win. So you get the most prestigious title in Inferian cooking.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:91",
@@ -1111,10 +1111,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "「あじむしゃ」は、あなたのものよ。",
-  "en": "",
+  "en": "The title of \"Taste Warrior\" is yours.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:92",
@@ -1123,10 +1123,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "えっ……。",
-  "en": "",
+  "en": "Huh...?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:93",
@@ -1135,10 +1135,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ぬあんと！　味マスターからファラさんに、[n]称号が与えられました！",
-  "en": "",
+  "en": "Unbelievable! The Taste Master has bestowed a title on Farah-san!",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:94",
@@ -1147,10 +1147,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やれやれ。それにしても……。",
-  "en": "",
+  "en": "Oh, boy. Still, you know...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:95",
@@ -1159,10 +1159,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "いい勝負だったわ。",
-  "en": "",
+  "en": "That was a good match.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:96",
@@ -1171,10 +1171,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "こんなこというのは何だけど、楽しかった。",
-  "en": "",
+  "en": "Maybe I shouldn't say this, but it was fun.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:97",
@@ -1183,10 +1183,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "味マスターさんもそう思いましたか？",
-  "en": "",
+  "en": "You thought so too, Taste Master-san?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:98",
@@ -1195,10 +1195,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "実はわたしもなんです。奇遇ですね。",
-  "en": "",
+  "en": "Actually, so did I. What a coincidence!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:99",
@@ -1207,10 +1207,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふーん……。　",
-  "en": "",
+  "en": "Hmmm...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:100",
@@ -1219,10 +1219,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……あたしたち、結構気が合うかもね。",
-  "en": "",
+  "en": "...You know, you and I might get along pretty well.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:101",
@@ -1231,10 +1231,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "うん、そうね。わたしもそう思う！",
-  "en": "",
+  "en": "Yeah, you're right. I think so too!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:102",
@@ -1243,10 +1243,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしのことは、リリスって呼んで。",
-  "en": "",
+  "en": "Call me Lilith.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:103",
@@ -1255,10 +1255,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "わかったわ、リリス。[n]また、勝負しようね！",
-  "en": "",
+  "en": "Got it, Lilith. Let's have another match sometime!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:104",
@@ -1267,10 +1267,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "おおーっと。戦いを終えたふたりの間に、[n]どうやら友情が芽生えた模様！",
-  "en": "",
+  "en": "Ohhh! The battle is over, and it seems a friendship has blossomed!",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:105",
@@ -1279,10 +1279,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "なんと美しい光景でしょう！[n]皆様、どうかこのふたりに盛大な拍手を！",
-  "en": "",
+  "en": "What a beautiful sight! Everyone, please give these two a great big hand!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:106",
@@ -1315,10 +1315,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "それではこれより、[n]勝者の栄誉を祝して……。",
-  "en": "",
+  "en": "And now, to celebrate this glorious contest, we shall...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:109",
@@ -1327,10 +1327,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あーっ！",
-  "en": "",
+  "en": "Aaah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:110",
@@ -1339,10 +1339,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "どうした？",
-  "en": "",
+  "en": "What is it?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:111",
@@ -1351,10 +1351,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "お昼ごはんのしたく、忘れてた！[n]お兄ちゃんたち、おなかすかせてるわ！",
-  "en": "",
+  "en": "I forgot to get lunch ready! My brother and Grandpa must be starving!",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:112",
@@ -1363,10 +1363,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス、鉱石のあるところへ急ぐわよ！[n]じゃーね、ファラ！",
-  "en": "",
+  "en": "Dymlos, let's hurry to where the ore is! See ya, Farah!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:113",
@@ -1375,10 +1375,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "マスター？　どこへ行くんですか？[n]マスター！",
-  "en": "",
+  "en": "Master? Where are you going? Master!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:114",
@@ -1399,10 +1399,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんだ？　あの女……。[n]まるで台風だな。",
-  "en": "",
+  "en": "What's with that girl...? She's like a typhoon.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:116",
@@ -1411,10 +1411,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あはは、それいいね。",
-  "en": "",
+  "en": "Ahaha, I like that!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:117",
@@ -1423,10 +1423,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "気持ちいい人だったな。また会いたい。",
-  "en": "",
+  "en": "She was such a breath of fresh air. I hope I see her again.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:118",
@@ -1435,10 +1435,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あの～。",
-  "en": "",
+  "en": "Ummm...",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:119",
@@ -1447,10 +1447,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたし、リバヴィウス鉱っていうのを[n]探してるんだけど……心当たり、ある？",
-  "en": "",
+  "en": "I'm looking for this \"Libavius ore\"... Any idea where I could find some?",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20130:120",

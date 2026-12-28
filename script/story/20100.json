@@ -7,10 +7,10 @@
    668
   ],
   "jp": "リリスのガッツ",
-  "en": "",
+  "en": "Lilith's Guts",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:0",
@@ -31,10 +31,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ペスカトーレ、ペスカトーレと。",
-  "en": "",
+  "en": "Pescatore, pescatore...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:2",
@@ -43,10 +43,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "勝算はあるのか？",
-  "en": "",
+  "en": "Do you have a chance of winning?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:3",
@@ -55,10 +55,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "どうだろ。まあ、なんとかなるでしょ。[n]何度も作ったことあるし。",
-  "en": "",
+  "en": "Who knows? It'll work out somehow. I've made it plenty of times.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:4",
@@ -67,10 +67,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "たぶん特定の食材の選び方が、[n]勝敗を左右することになると思うの。",
-  "en": "",
+  "en": "I think it'll all come down to how we pick one particular ingredient.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:5",
@@ -79,10 +79,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ほう。",
-  "en": "",
+  "en": "Oh?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:6",
@@ -91,10 +91,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "特に大事なのは、そうね……。",
-  "en": "",
+  "en": "And the most important one would be, let's see...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:7",
@@ -115,10 +115,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "トマトかな[n]",
-  "en": "",
+  "en": "Tomatoes, I guess[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:9",
@@ -127,10 +127,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "エビかな[n]",
-  "en": "",
+  "en": "Shrimp, I guess[n]",
   "max": 9,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "チーズかな[n]",
-  "en": "",
+  "en": "Cheese, I guess[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:11",
@@ -151,10 +151,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ふんだんに入れた海産物の調和を取り、[n]味をととのえる役割を果たすトマト。",
-  "en": "",
+  "en": "Tomatoes bring all that seafood into harmony and round out the flavor.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:12",
@@ -163,10 +163,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっぱり、[n]一番大切なのはトマトだわ。",
-  "en": "",
+  "en": "Yep, the most important thing is the tomatoes.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:13",
@@ -175,10 +175,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "確かにエビやイカといった海産物こそ、[n]ペスカトーレのメインとなる食材だわ。",
-  "en": "",
+  "en": "Sure, seafood like shrimp and squid is the main ingredient in pescatore.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:14",
@@ -187,10 +187,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "でもそれが重要なのは、ある意味当たり前。",
-  "en": "",
+  "en": "But in a way, it's only natural for that to be important.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:15",
@@ -199,10 +199,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "注目すべきは、むしろトマトじゃないかな？",
-  "en": "",
+  "en": "Isn't it really the tomatoes we should be looking at?",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:16",
@@ -211,10 +211,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "チーズはオプションよ。[n]絶対必要な食材、というわけではない。",
-  "en": "",
+  "en": "Cheese is optional. It's not something you absolutely have to have.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:17",
@@ -223,10 +223,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ベースとなる部分に注目すべきね。",
-  "en": "",
+  "en": "We should focus on the base of the dish.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:18",
@@ -235,10 +235,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "たとえば、トマトとか。",
-  "en": "",
+  "en": "Tomatoes, for example.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:19",
@@ -247,10 +247,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ここに並んだトマトではだめなのか。",
-  "en": "",
+  "en": "Will the tomatoes on display here not do?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:20",
@@ -259,10 +259,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そうねえ……。",
-  "en": "",
+  "en": "Hmm, let's see...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:21",
@@ -271,10 +271,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あら、あなたは……。",
-  "en": "",
+  "en": "Oh, you're...",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:22",
@@ -283,10 +283,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あ、味マスター……さん？",
-  "en": "",
+  "en": "Oh, Taste Master... -san?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:23",
@@ -295,10 +295,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あの、その……コ、コンニチハ。",
-  "en": "",
+  "en": "Um, er... H-HEL-LO THERE.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:24",
@@ -307,10 +307,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "こんにちは。お買い物ですか？",
-  "en": "",
+  "en": "Hello. Doing some shopping?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:25",
@@ -319,10 +319,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "は、はい。[n]味マスターさんもお買い物ですか？",
-  "en": "",
+  "en": "Y-Yes. Are you shopping too, Taste Master-san?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:26",
@@ -331,10 +331,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ええ。",
-  "en": "",
+  "en": "I am.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:27",
@@ -343,10 +343,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そうですか。",
-  "en": "",
+  "en": "I see.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:28",
@@ -355,10 +355,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それじゃあわたし、この辺で。[n]ごきげんよう。",
-  "en": "",
+  "en": "Well then, I'll be on my way. Good day to you.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:29",
@@ -391,10 +391,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ふ～、緊張したあ。",
-  "en": "",
+  "en": "Phewww, I was so nervous!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:32",
@@ -403,10 +403,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "あの場でケンカしやしないかと、[n]ひやひやしたぞ。",
-  "en": "",
+  "en": "I was on edge the whole time, fearing the two of you would come to blows.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:33",
@@ -415,10 +415,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "そんなことしないよー。",
-  "en": "",
+  "en": "I'd never do thaaat.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:34",
@@ -427,10 +427,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "勝負はキッチンでつけるわ。",
-  "en": "",
+  "en": "I'll settle this in the kitchen.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:35",
@@ -439,10 +439,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『今度の相手は、なんだか手強そうだ。[n]なあファラ、勝算はあるのか？』",
-  "en": "",
+  "en": "\"This one looks pretty tough. Hey, Farah, ya think you can win?\"",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:36",
@@ -451,10 +451,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『だいじょぶ。自信あるよ。[n]わたしには、切り札があるんだから』",
-  "en": "",
+  "en": "\"Don't worry. I'm confident. I've got a trump card, after all!\"",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:37",
@@ -463,10 +463,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『セレスティアのあれを使えば、[n]きっとおいしいペスカトーレが作れるよ』",
-  "en": "",
+  "en": "\"If I use that thing from Celestia, I just know I can make a yummy pescatore.\"",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:38",
@@ -475,10 +475,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『ああ……。あれね』",
-  "en": "",
+  "en": "\"Ohhh... That thing, huh?\"",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:39",
@@ -487,10 +487,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "『なるほど、あれか』",
-  "en": "",
+  "en": "Ah, that thing. Of course.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:40",
@@ -499,10 +499,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "切り札……何かしら。気になるわね……。",
-  "en": "",
+  "en": "A trump card... I wonder what it is. Now I'm really curious...",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:41",
@@ -511,10 +511,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "それで？[n]トマトをどこで調達するつもりだ？",
-  "en": "",
+  "en": "Well? Where do you intend to get your tomatoes?",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:42",
@@ -535,10 +535,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "この店で買う[n]",
-  "en": "",
+  "en": "Buy them at this shop[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:44",
@@ -547,10 +547,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "この世界を探しまわる[n]",
-  "en": "",
+  "en": "Search all over this world[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:45",
@@ -559,10 +559,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "いったんリーネに帰る[n]",
-  "en": "",
+  "en": "Go back to Lienea for a bit[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:46",
@@ -571,10 +571,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "やっぱり、ここにあるのにするわ。[n]品はいいし、鮮度も悪くないもの。",
-  "en": "",
+  "en": "I'll go with the ones here after all. They're good quality, and pretty fresh.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:47",
@@ -583,10 +583,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:48",
@@ -595,10 +595,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "もう少し、この世界を見てまわりたいな。[n]ほかの所に、もっといいのがあるかも。",
-  "en": "",
+  "en": "I'd like to look around this world more. There might be better ones elsewhere.",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:49",
@@ -607,10 +607,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "そこまでやるか？　当初の目的から、[n]どんどん離れていっているぞ……。",
-  "en": "",
+  "en": "You would go that far? We are straying further and further from our goal...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:50",
@@ -619,10 +619,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "文句いわない。乗りかかった船よ。",
-  "en": "",
+  "en": "No complaining. We're in too deep to back out now.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:51",
@@ -631,10 +631,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ねえディムロス。[n]いったん、リーネの村に戻ってもいい？",
-  "en": "",
+  "en": "Hey, Dymlos. Can we go back to Lienea for a bit?",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:52",
@@ -643,10 +643,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "なぜだ。",
-  "en": "",
+  "en": "Whatever for?",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:53",
@@ -655,10 +655,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あたしだけの味で、勝負したいの。[n]そのために、村でとれた材料が必要なのよ。",
-  "en": "",
+  "en": "I want to compete with a flavor all my own, so I need food from my village.",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:54",
@@ -667,10 +667,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "そこまでして、[n]勝負にこだわる理由があるのか？",
-  "en": "",
+  "en": "Is there some reason you are so set on this contest?",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:55",
@@ -679,10 +679,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あるわ。これは名誉の問題よ。[n]リーネ一番の料理上手としての、ね。",
-  "en": "",
+  "en": "There is. It's a matter of honor. My honor as the best cook in Lienea.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:56",
@@ -691,10 +691,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "自分自身、そして村のためにも、[n]この勝負、負けられないわ。",
-  "en": "",
+  "en": "For my own sake, and for my village's, this is one match I can't lose!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:57",
@@ -703,10 +703,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "……やれやれ。[n]すっかり、のぼせ上がっているな。",
-  "en": "",
+  "en": "...Good grief. This has gone completely to your head.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20100:58",

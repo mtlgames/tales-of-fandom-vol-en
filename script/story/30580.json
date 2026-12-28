@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "サンクの部屋",
-  "en": "",
+  "en": "Sank's Room",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ここらへんでキールに中間報告を[n]しておこうかな。[tab][tab][tab]",
-  "en": "",
+  "en": "Maybe it's about time I gave Keele a progress report.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:2",
@@ -30,10 +30,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:3",
@@ -42,10 +42,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "もしもし、プリムラです！[tab][tab]",
-  "en": "",
+  "en": "Hello, hello, this is Primula!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:4",
@@ -54,10 +54,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ああ。捜査の進行状況はどうだ？[tab][tab]",
-  "en": "",
+  "en": "Ah. How is the investigation coming along?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:5",
@@ -66,10 +66,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "敵は思ったより大規模な不正に[n]手を染めているみたいね。[tab][tab]",
-  "en": "",
+  "en": "Looks like the enemy's mixed up in way bigger corruption than we thought.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:6",
@@ -78,10 +78,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なんだか裏口入学まで取りしきってるみたい",
-  "en": "",
+  "en": "Seems they're even running backdoor admissions.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "不正入学か……。[tab][tab][tab]",
-  "en": "",
+  "en": "Illegal admissions...",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そういえば、以前、新聞部の女の子が[tab]",
-  "en": "",
+  "en": "Come to think of it, a girl from the newspaper club once",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:9",
@@ -114,10 +114,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "不正入学がどうこうって騒いでいたような[n]覚えがあるが……。[tab][tab][tab]",
-  "en": "",
+  "en": "made a fuss over something about illegal admissions, if I recall...",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:10",
@@ -126,10 +126,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "その子にあたってみるのも、手ね。[tab]",
-  "en": "",
+  "en": "Then talking to her is one way to go.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:11",
@@ -138,10 +138,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ああ。がんばってくれ！[tab][tab]",
-  "en": "",
+  "en": "Yes. Good luck!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:12",
@@ -150,10 +150,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ところで……その……。[n]本当に悪いと思っている。[tab]",
-  "en": "",
+  "en": "By the way... well... I'm truly sorry about all this.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:13",
@@ -162,10 +162,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "その……ありがとう。[tab][tab]",
-  "en": "",
+  "en": "And... thank you.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:14",
@@ -174,10 +174,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……ウン！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Yeah!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:15",
@@ -186,10 +186,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君を見ていると、[n]古い知り合いを思い出すよ。[tab][tab]",
-  "en": "",
+  "en": "Watching you reminds me of an old acquaintance of mine.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:16",
@@ -198,10 +198,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "知り合い？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "An acquaintance?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:17",
@@ -210,10 +210,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "幼なじみでさ、いつも何も考えないで[n]危ないところに突っ込んでいって……。[tab]",
-  "en": "",
+  "en": "A childhood friend. She's always charging into danger, never thinking...",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:18",
@@ -222,10 +222,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "こっちは迷惑ばっかりなんだけど、[n]なぜか憎めないんだよな。[tab][tab]",
-  "en": "",
+  "en": "She's nothing but trouble, but somehow I can never stay mad at her.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:19",
@@ -234,10 +234,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "「その子……カノジョなの？」[n]",
-  "en": "",
+  "en": "\"Is she... your girlfriend?\"[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:20",
@@ -246,10 +246,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "「その子と私とどっちが美人？」[n]",
-  "en": "",
+  "en": "\"Who's prettier, her or me?\"[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:21",
@@ -258,10 +258,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "「大船に乗ったつもりでいて！」[n]",
-  "en": "",
+  "en": "\"Think of me as unsinkable!\"[n]",
   "max": 31,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:22",
@@ -270,10 +270,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ずいぶん楽しそうに話すのね。[n]その子……カノジョ？[tab][tab]",
-  "en": "",
+  "en": "You sure sound happy talking about her. Is she... your girlfriend?",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:23",
@@ -282,10 +282,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "ばッ、ばか！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "D-Don't be stupid!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:24",
@@ -294,10 +294,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そ、そんなわけがあるはずないだろ！[n]こんな状況でな、なにを言ってるんだ！[tab]",
-  "en": "",
+  "en": "O-Of course not! What are you t-talking about at a time like this!?",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:25",
@@ -306,10 +306,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "う～…………。[n]と、とにかく頼んだからなっ！[tab][tab]",
-  "en": "",
+  "en": "Urrrgh... A-Anyway, I'm counting on you!",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:26",
@@ -318,10 +318,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "切るぞっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I'm hanging up!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:27",
@@ -330,10 +330,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふふ、あわてちゃって。[n]キールって、かわいい！[tab][tab][tab]",
-  "en": "",
+  "en": "Heehee, he's all flustered. Keele, you're so cute!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:28",
@@ -342,10 +342,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ねえ、キール。[n]その子と私とどっちが美人？[tab][tab]",
-  "en": "",
+  "en": "Hey, Keele. Who's prettier, her or me?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:29",
@@ -354,10 +354,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "い、いきなりなにを言ってるんだ！[n]そんなのどうでもいいじゃないか！[tab]",
-  "en": "",
+  "en": "Wh-Where did that come from!? What on earth does it matter!?",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:30",
@@ -366,10 +366,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "聞きたいなー。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I wanna hearrr.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:31",
@@ -378,10 +378,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "言ってくれないと捜査するの[n]やめちゃおっかなー！[tab][tab][tab]",
-  "en": "",
+  "en": "If you don't tell me, maybe I'll just quit investigating!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:32",
@@ -390,10 +390,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "うう……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Nngh...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:33",
@@ -402,10 +402,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "そ、そもそも美の優劣など、[n]極めて主観的なものに過ぎない！[tab][tab]",
-  "en": "",
+  "en": "F-First of all, ranking beauty is an extremely subjective matter!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:34",
@@ -414,10 +414,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "時代時代によってその基準は変容し、[tab]",
-  "en": "",
+  "en": "Its standards change from one era to the next.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:35",
@@ -426,10 +426,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "たとえば古代においては目が小さい[n]ほうが美人であるとされていたが、[tab]",
-  "en": "",
+  "en": "In ancient times, for instance, small eyes were held to be beautiful,",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:36",
@@ -438,10 +438,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "現代では一般的に[n]そうではないとされている。[tab][tab]",
-  "en": "",
+  "en": "whereas in the present day, that is generally held not to be the case.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:37",
@@ -450,10 +450,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "客観性も真理も伴なわない一時的評価に[n]固執するのは無意味だと――[tab]",
-  "en": "",
+  "en": "To fixate on a passing judgment, neither objective nor true, is pointless--",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:38",
@@ -462,10 +462,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふふ、あわてちゃって。[n]キールって、かわいい！[tab][tab][tab]",
-  "en": "",
+  "en": "Heehee, he's all flustered. Keele, you're so cute!",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:39",
@@ -474,10 +474,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ま、大船に乗った気でいてよ！[tab][tab]",
-  "en": "",
+  "en": "Well, just think of me as an unsinkable ship!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:40",
@@ -486,10 +486,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "大船といえども過去沈没した例は[n]少なくないが……。[tab][tab][tab]",
-  "en": "",
+  "en": "Quite a few unsinkable ships have sunk in the past, you know...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:41",
@@ -498,10 +498,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "とにかく頼んだぞ、プリムラ！[tab][tab]",
-  "en": "",
+  "en": "Anyway, I'm counting on you, Primula!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30580:42",
@@ -510,9 +510,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "了解っ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Roger that!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    148
   ],
   "jp": "兄妹の警戒心",
-  "en": "",
+  "en": "The Siblings' Wariness",
   "max": 12,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10510:0",
@@ -31,9 +31,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "トーティスの村",
-  "en": "",
+  "en": "Totus Village",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  }
 ]

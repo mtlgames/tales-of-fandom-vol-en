@@ -7,10 +7,10 @@
    300
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミルドレッドの部屋",
-  "en": "",
+  "en": "Mildred's Room",
   "max": 18,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:1",
@@ -31,10 +31,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "え～と……。",
-  "en": "",
+  "en": "Let me see...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:2",
@@ -43,10 +43,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "「詩人が歌う。",
-  "en": "",
+  "en": "\"The poet sings.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:3",
@@ -55,10 +55,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ウルタス・ブイは決闘に散った。[tab][tab]",
-  "en": "",
+  "en": "Ultas Bui fell in a duel.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:4",
@@ -67,10 +67,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "彼を救いしは霊薬でも晶霊でもなく[n]ただ貞淑な人妻の祈りであった……。」と",
-  "en": "",
+  "en": "No elixir, no Craymel saved him, but a virtuous wife's prayers...\" There.",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:5",
@@ -79,10 +79,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:6",
@@ -91,10 +91,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ふふふ。[n]今度の暗号は難しいぞ？[tab][tab][tab]",
-  "en": "",
+  "en": "Heh heh heh. This next code will be a tough one.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:7",
@@ -103,10 +103,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "子猫ちゃんたち、[n]愛の力で俺を捕まえてくれ……。[tab][tab]",
-  "en": "",
+  "en": "Come, my kittens, catch me with the power of love...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:8",
@@ -115,10 +115,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:9",
@@ -127,10 +127,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:10",
@@ -139,10 +139,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:11",
@@ -151,10 +151,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:12",
@@ -163,10 +163,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "はっ！？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ah!?",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:13",
@@ -175,10 +175,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あのねぇ……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Now look here, you...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:14",
@@ -187,10 +187,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "はっはっは！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Ha ha ha!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:15",
@@ -199,10 +199,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "こんなに早く俺の元に辿り着くとは[n]なんて聡明な子猫ちゃんだ！[tab][tab]",
-  "en": "",
+  "en": "To find your way to me so quickly, what a clever kitten you are!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:16",
@@ -211,10 +211,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "いいだろう。[n]今日一日俺の愛は君のものだ！[tab][tab]",
-  "en": "",
+  "en": "Very well. For all of today, my love is yours!",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:17",
@@ -223,10 +223,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そんなものいらないわよ！",
-  "en": "",
+  "en": "I don't want any such thing!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:18",
@@ -235,10 +235,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私は話が聞きたいだけなの。[tab][tab]",
-  "en": "",
+  "en": "All I want is to hear what you know.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:19",
@@ -247,10 +247,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ずいぶん無駄足くわされたから[n]単刀直入にいかせてもらうわよ。[tab][tab]",
-  "en": "",
+  "en": "You've made me run all over for nothing, so I'll get straight to the point.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:20",
@@ -259,10 +259,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなた、不正入学を悔いているって[n]カフェで言い回っていたらしいわね？[tab]",
-  "en": "",
+  "en": "You've been telling people at the cafe you regret your illegal admission, huh?",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:21",
@@ -271,10 +271,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ああ。言ったかもしれないね。[n]罪深き男の告白のひとつとして、ね。[tab]",
-  "en": "",
+  "en": "Ah. I may well have. As one of a sinful man's many confessions, that is.",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:22",
@@ -283,10 +283,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "だったら協力して！[tab][tab][tab]",
-  "en": "",
+  "en": "Then help me!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:23",
@@ -295,10 +295,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「評議会」……[tab][tab][tab][tab]",
-  "en": "",
+  "en": "\"The Council\"...",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:24",
@@ -307,10 +307,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "不正入学や試験問題漏洩に手を染める[n]やつらを、私は追っているの。[tab][tab]",
-  "en": "",
+  "en": "I'm after the people with their hands in illegal admissions and the exam leak.",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:25",
@@ -319,10 +319,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "なにか証拠になるようなものはない？[tab]",
-  "en": "",
+  "en": "Don't you have anything I could use as evidence?",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:26",
@@ -331,10 +331,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "なくもないが……条件がある。[tab][tab]",
-  "en": "",
+  "en": "Perhaps I do... on one condition.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:27",
@@ -343,10 +343,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "今日一日、俺の子猫ちゃんになってくれれば[n]君が欲しがっている「証拠」をあげよう。[tab]",
-  "en": "",
+  "en": "Be my kitten for today, and I'll give you the \"evidence\" you want so badly.",
   "max": 80,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:28",
@@ -355,10 +355,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "どうだい？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "What do you say?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:29",
@@ -367,10 +367,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファの申し出を受ける[n]",
-  "en": "",
+  "en": "Accept Kiefer's offer[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:30",
@@ -379,10 +379,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファの頬を張り飛ばす[n]",
-  "en": "",
+  "en": "Slap Kiefer across the face[n]",
   "max": 25,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:31",
@@ -391,10 +391,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふざけないで！[n]あなたと遊んでいる暇はないんだから！[tab]",
-  "en": "",
+  "en": "Quit fooling around! I don't have time to play with you!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:32",
@@ -403,10 +403,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "……ふっ。[n]ますます気に入ったよ、子猫ちゃん。[tab]",
-  "en": "",
+  "en": "...Heh. I like you more and more, kitten.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:33",
@@ -415,10 +415,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "是が非でも俺を愛してもらうよ。[n]それがイヤなら「証拠」は、なしだ。[tab]",
-  "en": "",
+  "en": "You'll love me, whatever it takes. If you'd rather not, then no \"evidence.\"",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:34",
@@ -427,10 +427,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "くっ……！[tab][tab][tab]",
-  "en": "",
+  "en": "Ngh...!",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:35",
@@ -439,10 +439,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "明日になったら[n]いくらでもデートしてあげるわよっ。[tab]",
-  "en": "",
+  "en": "Come tomorrow, I'll go on as many dates with you as you like.",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:36",
@@ -451,10 +451,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でもいまは時間がないの！[tab][tab]",
-  "en": "",
+  "en": "But right now, there's no time!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:37",
@@ -463,10 +463,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "人生は夢だ。ゲームだよ。[n]そんなにマジになることもないだろ？[tab]",
-  "en": "",
+  "en": "Life is a dream. Life is a game. No need to take it so seriously, is there?",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:38",
@@ -475,10 +475,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "お願い、時間がないの！[tab][tab][tab]",
-  "en": "",
+  "en": "Please, there's no time!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:39",
@@ -487,10 +487,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "残念だな。[n]それじゃあ俺にキスをしておくれ。[tab]",
-  "en": "",
+  "en": "What a pity. In that case, give me a kiss.",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:40",
@@ -499,10 +499,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "そうしたら「証拠」の事は考えなくもない。",
-  "en": "",
+  "en": "Do that, and I might just think about the \"evidence.\"",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:41",
@@ -511,10 +511,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:42",
@@ -523,10 +523,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファにキスをする[n]",
-  "en": "",
+  "en": "Kiss Kiefer[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:43",
@@ -535,10 +535,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "晶霊術でキーファを脅す[n]",
-  "en": "",
+  "en": "Aim Craymel Artes at Kiefer[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:44",
@@ -547,10 +547,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……わかったわ。[n]それで本当に「証拠」をくれるのね？[tab]",
-  "en": "",
+  "en": "...All right. And you'll really give me the \"evidence\" for that?",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:45",
@@ -559,10 +559,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "キスをし終わったあと、[n]気が変わらなかったらね。[tab][tab]",
-  "en": "",
+  "en": "If I haven't changed my mind once the kiss is over.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:46",
@@ -571,10 +571,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "気まぐれに生きるというのが[n]俺の信条なんでね――[tab][tab][tab]",
-  "en": "",
+  "en": "Living on a whim is my creed, you see--",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:47",
@@ -583,10 +583,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "約束して！[n]私にはどうしても「証拠」がいる！[tab]",
-  "en": "",
+  "en": "Promise me! I need that \"evidence,\" no matter what!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:48",
@@ -595,10 +595,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールを助けなくちゃならない！[n]そのためならキスだってなんだってする。[tab]",
-  "en": "",
+  "en": "I have to save Keele! For that, I'll kiss you, I'll do anything.",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:49",
@@ -607,10 +607,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "だから！[n]絶対に「証拠」をくれるって約束して！[tab]",
-  "en": "",
+  "en": "So promise me! Promise you'll give me the \"evidence\"!",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:50",
@@ -619,10 +619,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[n]いいだろう。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Very well.",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:51",
@@ -631,10 +631,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……そ、それじゃあ。[tab][tab][tab]",
-  "en": "",
+  "en": "...O-Okay, then.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:52",
@@ -643,10 +643,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:53",
@@ -655,10 +655,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:54",
@@ -667,10 +667,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:55",
@@ -679,10 +679,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "もう結構だ、子猫ちゃん。[tab][tab]",
-  "en": "",
+  "en": "That's enough, kitten.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:56",
@@ -691,10 +691,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "待って！　いま、するから――！[tab][tab]",
-  "en": "",
+  "en": "Wait! I'll do it, right now--!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:57",
@@ -703,10 +703,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "「証拠」はあげるよ。[tab][tab][tab]",
-  "en": "",
+  "en": "You can have the \"evidence.\"",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:58",
@@ -715,10 +715,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……え？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Huh?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:59",
@@ -727,10 +727,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "何事にもマジにならないというのが[n]俺の信条だけど、[tab][tab][tab]",
-  "en": "",
+  "en": "My creed is to never take anything seriously.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:60",
@@ -739,10 +739,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "マジに生きてる人間に、[n]信条を押しつけるつもりはないよ。[tab]",
-  "en": "",
+  "en": "But I won't push my creed on someone who takes life seriously.",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:61",
@@ -751,10 +751,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ホラ、次回の試験問題だ。[tab][tab]",
-  "en": "",
+  "en": "Here. The questions for the next exam.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:62",
@@ -763,10 +763,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "必要になったら呼んでくれ。[n]「評議会」のことも話してあげるよ。[tab]",
-  "en": "",
+  "en": "Call me when you need me. I'll tell you all about \"the Council,\" too.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:63",
@@ -775,10 +775,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Thank you.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:64",
@@ -787,10 +787,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でも……このことが表に出たら[n]あなたは……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "But... if this gets out, what'll happen to you...?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:65",
@@ -799,10 +799,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "なぁに、人生はゲームさ。[tab][tab]",
-  "en": "",
+  "en": "Don't worry. Life is a game.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:66",
@@ -811,10 +811,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "君についたほうが、退屈な今より[n]よっぽど面白いゲームをやらかせそうだ。[tab]",
-  "en": "",
+  "en": "Your side promises a far more exciting game than this dull life of mine.",
   "max": 70,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:67",
@@ -823,10 +823,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう！　それじゃ私――[tab][tab]",
-  "en": "",
+  "en": "Thank you! Well then, I'm--",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:68",
@@ -835,10 +835,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "ひとつだけいいかい、子猫ちゃん？[n]キールってヤツのこと、好きなのか？[tab]",
-  "en": "",
+  "en": "One thing, kitten, if I may. This Keele guy. Do you like him?",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:69",
@@ -847,10 +847,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "どうかな、とごまかす[n]",
-  "en": "",
+  "en": "Dodge with \"I wonder\"[n]",
   "max": 21,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:70",
@@ -859,10 +859,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "違う、と言う[n]",
-  "en": "",
+  "en": "Say no[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:71",
@@ -871,10 +871,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "好きだ、と言う[n]",
-  "en": "",
+  "en": "Say yes, you like him[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:72",
@@ -883,10 +883,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……どうかな。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...I wonder.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:73",
@@ -895,10 +895,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キールは私のことなんて、[n]きっとなんとも思ってないし。[tab][tab]",
-  "en": "",
+  "en": "I'm sure Keele doesn't feel that way about me.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:74",
@@ -907,10 +907,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私は……うん、よくわからないよ。[tab]",
-  "en": "",
+  "en": "And me... Yeah, I don't really know.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:75",
@@ -919,10 +919,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "そうか。[n]頑張れよ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I see. Well, good luck.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:76",
@@ -931,10 +931,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう、シルフの君さん。[tab][tab]",
-  "en": "",
+  "en": "Thank you, Lord of the Sylphs-san.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:77",
@@ -943,10 +943,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ううん。そんなことないわ。[tab][tab]",
-  "en": "",
+  "en": "No. It's nothing like that.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:78",
@@ -955,10 +955,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "そうか。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I see.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:79",
@@ -967,10 +967,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "それじゃあ、事件が片付いたらのデート、[n]予約させてもらうよ。[tab][tab][tab]",
-  "en": "",
+  "en": "Then I'll go ahead and book that date with you for when the case is closed.",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:80",
@@ -979,10 +979,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふふ。[n]ありがとう、シルフの君さん！[tab][tab]",
-  "en": "",
+  "en": "Heehee. Thank you, Lord of the Sylphs-san!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:81",
@@ -991,10 +991,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……うん。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Yeah.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:82",
@@ -1003,10 +1003,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でもキールは私のことなんて、[n]きっとなんとも思ってないよ。[tab][tab]",
-  "en": "",
+  "en": "But I'm sure Keele doesn't feel that way about me.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:83",
@@ -1015,10 +1015,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "だから……いいの。[tab][tab][tab]",
-  "en": "",
+  "en": "So... it's fine.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:84",
@@ -1027,10 +1027,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "そうか。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I see.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:85",
@@ -1039,10 +1039,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ウン。[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Yep.",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:86",
@@ -1051,10 +1051,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "事件が片付いた時、野郎が[n]キスのひとつもしやがらないようだったら[tab]",
-  "en": "",
+  "en": "If the case is closed and that jerk won't give you so much as a kiss,",
   "max": 64,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:87",
@@ -1063,10 +1063,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "俺に言ってくれ。[tab][tab][tab]",
-  "en": "",
+  "en": "you come and tell me.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:88",
@@ -1075,10 +1075,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "君のかわりにブン殴ってやる。[tab][tab]",
-  "en": "",
+  "en": "I'll slug him one for you.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:89",
@@ -1087,10 +1087,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ふふふ。",
-  "en": "",
+  "en": "Heehee.",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:90",
@@ -1099,10 +1099,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう、シルフの君！[tab][tab]",
-  "en": "",
+  "en": "Thank you, Lord of the Sylphs!",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:91",
@@ -1111,10 +1111,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "この……！[n]いい加減にしないと晶霊術を――[tab][tab]",
-  "en": "",
+  "en": "Why, you...! Cut it out, or I'll use my Craymel Artes--",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:92",
@@ -1123,10 +1123,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "おっと！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whoa there!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:93",
@@ -1135,10 +1135,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "きゃっ！　離してよ！[tab][tab][tab]",
-  "en": "",
+  "en": "Eek! Let go of me!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:94",
@@ -1147,10 +1147,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "女の子に乱暴なまねはしたくないが、[n]晶霊術の直撃はもっとゴメンだね。[tab]",
-  "en": "",
+  "en": "I hate being rough with girls, but I'd hate a faceful of Craymel Artes more.",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:95",
@@ -1159,10 +1159,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "失望したよ。[n]君がこんなにつまらない子だったなんて。[tab]",
-  "en": "",
+  "en": "You disappoint me. I never thought you'd be such a bore.",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:96",
@@ -1171,10 +1171,10 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "たった一回のキスなんて、[n]遊びみたいなものじゃないか！[tab][tab]",
-  "en": "",
+  "en": "One little kiss is hardly more than a game!",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30640:97",
@@ -1183,9 +1183,9 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "「証拠」の件は忘れてくれ。さよなら！[tab]",
-  "en": "",
+  "en": "Forget about the \"evidence.\" Farewell!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

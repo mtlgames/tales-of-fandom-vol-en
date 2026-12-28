@@ -18,10 +18,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "すずさんが１１歳。",
-  "en": "",
+  "en": "Suzu-san is eleven.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:2",
@@ -30,10 +30,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "チャットさんが１２歳……ってことは～[tab]",
-  "en": "",
+  "en": "Chat-san is twelve... And that meeeans...",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:3",
@@ -42,10 +42,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "わたしが一番お姉さんですぅ。ふふふん♪[tab]",
-  "en": "",
+  "en": "I'm the oldest one heeere! Tee-hee~",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:4",
@@ -54,10 +54,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "お言葉を返すようですが……。",
-  "en": "",
+  "en": "I hate to contradict you, but...",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:5",
@@ -66,10 +66,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "大人かどうかは、精神的な年齢によって[n]測られるべきだと、ボクは思いますよ。[tab]",
-  "en": "",
+  "en": "I believe adulthood should be judged by one's mental age.",
   "max": 74,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:6",
@@ -78,10 +78,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "……チャ、チャットさんって[n]ひょっとして、すごぉく大人ですか？[tab]",
-  "en": "",
+  "en": "...Ch-Chat-san, are you maybe suuuper grown-up?",
   "max": 62,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:7",
@@ -90,10 +90,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "まぁ、それほどでもありませんが。[tab]",
-  "en": "",
+  "en": "Well, I wouldn't go quite that far.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:8",
@@ -102,10 +102,10 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（じゃーん、こんにちは！！）",
-  "en": "",
+  "en": "(Ta-daaa! Hello there!!)",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:9",
@@ -114,10 +114,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "うわ、出た！",
-  "en": "",
+  "en": "Eek, it's here!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:10",
@@ -126,10 +126,10 @@
   "actor": 600,
   "speaker": "チャット",
   "jp": "わあああああん！　来るな～！！[tab][tab]",
-  "en": "",
+  "en": "Waaaaaah! Stay awaaay!!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:11",
@@ -138,10 +138,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "やっぱりまだまだ子供ですねぇ。ふふふん♪",
-  "en": "",
+  "en": "So you're still just a little kid after aaall. Tee-hee~",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:12",
@@ -150,10 +150,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "すずさんも何か怖いモノあるんですか？[tab]",
-  "en": "",
+  "en": "Is there anything you're scared of, Suzu-san?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:13",
@@ -162,10 +162,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "いえ、ありません。",
-  "en": "",
+  "en": "No, nothing.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:14",
@@ -174,10 +174,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "強いて言えば……男女の愛憎でしょうか。[tab]",
-  "en": "",
+  "en": "If I had to say... the love and hatred of men and women.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:15",
@@ -186,10 +186,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ア、ア、ア、アイゾー！？　って？？？",
-  "en": "",
+  "en": "L-L-L-Love and hatred!? Meaning???",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:16",
@@ -198,10 +198,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "こんなことや……あんなことです。[tab]",
-  "en": "",
+  "en": "Things like this... and things like that.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:17",
@@ -210,10 +210,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "……す、すずさん、大人ですぅ！[n]なんでそんなコト知ってるんですかぁ？[tab]",
-  "en": "",
+  "en": "...S-Suzu-san, you're so grown-uuup! How do you know about stuff like thaaat?",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:18",
@@ -222,10 +222,10 @@
   "actor": 4100,
   "speaker": "すず",
   "jp": "忍者ですから。[tab]",
-  "en": "",
+  "en": "I am a ninja.",
   "max": 15,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "58010:19",
@@ -234,9 +234,9 @@
   "actor": 800,
   "speaker": "クィッキー",
   "jp": "（そりゃ、すごい！）",
-  "en": "",
+  "en": "(Now that's somethin'!)",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

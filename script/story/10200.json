@@ -7,10 +7,10 @@
    156
   ],
   "jp": "クレスとの距離",
-  "en": "",
+  "en": "Distance from Cress",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:0",
@@ -31,10 +31,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ふうっ。[n]……ゆうべ、なにがあったんだっけ？",
-  "en": "",
+  "en": "Phew. ...What happened last night, again?",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:2",
@@ -43,10 +43,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "確か、お兄ちゃんが作ってくれた[n]紅茶を飲んで……。",
-  "en": "",
+  "en": "I think I drank the tea my big brother made...",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:3",
@@ -55,10 +55,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あっ！　……痛っ！",
-  "en": "",
+  "en": "Oh! ...Ow!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:4",
@@ -67,10 +67,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "うう、頭痛がするよお……。[n]おにいちゃんの、バカ。",
-  "en": "",
+  "en": "Ooh, my head's pounding... You dummy, big brother.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:5",
@@ -79,10 +79,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "おおい、アミィ！",
-  "en": "",
+  "en": "Heeey, Ami!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:6",
@@ -91,10 +91,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "え？――あ、お兄ちゃん……と、[n]クレスさん……？",
-  "en": "",
+  "en": "Huh? --Oh, big brother... and Cress-san...?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:7",
@@ -103,10 +103,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あっ、怪我してるっ？",
-  "en": "",
+  "en": "Ah! Are you hurt?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:8",
@@ -127,10 +127,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "お、お兄ちゃん！　クレスさん！[n]どうしたの、その怪我っ！",
-  "en": "",
+  "en": "B-Big brother! Cress-san! What happened to you two!?",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:10",
@@ -139,10 +139,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "何でもねえよ。[n]ちょっとした、男同士の、喧嘩ってやつさ。",
-  "en": "",
+  "en": "It's nothin'. Just a little fight, ya know, man to man.",
   "max": 55,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:11",
@@ -151,10 +151,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "なあ、クレス？",
-  "en": "",
+  "en": "Right, Cress?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:12",
@@ -163,10 +163,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "う、うん！　そうさ！",
-  "en": "",
+  "en": "Y-Yeah! That's it!",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:13",
@@ -175,10 +175,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "男同士の友情を確かめるための[n]喧嘩をしただけだよ！",
-  "en": "",
+  "en": "We just had a fight to test our friendship, man to man!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:14",
@@ -187,10 +187,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……二人とも変。あやしい。[n]なんか隠してる。",
-  "en": "",
+  "en": "...You're both acting weird. I don't buy it. You're hiding something.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:15",
@@ -199,10 +199,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……お兄ちゃん、まさか、あたしに内緒で、[n]また危ないことしたんじゃないでしょうね。",
-  "en": "",
+  "en": "...You didn't do something dangerous behind my back again, big brother?",
   "max": 81,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:16",
@@ -211,10 +211,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "それに、クレスさんを巻き込んだんだった[n]ら、許さないんだから！",
-  "en": "",
+  "en": "And if you dragged Cress-san into it, I'll never forgive you!",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:17",
@@ -223,10 +223,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "そ、そんなことないさ！なあ、クレス？[n]何も隠してないよな？",
-  "en": "",
+  "en": "N-No way! Right, Cress? We ain't hidin' anything, are we?",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:18",
@@ -235,10 +235,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "俺たちは友達だよな！？[n]友達なんだから、喧嘩もするよな？　な？",
-  "en": "",
+  "en": "We're friends, ain't we!? And friends get in fights, right? Right?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:19",
@@ -247,10 +247,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そ、そうさ！",
-  "en": "",
+  "en": "Th-That's right!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:20",
@@ -259,10 +259,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "父さんだっていつも言ってるよ、[n]男同士の友情に、言葉は要らない、",
-  "en": "",
+  "en": "My father always says so, too. Between men, friendship needs no words,",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:21",
@@ -271,10 +271,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "拳があればいい、って。",
-  "en": "",
+  "en": "just fists.",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:22",
@@ -283,10 +283,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "それで、一晩中殴り合ってたっていうの？",
-  "en": "",
+  "en": "And that's why you were punching each other all night long?",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:23",
@@ -295,10 +295,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おう！",
-  "en": "",
+  "en": "Yep!",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:24",
@@ -307,10 +307,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "う、うん！",
-  "en": "",
+  "en": "Y-Yeah!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:25",
@@ -319,10 +319,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あやしい……。",
-  "en": "",
+  "en": "I don't buy it...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:26",
@@ -343,10 +343,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "でも、許してあげる。",
-  "en": "",
+  "en": "But I'll forgive you.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:28",
@@ -355,10 +355,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "仲良しになったのは本当みたいだから。",
-  "en": "",
+  "en": "It looks like you really did become good friends.",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:29",
@@ -367,10 +367,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "お、おう！　固いきずなで[n]ばっちりだぜ！",
-  "en": "",
+  "en": "Y-Yeah! We've got a rock-solid bond, no doubt about it!",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:30",
@@ -379,10 +379,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "なあ、クレス？",
-  "en": "",
+  "en": "Right, Cress?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:31",
@@ -391,10 +391,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そうだよ、チェスター！",
-  "en": "",
+  "en": "That's right, Chester!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:32",
@@ -403,10 +403,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "は、ははは！",
-  "en": "",
+  "en": "Ha, hahaha!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:33",
@@ -415,10 +415,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "は、ははは！",
-  "en": "",
+  "en": "Ha, hahaha!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:34",
@@ -427,10 +427,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "……変なお兄ちゃんたち。",
-  "en": "",
+  "en": "...You two are so weird.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:35",
@@ -439,10 +439,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ま、いいや！[n]これでみんな仲良しだね！",
-  "en": "",
+  "en": "Oh, well! Now we're all good friends!",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:36",
@@ -451,10 +451,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "さ、帰ろ？　帰って朝ごはんにしよ？",
-  "en": "",
+  "en": "Come on, let's go home. Let's go home and have breakfast!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:37",
@@ -463,10 +463,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、クレスさんもどうぞ！",
-  "en": "",
+  "en": "Oh, you come, too, Cress-san!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:38",
@@ -475,10 +475,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ほんとに？",
-  "en": "",
+  "en": "Really?",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:39",
@@ -487,10 +487,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おう、寄ってけ寄ってけ、[n]アミィの飯はうまいぞ。",
-  "en": "",
+  "en": "Yeah, drop on by. Ami's cookin' is great.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:40",
@@ -499,10 +499,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:41",
@@ -523,10 +523,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "どうした、アミィ。早く来いよ。",
-  "en": "",
+  "en": "What's up, Ami? C'mon, hurry up.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:43",
@@ -535,10 +535,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "あ、うん！",
-  "en": "",
+  "en": "Oh, okay!",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:44",
@@ -559,10 +559,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's the matter?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:46",
@@ -571,10 +571,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ううん、なんでもないです。",
-  "en": "",
+  "en": "Oh, it's nothing.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:47",
@@ -583,10 +583,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "ただ……。",
-  "en": "",
+  "en": "It's just...",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:48",
@@ -595,10 +595,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ただ？",
-  "en": "",
+  "en": "Just?",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:49",
@@ -607,10 +607,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "いいお天気だなーって思って。",
-  "en": "",
+  "en": "I was thinking what nice weather it is.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:50",
@@ -619,10 +619,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "ふっ、……そうだね。",
-  "en": "",
+  "en": "Heh... Yeah, it is.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:51",
@@ -631,10 +631,10 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "いいお天気だ。",
-  "en": "",
+  "en": "It's really nice weather.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:52",
@@ -643,10 +643,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:53",
@@ -667,10 +667,10 @@
   "actor": 3800,
   "speaker": "アミィ（幼少）",
   "jp": "さ。みんなで、ごはんにしましょ！",
-  "en": "",
+  "en": "Come on, let's all go and have breakfast!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:55",
@@ -691,10 +691,10 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "ん、んんっ！",
-  "en": "",
+  "en": "Ahem! Ahem!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10200:57",
@@ -703,9 +703,9 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "そ、そうだ、アミィちゃん。[n]これ、おみやげ。",
-  "en": "",
+  "en": "O-Oh, that's right! Ami-chan, here's a present for you.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

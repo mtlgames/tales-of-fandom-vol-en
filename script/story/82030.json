@@ -18,10 +18,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "待ちなさい、ルーティさん！[tab]",
-  "en": "",
+  "en": "Hold it right there, Rutee-san!",
   "max": 27,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82030:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あ～らリリス。スタンの仇討ちかしら？[n]悪いわね。あたし忙しくて……。",
-  "en": "",
+  "en": "Weeell, Lilith. Out to avenge Stahn? Sorry, but I'm a busy woman...",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82030:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "交換するアイテムもない人と[n]戦ってるヒマないのよ～。[tab][tab]",
-  "en": "",
+  "en": "I've got no time to fight people with nothing to traaade.",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82030:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "リキュールボトルをかけるわ。どう？",
-  "en": "",
+  "en": "I'll stake a Liqueur Bottle. How about it?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82030:5",
@@ -66,9 +66,9 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "『売り値は２２７ガルド。[n]……よしっ！』[tab][tab][tab]",
-  "en": "",
+  "en": "(Sells for 227 Gald. ...Yes!)",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30625:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キーファの部屋",
-  "en": "",
+  "en": "Kiefer's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30625:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あてずっぽうに動いても時間の無駄だわ。[tab]",
-  "en": "",
+  "en": "Running around at random is just a waste of time.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30625:2",
@@ -43,9 +43,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ちゃんと考えて行動しなくちゃ[n]名探偵の名が泣くわ！[tab][tab][tab]",
-  "en": "",
+  "en": "I've gotta think before I act, or I can't call myself a great detective!",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

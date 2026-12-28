@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:0",
@@ -19,10 +19,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "まいったな、留守かな……？[tab][tab]",
-  "en": "",
+  "en": "Aw, man, is she out...?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:1",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ルナリアの部屋",
-  "en": "",
+  "en": "Lunaria's Room",
   "max": 14,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:2",
@@ -43,10 +43,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "は、はい……？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Y-Yes...?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "新聞部のルナリアさんですよね？[tab][tab]",
-  "en": "",
+  "en": "You're Lunaria-san from the newspaper club, right?",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:4",
@@ -67,10 +67,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "突然ごめんなさい。[tab][tab][tab]",
-  "en": "",
+  "en": "Sorry to drop in on you like this.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "探偵部のプリムラですけど、[n]ちょっとお話しをききたくって。[tab][tab]",
-  "en": "",
+  "en": "I'm Primula from the Detective Club, and I was hoping we could talk a bit.",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:7",
@@ -103,10 +103,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "あ、あの……[n]い、いまちょっと取り込み中だから。[tab]",
-  "en": "",
+  "en": "Um, well... I-I'm kinda in the middle of something right now.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:8",
@@ -115,10 +115,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『？？？[n]この子……』[tab][tab][tab][tab]",
-  "en": "",
+  "en": "(??? This girl...)",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:9",
@@ -127,10 +127,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ルナリアさんじゃないのでは？[n]",
-  "en": "",
+  "en": "Maybe this isn't Lunaria-san?[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:10",
@@ -139,10 +139,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "どうして震えてるのかしら？[n]",
-  "en": "",
+  "en": "Why is she trembling?[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:11",
@@ -151,10 +151,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『ううん。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "(No.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:12",
@@ -163,10 +163,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "「姿なき晶霊術士」事件が解決したとき[n]確かにこの子、自分でルナリアって言ってた",
-  "en": "",
+  "en": "When we solved the \"Unseen Craymel Mage\" case, she did say her name was Lunaria.",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:13",
@@ -175,10 +175,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……どうしてこんなに震えてるの？』[tab]",
-  "en": "",
+  "en": "...Why is she trembling like this?)",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:14",
@@ -187,10 +187,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『すごく顔色が悪いわ。[n]どう考えてもヘン！』[tab][tab][tab]",
-  "en": "",
+  "en": "(She's awfully pale. Something is definitely wrong here!)",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:15",
@@ -199,10 +199,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "こ、この前の爆弾事件は[n]お手柄だったね！[tab][tab][tab]",
-  "en": "",
+  "en": "Y-You did a great job on that bombing case the other day!",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:16",
@@ -211,10 +211,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "犯人がまさか双子だったなんて驚き！[tab]",
-  "en": "",
+  "en": "Who'd have thought the culprit was a twin! What a shock!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:17",
@@ -223,10 +223,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『……ん？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "(...Hm?",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:18",
@@ -235,10 +235,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "目で合図を送ってる……？[tab][n]部屋の中に誰かいるの……？』[tab][tab]",
-  "en": "",
+  "en": "Is she signaling me with her eyes...? Is somebody else in the room...?)",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:19",
@@ -247,10 +247,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "…………。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:20",
@@ -259,10 +259,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "は、犯人が双子なら[n]アリバイ作るのは簡単だもんね！[tab][tab]",
-  "en": "",
+  "en": "I-I mean, if the culprit's a twin, faking an alibi is a breeze!",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:21",
@@ -271,10 +271,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]そうね。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...I guess so.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:22",
@@ -283,10 +283,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "でも、晶霊爆弾がしゃがんでいれば[n]火傷しないっていうのは[tab][tab][tab]",
-  "en": "",
+  "en": "But a Craymel bomb won't burn you if you crouch down...",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:23",
@@ -295,10 +295,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "さすがに気がつかなかったわ。[tab][tab]",
-  "en": "",
+  "en": "Now that's something I never would've noticed.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:24",
@@ -307,10 +307,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "しゃがんでいると……？[tab][tab][tab]",
-  "en": "",
+  "en": "If you crouch down...?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:25",
@@ -319,10 +319,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そう。[n]……じゃあ、また明日にでも。[tab][tab]",
-  "en": "",
+  "en": "That's right. ...Well then, I'll come back tomorrow or something.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:26",
@@ -331,10 +331,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "うん。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Okay.",
   "max": 10,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:27",
@@ -343,10 +343,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "すぅー……。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hffff...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:28",
@@ -355,10 +355,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "偉大なる晶霊よ、[n]私に力を――[tab][tab][tab][tab]",
-  "en": "",
+  "en": "O mighty Craymels, lend me strength--",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:29",
@@ -367,10 +367,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ファイアーボールッ！[tab][tab][tab]",
-  "en": "",
+  "en": "Fireball!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:30",
@@ -379,10 +379,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ルナリア！[n]大丈夫！？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Lunaria! Are you all right!?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:31",
@@ -391,10 +391,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "けほっ、けほっ！",
-  "en": "",
+  "en": "Koff, koff!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:32",
@@ -403,10 +403,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "上のほう狙ってくれたからなんとか、ね。[tab]",
-  "en": "",
+  "en": "Just about. Good thing you aimed high.",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:33",
@@ -415,10 +415,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "うっ、ううっ！[n]いきなりブッ放すとはなんてヤツだ！[tab]",
-  "en": "",
+  "en": "Urgh, ugh! What kinda maniac just starts blastin' outta nowhere!?",
   "max": 50,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:34",
@@ -427,10 +427,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "畜生、お前もぶっ殺してやる！[n]うおーーーっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Damn it, I'll kill ya, too! Raaaaagh!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:35",
@@ -439,10 +439,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "プリムラ、危ないっ！[tab][tab]",
-  "en": "",
+  "en": "Primula, look out!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:36",
@@ -451,10 +451,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "しぶといわね！[tab][tab][tab]",
-  "en": "",
+  "en": "You just don't know when to quit!",
   "max": 17,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:37",
@@ -463,10 +463,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ファイアーボールを撃つ[n]",
-  "en": "",
+  "en": "Cast Fireball[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:38",
@@ -475,10 +475,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ウィンドカッターを撃つ[n]",
-  "en": "",
+  "en": "Cast Wind Blade[n]",
   "max": 23,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:39",
@@ -487,10 +487,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "身をかわす[n]",
-  "en": "",
+  "en": "Dodge[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:40",
@@ -499,10 +499,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ま、間に合わないっ！？[tab][tab][tab]",
-  "en": "",
+  "en": "I-I won't make it in time!?",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:41",
@@ -511,10 +511,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うりゃあーーーっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Hraaaaagh!",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:42",
@@ -523,10 +523,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "きゃーっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Eeeek!",
   "max": 13,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:43",
@@ -535,10 +535,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "プ、プリムラーっ！？[tab][tab]",
-  "en": "",
+  "en": "P-Primulaaa!?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:44",
@@ -547,10 +547,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "けっけっけ。[tab][tab][tab]",
-  "en": "",
+  "en": "Keh heh heh.",
   "max": 15,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:45",
@@ -559,10 +559,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "騒ぎを聞きつけて人が集まる前に[n]一気に終わらせてやるぜ～～～。[tab][tab]",
-  "en": "",
+  "en": "I'll finish ya off in one go, before the racket draws a crowd.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:46",
@@ -571,10 +571,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "う、ううう……。[tab][tab][tab]",
-  "en": "",
+  "en": "Ugh, uuugh...",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:47",
@@ -583,10 +583,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せやっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Hiyah!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:48",
@@ -595,10 +595,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "くそっ！[tab][n]だがいつまでも逃げ回れると思うなよ！[tab]",
-  "en": "",
+  "en": "Damn it! But don't think ya can keep runnin' from me forever!",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:49",
@@ -607,10 +607,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せやっ！[tab][tab][tab]",
-  "en": "",
+  "en": "Hiyah!",
   "max": 11,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:50",
@@ -619,10 +619,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "疲れてきたな？　次でおしまいだ！[tab]",
-  "en": "",
+  "en": "Gettin' tired, are ya? This next one'll finish ya!",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:51",
@@ -631,10 +631,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "うおりゃあああ～～！[tab][tab][tab]",
-  "en": "",
+  "en": "Hraaaaaagh!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:52",
@@ -643,10 +643,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "せやっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Hiyah!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:53",
@@ -655,10 +655,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ、はあ……。[tab][tab][tab]",
-  "en": "",
+  "en": "*pant, pant, pant*",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:54",
@@ -667,10 +667,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "本ばっか読んでるモヤシっ子が[n]いつまでも俺様の攻撃をかわせるかよ。[tab]",
-  "en": "",
+  "en": "No skinny bookworm's gonna keep dodgin' the great me forever!",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:55",
@@ -679,10 +679,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "はあ、はあ。本をバカにすると、[n]本にしかえしされるわよ……？[tab][tab]",
-  "en": "",
+  "en": "*pant, pant* Make fun of books and the books will get you back, you know...?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:56",
@@ -691,10 +691,10 @@
   "actor": 6300,
   "speaker": "男性４",
   "jp": "なにぃ？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Whaaat?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:57",
@@ -703,10 +703,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたがいま立っている場所。[n]横に本棚があるわよね？[tab][tab][tab]",
-  "en": "",
+  "en": "Right where you're standing. There's a bookshelf next to you, isn't there?",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:58",
@@ -715,10 +715,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "その隣にも本棚。また隣に本棚。[tab][tab]",
-  "en": "",
+  "en": "And next to that, a bookshelf. And next to that, another bookshelf.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:59",
@@ -727,10 +727,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私のところまで連なった本棚。[n]で、私の隣のをこうやって……。[tab][tab]",
-  "en": "",
+  "en": "Bookshelves in a row, all the way to me. So I take this one next to me...",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:60",
@@ -739,10 +739,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "倒すと……！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "And push it over...!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:61",
@@ -763,10 +763,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "う、うわ～～～！[tab][tab][tab]",
-  "en": "",
+  "en": "W-Whoaaaa!",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:63",
@@ -775,10 +775,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "うぎゃ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Gyagh!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:64",
@@ -787,10 +787,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "やったぁ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I did it!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:65",
@@ -799,10 +799,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "見たか！[n]これぞプリムラ式連鎖的本棚崩壊術！[tab]",
-  "en": "",
+  "en": "See that!? That's the Primula-Style Chain-Reaction Bookshelf Collapse!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:66",
@@ -811,10 +811,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "ありがとう！[n]いきなり部屋に踏み込まれちゃって……。[tab]",
-  "en": "",
+  "en": "Thank you! He just came barging into my room...",
   "max": 52,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:67",
@@ -823,10 +823,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "危ないところにあなたが来てくれて[n]本当に助かったわ。[tab][tab][tab]",
-  "en": "",
+  "en": "You showed up just when I was in danger. You really saved me!",
   "max": 54,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:68",
@@ -835,10 +835,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "一体何の騒ぎだ！？[tab][tab][tab]",
-  "en": "",
+  "en": "What on earth is all this racket!?",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:69",
@@ -847,10 +847,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "誰かの悲鳴が聞こえたわよ！？[tab][tab]",
-  "en": "",
+  "en": "Did I just hear somebody scream!?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:70",
@@ -859,10 +859,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……ゴメン、時間が無いの。[tab][tab]",
-  "en": "",
+  "en": "...Sorry, I don't have time.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:71",
@@ -871,10 +871,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "あなたが調べていた不正入学の事、[n]パパパッと聞かせてくれない？[tab][tab]",
-  "en": "",
+  "en": "Can you give me the quick version of the illegal admissions you looked into?",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:72",
@@ -883,10 +883,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "う、うん。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "S-Sure.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:73",
@@ -895,10 +895,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "私も調べ始めたばっかりなんだけど、[tab]",
-  "en": "",
+  "en": "I've only just started looking into it myself, but...",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:74",
@@ -907,10 +907,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "貴族やお金持ちの子供を中心に、[n]結構な数の不正入学があるらしいの。[tab]",
-  "en": "",
+  "en": "it seems there are quite a few illegal admissions, mostly noble and rich kids.",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:75",
@@ -919,10 +919,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "その情報の出所は！？　証拠は！？[tab][tab]",
-  "en": "",
+  "en": "Where did you hear that!? Where's the evidence!?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:76",
@@ -931,10 +931,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "カフェで知り合った男の子が酔って、[tab]",
-  "en": "",
+  "en": "This boy I met at the cafe got drunk, and he told me,",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:77",
@@ -943,10 +943,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "「自分は不正入学した。罪深い男だ。」[n]って言ってたのよ。[tab][tab][tab]",
-  "en": "",
+  "en": "\"I was admitted illegally. I am a sinful man.\"",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:78",
@@ -955,10 +955,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "名前を教えて！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Tell me his name!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:79",
@@ -967,10 +967,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "それが……私も酔っ払ってたから。[tab]",
-  "en": "",
+  "en": "About that... I was drunk, too, you see.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:80",
@@ -979,10 +979,10 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "あれから毎日カフェに行って[n]もう一回会えないかな～、なんて。[tab]",
-  "en": "",
+  "en": "I've gone to the cafe every day since, sort of hoping I'd see him again...",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30590:81",
@@ -991,9 +991,9 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "結構カッコイイ子だったし……ウフフ。[tab]",
-  "en": "",
+  "en": "I mean, he was pretty good-looking... Heehee.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

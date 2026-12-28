@@ -18,10 +18,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おう！　アレは？",
-  "en": "",
+  "en": "Oh! What about that?",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:2",
@@ -30,10 +30,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "はい。[n]もう準備できております。",
-  "en": "",
+  "en": "Yes, sir. It's all ready.",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:3",
@@ -42,10 +42,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "アレはアレすんだぞ。",
-  "en": "",
+  "en": "Make sure that gets that, got it?",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:4",
@@ -54,10 +54,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "えぇ。ぬかりはありません。",
-  "en": "",
+  "en": "Yes. Everything is in order.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:5",
@@ -66,10 +66,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "おぅ。[n]じゃ、いよいよアレだな。",
-  "en": "",
+  "en": "Oh! Then it's finally time for that, eh?",
   "max": 31,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:6",
@@ -78,10 +78,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "はい！　ミアキスを胸に！",
-  "en": "",
+  "en": "Yes, sir! Miacis to our hearts!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:7",
@@ -90,10 +90,10 @@
   "actor": 700,
   "speaker": "フォッグ",
   "jp": "ぐわははははは！",
-  "en": "",
+  "en": "Gwahahaha!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:8",
@@ -102,10 +102,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "すげーなぁ！　何言ってんのか[n]ぜんっぜんわからねぇよ。",
-  "en": "",
+  "en": "That's somethin' else! I got no clue what he's sayin'. Zero!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:9",
@@ -114,10 +114,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "たしかに、天然の暗号だ。",
-  "en": "",
+  "en": "Truly, he's a natural-born cipher.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:10",
@@ -126,10 +126,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "ふふ、みなさんも慣れればわかりますよ。",
-  "en": "",
+  "en": "Heh. You'll all understand once you're used to it.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:11",
@@ -138,10 +138,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "いつからシルエシカに？",
-  "en": "",
+  "en": "How long have you been with Shileska?",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:12",
@@ -150,10 +150,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "もう……４年になります。",
-  "en": "",
+  "en": "It will be... four years now.",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:13",
@@ -162,10 +162,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "初めてフォッグを見たときは驚いたろ？[n]話も通じねぇし！",
-  "en": "",
+  "en": "Bet Max gave you a shock when you first saw him! You can't even talk to him!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:14",
@@ -174,10 +174,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "いえ……私、ボスとは以前にも一度[n]お会いしたことがありますので。",
-  "en": "",
+  "en": "Actually... I had met the boss once before.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:15",
@@ -186,10 +186,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "え、シルエシカに入る前とか！？[n]どこで？",
-  "en": "",
+  "en": "What, before you joined Shileska!? Where?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:16",
@@ -198,10 +198,10 @@
   "actor": 900,
   "speaker": "アイラ",
   "jp": "……それは……。",
-  "en": "",
+  "en": "...Well, that's...",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:17",
@@ -210,10 +210,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "リッド、行くぞ！",
-  "en": "",
+  "en": "Reid, we're leaving!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:18",
@@ -222,10 +222,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんだよ、レイス！[n]オレはアイラに質問して……。",
-  "en": "",
+  "en": "What gives, Ras!? I was just askin' Ayla a question...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:19",
@@ -234,10 +234,10 @@
   "actor": 500,
   "speaker": "レイス",
   "jp": "男と女にはいろいろあるのさ。",
-  "en": "",
+  "en": "There are many things between a man and a woman.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:20",
@@ -246,10 +246,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "君にはまだわからないかな？",
-  "en": "",
+  "en": "Or are you still too young to understand?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "50010:21",
@@ -258,9 +258,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……悪かったな、ガキでよ……。",
-  "en": "",
+  "en": "...Well, excuse me for bein' a kid...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

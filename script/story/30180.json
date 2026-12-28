@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教室",
-  "en": "",
+  "en": "Classroom",
   "max": 4,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30180:1",
@@ -18,9 +18,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "う～ん、誰もいないみたい。[n]別の場所に行こう。[tab][tab][tab]",
-  "en": "",
+  "en": "Hmmm, looks like nobody's here. Let's go someplace else.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

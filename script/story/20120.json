@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "リーネの村",
-  "en": "",
+  "en": "Lienea Village",
   "max": 10,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:1",
@@ -30,10 +30,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ボブおじさーん。",
-  "en": "",
+  "en": "Uncle Bob! Hellooo!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:3",
@@ -42,10 +42,10 @@
   "actor": 5700,
   "speaker": "男性１",
   "jp": "おお、リリス。",
-  "en": "",
+  "en": "Oh, Lilith, my girl!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:4",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "トマト、なったんだって？",
-  "en": "",
+  "en": "I hear your tomatoes are ripe?",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:5",
@@ -66,10 +66,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "おことばに甘えて、もらいにきちゃった。",
-  "en": "",
+  "en": "I'm here to take you up on your kind offer.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:6",
@@ -78,10 +78,10 @@
   "actor": 5700,
   "speaker": "男性１",
   "jp": "そうかそうか。[n]好きなだけ、もっていくといい。",
-  "en": "",
+  "en": "Good, good. Take as many as you like, my girl.",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:7",
@@ -90,10 +90,10 @@
   "actor": 5700,
   "speaker": "男性１",
   "jp": "リリスはいつも喜んでくれるから、[n]あげがいがあるよ。",
-  "en": "",
+  "en": "You're always so happy to get 'em, Lilith, it's a joy to give 'em.",
   "max": 51,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:8",
@@ -102,10 +102,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "だってあたし、おじさんのトマト、[n]ほんとに大好きなんだもの！",
-  "en": "",
+  "en": "Well, I really do love your tomatoes, Uncle Bob!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:9",
@@ -114,10 +114,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "おいしいトマトソースを作って、[n]お返しするからね。",
-  "en": "",
+  "en": "I'll make a yummy tomato sauce and bring you some to say thanks.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:10",
@@ -126,10 +126,10 @@
   "actor": 5700,
   "speaker": "男性１",
   "jp": "楽しみにしているよ。わしもマギーも、[n]リリスの料理のファンだからのう。",
-  "en": "",
+  "en": "Can't wait, eh? Maggie and I are both big fans of your cooking, Lilith.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:11",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "まっかせといてよ！",
-  "en": "",
+  "en": "Just leave it to me!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:12",
@@ -150,10 +150,10 @@
   "actor": 5700,
   "speaker": "男性１",
   "jp": "ほっほっほ。",
-  "en": "",
+  "en": "Ho ho ho.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "よし！　おじさんのトマトさえあれば、[n]きっと最高のペスカトーレが作れるわ。",
-  "en": "",
+  "en": "All right! With Uncle Bob's tomatoes, I'll make the best pescatore ever!",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:14",
@@ -174,10 +174,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "自信たっぷりだな。",
-  "en": "",
+  "en": "You are brimming with confidence.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:15",
@@ -186,10 +186,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "おじさんの作ったものにかなうトマトなんて[n]異世界探したってあるはずないわ。",
-  "en": "",
+  "en": "Search other worlds all you want. You'll never find tomatoes to beat Uncle Bob's!",
   "max": 73,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:16",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスにも食べさせてあげたいよ。[n]きっと驚くこと、間違いなしだよ。",
-  "en": "",
+  "en": "I wish you could try one too, Dymlos. You'd be amazed, I guarantee it.",
   "max": 69,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:17",
@@ -210,10 +210,10 @@
   "actor": 3000,
   "speaker": "ディムロス（破損）",
   "jp": "ま、わたしには口がないからな。",
-  "en": "",
+  "en": "Well, I do not have a mouth, after all.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:18",
@@ -234,10 +234,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "もう一度あの異世界へ！[n]よろしくね、ディムロス。",
-  "en": "",
+  "en": "Back to that other world we go! Take it away, Dymlos.",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20120:20",

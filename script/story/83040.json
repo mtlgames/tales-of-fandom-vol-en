@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ロエン！",
-  "en": "",
+  "en": "Roen!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83040:2",
@@ -30,10 +30,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "今度、演劇をやるんだけど[n]役者として出てくれない？",
-  "en": "",
+  "en": "We're putting on a play soon. Won't you act in it?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83040:3",
@@ -42,10 +42,10 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "ふん！　誰が大衆芸能なんぞに……。",
-  "en": "",
+  "en": "Hmph! Who would stoop to such common entertainment...?",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83040:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "アレンデ王女も観にくるかもよ？",
-  "en": "",
+  "en": "Princess Arende might come and see it, you know.",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83040:5",
@@ -66,9 +66,9 @@
   "actor": 1500,
   "speaker": "ロエン",
   "jp": "……勝負しろ。[n]貴様が勝てば出てやらんこともない。",
-  "en": "",
+  "en": "...Fight me. Should you win, I might just consider appearing.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

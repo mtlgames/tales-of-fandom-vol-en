@@ -6,10 +6,10 @@
    42
   ],
   "jp": "クレーメルラボ設定",
-  "en": "",
+  "en": "Craymel Lab Setup",
   "max": 18,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/1@4",
@@ -18,10 +18,10 @@
    54
   ],
   "jp": "アジャストスクリーン",
-  "en": "",
+  "en": "Screen Position",
   "max": 20,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/2@4",
@@ -30,10 +30,10 @@
    66
   ],
   "jp": "メモリーカード",
-  "en": "",
+  "en": "Memory Card",
   "max": 14,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/3@4",
@@ -42,10 +42,10 @@
    78
   ],
   "jp": "スタッフロール",
-  "en": "",
+  "en": "Staff Credits",
   "max": 14,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/4@4",
@@ -54,10 +54,10 @@
    78
   ],
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 4,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/5@4",
@@ -66,10 +66,10 @@
    78
   ],
   "jp": "オプション",
-  "en": "",
+  "en": "Options",
   "max": 10,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/1/0/6@4",
@@ -78,10 +78,10 @@
    42
   ],
   "jp": "字幕表示",
-  "en": "",
+  "en": "Captions",
   "max": 8,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/2/0/0@4",
@@ -90,10 +90,10 @@
    20
   ],
   "jp": "字幕表示",
-  "en": "",
+  "en": "Captions",
   "max": 8,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/2/0/1@4",
@@ -102,10 +102,10 @@
    20
   ],
   "jp": "する",
-  "en": "",
+  "en": "On",
   "max": 4,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/2/0/2@4",
@@ -114,10 +114,10 @@
    20
   ],
   "jp": "しない",
-  "en": "",
+  "en": "Off",
   "max": 6,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/0@4",
@@ -126,10 +126,10 @@
    20
   ],
   "jp": "クレーメルラボ設定",
-  "en": "",
+  "en": "Craymel Lab Setup",
   "max": 18,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/1@4",
@@ -138,10 +138,10 @@
    20
   ],
   "jp": "ＢＧＭ",
-  "en": "",
+  "en": "Music",
   "max": 6,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/2@4",
@@ -150,10 +150,10 @@
    20
   ],
   "jp": "ＯＮ",
-  "en": "",
+  "en": "On",
   "max": 4,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/3@4",
@@ -162,10 +162,10 @@
    32
   ],
   "jp": "ＯＦＦ",
-  "en": "",
+  "en": "Off",
   "max": 6,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/4@4",
@@ -174,10 +174,10 @@
    32
   ],
   "jp": "効果音",
-  "en": "",
+  "en": "Sound Effects",
   "max": 6,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/5@4",
@@ -186,10 +186,10 @@
    32
   ],
   "jp": "大晶霊アニメ",
-  "en": "",
+  "en": "Greater Craymel FX",
   "max": 12,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/6@4",
@@ -198,10 +198,10 @@
    44
   ],
   "jp": "スコアアタック",
-  "en": "",
+  "en": "Score Attack",
   "max": 14,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/7@4",
@@ -210,10 +210,10 @@
    44
   ],
   "jp": "ふたりで対戦",
-  "en": "",
+  "en": "Versus Mode",
   "max": 12,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/3/0/8@4",
@@ -222,10 +222,10 @@
    44
   ],
   "jp": "サウンド",
-  "en": "",
+  "en": "Sound",
   "max": 8,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/4/0/0@4",
@@ -234,10 +234,10 @@
    20
   ],
   "jp": "アジャストスクリーン",
-  "en": "",
+  "en": "Screen Position",
   "max": 20,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/4/0/1@4",
@@ -246,10 +246,10 @@
    32
   ],
   "jp": "ＳＴＡＲＴボタン：決定、終了",
-  "en": "",
+  "en": "START button: OK, Quit",
   "max": 28,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/4/0/2@4",
@@ -270,10 +270,10 @@
    44
   ],
   "jp": "ボタン：デフォルト位置",
-  "en": "",
+  "en": "button: Default Position",
   "max": 22,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/0@4",
@@ -282,10 +282,10 @@
    20
   ],
   "jp": "メモリーカード",
-  "en": "",
+  "en": "Memory Card",
   "max": 14,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/1@4",
@@ -294,10 +294,10 @@
    20
   ],
   "jp": "オートセーブ",
-  "en": "",
+  "en": "Auto-Save",
   "max": 12,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/2@4",
@@ -306,10 +306,10 @@
    20
   ],
   "jp": "ＯＮ",
-  "en": "",
+  "en": "On",
   "max": 4,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/3@4",
@@ -318,10 +318,10 @@
    20
   ],
   "jp": "ＯＦＦ",
-  "en": "",
+  "en": "Off",
   "max": 6,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/4@4",
@@ -330,10 +330,10 @@
    32
   ],
   "jp": "ユーザーファイルロード",
-  "en": "",
+  "en": "Load User File",
   "max": 22,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/5@4",
@@ -342,10 +342,10 @@
    44
   ],
   "jp": "ユーザーファイルセーブ",
-  "en": "",
+  "en": "Save User File",
   "max": 22,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "0051/0/5/0/6@4",
@@ -354,9 +354,9 @@
    20
   ],
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 4,
   "box": "option",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "ねぇねぇ彼女、学生さん？　かわいいね。[n]ちょっと時間ないかなぁ～？[tab][tab]",
-  "en": "",
+  "en": "Hey hey, miss, you a student? You're cute. Got a little time, maybeee?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:2",
@@ -30,10 +30,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "時間か？[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Time?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:3",
@@ -42,10 +42,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "は！　いけない！！　メルディさんと[n]ルーティさんが都会の毒牙にぃ！[tab][tab]",
-  "en": "",
+  "en": "Ah! Oh nooo! The big city's fangs are closing in on Meredy-san and Rutee-san!",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:4",
@@ -54,10 +54,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "時は金なりってことわざ知ってる？[tab]",
-  "en": "",
+  "en": "You know the saying \"time is money\"?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:5",
@@ -66,10 +66,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "は？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:6",
@@ -78,10 +78,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "あたし達の足を止めさせたいなら、[n]それなりの金額を用意してもらわないと。[tab]",
-  "en": "",
+  "en": "If you want us to stop and listen, you'll have to come up with the cash.",
   "max": 72,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:7",
@@ -90,10 +90,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "金、ですか……？[tab][tab][tab]",
-  "en": "",
+  "en": "Cash... you say?",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:8",
@@ -102,10 +102,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "そう、金よ！　どうなの？[tab][tab]",
-  "en": "",
+  "en": "Yes, cash! Well?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:9",
@@ -114,10 +114,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "えっとあいにく……っていうか[n]俺が欲しいくらいで……。",
-  "en": "",
+  "en": "Uh, sorry, I'm all out... I mean, I could use some myself...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:10",
@@ -126,10 +126,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "ダメ！　話になんない！[n]メルディ、行くよ！[tab][tab][tab]",
-  "en": "",
+  "en": "Forget it! We're done here! Meredy, let's go!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:11",
@@ -138,10 +138,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "は、はいな！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Y-You bet!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:12",
@@ -150,10 +150,10 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "ルーティさん、強いですぅ。[tab][tab]",
-  "en": "",
+  "en": "Rutee-san, you're sooo strong!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:13",
@@ -162,10 +162,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "おっと、ごめんね。[tab][tab][tab]",
-  "en": "",
+  "en": "Oops, 'scuse me.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:14",
@@ -174,10 +174,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "じゃじゃーん！　アーチェさん登場！[tab]",
-  "en": "",
+  "en": "Ta-daaa! Arche-san has arrived!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:15",
@@ -186,10 +186,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "……あ、ども。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "...Oh, hey.",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:16",
@@ -198,10 +198,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "なによ？　あたしに用はないわけ？[tab]",
-  "en": "",
+  "en": "What? You got nothing to say to me?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:17",
@@ -210,10 +210,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "い、いや、用ってほどの用は……。",
-  "en": "",
+  "en": "N-No, nothing in particular...",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:18",
@@ -222,10 +222,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "むぅ～。せっかく来てやったのにぃ！[tab]",
-  "en": "",
+  "en": "Hmmmph! And after I came all this way!",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:19",
@@ -234,10 +234,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "あ、じゃあ……ねぇねぇ彼女、学生さん？[tab]",
-  "en": "",
+  "en": "Oh, okay... Hey hey, miss, you a student?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:20",
@@ -246,10 +246,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "ちがうよー。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Nooope.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:21",
@@ -258,10 +258,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "あ、なら、社会人だ。かわいいねぇ。[n]ちょっと時間あるかな？[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, then you got a job. You're so cuuute. Got a little time?",
   "max": 60,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:22",
@@ -270,10 +270,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "時間？　あるあるあるー！[n]",
-  "en": "",
+  "en": "Time? I do, I do, I dooo!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:23",
@@ -282,10 +282,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "だからもっと言って！[tab][tab][tab]",
-  "en": "",
+  "en": "So say it some more!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:24",
@@ -294,10 +294,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "は？[tab][tab][tab][tab][tab]",
-  "en": "",
+  "en": "Huh?",
   "max": 9,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:25",
@@ -306,10 +306,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "かわいいってもっともっと言って！[n]ぐふふふー。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Tell me I'm cute again and again! Heh heh heeeh!",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:26",
@@ -318,10 +318,10 @@
   "actor": 6500,
   "speaker": "司会者",
   "jp": "今日は……日が悪ぃや。[tab][tab][tab]",
-  "en": "",
+  "en": "Today's... just not my day.",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:27",
@@ -330,10 +330,10 @@
   "actor": 3400,
   "speaker": "アーチェ",
   "jp": "あ！　なんでいっちゃうのー？[tab][tab]",
-  "en": "",
+  "en": "Hey! Why are you leaviiing?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64050:28",
@@ -342,9 +342,9 @@
   "actor": 2700,
   "speaker": "チェルシー",
   "jp": "アーチェさん[n]あらゆる意味で強いですぅ……。",
-  "en": "",
+  "en": "Arche-san, you're strong in every possible waaay...",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

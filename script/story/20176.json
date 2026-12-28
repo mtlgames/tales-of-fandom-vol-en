@@ -18,10 +18,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "我が身の内に宿るすべてのともし火よ。[n]今こそ我が呼びかけに応えよ！",
-  "en": "",
+  "en": "All ye flames that dwell within me, now is the hour to answer my call!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:2",
@@ -54,10 +54,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……不思議な旋律が、響いてくる。[n]どこから？　あたしの中から？",
-  "en": "",
+  "en": "...I hear a strange melody. Where is it coming from? From inside me?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:5",
@@ -66,10 +66,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あの剣は、いったい何だ？[n]中から、ものすごい密度の気が……！",
-  "en": "",
+  "en": "What is that sword? Such an incredibly dense energy is pouring out of it...!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:6",
@@ -78,10 +78,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "これに合わせて、口ずさめばいいのね？",
-  "en": "",
+  "en": "So I just have to sing along with this, right?",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:7",
@@ -90,10 +90,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "妙なる息吹を糧となし、[n]炎よ、翼持ちてはばたくがいい！",
-  "en": "",
+  "en": "With this wondrous breath to feed thee, O flame, spread thy wings and soar!",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:8",
@@ -102,10 +102,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "このままでは……まずい！[n]こちらから先に、仕掛けなければ！",
-  "en": "",
+  "en": "At this rate... I'm in trouble! I have to strike first!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:9",
@@ -138,10 +138,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "我らが内に宿りたる、[n]炎と風の雄こんなる調べ。",
-  "en": "",
+  "en": "Thou valiant melody of flame and wind that dwells within us both,",
   "max": 45,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:12",
@@ -150,10 +150,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "今こそこの場に！　体現せしめん！",
-  "en": "",
+  "en": "now, upon this very spot, take form!",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:13",
@@ -162,10 +162,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "うなれ！[n]マキシマム・レッド・ブラスター！",
-  "en": "",
+  "en": "Roar! Maximum Red Blaster!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:14",
@@ -198,10 +198,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "こっ、これは？[n]何が起こったんだ？",
-  "en": "",
+  "en": "Wh-What's this!? What just happened!?",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:17",
@@ -210,10 +210,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ものすごい光があふれ出たと思ったら、[n]いつのまにか、立っているのは少女だけだ！",
-  "en": "",
+  "en": "There was a huge flash of light, and now the girl's the only one left standing!",
   "max": 77,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:18",
@@ -222,10 +222,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "勝ったよ、ディムロス……どう？[n]あたし、ちゃんと当てたでしょ。",
-  "en": "",
+  "en": "I won, Dymlos... How was that? I hit him just like you said, didn't I?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:19",
@@ -234,10 +234,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロス？",
-  "en": "",
+  "en": "Dymlos?",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:20",
@@ -246,10 +246,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ちょっと。返事しなさいよ。",
-  "en": "",
+  "en": "Hey. Answer me.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:21",
@@ -258,10 +258,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "ディムロスったら！",
-  "en": "",
+  "en": "Dymlos, come on!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:22",
@@ -282,10 +282,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ううう……。",
-  "en": "",
+  "en": "Uuugh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:24",
@@ -294,10 +294,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなた！　まだ立ち上がるつもり？[n]もう無理よ、やめなさい。",
-  "en": "",
+  "en": "You! You're still trying to get up? You can't go on like this! Stop!",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:25",
@@ -318,10 +318,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "素晴らしい攻撃だった。[n]あれほどの技を見たのは、初めてだ。",
-  "en": "",
+  "en": "That was a magnificent attack. I've never seen a technique like it before.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:27",
@@ -330,10 +330,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "どうやら僕は、思い違いをしていたらしい。[n]きみがダオスの手の者であるはずがない。",
-  "en": "",
+  "en": "It seems I was mistaken. There's no way you could be one of Dhaos's minions.",
   "max": 79,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:28",
@@ -342,10 +342,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "なぜなら、きみの攻撃には、[n]よこしまなところがまるでないからだ。",
-  "en": "",
+  "en": "Because there isn't a trace of evil in your attacks.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:29",
@@ -354,10 +354,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "川のせせらぎのように澄み切っている……。",
-  "en": "",
+  "en": "They're as clear and pure as a babbling brook...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:30",
@@ -366,10 +366,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "それでもあなたは、[n]そうやって剣を構えなおすのね。",
-  "en": "",
+  "en": "And even so, there you are, raising your sword again.",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:31",
@@ -378,10 +378,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ああ。事実を知っても、剣士としての血が、[n]戦いをやめさせてくれない。",
-  "en": "",
+  "en": "Yes. Even knowing the truth, my swordsman's blood won't let me stop.",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:32",
@@ -390,10 +390,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "きみのような強敵とめぐり会えたことで、[n]身体が喜びに震えているんだ……。",
-  "en": "",
+  "en": "I've met an opponent as strong as you, and my body is trembling with joy...",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:33",
@@ -402,10 +402,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなた、うちのお兄ちゃんそっくり。",
-  "en": "",
+  "en": "You're just like my big brother.",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:34",
@@ -414,10 +414,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "強くなることにひたむきで。",
-  "en": "",
+  "en": "So single-minded about getting stronger.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:35",
@@ -426,10 +426,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "どんな苦労もいとわなくて。",
-  "en": "",
+  "en": "You'll put yourself through anything.",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:36",
@@ -438,10 +438,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "夢中になって、何も目に入らなくなるの。",
-  "en": "",
+  "en": "And you get so caught up in it, you can't see anything else.",
   "max": 38,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:37",
@@ -450,10 +450,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あなたみたいな人には、[n]何をいってもダメなのよね。知ってるわ。",
-  "en": "",
+  "en": "There's no use saying anything to people like you, is there? I know that much.",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:38",
@@ -462,10 +462,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "……あと一回よ。[n]それで、決着をつけましょ。",
-  "en": "",
+  "en": "...One more round. We'll settle it with that.",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:39",
@@ -474,10 +474,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "ありがたい。ならば、今こそ見せよう！",
-  "en": "",
+  "en": "I'm grateful. Then the time has come to show you!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:40",
@@ -510,10 +510,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "最終奥義！　冥空！",
-  "en": "",
+  "en": "My ultimate arte! Dark Sky!",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:43",
@@ -522,10 +522,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "斬しょう剣！",
-  "en": "",
+  "en": "Soaring Blade!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:44",
@@ -558,10 +558,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "攻撃を受け止めている余裕はない。",
-  "en": "",
+  "en": "I've got no room to block his attack.",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:47",
@@ -570,10 +570,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "こっちからも攻撃して、相殺するしか！",
-  "en": "",
+  "en": "I'll have to attack too and cancel it out!",
   "max": 36,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:48",
@@ -594,10 +594,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "魔神剣[n]",
-  "en": "",
+  "en": "Demon Fang[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:50",
@@ -606,10 +606,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神拳[n]",
-  "en": "",
+  "en": "Thunder Fist[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:51",
@@ -618,10 +618,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神十連撃[n]",
-  "en": "",
+  "en": "Thunder Fist Barrage[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:52",
@@ -630,10 +630,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "サンダーソード[n]",
-  "en": "",
+  "en": "Thunder Sword[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:53",
@@ -642,10 +642,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "魔神剣[n]",
-  "en": "",
+  "en": "Demon Fang[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:54",
@@ -654,10 +654,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神拳[n]",
-  "en": "",
+  "en": "Thunder Fist[n]",
   "max": 7,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:55",
@@ -666,10 +666,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "雷神十連撃[n]",
-  "en": "",
+  "en": "Thunder Fist Barrage[n]",
   "max": 11,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:56",
@@ -690,10 +690,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "サンダーソード！",
-  "en": "",
+  "en": "Thunder Sword!",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:58",
@@ -726,10 +726,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "あ、ありがとう……ございまし……た……。",
-  "en": "",
+  "en": "Th-Thank you... for the... match...",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:61",
@@ -738,10 +738,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "クレス・アルベイン、敗れる！",
-  "en": "",
+  "en": "Cress Albane is defeated!",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:62",
@@ -750,10 +750,10 @@
   "actor": 3200,
   "speaker": "クレス",
   "jp": "時空の剣士、とうとう力尽きました！",
-  "en": "",
+  "en": "The Swordsman of Time and Space is down at last!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:63",
@@ -762,10 +762,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "８１連勝ならず！　勝者は謎の少女！",
-  "en": "",
+  "en": "His winning streak ends at eighty! The mystery girl wins!",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:64",
@@ -786,10 +786,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "魔神剣！",
-  "en": "",
+  "en": "Demon Fang!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:66",
@@ -822,10 +822,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "雷神拳！",
-  "en": "",
+  "en": "Thunder Fist!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:69",
@@ -858,10 +858,10 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "雷神十連撃！",
-  "en": "",
+  "en": "Thunder Fist Barrage!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:72",
@@ -894,10 +894,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "両者ノックアウト！　引き分けです！[n]試合は引き分けに終わりました！",
-  "en": "",
+  "en": "It's a double knockout! It's a draw! This match has ended in a draw!",
   "max": 65,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "20176:75",

@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "……ねぇ、リッド？",
-  "en": "",
+  "en": "...Hey, Reid?",
   "max": 18,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90020:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なんだファラ？[n]珍しく元気ねえな。",
-  "en": "",
+  "en": "What's up, Farah? It ain't like you to be so down.",
   "max": 33,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90020:3",
@@ -42,10 +42,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あのさ……私って、[n]他のテイルズシリーズのヒロインみたいに",
-  "en": "",
+  "en": "You know... I'm not like the heroines in the rest of the Tales series.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90020:4",
@@ -54,10 +54,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "回復魔法とかあんまり使えないし…。",
-  "en": "",
+  "en": "I can't use much healing magic or anything...",
   "max": 34,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90020:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あまつさえ格闘家なんて……、[n]ヒロインっぽくないかな？　……ってさ。",
-  "en": "",
+  "en": "And on top of that, I'm a fighter... Maybe that's not very heroine-like, huh?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90020:6",
@@ -78,9 +78,9 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "……。",
-  "en": "",
+  "en": "...",
   "max": 6,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ま、ま、食え、食え！[tab][tab][tab]",
-  "en": "",
+  "en": "C'mon, c'mon, eat up, eat up!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:2",
@@ -30,10 +30,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "うめぇな、コレ。[tab][tab][tab]",
-  "en": "",
+  "en": "Damn, this is good.",
   "max": 19,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:3",
@@ -42,10 +42,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "だろ？　な？　最高だろ？[tab][tab]",
-  "en": "",
+  "en": "Right? Huh? The best, ain't it?",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:4",
@@ -54,10 +54,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ここは友好的ですね。[tab][tab][tab]",
-  "en": "",
+  "en": "It is friendly over here.",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やっと落ち着けるかな……？[tab][tab]",
-  "en": "",
+  "en": "Maybe we can finally relax...?",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:6",
@@ -78,10 +78,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "なぁ、弓でする狩りって[n]どんなモンなんだ？[tab][tab][tab]",
-  "en": "",
+  "en": "Hey, what's huntin' with a bow like?",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:7",
@@ -90,10 +90,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "弓はいいぜ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "A bow's great, man.",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:8",
@@ -102,10 +102,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "狙いをすましてる時の静けさとか[tab][tab]",
-  "en": "",
+  "en": "The quiet while you're takin' aim,",
   "max": 32,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:9",
@@ -114,10 +114,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "風が耳元でうなる時の[n]ぞくぞくした感じとか……。",
-  "en": "",
+  "en": "the shiver you get when the wind howls past your ears...",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:10",
@@ -126,10 +126,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "うわ、いいなぁー！[n]オレも使ってみてぇ！！[tab][tab][tab]",
-  "en": "",
+  "en": "Whoa, lucky! I wanna try one, too!!",
   "max": 44,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:11",
@@ -138,10 +138,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "狩り以外にもいろいろ重宝してるんだ。[tab]",
-  "en": "",
+  "en": "It comes in handy for lots besides huntin', too.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:12",
@@ -150,10 +150,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "たとえば……マイク代わりにするとか[tab]",
-  "en": "",
+  "en": "Like... usin' it as a microphone.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:13",
@@ -162,10 +162,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "マイク？　おまえ、歌うのか？[tab][tab]",
-  "en": "",
+  "en": "A microphone? You sing?",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:14",
@@ -174,10 +174,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "あぁ。気持ちいいぜ。[n]狩りの帰り道とかに大声で……。[tab][tab]",
-  "en": "",
+  "en": "Yeah. Feels great. Like on the way home from a hunt, real loud...",
   "max": 53,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:15",
@@ -186,10 +186,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "やな予感！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "I have a bad feeling about this!",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:16",
@@ -198,10 +198,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "オレもひとりだったら歌うぜ！[tab][tab]",
-  "en": "",
+  "en": "I sing, too, when I'm by myself!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:17",
@@ -210,10 +210,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "いいよなぁ、歌は。[n]ラララッラ～♪[tab][tab]",
-  "en": "",
+  "en": "Singin's the best, ain't it? La-la-laaa~",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:18",
@@ -222,10 +222,10 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "ひぃっ！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Eeek!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:19",
@@ -234,10 +234,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "おっ、いい声だな。[tab][tab][tab]",
-  "en": "",
+  "en": "Hey, nice voice, man.",
   "max": 21,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:20",
@@ -246,10 +246,10 @@
   "actor": 3600,
   "speaker": "チェスター",
   "jp": "ララララララ～♪",
-  "en": "",
+  "en": "La-la-la-la-laaa~",
   "max": 16,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:21",
@@ -258,10 +258,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "ひょっとしてチェスターさんも音痴！？[tab]",
-  "en": "",
+  "en": "Don't tell me Chester-san's tone-deaf, too!?",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:22",
@@ -270,10 +270,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "フィリアさん、耳ふさいで！！[tab][tab]",
-  "en": "",
+  "en": "Philia-san, cover your ears!!",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61040:23",
@@ -282,9 +282,9 @@
   "actor": 2500,
   "speaker": "フィリア",
   "jp": "はい！！[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Yes!!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "メルディのパラソルについてる人形が[n]ずっと気になってたんだけど……。[tab]",
-  "en": "",
+  "en": "Meredy, I've been wondering about that doll on your parasol for ages...",
   "max": 68,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:2",
@@ -30,10 +30,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "あぁ、このふにゃふにゃした人形な。[n]メルディが自分で作ったんだろ？[tab][tab]",
-  "en": "",
+  "en": "Oh, this floppy little guy. You made it yourself, right, Meredy?",
   "max": 67,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:3",
@@ -42,10 +42,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ううん、違うな。これが名前はコリン。[tab]",
-  "en": "",
+  "en": "No, is wrong. This one name is Collin.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:4",
@@ -54,10 +54,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "……アイメンのハミルトがくれたよ。[tab]",
-  "en": "",
+  "en": "...Hamilt of Imen give to Meredy.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:5",
@@ -66,10 +66,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "そっか。ハミルトが……。",
-  "en": "",
+  "en": "Oh. So Hamilt did...",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:6",
@@ -78,10 +78,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "きっとハミルト、メルディがこと、とても[n]好きだったんだろなー。",
-  "en": "",
+  "en": "Hamilt must have like Meredy very, very much, yes?",
   "max": 61,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:7",
@@ -90,10 +90,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "げほげほ！　な、なに自分で言ってんだ！[n]",
-  "en": "",
+  "en": "Cough, cough! Wh-Who says that about themselves!?",
   "max": 39,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:8",
@@ -102,10 +102,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "これだから短絡的思考の人間は困る。[tab]",
-  "en": "",
+  "en": "This is the trouble with simplistic thinkers.",
   "max": 35,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:9",
@@ -114,10 +114,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いいか？　そうやって人の好意を愛情と[n]はきちがえてばかりいるとそのうち……。",
-  "en": "",
+  "en": "Listen. If you keep mistaking people's kindness for love, one day you'll...",
   "max": 75,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:10",
@@ -126,10 +126,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "メルディもな、ハミルトがこと[n]好きだったから、大事につけてたな。",
-  "en": "",
+  "en": "Meredy liked Hamilt, too. So Meredy take good care of Collin on parasol.",
   "max": 63,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:11",
@@ -138,10 +138,10 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "これからも、ハミルト忘れないよう[n]ずっとつけとくよぅ。[tab][tab][tab]",
-  "en": "",
+  "en": "From now on, too, Meredy keep Collin there always, so not forget Hamilt.",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:12",
@@ -150,10 +150,10 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "メルディはやさしいんだね。[tab][tab]",
-  "en": "",
+  "en": "You're so kind, Meredy.",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:13",
@@ -162,10 +162,10 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "残酷でもあるけどな。",
-  "en": "",
+  "en": "Kinda cruel, too, though.",
   "max": 20,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "51010:14",
@@ -174,9 +174,9 @@
   "actor": 400,
   "speaker": "メルディ",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "max": 4,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

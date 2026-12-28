@@ -18,10 +18,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "『チェスターさん[n]何の用事だったのかしら？』",
-  "en": "",
+  "en": "(What did Chester-san want with him, I wonder?)",
   "max": 43,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81015:2",
@@ -30,10 +30,10 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "『まさかチェスターさんもクレスさんを村祭りに誘いに来たとか……。』",
-  "en": "",
+  "en": "(Did Chester-san also come to invite Cress-san to the village festival...?)",
   "max": 66,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81015:3",
@@ -42,9 +42,9 @@
   "actor": 3300,
   "speaker": "ミント",
   "jp": "『こうしてはいられません！』",
-  "en": "",
+  "en": "(I can't just stand here!)",
   "max": 28,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ごごご……。",
-  "en": "",
+  "en": "Zzzgh...",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85030:2",
@@ -30,10 +30,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "スタン、あんたには、刺激が必要みたいね。",
-  "en": "",
+  "en": "Stahn, I think what you need is a little stimulation.",
   "max": 40,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85030:3",
@@ -42,10 +42,10 @@
   "actor": 2300,
   "speaker": "ルーティ",
   "jp": "えいっ！",
-  "en": "",
+  "en": "Hi-yah!",
   "max": 8,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85030:4",
@@ -54,10 +54,10 @@
   "actor": 5100,
   "speaker": "イフリート",
   "jp": "我が灼熱の魔手にて[n]灰塵と化せぇ～～～っ！",
-  "en": "",
+  "en": "By my blazing hands, be turned to aaash!",
   "max": 41,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85030:5",
@@ -66,9 +66,9 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "ぐぁ～～っ！",
-  "en": "",
+  "en": "Gwaaargh!",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

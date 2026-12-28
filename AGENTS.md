@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original discs: `rom/Tales of Fandom Vol. 1 - {Cless,Mint} Version (Japan).{bin,cue}` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked trees: `work/{cless,mint}/tree` (dumpsxiso).
 - Tools (gitignored, version and URL in each `SOURCE.txt`): `tools/pcsx/` (PCSX-Redux QA fork qa-3), `tools/bios/` (SCPH-5500), `tools/mkpsxiso/` (2.30), `tools/armips/`, `tools/xdelta3/`: `python tools/skill.py fetch_emu.py pcsx|psx-bios|mkpsxiso|armips|xdelta3`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (`tools/batches.py`). Redrawn graphics: `gfx/` (`tools/gfx.py render GROUP`, `check`). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

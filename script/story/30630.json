@@ -7,10 +7,10 @@
    268
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教室",
-  "en": "",
+  "en": "Classroom",
   "max": 4,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:1",
@@ -31,10 +31,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『人がセイファートの御業に挑む』[n]たぶん教室のことよね。[tab][tab][tab]",
-  "en": "",
+  "en": "\"Where men challenge the works of Seyfert.\" That must mean the classroom.",
   "max": 58,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:2",
@@ -43,10 +43,10 @@
   "actor": 1300,
   "speaker": "アン",
   "jp": "あ。[n]あなたもキーファ様のゲームの参加者？[tab]",
-  "en": "",
+  "en": "Oh. Are you playing Kiefer-sama's game, too?",
   "max": 42,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "シルフの君はここには[n]いらっしゃらないわよ。[tab][tab][tab]",
-  "en": "",
+  "en": "The Lord of the Sylphs is not gracing us with his presence here.",
   "max": 46,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:4",
@@ -67,10 +67,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ホラ、黒板にこんな紙が……。[tab][tab]",
-  "en": "",
+  "en": "See, there was this paper on the blackboard...",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:5",
@@ -79,10 +79,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "『我はアンを愛し、ルナリアを愛する。[tab]",
-  "en": "",
+  "en": "\"I love Anne, and I love Lunaria.",
   "max": 37,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:6",
@@ -91,10 +91,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "さらにミルドレッドに恋し、[n]グロッサに恋する。[tab][tab][tab]",
-  "en": "",
+  "en": "I also desire Mildred, and I desire Grossa.",
   "max": 48,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:7",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "最後にウィリアムとグロッサを愛する……。[n]わが元に来れ、子猫たちよ！』[tab][tab]",
-  "en": "",
+  "en": "Last, I love William and Grossa... Come unto me, my kittens!\"",
   "max": 71,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:8",
@@ -115,10 +115,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "もう！[n]どうしてこの私が[tab][tab][tab]",
-  "en": "",
+  "en": "Oh, for crying out loud! Why do I, of all people,",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30630:9",
@@ -127,9 +127,9 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "貴族のバカ息子の遊びに[n]つきあわなくちゃいけないのよ～！[tab]",
-  "en": "",
+  "en": "have to play along with some noble's idiot son and his silly games!?",
   "max": 56,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  }
 ]

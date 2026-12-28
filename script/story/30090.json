@@ -7,10 +7,10 @@
    332
   ],
   "jp": "名探偵ポイント",
-  "en": "",
+  "en": "Great Detective Points",
   "max": 14,
   "box": "score",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:0",
@@ -19,10 +19,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教会",
-  "en": "",
+  "en": "Church",
   "max": 4,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:1",
@@ -31,10 +31,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "おめでとう、キール！[tab][tab]",
-  "en": "",
+  "en": "Congratulations, Keele!",
   "max": 22,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:2",
@@ -43,10 +43,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "おめでとう、プリムラ！[tab][tab]",
-  "en": "",
+  "en": "Congratulations, Primula!",
   "max": 24,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:3",
@@ -55,10 +55,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ありがとう、ありがとう！[tab]",
-  "en": "",
+  "en": "Thank you, thank you!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:4",
@@ -67,10 +67,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "なあ、プリムラ。[n]本当に僕なんかでいいのかい？[tab][tab]",
-  "en": "",
+  "en": "Say, Primula. Are you really happy with someone like me?",
   "max": 47,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:5",
@@ -79,10 +79,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "変人で虚弱体質ですぐ怒鳴って[tab][tab]",
-  "en": "",
+  "en": "I'm an oddball, I'm frail, I'm always yelling,",
   "max": 30,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:6",
@@ -91,10 +91,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "何も無いところで転んだりする僕と[n]結婚なんて。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "and I trip over nothing at all. And you'd still marry me?",
   "max": 49,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:7",
@@ -103,10 +103,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "ううん。変人で虚弱体質で[tab][tab]",
-  "en": "",
+  "en": "Of course. You're an oddball, you're frail,",
   "max": 26,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:8",
@@ -115,10 +115,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "すぐ怒鳴って何も無いところで転ぶあなたが[n]素敵だから。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "always yelling, and you trip over nothing at all. That's why I adore you.",
   "max": 57,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:9",
@@ -127,10 +127,10 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "プリムラ。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Primula.",
   "max": 14,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:10",
@@ -139,10 +139,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "キール。[tab][tab][tab][tab]",
-  "en": "",
+  "en": "Keele.",
   "max": 12,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:11",
@@ -151,10 +151,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "おめでとう、キール！[tab][tab][tab]",
-  "en": "",
+  "en": "Congratulations, Keele!",
   "max": 23,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:12",
@@ -163,10 +163,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "おめでとう、プリムラ！[tab][tab][tab]",
-  "en": "",
+  "en": "Congratulations, Primula!",
   "max": 25,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:13",
@@ -175,10 +175,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "町の中で情報収集[n]",
-  "en": "",
+  "en": "Gather information in town[n]",
   "max": 17,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30090:14",
@@ -187,9 +187,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "一気に現実逃避[n]",
-  "en": "",
+  "en": "Escape reality at full speed[n]",
   "max": 15,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

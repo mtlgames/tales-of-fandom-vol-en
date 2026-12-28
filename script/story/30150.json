@@ -6,10 +6,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミンツ大学前",
-  "en": "",
+  "en": "Outside Mintche University",
   "max": 12,
   "box": "location",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:1",
@@ -18,10 +18,10 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "よーし、「評議会」のこと、[n]片っ端から聞きまくってみよう！[tab][tab]",
-  "en": "",
+  "en": "All right, I'm gonna ask everybody I can find about \"the Council\"!",
   "max": 59,
   "box": "dialogue",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:2",
@@ -30,10 +30,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "繁華街へ行く[n]",
-  "en": "",
+  "en": "Go downtown[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:3",
@@ -42,10 +42,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "カフェテリアへ行く[n]",
-  "en": "",
+  "en": "Go to the cafeteria[n]",
   "max": 19,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:4",
@@ -54,10 +54,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "大学内へ行く[n]",
-  "en": "",
+  "en": "Go into the university[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:5",
@@ -66,10 +66,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "学生寮に行く[n]",
-  "en": "",
+  "en": "Go to the student dorm[n]",
   "max": 13,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:6",
@@ -78,10 +78,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "教室[n]",
-  "en": "",
+  "en": "Classroom[n]",
   "max": 5,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:7",
@@ -90,10 +90,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "キールが監禁されている部屋[n]",
-  "en": "",
+  "en": "Room where Keele is held[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:8",
@@ -102,10 +102,10 @@
   "actor": 0,
   "speaker": "",
   "jp": "ヒューラが監禁されている部屋[n]",
-  "en": "",
+  "en": "Room where Hyura is held[n]",
   "max": 29,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "30150:9",
@@ -114,9 +114,9 @@
   "actor": 0,
   "speaker": "",
   "jp": "ミンツ大学以外の場所に行く[n]",
-  "en": "",
+  "en": "Leave Mintche University[n]",
   "max": 27,
   "box": "choice",
-  "status": "todo"
+  "status": "done"
  }
 ]

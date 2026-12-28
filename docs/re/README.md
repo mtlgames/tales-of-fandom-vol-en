@@ -8,8 +8,8 @@ proven, so a later session doesn't build on a guess:
 - **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
   before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dumps in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [disc.md](disc.md) | Disc files, how the two versions differ, boot sequence | verified, except the contents of the data files |

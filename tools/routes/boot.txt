@@ -1,0 +1,10 @@
+# Cold boot, no memory card save: two notices, logos, opening pictures (Start skips them), title screen.
+1300 -
+6 circle
+400 -
+6 circle
+400 -
+6 circle
+1300 -
+6 start
+400 -

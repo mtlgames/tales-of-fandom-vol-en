@@ -19,6 +19,14 @@ Both discs are one MODE2/2352 track, unpacked with `dumpsxiso` into `work/{cless
   `SLPS_033.76`; memory card files are `BISLPS-03375...` on both. The versions differ only as products. **verified**
   (string search; the dates and file name are all that differ). So one script, one QA pass, and a smoke test for Mint.
 
+## Identity build (**verified**, `tests/test_identity.py`)
+
+`python -X utf8 tools/build.py` checks both raw BINs against `rom.sha1`, extracts each into a fresh
+temporary directory under `work/`, rebuilds TOF.BIN and runs mkpsxiso 2.30 there. The existing
+recon trees stay untouched. Both output BINs match all 296,144 raw sectors of their originals.
+Their single-track CUEs refer to the new basenames. A separate throwaway build checks that an
+edit to script 10020 reaches the raw image.
+
 ## Boot (original, no memory card save)
 
 **verified** in PCSX-Redux qa-3 with SCPH-5500: memory card check, two notice boxes (Circle), Namco logo, opening

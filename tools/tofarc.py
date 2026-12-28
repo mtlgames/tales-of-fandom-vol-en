@@ -1,10 +1,10 @@
-"""Read TOF.BIN, the game's one data archive (docs/re/archive.md).
+"""Read and rebuild TOF.BIN, the game's one data archive (docs/re/archive.md).
 
     python -X utf8 tools/tofarc.py list              one line per top-level entry
     python -X utf8 tools/tofarc.py text [--all]      Shift-JIS text with kana, by entry path
     python -X utf8 tools/tofarc.py tims OUTDIR       every TIM image as a PNG, plus index.tsv (needs Pillow)
 
-Read-only. `walk()` yields (path, bytes) for every leaf.
+`walk()` yields (path, bytes) for every leaf. `repack()` accepts edits keyed by those paths.
 """
 import argparse
 import re
@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TOF = ROOT / "work/cless/tree/TOF.BIN"
 SECTOR = 0x800
+ID_PAKS = {"0005", "0007", "0009"}
 
 
 def top(data):
@@ -41,7 +42,7 @@ def idpak(blob):
     return [(str(i), blob[a:b]) for (i, a), (_, b) in zip(pairs, pairs[1:])]
 
 
-def offpak(blob):
+def _offset_members(blob):
     """u32 count, count u32 offsets, sometimes then an end-of-data word; padding up to the first file.
 
     The gap up to a 16-byte aligned first file may hold junk.
@@ -60,26 +61,94 @@ def offpak(blob):
         return None
     gap = blob[head:first]
     end = struct.unpack_from("<I", gap)[0] if len(gap) >= 4 else 0
-    if first != head + 15 & ~15 and any(gap) and not (offs[-1] <= end <= len(blob) and not any(gap[4:])):
+    has_end = offs[-1] <= end <= len(blob)
+    if first != (head + 15) & ~15 and any(gap) and not (has_end and not any(gap[4:])):
         return None
-    return [(str(i), blob[a:b]) for i, (a, b) in enumerate(zip(offs, offs[1:] + [len(blob)]))]
+    # Some paks have an end word before the padding. Entry 0032 has junk there.
+    stop = end if has_end else len(blob)
+    kids = [(str(i), blob[a:b]) for i, (a, b) in enumerate(zip(offs, offs[1:] + [stop]))]
+    return kids, head if has_end else None
+
+
+def offpak(blob):
+    members = _offset_members(blob)
+    return members[0] if members else None
 
 
 def children(blob):
-    return idpak(blob) or offpak(blob)
+    # Six three-file sound banks also pass the id heuristic.
+    return offpak(blob) or idpak(blob)
+
+
+def _members(path, blob):
+    """Child files and the location of the end word (if present), or None for a leaf."""
+    if path.count("/") >= 4 or path.startswith("0005/"):
+        return None  # A script header can look like a one-file offset pak.
+    if path in ID_PAKS:
+        kids = idpak(blob)
+        if kids is None:
+            raise ValueError(f"{path}: invalid id pak")
+        return kids, 8 + 8 * len(kids)
+    return _offset_members(blob)
 
 
 def walk(data):
-    def rec(path, blob, depth):
-        kids = children(blob) if depth < 4 else None
-        if kids is None:
+    def rec(path, blob):
+        members = _members(path, blob)
+        if members is None:
             yield path, blob
             return
+        kids, _ = members
         for name, sub in kids:
-            yield from rec(f"{path}/{name}", sub, depth + 1)
+            yield from rec(f"{path}/{name}", sub)
 
     for i, blob in enumerate(top(data)):
-        yield from rec(f"{i:04d}", blob, 0)
+        yield from rec(f"{i:04d}", blob)
+
+
+def repack(data, edits=None):
+    """Rebuild all tables from member sizes. Preserve gaps, closing IDs and trailing bytes.
+
+    Only same-size leaves for now: changing a load size needs an in-game buffer check.
+    """
+    pending = dict(edits or {})
+
+    def rec(path, blob):
+        members = _members(path, blob)
+        if members is None:
+            result = pending.pop(path, blob)
+            if len(result) != len(blob):
+                raise ValueError(f"{path}: expected {len(blob)} bytes, got {len(result)}")
+            return result
+
+        kids, end_word = members
+        ids = path in ID_PAKS
+        first = struct.unpack_from("<I", blob, 8 if ids else 4)[0]
+        out = bytearray(blob[:first])
+        struct.pack_into("<I", out, 0, len(kids) + int(ids))
+        for i, (name, sub) in enumerate(kids):
+            if ids:
+                struct.pack_into("<II", out, 4 + 8 * i, int(name), len(out))
+            else:
+                struct.pack_into("<I", out, 4 + 4 * i, len(out))
+            out.extend(rec(f"{path}/{name}", sub))
+
+        if end_word is not None:
+            original_end = struct.unpack_from("<I", blob, end_word)[0]
+            struct.pack_into("<I", out, end_word, len(out))
+            out.extend(blob[original_end:])
+        return out
+
+    entries = top(data)
+    hs, _, start = struct.unpack_from("<III", data)
+    out = bytearray(data[:(hs + start) * SECTOR])
+    struct.pack_into("<II", out, 0, hs, len(entries))
+    for i, blob in enumerate(entries):
+        struct.pack_into("<I", out, 8 + 4 * i, len(out) // SECTOR - hs)
+        out.extend(rec(f"{i:04d}", blob))
+    if pending:
+        raise ValueError(f"unknown TOF.BIN leaves: {sorted(pending)}")
+    return bytes(out)
 
 
 def is_tim(b):

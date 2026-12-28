@@ -13,7 +13,7 @@ Addresses are for the dumps in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | Disc files, how the two versions differ, boot sequence | verified |
-| [archive.md](archive.md) | `TOF.BIN` table and containers, what each entry holds | verified; repacking not yet tried |
+| [archive.md](archive.md) | `TOF.BIN` table and containers, what each entry holds | byte-identical repack verified on both discs |
 | [text.md](text.md) | Encoding, script format, renderer, font, pointers, free space | verified; free space is candidates |
 | [graphics.md](graphics.md) | Text drawn as graphics | static sweep done; marker tour in phase 5 |
 | [debug.md](debug.md) | Tasks, menu modes, script VM, user data; the warp and string viewer | verified |

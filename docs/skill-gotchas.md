@@ -10,3 +10,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` (scene_states.py): scene names become file names, so long press sequences need short aliases in warp.lua.
 - `emulator-qa.md` (scene_states.py): a "latest non-black frame" picker must also reject flat white transition frames.
 - `emulator-qa.md` (scene_states.py): 360 PS1 states take 7.6 GB; check free disk before a full regen.
+- `pipeline.md` (Identity build): two container formats can both roundtrip the same bytes. Six three-file sound banks passed the ID-table check too. Check signatures at member offsets and stop recursion at known script headers.

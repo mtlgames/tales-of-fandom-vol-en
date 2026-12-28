@@ -103,7 +103,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスたちのことを例え話にする[n]",
-  "en": "Ask without naming Cress[n]",
+  "en": "Pose a what-if about Cress[n]",
   "max": 31,
   "box": "choice",
   "status": "done"

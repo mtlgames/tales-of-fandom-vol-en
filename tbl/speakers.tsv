@@ -1,0 +1,6 @@
+# Speakers the extractor guesses wrong (docs/synopsis.md, "Speaker labels to correct"): id<TAB>speaker, read by
+# tools/batches.py chapters. The label is not in the game. A line added here makes its chapter's story review stale.
+44011:7	マリアン
+47010:15	スタン
+49010:1	レイス
+50010:20	レイス

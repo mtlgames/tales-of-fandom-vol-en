@@ -23,3 +23,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `graphics.md` (When the text is a texture): rules text can be assembled from word sprites with the word order in code. Find the sprite drawer, then its callers: a jump table by sentence type gives every form without playing to it.
 - `translation.md` (Review): reviewers don't know the width limits, so many UI suggestions can't fit. Give each menu row its limit in the pairs file.
 - `translation.md` (Batches): subagents share the scratchpad; one agent's `dis.py` there shadowed the standard library module for every other script run from that folder.
+- `translation.md` (Story pass): a verdict's time only shows it is newer than the text, not that its report read that text. Reports written before the last fixes were turned into `ok` verdicts afterwards. Stamp each report with the SHA-1 of the chapter it was given and refuse a mismatch.
+- `graphics.md` (Edit and re-import): `rectcover.py` fails on frames and leader lines around handwritten notes. Sort the marks by where the stroke ends (in the margin, past it, or touching nothing), fix the small ones and keep a reviewed list of the rest.
+- `graphics.md` (Edit and re-import): a text offset applied after fitting pushes the last letter out of its rect. Take the offset from the room before fitting, and fail on opaque pixels cut at the edge.

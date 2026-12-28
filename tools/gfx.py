@@ -3,7 +3,9 @@
     python -X utf8 tools/gfx.py render [GROUP ..] [--out gfx/out]   draw the groups (gfx/<group>.tsv), before/after sheets
                                                                    as gfx/out/<group>_NN.png
     python -X utf8 tools/gfx.py check                              every image of gfx/survey.tsv is redrawn or ruled out,
-                                                                   text fits, no pixel changes outside the rects
+                                                                   text fits and is not cut at an edge, and no original
+                                                                   stroke is left beside a cleared rect unless
+                                                                   gfx/leftovers.txt lists it as part of the picture
 
 The build calls edits(leaves) and gets {leaf: new TIM bytes}. Images keep their size, palette and VRAM position. The
 finished pictures hold original artwork, so gfx/out/ is not committed: gfx/*.tsv plus the dump regenerate them.
@@ -67,6 +69,7 @@ class Tim:
         # colour word 0 is transparent on this GPU
         self.holes = {i for i, v in enumerate(self.colours) if v == 0}
         self.clear = min(self.holes, default=None)
+        self.cleared = []  # (rect, spans) of every region apply() cleared
 
     def image(self, back=(90, 0, 90)):
         im = Image.new("RGB", (self.w, self.h))
@@ -227,6 +230,7 @@ def apply(tim, rect, style, text, opts):
     else:
         cells = [(x, y) for y in range(y0, y0 + h) for x in range(x0, x0 + w)]
     if mode != "none":
+        tim.cleared.append((rect, spans(cells)))
         if mode == "paper":
             paper(tim, cells)
         elif mode == "left":
@@ -245,11 +249,19 @@ def apply(tim, rect, style, text, opts):
     if not text:
         return
     canvas = int(opts.get("wide", w))
-    pic = draw(text, style, opts, (canvas, h))
-    px = x0 - int(opts.get("from", 0)) + int(opts.get("dx", 0))
-    px += {"l": 0, "c": (canvas - pic.width) // 2, "r": canvas - pic.width}[opts.get("align", "c")]
-    py = y0 + {"t": 0, "m": (h - pic.height) // 2, "b": h - pic.height}[opts.get("valign", "m")] + int(opts.get("dy", 0))
-    allowed = set(cells)
+    dx, dy, align, valign = int(opts.get("dx", 0)), int(opts.get("dy", 0)), opts.get("align", "c"), opts.get("valign", "m")
+    # an offset takes its pixels from the room: moved text must still end inside the rect
+    room = canvas - (2 * abs(dx) if align == "c" else abs(dx)), h - (2 * abs(dy) if valign == "m" else abs(dy))
+    if turn:  # turning blurs a letter over the edge of its rect
+        room = room[0] - 2, room[1] - 2
+    pic = draw(text, style, opts, room)
+    px = x0 - int(opts.get("from", 0)) + dx
+    px += {"l": 0, "c": (canvas - pic.width) // 2, "r": canvas - pic.width}[align]
+    py = y0 + {"t": 0, "m": (h - pic.height) // 2, "b": h - pic.height}[valign] + dy
+    if turn:
+        px, py = px + {"l": 1, "c": 0, "r": -1}[align], py + {"t": 1, "m": 0, "b": -1}[valign]
+    allowed, cut = set(cells), 0
+    split = range(x0 - int(opts.get("from", 0)), x0 - int(opts.get("from", 0)) + canvas) if "wide" in opts else ()
     if turn:
         flat = Image.new("RGBA", (w, h))
         flat.paste(pic, (px - x0, py - y0))
@@ -257,7 +269,10 @@ def apply(tim, rect, style, text, opts):
         px, py = round(cx - pic.width / 2), round(cy - pic.height / 2)
     for n, (r, g, b, a) in enumerate(pic.get_flattened_data()):
         x, y = px + n % pic.width, py + n // pic.width
-        if (x, y) not in allowed or a < 20:
+        if (x, y) not in allowed:
+            cut += a >= 128 and not (x in split and y0 <= y < y0 + h)  # the rest of a split text is in the next image
+            continue
+        if a < 20:
             continue
         at = y * tim.w + x
         under = tim.index[at]
@@ -267,14 +282,71 @@ def apply(tim, rect, style, text, opts):
         else:
             c = tim.rgb[under]
             tim.index[at] = tim.nearest(tuple((p * a + q * (255 - a)) // 255 for p, q in zip((r, g, b), c)))
+    if cut:
+        raise ValueError(f"{text!r} loses {cut} pixels at the edge of {rect}")
+
+
+def spans(cells):
+    """{y: (first x, last x)} of a rect, turned or not."""
+    out = {}
+    for x, y in cells:
+        a, b = out.get(y, (x, x))
+        out[y] = min(a, x), max(b, x)
+    return out
+
+
+def leftovers(old, new, pad=5, diff=48):
+    """[(rect, kind, pixels)]: original ink left standing beside each cleared region of a redrawn image. The method is the
+    skill's rectcover.py, for turned regions too: per row the background is the commonest colour of the margin beside the region.
+      spill  a stroke runs from inside the region past its edge and ends in the margin: the Japanese was not all cleared
+      art    the same, but it runs on past the margin: a leader line, a frame, the drawing
+      stray  ink wholly inside the margin that touches nothing: a dakuten or a dot of the text, or the drawing's"""
+    def colour(i):
+        return (-999,) * 3 if i in old.holes else old.rgb[i]
+
+    out, gone = [], {(x, y) for _, rows_ in new.cleared for y, (a, b) in rows_.items() for x in range(a, b + 1)}
+    for rect, region in new.cleared:
+        window, ink = {}, set()
+        for y in range(max(min(region) - pad, 0), min(max(region) + pad + 1, old.h)):
+            near = [region[j] for j in range(y - pad, y + pad + 1) if j in region]
+            window[y] = max(min(a for a, _ in near) - pad, 0), min(max(b for _, b in near) + pad, old.w - 1)
+        for y, (a, b) in window.items():
+            line = [colour(i) for i in old.index[y * old.w + a:y * old.w + b + 1]]
+            # above and below the region: its first or last row's margin, not the text of the line next to it
+            at = min(max(y, min(region)), max(region))
+            p, q = region[at]
+            margin = [colour(old.index[at * old.w + x]) for x in range(a, b + 1) if not p <= x <= q] or line
+            back = max(set(margin), key=margin.count)
+            ink.update((a + n, y) for n, c in enumerate(line) if max(abs(u - v) for u, v in zip(c, back)) > diff)
+        while ink:
+            todo = [ink.pop()]
+            blob = set(todo)
+            while todo:
+                x, y = todo.pop()
+                near = {(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)} & ink
+                ink -= near
+                blob |= near
+                todo += near
+            left = blob - gone
+            if not left:
+                continue
+            inside = any(y in region and region[y][0] <= x <= region[y][1] for x, y in blob)
+            # the edge of the image is no border: text can't run on past it
+            runs = any((x == window[y][0] > 0 or x == window[y][1] < old.w - 1) or y == min(window) > 0
+                       or y == max(window) < old.h - 1 for x, y in left)
+            if inside or not runs:
+                out.append((rect, "art" if inside and runs else "spill" if inside else "stray", left))
+    return out
 
 
 def paper(tim, cells):
-    """Replace ink by the commonest light colour of the rect: sketches sit on plain paper."""
+    """Replace ink by the commonest light colour in and around the rect: sketches sit on plain paper, and a small rect
+    can hold more blurred ink than paper."""
     seen = {}
-    for x, y in cells:
-        i = tim.index[y * tim.w + x]
-        seen[i] = seen.get(i, 0) + 1
+    xs, ys = [x for x, _ in cells], [y for _, y in cells]
+    for y in range(max(min(ys) - 8, 0), min(max(ys) + 9, tim.h)):
+        for i in tim.index[y * tim.w + max(min(xs) - 8, 0):y * tim.w + min(max(xs) + 9, tim.w)]:
+            seen[i] = seen.get(i, 0) + 1
     fill = max(seen, key=lambda i: seen[i] * (sum(tim.rgb[i]) > 330))
     for x, y in cells:
         tim.index[y * tim.w + x] = fill
@@ -389,15 +461,54 @@ def sheet(done, group, out):
 
 def check_group(group):
     done, bad = render(group, all_leaves())
-    return group, bad, {leaf: old.index != new.index for leaf, (old, new) in done.items()}
+    left = {}
+    for leaf, (old, new) in done.items():
+        for rect, kind, pixels in leftovers(old, new):
+            left.setdefault((leaf, rect), []).append((kind, len(pixels), min(pixels)))
+    return group, bad, {leaf: old.index != new.index for leaf, (old, new) in done.items()}, left
+
+
+def splits(leaves):
+    """Problems of texts drawn across several images (wide=): together the images must show the whole width."""
+    parts, bad = {}, []
+    for group in groups():
+        for n, leaf, rect, style, text, opts in rows(group):
+            o = options(opts)
+            if "wide" in o and leaf in leaves:
+                w = Tim(leaves[leaf]).w if rect == "all" else int(rect.split(",")[2])
+                parts.setdefault((group, style, text, int(o["wide"])), []).append((int(o.get("from", 0)), w))
+    for (group, _, text, wide), spans_ in parts.items():
+        end = 0
+        for start, w in sorted(spans_):
+            end = max(end, start + w) if start <= end else end
+        if end < wide:
+            bad.append(f"{group}.tsv: {text!r}: its images show {end} of {wide} pixels")
+    return bad
+
+
+def reviewed_leftovers():
+    """{(leaf, rect): pixels} of gfx/leftovers.txt: marks beside a cleared region that belong to the picture."""
+    out = {}
+    for line in (GFX / "leftovers.txt").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            leaf, rect, pixels, what = line.split("\t")
+            assert what, line
+            out[leaf, rect] = int(pixels)
+    return out
 
 
 def check():
-    leaves, bad = all_leaves(), []
+    leaves = all_leaves()
+    bad, known, met = splits(leaves), reviewed_leftovers(), set()
     drawn = {}
     with ProcessPoolExecutor(4) as pool:
-        for group, problems, done in pool.map(check_group, groups()):
+        for group, problems, done, left in pool.map(check_group, groups()):
             bad += problems
+            for (leaf, rect), marks in left.items():
+                met.add((leaf, rect))
+                if (total := sum(n for _, n, _ in marks)) > known.get((leaf, rect), 0):
+                    bad.append(f"{group}.tsv: {leaf} {rect}: {total} original pixels left beside it, "
+                               f"{known.get((leaf, rect), 0)} reviewed (gfx/leftovers.txt): {marks[:4]}")
             for leaf, changed in done.items():
                 if leaf in drawn:
                     bad.append(f"{leaf}: in {drawn[leaf]} and {group}")
@@ -420,7 +531,8 @@ def check():
             else:
                 bad.append(f"survey.tsv: {pattern}: state {state!r} needs a note")
     bad += [f"{p}: not surveyed" for p in leaves if leaves[p] not in english and p not in ruled]
-    print(f"{len(drawn)} images redrawn, {len(leaves)} in the game, {len(bad)} problems")
+    bad += [f"leftovers.txt: {leaf} {rect}: nothing is left there, drop the line" for leaf, rect in sorted(set(known) - met)]
+    print(f"{len(drawn)} images redrawn,{len(leaves)} in the game, {len(bad)} problems")
     print("\n".join(bad[:60]))
     return 1 if bad else 0
 

@@ -37,6 +37,9 @@ to `gfx/out/`, `check` fails on any image that is neither redrawn nor ruled out.
 and gets new bytes for each image, same size, palette and VRAM position. Byte-identical copies (0049/0, 1366/2, 1366/3) come
 with it. A key like `0021#3478` means: write at that hex offset inside leaf 0021.
 
+- **The check also fails on** text cut at the edge of its rect (split texts, `wide=`, must be complete across their images) and on
+  original strokes left within 5 px of a cleared rect. `gfx/leftovers.txt` lists the marks that belong to the picture (frames,
+  leader lines, button icons, TM), each compared with the original. After a rect changes, look at the marks before updating it.
 - **0021 and 0023 are packs** the walker does not split (name entry, drama editor). `gfx.PACKS` lists the images with text.
 - **0024** holds 27 more images, 80x52 background thumbnails, no text.
 - TIMs in 0017/6, 0051/0/0/6, 0051/0/1/6/0, 0052/1/0/6 and 0054/1/4/6 are leftovers of an older build in padding: not drawn.

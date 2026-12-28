@@ -1,16 +1,25 @@
 # Gallery art 1481-1539: handwritten production notes, redrawn over the paper colour (pilot: gallery0).
 # UNSURE 1495: the word in brackets (two faint strokes) is illegible; read as "for now the sword is only a stand-in".
+# 1495: ends of the Japanese strokes outside the text rects
+1495	220,422,1,2	note		clear=#f8f8f8
 1495	208,409,13,13	note		clear=paper
 1495	208,418,12,22	note		clear=paper
 1495	176,438,48,10	note		clear=paper
 1495	178,451,66,5	note		clear=paper
 1495	162,408,52,34	note	For now,|the sword	clear=paper align=l size=13
 1495	180,453,100,15	note	is only a stand-in.	clear=paper align=l size=13
+# 1498: ends of the Japanese strokes outside the text rects
+1498	316,79,1,1	note		clear=#f8f8f8
 1498	276,80,76,19	note	Under the cape	clear=paper size=13
 # UNSURE 1498: the two words of the vertical note before the bracket are illegible; "cape" is taken from the arrow and drawing.
 1498	417,94,138,18	note	Cape (drawing = prototype)	clear=paper turn=-90 size=13
 # 1499: the small name under the speech bubble is the artist's signature and stays.
 # UNSURE 1499: speech bubble, second line is faint ("something like this, maybe?"; "rounder").
+# 1499: ends of the Japanese strokes outside the text rects
+1499	248,33,1,1	note		clear=#f8f8f8
+1499	261,50,1,2	note		clear=#f8f8f8
+1499	242,84,2,1	note		clear=#f8f8f8
+1499	178,120,2,1	note		clear=#f8f8f8
 1499	181,36,80,48	note	Side by side,|they'd look like|this? He could|be rounder, I think.	clear=paper size=12 min=0.75
 1499	163,116,9,8	note		clear=paper
 1499	156,103,32,14	note	Stahn	clear=paper size=11
@@ -20,6 +29,10 @@
 1499	352,263,50,23	note	A tattoo,|or similar	clear=paper align=l size=12
 1499	350,343,55,34	note	Wearing|goggles (or|the like)	clear=paper align=l size=11
 1499	372,409,132,31	note	Those are my ideas.|What would you like?	clear=paper size=13
+# 1500: ends of the Japanese strokes outside the text rects
+1500	438,134,3,2	note		clear=#f8f8f8
+1500	326,199,4,3	note		clear=#f8f8f8
+1500	592,336,4,2	note		clear=#f8f8f8
 1500	412,40,190,27	note	Belserius - rough sketch	clear=paper size=18
 1500	350,105,102,29	note	There's a gap|(a hole) here	clear=paper size=13
 # The second left note is cleared in two rects so that its leader line stays.

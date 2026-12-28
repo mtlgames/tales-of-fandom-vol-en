@@ -1,4 +1,6 @@
 # Gallery 4: handwritten notes on entries 1457-1480, redrawn over the paper colour (approach of gallery0).
+# 1457: ends of the Japanese strokes outside the text rects
+1457	105,62,5,1	note		clear=#f8f8f8
 1457	101,63,36,29	note		clear=paper
 1457	101,90,52,12	note		clear=paper
 1457	121,100,28,7	note		clear=paper
@@ -9,8 +11,13 @@
 1457	186,148,4,12	note		clear=paper
 1457	103,178,74,20	note		clear=paper
 1457	103,117,86,78	note	Or rather, this is|her wearing a|jacket-like thing.|Is plan 1 lacking?|I did think it looked|flimsy (she does|fight), though.	clear=none align=l size=12
+# 1459: ends of the Japanese strokes outside the text rects
+1459	381,97,2,2	note		clear=#f8f8f8
+1459	365,150,4,3	note		clear=#f8f8f8
 1459	338,106,68,16	note	He's skinny!	clear=paper turn=-90 size=13
 # UNSURE 1460: box 1 'the original/pattern is a bright colour' and the line under it are barely legible
+# 1460: ends of the Japanese strokes outside the text rects
+1460	358,425,1,1	note		clear=#f8f8f8
 1460	249,57,58,29	note	Light brown;|fairly loud|originally	clear=paper size=11
 1460	256,90,55,20	note	It has some|sort of pattern.	clear=paper size=11
 1460	410,73,56,27	note	Slipped on|loosely on top.	clear=paper align=l size=12
@@ -27,7 +34,7 @@
 1460	413,406,8,9	note		clear=paper
 1460	387,431,19,11	note	White	clear=paper size=11 min=0.6
 1461	82,43,48,13	note	Hood goes up	clear=paper size=12
-1461	263,50,113,19	note	Keele: Coat, Rough 2	clear=paper size=14
+1461	263,48,113,22	note	Keele: Coat, Rough 2	clear=paper size=14
 1461	107,160,18,1	note		clear=#f8f8f8
 1461	128,160,10,1	note		clear=#f8f8f8
 1461	107,161,18,1	note		clear=#f8f8f8
@@ -57,6 +64,10 @@
 1461	107,161,31,12	note	Gloves	clear=none size=12
 # UNSURE 1461: vertical note: first word unclear, read as the back flapping
 1461	310,299,96,15	note	It flaps around.	clear=paper turn=-90 size=12
+# 1462: ends of the Japanese strokes outside the text rects
+1462	309,177,1,2	note		clear=#f8f8f8
+1462	202,179,2,1	note		clear=#f8f8f8
+1462	231,190,2,2	note		clear=#f8f8f8
 1462	278,78,60,17	note	Keele's Staff	clear=paper size=15
 1462	138,68,64,33	note	Ore or such,|not really cut,|just polished	clear=paper size=11
 # UNSURE 1462: 'manmaru...' note above the pattern label is unclear
@@ -79,6 +90,10 @@
 1463	383,46,50,20	note	Meredy	clear=paper size=16
 1463	386,76,40,24	note	Back	clear=paper size=16
 1463	342,270,110,38	note	The hem peeks|out a little.	clear=paper align=l size=14
+# 1464: ends of the Japanese strokes outside the text rects
+1464	370,70,2,2	note		clear=#f8f8f8
+1464	583,175,2,2	note		clear=#f8f8f8
+1464	388,434,5,3	note		clear=#f8f8f8
 1464	30,85,96,34	note	The collar can go|up like a hood too.	clear=paper align=l size=13
 1464	362,46,64,24	note	Meredy	clear=paper size=18
 1464	468,46,78,22	note	Coat Rough	clear=paper size=17
@@ -95,9 +110,17 @@
 1464	553,354,12,6	note		clear=paper
 1464	517,360,34,16	note	White here	clear=paper size=11
 1464	517,379,38,12	note	Dark pink	clear=paper size=11
+# 1465: ends of the Japanese strokes outside the text rects
+1465	392,71,3,1	note		clear=#f8f8f8
+1465	398,71,4,2	note		clear=#f8f8f8
+1465	533,283,1,2	note		clear=#f8f8f8
 1465	369,47,49,23	note	Chat	clear=paper size=18
 # UNSURE 1465: scattered note pointing at the shoulder bag; read as 'some kind of bag?'
 1465	534,246,34,42	note	Some|kind of|bag?	clear=paper align=l size=12
+# 1466: ends of the Japanese strokes outside the text rects
+1466	498,234,1,2	note		clear=#f8f8f8
+1466	264,248,2,2	note		clear=#f8f8f8
+1466	502,327,4,2	note		clear=#f8f8f8
 1466	472,34,62,28	note	Chat	clear=paper size=23
 1466	200,264,114,14	note	Her back isn't bare either.	clear=paper turn=-90 size=12
 1466	326,158,13,56	note		clear=paper
@@ -109,6 +132,12 @@
 1466	279,295,80,40	note	Gaps in this|lacing show|bare skin.	clear=none turn=-90 size=12
 1466	496,238,50,16	note	Gloves (?)	clear=paper turn=-17 size=13
 1466	484,310,34,15	note	Boots	clear=paper turn=-20 size=13
+# 1468: ends of the Japanese strokes outside the text rects
+1468	438,29,5,1	note		clear=#f8f8f8
+1468	485,32,1,5	note		clear=#f8f8f8
+1468	540,42,3,2	note		clear=#f8f8f8
+1468	380,139,2,1	note		clear=#f8f8f8
+1468	347,363,4,2	note		clear=#f8f8f8
 1468	436,30,49,12	note		clear=paper
 1468	436,42,42,5	note		clear=paper
 1468	436,31,46,15	note	Max	clear=none turn=-5 size=15

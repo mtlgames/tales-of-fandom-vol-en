@@ -1,4 +1,14 @@
 # Gallery art, entries 1385-1424 (not 1387): handwritten production notes redrawn over the paper colour.
+# 1385: ends of the Japanese strokes outside the text rects
+1385	380,60,1,1	note		clear=#f8f8f8
+1385	411,81,1,2	note		clear=#f8f8f8
+1385	489,87,1,1	note		clear=#f8f8f8
+1385	518,185,40,3	note		clear=#f8f8f8
+1385	530,218,5,4	note		clear=#f8f8f8
+1385	545,235,60,5	note		clear=#f8f8f8
+1385	245,246,2,1	note		clear=#f8f8f8
+1385	52,251,1,1	note		clear=#f8f8f8
+1385	64,421,2,1	note		clear=#f8f8f8
 1385	38,54,40,18	note	Rural	clear=paper align=l size=17
 1385	64,121,20,16	note	Side	clear=paper size=12
 1385	71,205,30,16	note	From top	clear=paper size=11
@@ -24,6 +34,21 @@
 1385	584,276,20,15	note	Side	clear=paper size=11
 1385	342,374,20,12	note	Top	clear=paper size=11 min=0.6
 
+# 1386: ends of the Japanese strokes outside the text rects
+1386	340,63,1,2	note		clear=#f8f8f8
+1386	273,64,4,2	note		clear=#f8f8f8
+1386	328,64,2,1	note		clear=#f8f8f8
+1386	331,64,3,1	note		clear=#f8f8f8
+1386	273,67,1,2	note		clear=#f8f8f8
+1386	273,73,1,2	note		clear=#f8f8f8
+1386	213,131,1,2	note		clear=#f8f8f8
+1386	358,330,1,2	note		clear=#f8f8f8
+1386	358,356,1,2	note		clear=#f8f8f8
+1386	271,377,2,1	note		clear=#f8f8f8
+1386	277,377,2,1	note		clear=#f8f8f8
+1386	297,377,2,1	note		clear=#f8f8f8
+1386	309,377,1,1	note		clear=#f8f8f8
+1386	347,377,2,1	note		clear=#f8f8f8
 1386	27,70,53,30	note	Tin-like|plates	clear=paper size=13
 1386	272,46,90,15	note	Landmark building	clear=paper size=12
 1386	274,65,76,31	note	Rasheans|Old Well	clear=paper size=15
@@ -38,12 +63,21 @@
 1386	567,137,32,18	note	Wood	clear=paper size=14
 1386	576,352,32,28	note	Ivy	clear=paper size=14
 
+# 1388: ends of the Japanese strokes outside the text rects
+1388	279,139,6,3	note		clear=#f8f8f8
+1388	320,148,2,3	note		clear=#f8f8f8
 1388	49,48,92,20	note	Morle Village	clear=paper turn=25 size=15
 1388	17,74,200,56	note	A different kind of great tree|is growing on this one as|a parasite.	clear=paper turn=31 size=14
 1388	68,146,24,17	note		clear=paper
 1388	274,126,52,17	note	Color differs	clear=paper turn=-13 size=12
 1388	345,400,32,17	note	River	clear=paper size=13
 
+# 1389: ends of the Japanese strokes outside the text rects
+1389	152,95,1,1	note		clear=#f8f8f8
+1389	433,194,2,1	note		clear=#f8f8f8
+1389	511,223,1,1	note		clear=#f8f8f8
+1389	436,237,1,2	note		clear=#f8f8f8
+1389	436,274,1,2	note		clear=#f8f8f8
 1389	48,71,106,36	note	Bistro|Chambard	clear=paper turn=14 size=16
 1389	46,74,32,10	note		clear=paper turn=14
 1389	40,134,28,14	note		clear=paper
@@ -62,6 +96,8 @@
 1390	44,333,124,19	note	Craymel Express	clear=paper align=l size=15
 1390	44,353,124,18	note	Made in Celestia	clear=paper align=l size=15
 
+# 1391: ends of the Japanese strokes outside the text rects
+1391	272,45,1,3	note		clear=#f8f8f8
 1391	272,28,80,22	note	Balir's House	clear=paper turn=3 size=17
 1391	328,47,16,6	note		clear=paper
 1391	250,72,184,100	note	I used Balir Castle|as the motif.|The top part is decoration.	clear=paper turn=11 align=l size=16
@@ -74,11 +110,15 @@
 1392	511,35,84,19	note	Balir Castle	clear=paper size=17
 1392	546,54,53,16	note	Design	clear=paper align=r size=14
 
+# 1411: ends of the Japanese strokes outside the text rects
+1411	505,138,1,1	note		clear=#f8f8f8
 1411	48,45,150,19	note	Inside the Van Eltia (1)	clear=paper size=14
 1411	40,64,148,31	note	Helm room: Craymel|Cannon, gunner's seat	clear=paper size=13
 1411	452,122,40,17	note	Gauges	clear=paper align=l size=13
 1411	489,139,27,17	note	Sight	clear=paper align=l size=13
 
+# 1412: ends of the Japanese strokes outside the text rects
+1412	77,96,1,1	note		clear=#f8f8f8
 1412	52,53,172,23	note	Inside the Van Eltia (2)	clear=paper align=l size=15
 1412	52,76,172,20	note	Helm room: radar system	clear=paper align=l size=14
 1412	365,106,54,17	note	Glowing	clear=paper align=l size=13
@@ -100,6 +140,9 @@
 1413	534,62,56,18	note	Meter	clear=paper align=l size=13
 1413	289,283,106,19	note	The grips are wood.	clear=paper align=l size=14
 
+# 1414: ends of the Japanese strokes outside the text rects
+1414	216,56,2,1	note		clear=#f8f8f8
+1414	432,374,1,2	note		clear=#f8f8f8
 1414	152,37,140,19	note	Inside the Van Eltia (4)	clear=paper size=14
 1414	150,57,162,20	note	Helm room: Craymel Cage sockets	clear=paper size=13
 1414	361,55,51,17	note	Glowing	clear=paper size=13
@@ -113,6 +156,11 @@
 1415	142,281,80,19	note	Craymel Cage	clear=paper align=l size=14
 1415	112,332,74,24	note	Submarine	clear=paper size=16 valign=t
 
+# 1416: ends of the Japanese strokes outside the text rects
+1416	417,368,2,1	note		clear=#f8f8f8
+1416	422,368,2,1	note		clear=#f8f8f8
+1416	190,389,3,3	note		clear=#f8f8f8
+1416	126,416,2,4	note		clear=#f8f8f8
 1416	25,308,80,18	note	· Meter layout	clear=paper align=l size=13
 1416	115,420,50,18	note	Dial face	clear=paper size=13
 1416	168,409,52,33	note	Cover|(rotates)	clear=paper size=12

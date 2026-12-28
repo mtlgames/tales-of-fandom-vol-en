@@ -48,7 +48,7 @@
 0011/0/41	all	sel_violet	Play Time Select
 0011/0/42	all	over	Game|Over
 0011/0/43	all	timeup	Time|Up!
-0011/0/45	all	glow_n	pts
+0011/0/45	all	glow_n	Points	size=12 min=0.5
 0011/0/46	0,0,27,12	panel_white	Score	base=1
 0011/0/46	27,0,28,12	panel_white	Chain	base=1
 0011/0/46	55,0,28,12	panel_white	Drain	base=1
@@ -62,8 +62,8 @@
 0011/0/48	24,12,12,13	panel_brown	:	align=l
 0011/0/48	72,12,12,13	panel_brown	No	base=1
 0011/0/49	all	glow	Quit
-0011/0/50	all	glow_n	Max Drain
-0011/0/51	all	glow_n	Max Chain
+0011/0/50	all	glow_n	Best Drain
+0011/0/51	all	glow_n	Best Chain
 0011/0/53	all	glow	Bonus
 0011/0/55	9,0,118,23	mode_blue	1-Minute Mode	clear=left valign=t dy=1
 0011/0/56	9,0,118,23	mode_violet	3-Minute Mode	clear=left valign=t dy=1

@@ -5,6 +5,8 @@
 1372	390,91,72,32	note	Woven|wool yarn	clear=paper size=13
 1372	415,157,54,28	note	Beads and|glass tubes	clear=paper size=12
 # UNSURE 1373: the small note by the arrow is barely legible, read as "push"
+# 1373: ends of the Japanese strokes outside the text rects
+1373	428,254,1,6	note		clear=#f8f8f8
 1373	208,273,32,13	note	Push	clear=paper size=12
 # UNSURE 1373: the note by the second tip sketch is barely legible; meaning taken from context
 1373	214,325,56,36	note	The inside|comes out|with it	clear=paper size=11

@@ -6,15 +6,18 @@ Both discs are one MODE2/2352 track, unpacked with `dumpsxiso` into `work/{cless
 |---|---|---|
 | `SYSTEM.CNF` | 68 | `BOOT = cdrom:\SLPS_033.75;1` (Cless) or `.76` (Mint); `STACK = 801FFF00`. **verified** |
 | `SLPS_033.75` / `SLPS_033.76` | 1,026,048 | EXE. Byte-identical on both discs. **verified** (`tests/test_repo.py`) |
-| `FILE.DAT` | 27,648,000 | Identical on both discs. Contents unknown yet. |
-| `TOF.BIN` | 130,697,216 | Identical on both discs. Contents unknown yet. |
-| `TALESBGM.BIN` | 8,278,784 | Identical on both discs. **guess** (name): music. |
-| `TALESXA.BIN` | 501,324,288 | Identical on both discs. **guess** (name, size): XA voice audio. |
+| `FILE.DAT` | 27,648,000 | All zeros (13,500 sectors). **verified** |
+| `TOF.BIN` | 130,697,216 | The data archive, see archive.md. **verified** |
+| `TALESBGM.BIN` | 8,278,784 | XA audio. **guess** (name): music. |
+| `TALESXA.BIN` | 501,324,288 | XA audio, voices. |
 
-- `diff -rq` of the two trees lists only `SYSTEM.CNF` and the EXE's name, so one script serves both builds. **verified**
-- How the game tells which version it is running is open: the code is the same, so it must look at something on the
-  disc (the EXE's file name or `SYSTEM.CNF`). Find it in phase 1; what the version changes decides how much QA the
-  Mint build needs.
+- The raw disc has no STR video sectors: no movies to subtitle. XA audio is in 30 (file, channel, coding) streams.
+  **verified** (sector subheader scan)
+- The raw discs differ in three sectors only: the volume creation date (16), the EXE's directory record (22) and
+  `SYSTEM.CNF` (23). **verified**
+- The game does not tell the versions apart: the EXE and data are identical and neither names `SYSTEM.CNF` or
+  `SLPS_033.76`; memory card files are `BISLPS-03375...` on both. The versions differ only as products. **verified**
+  (string search; the dates and file name are all that differ). So one script, one QA pass, and a smoke test for Mint.
 
 ## Boot (original, no memory card save)
 

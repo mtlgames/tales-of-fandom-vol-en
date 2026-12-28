@@ -14,3 +14,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints; commit and push to main after each phase. No GitHub release, no visibility change; the run ends at a built and verified release zip. |
 | D7 | 2026-12-29 | Review agent for independent reviews | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (harness setting). |
 | D8 | 2026-12-29 | Existing saves or savestates | - | None provided; the debug tool is built as usual. |
+| D9 | 2026-12-29 | Subtitles (字幕表示) are off by default | keep the game's default, default on | Agent's default, the owner was not asked: the English build turns them on, else a player hears Japanese voices with no text. The option stays. |

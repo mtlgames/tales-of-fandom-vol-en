@@ -16,4 +16,5 @@ Addresses are for the dumps in `rom.sha1` unless a note says otherwise.
 | [archive.md](archive.md) | `TOF.BIN` table and containers, what each entry holds | verified; repacking not yet tried |
 | [text.md](text.md) | Encoding, script format, renderer, font, pointers, free space | verified; free space is candidates |
 | [graphics.md](graphics.md) | Text drawn as graphics | static sweep done; marker tour in phase 5 |
+| [debug.md](debug.md) | Tasks, menu modes, script VM, user data; the warp and string viewer | verified |
 | [prior-work.md](prior-work.md) | The earlier public-domain English project | read, partly verified |

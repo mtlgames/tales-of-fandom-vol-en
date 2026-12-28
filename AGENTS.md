@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/tof1_cless_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; same for mint)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
+- Debug:    any scene from a cold boot: `tools/skill.py emu.py DISC --script tools/debug/warp.lua --var "SCENE='s10920'"`; any string: `python -X utf8 tools/debug/viewer.py 10010:5`; all scene states: the phase-2 check in `docs/status.json` (`docs/re/debug.md`)
 
 ## Paths
 - Original discs: `rom/Tales of Fandom Vol. 1 - {Cless,Mint} Version (Japan).{bin,cue}` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked trees: `work/{cless,mint}/tree` (dumpsxiso).

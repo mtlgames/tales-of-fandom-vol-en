@@ -6,3 +6,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - `setup.md` (PCSX-Redux launch): `pcsx-redux.exe` is a launcher; the window and the emulation belong to its child `pcsx-redux.main`. Killing only the launcher's PID leaves the child running: use `taskkill /T` on the launcher's PID, and look windows up by the child's PID.
 - `emulator-qa.md` (play.py): this game's menus ignore a default 6-frame press; hold it (`down*10`, `circle*10`).
 - `emulator-qa.md` (play.py): the call that creates a session ignores the presses on its command line; press on the next call.
+- `emulator-qa.md` (Debug tool): a warp from a cold boot can run before the game sets its option bytes, so "set the subtitle bit only if options are non-zero" left every box hidden; write the defaults.
+- `emulator-qa.md` (scene_states.py): scene names become file names, so long press sequences need short aliases in warp.lua.
+- `emulator-qa.md` (scene_states.py): a "latest non-black frame" picker must also reject flat white transition frames.
+- `emulator-qa.md` (scene_states.py): 360 PS1 states take 7.6 GB; check free disk before a full regen.

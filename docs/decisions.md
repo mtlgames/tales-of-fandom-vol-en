@@ -15,3 +15,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-29 | Review agent for independent reviews | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (harness setting). |
 | D8 | 2026-12-29 | Existing saves or savestates | - | None provided; the debug tool is built as usual. |
 | D9 | 2026-12-29 | Subtitles (字幕表示) are off by default | keep the game's default, default on | Agent's default, the owner was not asked: the English build turns them on, else a player hears Japanese voices with no text. The option stays. |
+| D10 | 2026-12-29 | Save editor in the debug tool | build now, build when needed | Agent's default, the owner was not asked: not built in phase 2. Every screen is reached by RAM writes from a cold boot, including the one save-gated screen found (gallery); revisit for phase-8 stress saves. |

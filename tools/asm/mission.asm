@@ -7,7 +7,7 @@
 ; s7 y, s0 line height, fp digit width, sp+0x28 lab data, sp+0x2C digit record, sp+0x30 em, sp+0x38 icon width,
 ; sp+0x6C x, sp+0x78 brightness. Here s1 = item pointer, s3 = x, s6 = y of the line.
 
-PLAYER          equ 0x800FA14C      ; -> player block
+PLAYER          equ 0x8010A14C      ; -> player block (the original's lui 0x8011, lw -0x5EB4)
 DRAW_SPRITE     equ 0x800ADE14      ; (ot, record, x, y, r, g, b, 0)
 DRAW_NUMBER     equ 0x800AEE74      ; (ot, digits, width, bright, 0, n, right x, bottom y, 0)
 DIGITS          equ 0x800AF3A0      ; (n) -> count
@@ -35,19 +35,28 @@ I_FRAME equ 7       ; the frame's colour icon
 mission:
     lui v0, hi(PLAYER)
     lw v0, lo(PLAYER)(v0)
-    lw s3, 0x6C(sp)             ; the state words end the second line, right edge at x + 11 em
+    lw s3, 0x6C(sp)             ; the state words sit on a third line, right edge at x + 10 em
     lw v1, 0x30(sp)
     nop
     sll t0, v1, 3
     sll t1, v1, 1
     addu t0, t0, t1
-    addu t0, t0, v1
-    addu s3, s3, t0             ; x + 11 em
-    addu s6, s7, s0
+    addu s3, s3, t0             ; x + 10 em
     lw t2, 0x28(sp)
     nop
     lbu t0, 0x95(t2)            ; dark
+    lbu t1, 0x94(t2)            ; haste
     nop
+    or t1, t1, t0
+    beqz t1, place
+    addiu t1, s0, -14           ; the 12 px sentence is 14 px a line: three lines only fit 12 apart and higher up
+    bnez t1, place
+    nop
+    addiu s0, zero, 12
+    addiu s7, s7, -4
+place:
+    sll s6, s0, 1
+    addu s6, s7, s6
     beqz t0, haste
     nop
     addiu a1, s4, 22 * 18

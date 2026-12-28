@@ -238,6 +238,10 @@ def pictures(leaves):
             x, y, w, h = map(int, rect.split(","))
             clut = struct.unpack_from("<HH", tim.blob, 12)
             assert tim.bpp == 4, leaf
+            if int(number) < 24:  # words set side by side: the record ends where the ink does
+                new = gfx.Tim(out.get(leaf, leaves[leaf]))
+                inked = [c for c in range(w) if any(new.index[(y + r) * new.w + x + c] not in new.holes for r in range(h))]
+                x, w = x + inked[0], inked[-1] - inked[0] + 1
             # x counts VRAM words (4 pixels); the drawer adds the top nibble as a pixel offset (0x800ADFAC)
             struct.pack_into("<6H", records, at, (vx + x // 4) | (x % 4) << 12, vy + y, w, h, *clut)
     out["0010"] = bytes(records)

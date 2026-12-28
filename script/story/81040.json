@@ -1,0 +1,74 @@
+[
+ {
+  "id": "81040:0",
+  "offset": 2616,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "81040:1",
+  "offset": 2619,
+  "ptr": 756,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "祭りだ、祭りだ！[n]楽しいな～っと。",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81040:2",
+  "offset": 2653,
+  "ptr": 1244,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "酔ってますね？",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81040:3",
+  "offset": 2668,
+  "ptr": 1596,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "んふっふー。[n]まあ、ミントも一杯どーよ？",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81040:4",
+  "offset": 2708,
+  "ptr": 2116,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "私、飲めません！[n]それに急いでるんです。",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81040:5",
+  "offset": 2748,
+  "ptr": 2420,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "む！なっまいきー！！[n]やっちゃうよー！！",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

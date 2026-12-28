@@ -1,0 +1,98 @@
+[
+ {
+  "id": "82020:0",
+  "offset": 2496,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "82020:1",
+  "offset": 2499,
+  "ptr": 684,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "ハ～イ、スタン！[n]その手に持ってるの、な～に～？[tab]",
+  "en": "",
+  "max": 48,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:2",
+  "offset": 2548,
+  "ptr": 948,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "オベロナミンＣだけど？",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:3",
+  "offset": 2571,
+  "ptr": 1164,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "『売り値は２５ガルド。よしっ！』",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:4",
+  "offset": 2604,
+  "ptr": 1380,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "スーパーアップルグミと交換したげるわ！",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:5",
+  "offset": 2643,
+  "ptr": 1644,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "スーパーって……それ、",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:6",
+  "offset": 2666,
+  "ptr": 1908,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "普通のアップルグミじゃないか！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82020:7",
+  "offset": 2697,
+  "ptr": 2300,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "あら、バレたー？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

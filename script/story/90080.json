@@ -1,0 +1,62 @@
+[
+ {
+  "id": "90080:0",
+  "offset": 1632,
+  "ptr": 372,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90080:1",
+  "offset": 1635,
+  "ptr": 556,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "リッド～。パンツだして。[n]洗濯してあげる♪",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90080:2",
+  "offset": 1677,
+  "ptr": 820,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "い……いいよ別に。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90080:3",
+  "offset": 1696,
+  "ptr": 1036,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "も～～！！　何てれてるのぉ！[n]早く出して！！",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90080:4",
+  "offset": 1740,
+  "ptr": 1300,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "わかったよ……。ほら！",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

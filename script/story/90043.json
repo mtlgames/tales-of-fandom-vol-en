@@ -1,0 +1,86 @@
+[
+ {
+  "id": "90043:0",
+  "offset": 2024,
+  "ptr": 492,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90043:1",
+  "offset": 2027,
+  "ptr": 756,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "…………今風呂入ってるのって[n]キールだろ？",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90043:2",
+  "offset": 2069,
+  "ptr": 972,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そうだけど、何で分かるの？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90043:3",
+  "offset": 2096,
+  "ptr": 1188,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "静かにしてると聞こえるだろ？[n]いつものアレ。",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90043:4",
+  "offset": 2140,
+  "ptr": 1436,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "…………ああ、アレね。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90043:5",
+  "offset": 2163,
+  "ptr": 1588,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "キールが木を切ーる♪[n]……ぷっ！くくく……。",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90043:6",
+  "offset": 2207,
+  "ptr": 1884,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "なんか寒いな～[n]……湯冷めしたか？",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

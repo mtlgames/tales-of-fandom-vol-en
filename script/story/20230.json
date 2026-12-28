@@ -1,0 +1,38 @@
+[
+ {
+  "id": "20230:0",
+  "offset": 800,
+  "ptr": 348,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20230:1",
+  "offset": 803,
+  "ptr": 412,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ええ～？[n]なによ、ここで終わり～？",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20230:2",
+  "offset": 837,
+  "ptr": 716,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

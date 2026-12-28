@@ -11,3 +11,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` (scene_states.py): a "latest non-black frame" picker must also reject flat white transition frames.
 - `emulator-qa.md` (scene_states.py): 360 PS1 states take 7.6 GB; check free disk before a full regen.
 - `pipeline.md` (Identity build): two container formats can both roundtrip the same bytes. Six three-file sound banks passed the ID-table check too. Check signatures at member offsets and stop recursion at known script headers.
+- `pipeline.md` (Extract): entry 0018 uses halfword-aligned offsets and CRLF without NULs. A four-kana scan independent of terminators found the entire missing bank.
+- `platform-ps1.md` (pointers): the EXE font contains aligned words matching real string addresses. Restrict repointing to confirmed tables and code sites.

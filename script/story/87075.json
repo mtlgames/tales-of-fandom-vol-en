@@ -1,0 +1,122 @@
+[
+ {
+  "id": "87075:0",
+  "offset": 3240,
+  "ptr": 420,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "87075:1",
+  "offset": 3243,
+  "ptr": 684,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "しおりには、こう書かれていました。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:2",
+  "offset": 3278,
+  "ptr": 948,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "『ハッピーバースデー・クラース。[n]　アセリア暦４２０３年　ミラルド』",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:3",
+  "offset": 3346,
+  "ptr": 1212,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "なるほど、そういうことだったんですね。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:4",
+  "offset": 3385,
+  "ptr": 1588,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "おほん！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:5",
+  "offset": 3394,
+  "ptr": 1852,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "ゆくゆくわたしのものになるのなら、[n]今あわてる必要もないからな。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:6",
+  "offset": 3458,
+  "ptr": 2116,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "ミラルドさんに本をもらったほうが、[n]喜びも大きいでしょうしね。",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:7",
+  "offset": 3520,
+  "ptr": 2412,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "わたしは別に、どちらでもいいんだぞ。[n]ただ、ミラルドが……。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:8",
+  "offset": 3580,
+  "ptr": 2756,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "クラースさんが動揺しています。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87075:9",
+  "offset": 3611,
+  "ptr": 3052,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "ふたりとも、相手のことを、[n]本当に思いやっているんですよ。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

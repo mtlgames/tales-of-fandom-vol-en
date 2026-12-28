@@ -1,0 +1,123 @@
+[
+ {
+  "id": "30610:label",
+  "offset": 3832,
+  "ptr": [
+   260,
+   300
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30610:0",
+  "offset": 3847,
+  "ptr": 852,
+  "actor": 2000,
+  "speaker": "ルナリア",
+  "jp": "はあ。[n]シルフの君……。[tab][tab][tab]",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:1",
+  "offset": 3874,
+  "ptr": 1116,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "も～～～～！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:2",
+  "offset": 3891,
+  "ptr": 1388,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "人ひとりの運命がかかってるんだから[n]なんとか思い出してよぉ～～！[tab][tab]",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:3",
+  "offset": 3957,
+  "ptr": 1604,
+  "actor": 2000,
+  "speaker": "ルナリア",
+  "jp": "彼の口癖は、こう。[n]『恋は失われるが、愛はその逆』。[tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:4",
+  "offset": 4010,
+  "ptr": 1676,
+  "actor": 2000,
+  "speaker": "ルナリア",
+  "jp": "ああ、シルフの君……。[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:5",
+  "offset": 4036,
+  "ptr": 1940,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "もうっ！[n]じゃ、後始末はよろしくねっ！[tab][tab]",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:6",
+  "offset": 4076,
+  "ptr": 2772,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "……それにしても。[n]風の宮殿って、いったいどこの事？[tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:7",
+  "offset": 4129,
+  "ptr": 2988,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "風……シルフ……？[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30610:8",
+  "offset": 4151,
+  "ptr": 3204,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "うわーん！[n]キールに聴いてみたほうがいいのかな！？[tab]",
+  "en": "",
+  "max": 50,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

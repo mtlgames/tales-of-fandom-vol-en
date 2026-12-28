@@ -1,0 +1,110 @@
+[
+ {
+  "id": "83030:0",
+  "offset": 3264,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "83030:1",
+  "offset": 3267,
+  "ptr": 660,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "フォッグ！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:2",
+  "offset": 3278,
+  "ptr": 956,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "劇の役者が不足しているの。[n]手伝ってくれない？",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:3",
+  "offset": 3324,
+  "ptr": 1300,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "おぅ、主役だな？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:4",
+  "offset": 3341,
+  "ptr": 1596,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "え……それは……どうかな？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:5",
+  "offset": 3368,
+  "ptr": 1892,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "おぅ？　アレだぞ、アレ。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:6",
+  "offset": 3393,
+  "ptr": 2188,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "主役じゃなきゃやらんぞぅ。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:7",
+  "offset": 3420,
+  "ptr": 2484,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "無理言わないで！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83030:8",
+  "offset": 3437,
+  "ptr": 2908,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "おぅ！　なぜ無理なんだぁ！",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

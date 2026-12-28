@@ -1,0 +1,86 @@
+[
+ {
+  "id": "90020:0",
+  "offset": 1536,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90020:1",
+  "offset": 1539,
+  "ptr": 492,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "……ねぇ、リッド？",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90020:2",
+  "offset": 1558,
+  "ptr": 708,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "なんだファラ？[n]珍しく元気ねえな。",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90020:3",
+  "offset": 1592,
+  "ptr": 924,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "あのさ……私って、[n]他のテイルズシリーズのヒロインみたいに",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90020:4",
+  "offset": 1650,
+  "ptr": 996,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "回復魔法とかあんまり使えないし…。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90020:5",
+  "offset": 1685,
+  "ptr": 1212,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "あまつさえ格闘家なんて……、[n]ヒロインっぽくないかな？　……ってさ。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90020:6",
+  "offset": 1753,
+  "ptr": 1460,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "……。",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

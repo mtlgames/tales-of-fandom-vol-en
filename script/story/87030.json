@@ -1,0 +1,74 @@
+[
+ {
+  "id": "87030:0",
+  "offset": 2136,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "87030:1",
+  "offset": 2139,
+  "ptr": 620,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "おーい、クラースのだんな！",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87030:2",
+  "offset": 2166,
+  "ptr": 884,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "なんだ？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87030:3",
+  "offset": 2175,
+  "ptr": 1148,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "アーチェから話は聞いたぜ。[n]年長者がルール違反をしちゃ、いけないな。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87030:4",
+  "offset": 2243,
+  "ptr": 1412,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "埋め合わせはする。[n]今は行かせてくれ。な？",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87030:5",
+  "offset": 2285,
+  "ptr": 1940,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "どうしても行きたいのか？[n]だったらおれを倒していけ～！",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

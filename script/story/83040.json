@@ -1,0 +1,74 @@
+[
+ {
+  "id": "83040:0",
+  "offset": 1944,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "83040:1",
+  "offset": 1947,
+  "ptr": 660,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "ロエン！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83040:2",
+  "offset": 1956,
+  "ptr": 924,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "今度、演劇をやるんだけど[n]役者として出てくれない？",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83040:3",
+  "offset": 2006,
+  "ptr": 1188,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "ふん！　誰が大衆芸能なんぞに……。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83040:4",
+  "offset": 2041,
+  "ptr": 1452,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "アレンデ王女も観にくるかもよ？",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83040:5",
+  "offset": 2072,
+  "ptr": 1748,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "……勝負しろ。[n]貴様が勝てば出てやらんこともない。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

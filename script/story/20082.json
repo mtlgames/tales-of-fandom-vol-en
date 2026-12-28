@@ -1,0 +1,86 @@
+[
+ {
+  "id": "20082:0",
+  "offset": 2688,
+  "ptr": 588,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20082:1",
+  "offset": 2691,
+  "ptr": 820,
+  "actor": 4400,
+  "speaker": "ゴーリ",
+  "jp": "たっ、大変だ！[n]味マスター２号が敗れた！",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20082:2",
+  "offset": 2731,
+  "ptr": 1572,
+  "actor": 3100,
+  "speaker": "味マスター１号",
+  "jp": "なんですって？　相手は？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20082:3",
+  "offset": 2756,
+  "ptr": 1748,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20082:4",
+  "offset": 2759,
+  "ptr": 1868,
+  "actor": 4400,
+  "speaker": "ゴーリ",
+  "jp": "君のときと同じだ。[n]ラシュアンからやってきた、あの……。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20082:5",
+  "offset": 2815,
+  "ptr": 2124,
+  "actor": 3100,
+  "speaker": "味マスター１号",
+  "jp": "なんてこと！　またあの娘？[n]緑の悪魔が、またしても勝ったというの？",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20082:6",
+  "offset": 2881,
+  "ptr": 2540,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

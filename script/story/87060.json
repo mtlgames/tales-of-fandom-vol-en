@@ -1,0 +1,86 @@
+[
+ {
+  "id": "87060:0",
+  "offset": 2200,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "87060:1",
+  "offset": 2203,
+  "ptr": 660,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "すずちゃん、その本は？[tab]",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87060:2",
+  "offset": 2227,
+  "ptr": 948,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "おじいさまに、[n]買ってくるように言われたのです。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87060:3",
+  "offset": 2275,
+  "ptr": 1212,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "頼む、わたしにそれを譲ってくれ！",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87060:4",
+  "offset": 2308,
+  "ptr": 1476,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "それはできかねます。[n]いいつけにそむくことになりますから。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87060:5",
+  "offset": 2366,
+  "ptr": 1740,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "わたしにはその本が必要なんだ！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87060:6",
+  "offset": 2397,
+  "ptr": 2004,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "なるほど。ならば勝負ですね。",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

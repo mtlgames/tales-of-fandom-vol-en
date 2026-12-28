@@ -1,0 +1,26 @@
+[
+ {
+  "id": "90032:0",
+  "offset": 456,
+  "ptr": 220,
+  "actor": 0,
+  "speaker": "",
+  "jp": "……まあ、[n]なんとかなりそうですね。",
+  "en": "",
+  "max": 35,
+  "box": "caption",
+  "status": "todo"
+ },
+ {
+  "id": "90032:1",
+  "offset": 492,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ただ……。",
+  "en": "",
+  "max": 10,
+  "box": "caption",
+  "status": "todo"
+ }
+]

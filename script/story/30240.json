@@ -1,0 +1,50 @@
+[
+ {
+  "id": "30240:0",
+  "offset": 1312,
+  "ptr": 388,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ミンツ大学前",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30240:1",
+  "offset": 1325,
+  "ptr": 772,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "手がかりはゲットしたわ。[n]まずは「喧嘩していた男」を探そう。[tab]",
+  "en": "",
+  "max": 60,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30240:2",
+  "offset": 1386,
+  "ptr": 988,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あてずっぽうに部屋を回ると[n]名探偵ポイントが下がっちゃう。[tab][tab]",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30240:3",
+  "offset": 1446,
+  "ptr": 1060,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "気をつけないとな……。[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

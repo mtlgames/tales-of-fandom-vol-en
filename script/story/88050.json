@@ -1,0 +1,98 @@
+[
+ {
+  "id": "88050:0",
+  "offset": 2536,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88050:1",
+  "offset": 2539,
+  "ptr": 660,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "レイス！[n]アンタ、フォッグから便せんもらったろ？",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:2",
+  "offset": 2587,
+  "ptr": 924,
+  "actor": 500,
+  "speaker": "レイス",
+  "jp": "あぁ。しかし、もう手元にはない。[n]中を見る前に、とある人に奪われた。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:3",
+  "offset": 2655,
+  "ptr": 1260,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "なんだって！？",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:4",
+  "offset": 2670,
+  "ptr": 1548,
+  "actor": 500,
+  "speaker": "レイス",
+  "jp": "情報提供料５００ガルドで、どうだい？",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:5",
+  "offset": 2707,
+  "ptr": 1812,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "払ってられっか！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:6",
+  "offset": 2724,
+  "ptr": 2076,
+  "actor": 500,
+  "speaker": "レイス",
+  "jp": "ほぉ？　実力行使で情報を手に入れると？",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88050:7",
+  "offset": 2763,
+  "ptr": 2340,
+  "actor": 500,
+  "speaker": "レイス",
+  "jp": "面白い。私に勝てるかな？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

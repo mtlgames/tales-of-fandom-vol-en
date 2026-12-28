@@ -1,0 +1,98 @@
+[
+ {
+  "id": "61010:0",
+  "offset": 2792,
+  "ptr": 468,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "61010:1",
+  "offset": 2795,
+  "ptr": 700,
+  "actor": 2500,
+  "speaker": "フィリア",
+  "jp": "男性陣がパーティーを[n]ひらいているそうです。[tab][tab][tab]",
+  "en": "",
+  "max": 46,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:2",
+  "offset": 2842,
+  "ptr": 1020,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "へぇ！　面白そう！！[n]みんなで行ってみよ！",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:3",
+  "offset": 2884,
+  "ptr": 1284,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "わたしは遠慮します。[tab][tab][tab]",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:4",
+  "offset": 2908,
+  "ptr": 1580,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "なんでぇ？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:5",
+  "offset": 2919,
+  "ptr": 1844,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "……忍者のカンです。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:6",
+  "offset": 2940,
+  "ptr": 2108,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "？　変なの。[n]じゃ、フィリアさん行こう！",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61010:7",
+  "offset": 2980,
+  "ptr": 2476,
+  "actor": 2500,
+  "speaker": "フィリア",
+  "jp": "え、えぇ……。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

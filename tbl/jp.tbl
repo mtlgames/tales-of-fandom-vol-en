@@ -1,0 +1,6 @@
+# Game-specific entries. tools/extract.py adds CP932 and printable ASCII.
+00={end}
+09=[tab]
+0A=[n]
+0D=[cr]
+8540=[8540]

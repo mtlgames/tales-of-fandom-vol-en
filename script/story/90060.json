@@ -1,0 +1,110 @@
+[
+ {
+  "id": "90060:0",
+  "offset": 2688,
+  "ptr": 684,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90060:1",
+  "offset": 2691,
+  "ptr": 868,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "バンエルティア号は[n]我が曾祖父アイフリードから",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:2",
+  "offset": 2737,
+  "ptr": 940,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "僕が正式に受け継いだ船なのです！",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:3",
+  "offset": 2770,
+  "ptr": 1340,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "どーしたか？　リッド。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:4",
+  "offset": 2793,
+  "ptr": 1556,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "いや……やっぱり[n]バンエルティアは翻訳されないよなぁ……。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:5",
+  "offset": 2851,
+  "ptr": 1868,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "確かにそうだな……。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:6",
+  "offset": 2872,
+  "ptr": 2084,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "おい、フォッグ。[n]「バンエルティア」はどういう意味なんだ？",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:7",
+  "offset": 2930,
+  "ptr": 2396,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "おう！[n]アレだよ、アレ。",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90060:8",
+  "offset": 2954,
+  "ptr": 2612,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "おお！[n]なるほど！",
+  "en": "",
+  "max": 17,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

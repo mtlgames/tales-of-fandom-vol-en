@@ -1,0 +1,110 @@
+[
+ {
+  "id": "83060:0",
+  "offset": 3120,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "83060:1",
+  "offset": 3123,
+  "ptr": 660,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "リッド！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:2",
+  "offset": 3132,
+  "ptr": 956,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "あのさぁ、お願いがあるんだけど……。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:3",
+  "offset": 3169,
+  "ptr": 1252,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "やだね。",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:4",
+  "offset": 3178,
+  "ptr": 1548,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "ぐっ！[n]あ、あのね……。",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:5",
+  "offset": 3202,
+  "ptr": 1924,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "どうせまた余計なことに[n]人を巻き込もうってんだろ？",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:6",
+  "offset": 3252,
+  "ptr": 2220,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "ぐぐ……。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:7",
+  "offset": 3263,
+  "ptr": 2516,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そ、そうかもしれないけど……。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83060:8",
+  "offset": 3294,
+  "ptr": 2812,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そんな言い方ってないじゃない！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

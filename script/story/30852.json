@@ -1,0 +1,98 @@
+[
+ {
+  "id": "30852:0",
+  "offset": 2296,
+  "ptr": 276,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "30852:1",
+  "offset": 2299,
+  "ptr": 900,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "たいしたものだ……！[n]まさか人間が空を飛べるとはな。[tab][tab]",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:2",
+  "offset": 2353,
+  "ptr": 1164,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "正確に言うと[n]飛行ではなく滑空なんだけどね。[tab][tab]",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:3",
+  "offset": 2399,
+  "ptr": 1236,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "自力で飛んでいるわけではないから、[n]強い風が吹いたりすると――[tab][tab]",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:4",
+  "offset": 2463,
+  "ptr": 1364,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "あ、あれ？[n]あれれれれ？[tab][tab][tab][tab]",
+  "en": "",
+  "max": 27,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:5",
+  "offset": 2491,
+  "ptr": 1436,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "うわーーーーーーーー！[n]いやあああーーーーー！[tab][tab][tab]",
+  "en": "",
+  "max": 48,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:6",
+  "offset": 2540,
+  "ptr": 1868,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "……ああなるんだ。[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30852:7",
+  "offset": 2562,
+  "ptr": 2132,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "……ままならんね。[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

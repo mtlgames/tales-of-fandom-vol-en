@@ -1,0 +1,38 @@
+[
+ {
+  "id": "30120:0",
+  "offset": 1560,
+  "ptr": 468,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "　　　　　　「プリムラの一生」[n]　　　　　　　　　　完",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30120:1",
+  "offset": 1614,
+  "ptr": 964,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "うわー！[n]こんなことで時間浪費してどうするのよ！[tab]",
+  "en": "",
+  "max": 48,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30120:2",
+  "offset": 1663,
+  "ptr": 1236,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "急いで町に出て情報収集よ！[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "63010:0",
+  "offset": 1168,
+  "ptr": 228,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "63010:1",
+  "offset": 1171,
+  "ptr": 516,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "はぁい！　みなさんお待たせいたしました！テイルズ杯争奪ウィス決定戦でえっす！[tab]",
+  "en": "",
+  "max": 77,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "63010:2",
+  "offset": 1249,
+  "ptr": 732,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "各組の様子はこのアーチェさんがしっかり[n]中継しちゃうからお聞き逃しなく～♪[tab]",
+  "en": "",
+  "max": 74,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "63010:3",
+  "offset": 1324,
+  "ptr": 948,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "えーと、まずはクレス・ルーティ組からね。",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

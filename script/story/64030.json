@@ -1,0 +1,98 @@
+[
+ {
+  "id": "64030:0",
+  "offset": 2720,
+  "ptr": 388,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "64030:1",
+  "offset": 2723,
+  "ptr": 620,
+  "actor": 2700,
+  "speaker": "チェルシー",
+  "jp": "ってことで、リオンさんが代表して[n]商品を突き返しにいってるそうです。[tab]",
+  "en": "",
+  "max": 68,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:2",
+  "offset": 2792,
+  "ptr": 884,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "へぇ……大変だね。[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:3",
+  "offset": 2814,
+  "ptr": 1580,
+  "actor": 2700,
+  "speaker": "チェルシー",
+  "jp": "まったくですよねぇ！[n]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:4",
+  "offset": 2836,
+  "ptr": 1844,
+  "actor": 2700,
+  "speaker": "チェルシー",
+  "jp": "ま、都会はこのように怖い場所なんです。[tab]",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:5",
+  "offset": 2876,
+  "ptr": 1916,
+  "actor": 2700,
+  "speaker": "チェルシー",
+  "jp": "わたし達女の子にとってはさらに危険が[n]……あれ？　フィリアさんは？[tab][tab]",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:6",
+  "offset": 2944,
+  "ptr": 2228,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "ん？　さっきまでいたのにな。[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "64030:7",
+  "offset": 2975,
+  "ptr": 2580,
+  "actor": 2700,
+  "speaker": "チェルシー",
+  "jp": "あっ、あそこ！　大変ですぅ！",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

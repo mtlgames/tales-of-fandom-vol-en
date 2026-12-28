@@ -1,0 +1,74 @@
+[
+ {
+  "id": "88020:0",
+  "offset": 2808,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88020:1",
+  "offset": 2811,
+  "ptr": 644,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "キール！[n]これくらいの紙、見なかったか？",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88020:2",
+  "offset": 2851,
+  "ptr": 1052,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "これくらい、などとあいまいに聞かれても[n]ぼくには返答しかねるな。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88020:3",
+  "offset": 2915,
+  "ptr": 1588,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "おまえと遊んでる場合じゃねぇんだよ！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88020:4",
+  "offset": 2952,
+  "ptr": 2124,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "び、便せんのことか？",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88020:5",
+  "offset": 2973,
+  "ptr": 2324,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "ソレだよ！　返しやがれ！",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

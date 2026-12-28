@@ -1,0 +1,38 @@
+[
+ {
+  "id": "20160:0",
+  "offset": 544,
+  "ptr": 188,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20160:1",
+  "offset": 547,
+  "ptr": 228,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ユークリッドの都",
+  "en": "",
+  "max": 16,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "20160:2",
+  "offset": 564,
+  "ptr": 300,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

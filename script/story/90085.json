@@ -1,0 +1,38 @@
+[
+ {
+  "id": "90085:0",
+  "offset": 856,
+  "ptr": 380,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90085:1",
+  "offset": 859,
+  "ptr": 564,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "お、おい……。[n]キール泣いてるぞ……。",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90085:2",
+  "offset": 897,
+  "ptr": 780,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "メ、メルディって……、[n]意外と大胆なんだねぇ……。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

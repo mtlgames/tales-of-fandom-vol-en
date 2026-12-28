@@ -1,0 +1,111 @@
+[
+ {
+  "id": "30041:label",
+  "offset": 3088,
+  "ptr": [
+   292,
+   332
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30041:0",
+  "offset": 3103,
+  "ptr": 1108,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ちょっといいですかっ！[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:1",
+  "offset": 3129,
+  "ptr": 1180,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "キールは確かに変人ですけど、[n]卑怯なマネをする人間じゃないことは[tab]",
+  "en": "",
+  "max": 64,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:2",
+  "offset": 3194,
+  "ptr": 1252,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "この探偵部部長、プリムラ・ロッソが[n]請け負いますっ！[tab][tab][tab]",
+  "en": "",
+  "max": 54,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:3",
+  "offset": 3249,
+  "ptr": 1564,
+  "actor": 1400,
+  "speaker": "アルジェント",
+  "jp": "だれか、こいつをつまみ出せ！[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:4",
+  "offset": 3280,
+  "ptr": 1940,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あ、ちょっと！？[tab][tab][tab][tab]",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:5",
+  "offset": 3301,
+  "ptr": 2148,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "離してよ！　離しなさいってば！[n]もう、離せーーー！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30041:6",
+  "offset": 3355,
+  "ptr": 2868,
+  "actor": 0,
+  "speaker": "",
+  "jp": "教授会に乗り込む[n]",
+  "en": "",
+  "max": 17,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30041:7",
+  "offset": 3373,
+  "ptr": 2876,
+  "actor": 0,
+  "speaker": "",
+  "jp": "キールに会って話を聞く[n]",
+  "en": "",
+  "max": 23,
+  "box": "choice",
+  "status": "todo"
+ }
+]

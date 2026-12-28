@@ -1,0 +1,74 @@
+[
+ {
+  "id": "85030:0",
+  "offset": 2208,
+  "ptr": 516,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "85030:1",
+  "offset": 2211,
+  "ptr": 780,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ごごご……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85030:2",
+  "offset": 2224,
+  "ptr": 996,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "スタン、あんたには、刺激が必要みたいね。",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85030:3",
+  "offset": 2265,
+  "ptr": 1260,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "えいっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85030:4",
+  "offset": 2274,
+  "ptr": 1668,
+  "actor": 5100,
+  "speaker": "イフリート",
+  "jp": "我が灼熱の魔手にて[n]灰塵と化せぇ～～～っ！",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85030:5",
+  "offset": 2316,
+  "ptr": 2060,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ぐぁ～～っ！",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

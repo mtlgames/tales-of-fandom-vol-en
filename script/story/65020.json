@@ -1,0 +1,50 @@
+[
+ {
+  "id": "65020:0",
+  "offset": 1232,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "65020:1",
+  "offset": 1235,
+  "ptr": 676,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "みんな、ひでぇよ……。[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "65020:2",
+  "offset": 1261,
+  "ptr": 796,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "ほら、泣いてないで皿洗う！[n]タダ食いは許さないよ！[tab][tab][tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "65020:3",
+  "offset": 1314,
+  "ptr": 1012,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "なんでこうなるんだーーーー！[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "90025:0",
+  "offset": 2552,
+  "ptr": 372,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90025:1",
+  "offset": 2555,
+  "ptr": 604,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "コイツはかなり厳しいぞ！！[n]気合い入れて行こう！！",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:2",
+  "offset": 2605,
+  "ptr": 820,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "鳳凰天駆！！",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:3",
+  "offset": 2618,
+  "ptr": 1036,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "よし、ひるんだ！[n]ファラ、ブラッディローズを……。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:4",
+  "offset": 2668,
+  "ptr": 1252,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "……ファラ？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:5",
+  "offset": 2681,
+  "ptr": 1516,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "サーチガルド！！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:6",
+  "offset": 2698,
+  "ptr": 1732,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "……。",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:7",
+  "offset": 2705,
+  "ptr": 1948,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "よ～し！　５ガルド発見！！",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:8",
+  "offset": 2732,
+  "ptr": 2020,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "……アレ？　どしたの、リッド？[n]戦闘終わった？",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90025:9",
+  "offset": 2778,
+  "ptr": 2412,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "……論外。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

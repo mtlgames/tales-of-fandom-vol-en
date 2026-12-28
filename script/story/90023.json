@@ -1,0 +1,86 @@
+[
+ {
+  "id": "90023:0",
+  "offset": 2096,
+  "ptr": 372,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90023:1",
+  "offset": 2099,
+  "ptr": 604,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "アンチドート！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90023:2",
+  "offset": 2114,
+  "ptr": 868,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "悪いな、ファラ。[n]いつもいつも。",
+  "en": "",
+  "max": 31,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90023:3",
+  "offset": 2146,
+  "ptr": 1132,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "お礼なんていいですよ、リッドさん。[n]私、これくらいしかできませんし。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90023:4",
+  "offset": 2214,
+  "ptr": 1524,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "……アリかもなぁ。[n]そういうファラも。",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90023:5",
+  "offset": 2252,
+  "ptr": 1740,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "いや……待てよ？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90023:6",
+  "offset": 2269,
+  "ptr": 1956,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "重要戦力のファラが回復専門になったら[n]カナリきびしいんじゃねえか……。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

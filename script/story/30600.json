@@ -1,0 +1,110 @@
+[
+ {
+  "id": "30600:0",
+  "offset": 3464,
+  "ptr": 1156,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "ああ、なんと罪深きかな我が身！[tab][tab]",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:1",
+  "offset": 3497,
+  "ptr": 1228,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "君たちの愛に溺れて、[n]俺は世界から消えてしまいたいっ！[tab]",
+  "en": "",
+  "max": 54,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:2",
+  "offset": 3552,
+  "ptr": 1636,
+  "actor": 1300,
+  "speaker": "アン",
+  "jp": "きゃー！[tab][tab][tab]",
+  "en": "",
+  "max": 11,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:3",
+  "offset": 3564,
+  "ptr": 2140,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "セイファートは我々に、[n]この退屈極まる人生を呪いとして与えた。[tab]",
+  "en": "",
+  "max": 62,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:4",
+  "offset": 3627,
+  "ptr": 2212,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "ならば我々は、酒と愛で人生を汚すことで、[n]セイファートに復讐を果たそうではないか！",
+  "en": "",
+  "max": 81,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:5",
+  "offset": 3709,
+  "ptr": 2476,
+  "actor": 1300,
+  "speaker": "アン",
+  "jp": "きゃー、カッコいい～！[tab][tab][n]シルフの君～～！[tab][tab][tab]",
+  "en": "",
+  "max": 44,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:6",
+  "offset": 3754,
+  "ptr": 2820,
+  "actor": 2000,
+  "speaker": "ルナリア",
+  "jp": "シルフの君？[tab][tab][tab][tab]",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:7",
+  "offset": 3771,
+  "ptr": 3108,
+  "actor": 1200,
+  "speaker": "ウィリアム",
+  "jp": "そう。あのお方は[n]風の宮殿に住む美しき人……。[tab][tab]",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30600:8",
+  "offset": 3819,
+  "ptr": 3180,
+  "actor": 1200,
+  "speaker": "ウィリアム",
+  "jp": "私たちの手の届かない存在なの。[tab][tab]",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,171 @@
+[
+ {
+  "id": "10180:label",
+  "offset": 4728,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "クレスとの距離",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10180:0",
+  "offset": 4743,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10180:1",
+  "offset": 4744,
+  "ptr": 620,
+  "actor": 0,
+  "speaker": "",
+  "jp": "どこかの野原",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "10180:2",
+  "offset": 4757,
+  "ptr": 964,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "ハッ！？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:3",
+  "offset": 4766,
+  "ptr": 1300,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "ふう……夢、か。",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:4",
+  "offset": 4783,
+  "ptr": 1724,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "そうよね……おにいちゃんは、結局、[n]あれきり帰ってこなかったんだもの。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:5",
+  "offset": 4853,
+  "ptr": 2212,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "幸せな生活なんて……夢だわ。",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:6",
+  "offset": 4882,
+  "ptr": 2620,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "村がユークリッド王家に納める税金を積んだ[n]馬車が襲われ、たくさんの人が死んだ……。",
+  "en": "",
+  "max": 81,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:7",
+  "offset": 4964,
+  "ptr": 2884,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "でも……お兄ちゃんが、その仲間だった[n]なんて話は、あたしは信じない。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:8",
+  "offset": 5032,
+  "ptr": 3036,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "必ずお兄ちゃんを見つけ出して、[n]真実を突き止める。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:9",
+  "offset": 5082,
+  "ptr": 3364,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "たとえ、クレスさんが追ってくるのだと[n]しても。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:10",
+  "offset": 5128,
+  "ptr": 3732,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "その時は……。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10180:11",
+  "offset": 5143,
+  "ptr": 3908,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10180:12",
+  "offset": 5144,
+  "ptr": 4244,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "……戦う。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

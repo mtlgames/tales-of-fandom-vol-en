@@ -1,0 +1,26 @@
+[
+ {
+  "id": "20200:0",
+  "offset": 504,
+  "ptr": 188,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20200:1",
+  "offset": 507,
+  "ptr": 228,
+  "actor": 0,
+  "speaker": "",
+  "jp": "リーネの村",
+  "en": "",
+  "max": 10,
+  "box": "location",
+  "status": "todo"
+ }
+]

@@ -35,6 +35,7 @@ The writer rejects unknown paths and length changes pending in-game load buffer 
 | 0007, 0009 | character sprite and animation data (not TIM; no text found, not swept) |
 | 0011 | Craymel Lab (puzzle mode) UI |
 | 0017, 0020, 0049, 0051, 0054, 0056, 1366 | menu text strings and labels (0049 repeats 0020's strings) |
+| 0018 | 24 i-mode messages with CRLF and halfword-aligned offsets. Handled as one leaf by the archive walker |
 | 0022 | kana input keyboards |
 | 0024 | high-entropy block, probably sound (**guess**) |
 | 1363-1365 | opening pictures, gallery menu |

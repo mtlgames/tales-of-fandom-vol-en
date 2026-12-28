@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract. No English inserted yet.
-- **Done:** Phase 3 (identity build). `tools/build.py` rebuilds both discs from verified dumps, including the
+- **Phase:** 5. Engine spike and marker build. No English inserted yet.
+- **Done:** Phase 4. `tools/extract.py` reads the verified original into `script/` and preserves existing files.
+  All 8,781 rows roundtrip, including 88 score labels, 24 CRLF messages in 0018 and 507 EXE rows.
+  `docs/re/text.md` records both score pointers, the six traced EXE references, duplicate menu writes
+  and unused Japanese in padding. Treat sprite-based speaker names as hints.
+  Phase 3 (identity build). `tools/build.py` rebuilds both discs from verified dumps, including the
   TOF.BIN tables and padding. Both BINs match byte for byte and boot to the title screen
   (`work/qa/smoke_identity_{cless,mint}/final.png`). `tests/test_identity.py` also checks that a script
   edit reaches a temporary disc. The writer accepts same-size edits only (`docs/re/archive.md`).
@@ -11,9 +15,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   endings are scripts), every menu, the credits, gallery (unlocked) and Craymel Lab to its result screens, each from a
   cold boot; `viewer.py` shows any string in the dialogue box. The phase check writes 359 states (7.6 GB) to
   `work/states/`; delete them when disk is short. Phase 1 (recon): `docs/re/`. Phase 0 (setup).
-- **Next:** Phase 4. Extract all story, UI and EXE strings by structure (`docs/re/text.md`). Test byte-exact
-  decoding and re-encoding and full coverage against the originals. Resolve the six untraced EXE references
-  before moving text. `tofarc.walk` now yields each story script whole at `0005/<id>`.
+- **Next:** Phase 5. Choose and prove the Latin renderer, test load buffers and relocation, insert ID markers
+  for each text group and measure boxes in cold-boot shots. Run the skill's `boxes.py` gate. The JSON
+  `max` values are original byte lengths. Check data rows and any remaining Japanese during the tour.
 - **Engine work ahead (phase 5/7):** the renderer skips ASCII and draws fixed 12 px cells (about 20 per line), so it
   needs a half-width or variable-width patch; turn subtitles on by default (D9; option bits in `docs/re/debug.md`).
 - **Debug tool gaps:** the drama editor past its basic settings and the locked Skit All Stars entries (`debug.md`, "Not

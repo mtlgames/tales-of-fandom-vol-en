@@ -1,0 +1,98 @@
+[
+ {
+  "id": "81060:0",
+  "offset": 2752,
+  "ptr": 420,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "81060:1",
+  "offset": 2755,
+  "ptr": 732,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "あ、チェスターさん。あの……、[n]クレスさんを村祭りに誘われました？",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:2",
+  "offset": 2821,
+  "ptr": 996,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "いや？今から誘いに行こうかと……。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:3",
+  "offset": 2856,
+  "ptr": 1260,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "あ！　そ、そうですか。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:4",
+  "offset": 2879,
+  "ptr": 1524,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "それでは私はここで！！",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:5",
+  "offset": 2902,
+  "ptr": 1884,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "おい、ちょっとミント？[n]どこ行くんだよ！？",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:6",
+  "offset": 2944,
+  "ptr": 2260,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "あ、逃げた。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81060:7",
+  "offset": 2957,
+  "ptr": 2524,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "逃がすか！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

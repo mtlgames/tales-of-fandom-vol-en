@@ -1,0 +1,86 @@
+[
+ {
+  "id": "90040:0",
+  "offset": 2160,
+  "ptr": 500,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90040:1",
+  "offset": 2163,
+  "ptr": 716,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "お風呂沸いたよ～！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90040:2",
+  "offset": 2182,
+  "ptr": 980,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "メルディいっちば～ん！！",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90040:3",
+  "offset": 2207,
+  "ptr": 1372,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "今風呂入ってるのって[n]メルディだな？",
+  "en": "",
+  "max": 35,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90040:4",
+  "offset": 2243,
+  "ptr": 1588,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そうだけど、何で分かるの？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90040:5",
+  "offset": 2270,
+  "ptr": 1804,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "静かにしてると[n]歌声が聞こえてくるからな。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90040:6",
+  "offset": 2312,
+  "ptr": 2020,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そっか！[n]メルディいつも歌ってるもんね。",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

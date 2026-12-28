@@ -1,0 +1,74 @@
+[
+ {
+  "id": "84070:0",
+  "offset": 1864,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "84070:1",
+  "offset": 1867,
+  "ptr": 468,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ふぅ……もう限界だ。僕の身が保たない。[n]そろそろチェスターに山を降りてもらおう。",
+  "en": "",
+  "max": 79,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84070:2",
+  "offset": 1947,
+  "ptr": 796,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "チェスターのヤツ、どこで特訓してるんだ？",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84070:3",
+  "offset": 1988,
+  "ptr": 1060,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "84070:4",
+  "offset": 1991,
+  "ptr": 1380,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "うぉーっ！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84070:5",
+  "offset": 2002,
+  "ptr": 1628,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "こっちか？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

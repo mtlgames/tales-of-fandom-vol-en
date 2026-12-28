@@ -1,0 +1,122 @@
+[
+ {
+  "id": "30150:0",
+  "offset": 1960,
+  "ptr": 388,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ミンツ大学前",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30150:1",
+  "offset": 1973,
+  "ptr": 796,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "よーし、「評議会」のこと、[n]片っ端から聞きまくってみよう！[tab][tab]",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30150:2",
+  "offset": 2033,
+  "ptr": 1188,
+  "actor": 0,
+  "speaker": "",
+  "jp": "繁華街へ行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:3",
+  "offset": 2047,
+  "ptr": 1196,
+  "actor": 0,
+  "speaker": "",
+  "jp": "カフェテリアへ行く[n]",
+  "en": "",
+  "max": 19,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:4",
+  "offset": 2067,
+  "ptr": 1204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "大学内へ行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:5",
+  "offset": 2081,
+  "ptr": 1212,
+  "actor": 0,
+  "speaker": "",
+  "jp": "学生寮に行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:6",
+  "offset": 2095,
+  "ptr": 1508,
+  "actor": 0,
+  "speaker": "",
+  "jp": "教室[n]",
+  "en": "",
+  "max": 5,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:7",
+  "offset": 2101,
+  "ptr": 1516,
+  "actor": 0,
+  "speaker": "",
+  "jp": "キールが監禁されている部屋[n]",
+  "en": "",
+  "max": 27,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:8",
+  "offset": 2129,
+  "ptr": 1524,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ヒューラが監禁されている部屋[n]",
+  "en": "",
+  "max": 29,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30150:9",
+  "offset": 2159,
+  "ptr": 1532,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ミンツ大学以外の場所に行く[n]",
+  "en": "",
+  "max": 27,
+  "box": "choice",
+  "status": "todo"
+ }
+]

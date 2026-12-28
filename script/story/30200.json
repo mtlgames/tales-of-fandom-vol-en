@@ -1,0 +1,87 @@
+[
+ {
+  "id": "30200:label",
+  "offset": 2240,
+  "ptr": [
+   228,
+   268
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30200:0",
+  "offset": 2255,
+  "ptr": 612,
+  "actor": 0,
+  "speaker": "",
+  "jp": "大学の地下",
+  "en": "",
+  "max": 10,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30200:1",
+  "offset": 2266,
+  "ptr": 1036,
+  "actor": 1600,
+  "speaker": "ヒューラ",
+  "jp": "フフ……。どうした。[n]早くもギブアップか、ダ・メー探偵くん？[tab]",
+  "en": "",
+  "max": 60,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30200:2",
+  "offset": 2327,
+  "ptr": 1188,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ヒューラにヒントを聞く[n]",
+  "en": "",
+  "max": 23,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30200:3",
+  "offset": 2351,
+  "ptr": 1196,
+  "actor": 0,
+  "speaker": "",
+  "jp": "この場所を立ち去る[n]",
+  "en": "",
+  "max": 19,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30200:4",
+  "offset": 2371,
+  "ptr": 1524,
+  "actor": 1600,
+  "speaker": "ヒューラ",
+  "jp": "足を使うことは探偵の基本だ。[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30200:5",
+  "offset": 2402,
+  "ptr": 1596,
+  "actor": 1600,
+  "speaker": "ヒューラ",
+  "jp": "この町をしっかりと隅から隅まで[n]調べ尽くしてみるんだな。[tab][tab]",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

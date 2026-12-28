@@ -1,0 +1,99 @@
+[
+ {
+  "id": "30100:label",
+  "offset": 2976,
+  "ptr": [
+   292,
+   332
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30100:0",
+  "offset": 2991,
+  "ptr": 708,
+  "actor": 0,
+  "speaker": "",
+  "jp": "海岸",
+  "en": "",
+  "max": 4,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30100:1",
+  "offset": 2996,
+  "ptr": 1412,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "待て～！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30100:2",
+  "offset": 3009,
+  "ptr": 1724,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "こっちこっちー！[n]早くしないと逃げちゃうわよー！[tab][tab]",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30100:3",
+  "offset": 3059,
+  "ptr": 2300,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "あははは！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30100:4",
+  "offset": 3074,
+  "ptr": 2564,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "うふふふ！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30100:5",
+  "offset": 3089,
+  "ptr": 2740,
+  "actor": 0,
+  "speaker": "",
+  "jp": "町の中で情報収集[n]",
+  "en": "",
+  "max": 17,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30100:6",
+  "offset": 3107,
+  "ptr": 2748,
+  "actor": 0,
+  "speaker": "",
+  "jp": "最後まで現実逃避[n]",
+  "en": "",
+  "max": 17,
+  "box": "choice",
+  "status": "todo"
+ }
+]

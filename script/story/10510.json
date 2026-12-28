@@ -1,0 +1,39 @@
+[
+ {
+  "id": "10510:label",
+  "offset": 632,
+  "ptr": [
+   108,
+   148
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10510:0",
+  "offset": 645,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10510:1",
+  "offset": 646,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "トーティスの村",
+  "en": "",
+  "max": 14,
+  "box": "location",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "85050:0",
+  "offset": 2688,
+  "ptr": 516,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "85050:1",
+  "offset": 2691,
+  "ptr": 780,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ごごご……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:2",
+  "offset": 2704,
+  "ptr": 996,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "あいつはあたしも苦手なんだけど。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:3",
+  "offset": 2737,
+  "ptr": 1292,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "それ、究極召喚！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:4",
+  "offset": 2754,
+  "ptr": 1700,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "ふん、くだらんな。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:5",
+  "offset": 2773,
+  "ptr": 2012,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ぐぁっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:6",
+  "offset": 2782,
+  "ptr": 2228,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "ふん、くだらんな。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85050:7",
+  "offset": 2801,
+  "ptr": 2540,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ぐぁっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "30060:0",
+  "offset": 1632,
+  "ptr": 508,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ミンツ大学前",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30060:1",
+  "offset": 1645,
+  "ptr": 844,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ひどいよ。[n]せっかく心配してあげたのにさ。[tab][tab]",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30060:2",
+  "offset": 1689,
+  "ptr": 1108,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "はあ。[tab][tab][tab][tab][tab]",
+  "en": "",
+  "max": 11,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30060:3",
+  "offset": 1701,
+  "ptr": 1308,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "「あのとき」からもう一年経つのに、[n]キール、全然心開いてくれない。[tab][tab]",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30060:4",
+  "offset": 1769,
+  "ptr": 1380,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "私、嫌われてるのかな……。[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

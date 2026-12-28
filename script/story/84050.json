@@ -1,0 +1,86 @@
+[
+ {
+  "id": "84050:0",
+  "offset": 3872,
+  "ptr": 412,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "84050:1",
+  "offset": 3875,
+  "ptr": 724,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "クラース！　しっかりして！！",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84050:2",
+  "offset": 3904,
+  "ptr": 2492,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "あの……僕……。",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84050:3",
+  "offset": 3921,
+  "ptr": 2884,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "覚悟はいい？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84050:4",
+  "offset": 3934,
+  "ptr": 3148,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "勘弁してくださいよ。元はといえば……。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84050:5",
+  "offset": 3973,
+  "ptr": 3412,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "問答無用！[n]クラースの敵討ち！",
+  "en": "",
+  "max": 29,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84050:6",
+  "offset": 4003,
+  "ptr": 3676,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "なんでそうなるんですか！？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

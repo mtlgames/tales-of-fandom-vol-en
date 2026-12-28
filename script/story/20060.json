@@ -1,0 +1,122 @@
+[
+ {
+  "id": "20060:0",
+  "offset": 5136,
+  "ptr": 1580,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20060:1",
+  "offset": 5139,
+  "ptr": 1740,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "はあ、はあ……。[n]どこ行ったのかしら？",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:2",
+  "offset": 5177,
+  "ptr": 2524,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "……あら？　なにかしら？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:3",
+  "offset": 5202,
+  "ptr": 3108,
+  "actor": 3000,
+  "speaker": "ディムロス（破損）",
+  "jp": "『スタン……』",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:4",
+  "offset": 5217,
+  "ptr": 3444,
+  "actor": 3000,
+  "speaker": "ディムロス（破損）",
+  "jp": "『スタン……聞こえるか、わたしの声が』",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:5",
+  "offset": 5256,
+  "ptr": 3796,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "あれは……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:6",
+  "offset": 5269,
+  "ptr": 4188,
+  "actor": 3000,
+  "speaker": "ディムロス（破損）",
+  "jp": "『うらあ～～っ！　いつまでわたしを、[n]こんなところで野ざらしにする気だ！』",
+  "en": "",
+  "max": 73,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:7",
+  "offset": 5343,
+  "ptr": 4308,
+  "actor": 3000,
+  "speaker": "ディムロス（破損）",
+  "jp": "これだけ呼んでいるのに聞こえないなんて",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:8",
+  "offset": 5382,
+  "ptr": 4484,
+  "actor": 3000,
+  "speaker": "ディムロス（破損）",
+  "jp": "お前の耳はただの飾りか！　スタン！",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20060:9",
+  "offset": 5417,
+  "ptr": 5092,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

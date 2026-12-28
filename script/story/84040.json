@@ -1,0 +1,86 @@
+[
+ {
+  "id": "84040:0",
+  "offset": 2936,
+  "ptr": 412,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "84040:1",
+  "offset": 2939,
+  "ptr": 532,
+  "actor": 0,
+  "speaker": "",
+  "jp": "よぉ、クレス。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84040:2",
+  "offset": 2954,
+  "ptr": 1116,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "あの、デートなら他でやってくれませんか？",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84040:3",
+  "offset": 2995,
+  "ptr": 1420,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "で、デート……ではないぞ。別に。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84040:4",
+  "offset": 3028,
+  "ptr": 1764,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "違うんだ？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84040:5",
+  "offset": 3039,
+  "ptr": 2108,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "え？　あ、",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84040:6",
+  "offset": 3050,
+  "ptr": 2396,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "ぐっ……クレス！[n]おまえさんが余計なこと言うからだぞ！",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

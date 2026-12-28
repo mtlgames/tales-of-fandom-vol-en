@@ -1,0 +1,50 @@
+[
+ {
+  "id": "30190:0",
+  "offset": 2360,
+  "ptr": 508,
+  "actor": 0,
+  "speaker": "",
+  "jp": "実験室前",
+  "en": "",
+  "max": 8,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30190:1",
+  "offset": 2369,
+  "ptr": 908,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "キールに会わせてもらえないかな～？[tab]",
+  "en": "",
+  "max": 35,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30190:2",
+  "offset": 2405,
+  "ptr": 1172,
+  "actor": 5900,
+  "speaker": "隊長",
+  "jp": "だめだめ！　帰った帰った！[tab][tab][n]あまりしつこいと君もしょっぴくぞ！[tab]",
+  "en": "",
+  "max": 64,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30190:3",
+  "offset": 2470,
+  "ptr": 1812,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ひえ～。[tab][tab][tab]",
+  "en": "",
+  "max": 11,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

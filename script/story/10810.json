@@ -1,0 +1,27 @@
+[
+ {
+  "id": "10810:label",
+  "offset": 1232,
+  "ptr": [
+   108,
+   148
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10810:0",
+  "offset": 1245,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "10190:label",
+  "offset": 3768,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "クレスとの距離",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10190:0",
+  "offset": 3783,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10190:1",
+  "offset": 3784,
+  "ptr": 612,
+  "actor": 0,
+  "speaker": "",
+  "jp": "バークライト家",
+  "en": "",
+  "max": 14,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "10190:2",
+  "offset": 3799,
+  "ptr": 2044,
+  "actor": 3800,
+  "speaker": "アミィ（幼少）",
+  "jp": "ん……んん……朝あ……？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10190:3",
+  "offset": 3824,
+  "ptr": 2388,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10190:4",
+  "offset": 3825,
+  "ptr": 2884,
+  "actor": 3800,
+  "speaker": "アミィ（幼少）",
+  "jp": "うう……頭、痛い……気持ち悪い……。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10190:5",
+  "offset": 3862,
+  "ptr": 3428,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

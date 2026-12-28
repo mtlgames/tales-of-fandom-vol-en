@@ -1,0 +1,75 @@
+[
+ {
+  "id": "30510:label",
+  "offset": 1592,
+  "ptr": [
+   228,
+   268
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30510:0",
+  "offset": 1607,
+  "ptr": 524,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ミンツ大学前",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30510:1",
+  "offset": 1620,
+  "ptr": 604,
+  "actor": 0,
+  "speaker": "",
+  "jp": "繁華街へ行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30510:2",
+  "offset": 1634,
+  "ptr": 612,
+  "actor": 0,
+  "speaker": "",
+  "jp": "カフェテリアへ行く[n]",
+  "en": "",
+  "max": 19,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30510:3",
+  "offset": 1654,
+  "ptr": 620,
+  "actor": 0,
+  "speaker": "",
+  "jp": "大学内へ行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30510:4",
+  "offset": 1668,
+  "ptr": 628,
+  "actor": 0,
+  "speaker": "",
+  "jp": "学生寮へ行く[n]",
+  "en": "",
+  "max": 13,
+  "box": "choice",
+  "status": "todo"
+ }
+]

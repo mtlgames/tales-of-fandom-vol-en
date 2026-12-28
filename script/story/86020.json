@@ -1,0 +1,86 @@
+[
+ {
+  "id": "86020:0",
+  "offset": 2192,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "86020:1",
+  "offset": 2195,
+  "ptr": 628,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "あ！　そのアイス、何味だ？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86020:2",
+  "offset": 2222,
+  "ptr": 940,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "……いちご味だが？[tab]",
+  "en": "",
+  "max": 19,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86020:3",
+  "offset": 2242,
+  "ptr": 1204,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "頼む！[n]俺のバニラ味と取り替えてくれよ。",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86020:4",
+  "offset": 2282,
+  "ptr": 1468,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "リリスがいちご味が好きなんだけど[n]さっき売り切れちゃったらしくてさー。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86020:5",
+  "offset": 2352,
+  "ptr": 1732,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "おまえの事情なぞ知らん！",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86020:6",
+  "offset": 2377,
+  "ptr": 1996,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "急いでるんだ、そこをどけ！！",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

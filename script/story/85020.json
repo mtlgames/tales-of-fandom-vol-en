@@ -1,0 +1,86 @@
+[
+ {
+  "id": "85020:0",
+  "offset": 3664,
+  "ptr": 580,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "85020:1",
+  "offset": 3667,
+  "ptr": 876,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ごごご……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85020:2",
+  "offset": 3680,
+  "ptr": 1092,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "それじゃ、いっくわよ～。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85020:3",
+  "offset": 3705,
+  "ptr": 1356,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "えいっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85020:4",
+  "offset": 3714,
+  "ptr": 1844,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "あ～さだよ～、おっきるがいいな～！",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85020:5",
+  "offset": 3749,
+  "ptr": 2780,
+  "actor": 800,
+  "speaker": "クィッキー",
+  "jp": "クィッキー[n]ク、ク、ク、クィッキー！",
+  "en": "",
+  "max": 35,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85020:6",
+  "offset": 3785,
+  "ptr": 3516,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "んが？",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

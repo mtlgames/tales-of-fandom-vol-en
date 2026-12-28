@@ -1,0 +1,183 @@
+[
+ {
+  "id": "10600:label",
+  "offset": 5296,
+  "ptr": [
+   108,
+   148
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10600:0",
+  "offset": 5309,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10600:1",
+  "offset": 5310,
+  "ptr": 772,
+  "actor": 0,
+  "speaker": "",
+  "jp": "トーティスの橋[n]現在",
+  "en": "",
+  "max": 19,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "10600:2",
+  "offset": 5330,
+  "ptr": 1084,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "アミィちゃんには、みっともないところ[n]ばっかり見られちゃってさ。まいったよ。",
+  "en": "",
+  "max": 75,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:3",
+  "offset": 5406,
+  "ptr": 1540,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ははは……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:4",
+  "offset": 5419,
+  "ptr": 1732,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10600:5",
+  "offset": 5420,
+  "ptr": 2060,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "あっ、でも、一番みっともなかったのは、[n]やっぱりイライザとのことだろうな。",
+  "en": "",
+  "max": 73,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:6",
+  "offset": 5494,
+  "ptr": 2548,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10600:7",
+  "offset": 5495,
+  "ptr": 2820,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "イ、イライザさん、ですか？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:8",
+  "offset": 5522,
+  "ptr": 3300,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "うん。",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:9",
+  "offset": 5529,
+  "ptr": 3620,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10600:10",
+  "offset": 5530,
+  "ptr": 3860,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "お付き合い、なさってたんですよね……？",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:11",
+  "offset": 5569,
+  "ptr": 4204,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "いちおう、ね。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:12",
+  "offset": 5584,
+  "ptr": 4628,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "彼女は、ユークリッドの商人の家の子で、",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10600:13",
+  "offset": 5623,
+  "ptr": 4700,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ときどき村に行商に来る父親に[n]ついてきてたんだ。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

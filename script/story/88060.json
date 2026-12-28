@@ -1,0 +1,62 @@
+[
+ {
+  "id": "88060:0",
+  "offset": 2064,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88060:1",
+  "offset": 2067,
+  "ptr": 700,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "リッド！　メルディ達から聞いたよ！[n]理由もなく殴りかかったらダメでしょ！",
+  "en": "",
+  "max": 71,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88060:2",
+  "offset": 2139,
+  "ptr": 1052,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "悪かったよ。ちょっと焦ってて……、[n]で、その便せんの中身、もう見ちゃったか？",
+  "en": "",
+  "max": 75,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88060:3",
+  "offset": 2215,
+  "ptr": 1316,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "……これが原因なんだね？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88060:4",
+  "offset": 2240,
+  "ptr": 1660,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "あああああ！[n]見ないでくれぇぇぇ。",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

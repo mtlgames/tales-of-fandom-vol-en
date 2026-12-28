@@ -1,0 +1,98 @@
+[
+ {
+  "id": "30850:0",
+  "offset": 1872,
+  "ptr": 1020,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "ほ、本気なのかい、プリムラ？[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:1",
+  "offset": 1903,
+  "ptr": 1092,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "あなたが弱気になってどうするの！[tab]",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:2",
+  "offset": 1937,
+  "ptr": 1164,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "乙女の命を預けるんですから、[n]設計者がちゃんと責任持ちなさいよ！[tab]",
+  "en": "",
+  "max": 64,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:3",
+  "offset": 2002,
+  "ptr": 1236,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "とはいっても、[n]結局一回もテストしてないし。[tab][tab]",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:4",
+  "offset": 2048,
+  "ptr": 1308,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "ま、最後は運試しとなればですね、[n]家具セット当てた私の強運があるある！[tab]",
+  "en": "",
+  "max": 70,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:5",
+  "offset": 2119,
+  "ptr": 1380,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "……よぉし、いくよ……！[tab][tab]",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:6",
+  "offset": 2146,
+  "ptr": 1452,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "なぁ、子猫ちゃん。[n]こいつぁ一体……？[tab][tab][tab]",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30850:7",
+  "offset": 2187,
+  "ptr": 1524,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "――「バード・フライヤー」！[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

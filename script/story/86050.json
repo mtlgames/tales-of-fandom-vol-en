@@ -1,0 +1,86 @@
+[
+ {
+  "id": "86050:0",
+  "offset": 2744,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "86050:1",
+  "offset": 2747,
+  "ptr": 628,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "あー！　ソレって[n]いちご味のアイスクリーム？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86050:2",
+  "offset": 2791,
+  "ptr": 1228,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "このへんじゃ希少価値なんだよね。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86050:3",
+  "offset": 2824,
+  "ptr": 1524,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "どう？　商売しない？",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86050:4",
+  "offset": 2845,
+  "ptr": 1788,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "断る！　金には釣られんぞ。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86050:5",
+  "offset": 2872,
+  "ptr": 2228,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "いいから、ちょっと貸しなさいってば！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86050:6",
+  "offset": 2909,
+  "ptr": 2548,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "がめつい女は嫌いだ！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

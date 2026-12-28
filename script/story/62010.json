@@ -1,0 +1,74 @@
+[
+ {
+  "id": "62010:0",
+  "offset": 1544,
+  "ptr": 396,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "62010:1",
+  "offset": 1547,
+  "ptr": 796,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "すずさん[n]もう眠ってしまったのですか？[tab][tab]",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "62010:2",
+  "offset": 1587,
+  "ptr": 916,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "すぅすぅ……。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "62010:3",
+  "offset": 1602,
+  "ptr": 1132,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "……まったく。子供は困りますね。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "62010:4",
+  "offset": 1635,
+  "ptr": 1204,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "夜はこれからだというのに。[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "62010:5",
+  "offset": 1664,
+  "ptr": 1276,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "……他の部屋はどうなってるんでしょう？[tab][tab]",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

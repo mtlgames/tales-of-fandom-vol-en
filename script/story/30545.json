@@ -1,0 +1,51 @@
+[
+ {
+  "id": "30545:label",
+  "offset": 1352,
+  "ptr": [
+   260,
+   300
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30545:0",
+  "offset": 1367,
+  "ptr": 508,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ジャッコの部屋",
+  "en": "",
+  "max": 14,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30545:1",
+  "offset": 1382,
+  "ptr": 956,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あてずっぽうに動いても時間の無駄だわ。[tab]",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30545:2",
+  "offset": 1422,
+  "ptr": 1172,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ちゃんと考えて行動しなくちゃ[n]名探偵の名が泣くわ！[tab][tab][tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "30030:0",
+  "offset": 720,
+  "ptr": 356,
+  "actor": 0,
+  "speaker": "",
+  "jp": "キール・ツァイベルだな！？[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30030:1",
+  "offset": 749,
+  "ptr": 428,
+  "actor": 0,
+  "speaker": "",
+  "jp": "あァ？[tab][tab][tab][tab][tab]",
+  "en": "",
+  "max": 11,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30030:2",
+  "offset": 761,
+  "ptr": 500,
+  "actor": 0,
+  "speaker": "",
+  "jp": "試験問題漏洩の件で話を聞かせてもらおう。",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30030:3",
+  "offset": 802,
+  "ptr": 572,
+  "actor": 0,
+  "speaker": "",
+  "jp": "な、なんだって！？[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

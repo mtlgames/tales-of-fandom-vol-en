@@ -1,0 +1,86 @@
+[
+ {
+  "id": "88040:0",
+  "offset": 3880,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88040:1",
+  "offset": 3883,
+  "ptr": 660,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "フォッグ！[n]メルディから聞いたけどアンタが便せんを？",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88040:2",
+  "offset": 3935,
+  "ptr": 924,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "おぅ？",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88040:3",
+  "offset": 3942,
+  "ptr": 1188,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "ぐわはははは！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88040:4",
+  "offset": 3957,
+  "ptr": 1484,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "な、なんで笑うんだよ。[n]インフェリアの文字読めるのか？",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88040:5",
+  "offset": 4011,
+  "ptr": 1772,
+  "actor": 700,
+  "speaker": "フォッグ",
+  "jp": "アレのソレか？[n]おーぅ、アレはよ……。",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88040:6",
+  "offset": 4049,
+  "ptr": 2036,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "うわあああああ！[n]それ以上言うなーーーー！！",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

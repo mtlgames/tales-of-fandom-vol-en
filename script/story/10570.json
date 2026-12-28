@@ -1,0 +1,87 @@
+[
+ {
+  "id": "10570:label",
+  "offset": 1184,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10570:0",
+  "offset": 1197,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10570:1",
+  "offset": 1198,
+  "ptr": 644,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ふう……さーてと！　イライザに、[n]あの兄妹の事を教えてあげなきゃ！",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10570:2",
+  "offset": 1264,
+  "ptr": 716,
+  "actor": 0,
+  "speaker": "",
+  "jp": "びんせん、びんせん。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10570:3",
+  "offset": 1285,
+  "ptr": 788,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10570:4",
+  "offset": 1286,
+  "ptr": 964,
+  "actor": 0,
+  "speaker": "",
+  "jp": "イライザ・シュタインさま。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10570:5",
+  "offset": 1313,
+  "ptr": 1036,
+  "actor": 0,
+  "speaker": "",
+  "jp": "今日、村に新しい仲間が[n]ユークリッドから……。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

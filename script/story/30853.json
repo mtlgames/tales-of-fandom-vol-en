@@ -1,0 +1,26 @@
+[
+ {
+  "id": "30853:0",
+  "offset": 1024,
+  "ptr": 684,
+  "actor": 1700,
+  "speaker": "サンク",
+  "jp": "……ああなるんだ。[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30853:1",
+  "offset": 1046,
+  "ptr": 948,
+  "actor": 2100,
+  "speaker": "キーファ",
+  "jp": "……ままならんね。[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

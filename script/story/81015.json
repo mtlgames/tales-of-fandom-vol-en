@@ -1,0 +1,50 @@
+[
+ {
+  "id": "81015:0",
+  "offset": 1048,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "81015:1",
+  "offset": 1051,
+  "ptr": 436,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "『チェスターさん[n]何の用事だったのかしら？』",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81015:2",
+  "offset": 1095,
+  "ptr": 636,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "『まさかチェスターさんもクレスさんを村祭りに誘いに来たとか……。』",
+  "en": "",
+  "max": 66,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81015:3",
+  "offset": 1162,
+  "ptr": 860,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "『こうしてはいられません！』",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

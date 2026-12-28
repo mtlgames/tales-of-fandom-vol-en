@@ -1,0 +1,147 @@
+[
+ {
+  "id": "10580:label",
+  "offset": 6464,
+  "ptr": [
+   108,
+   148
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10580:0",
+  "offset": 6477,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10580:1",
+  "offset": 6478,
+  "ptr": 780,
+  "actor": 0,
+  "speaker": "",
+  "jp": "トーティスの橋[n]現在",
+  "en": "",
+  "max": 19,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "10580:2",
+  "offset": 6498,
+  "ptr": 1092,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "イライザ、さん？[n]……あの、その方は、どういう？",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:3",
+  "offset": 6546,
+  "ptr": 1956,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "僕の初めての恋人――なのかなあ？",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:4",
+  "offset": 6579,
+  "ptr": 2700,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "そ、そうですか……。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:5",
+  "offset": 6600,
+  "ptr": 2956,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10580:6",
+  "offset": 6601,
+  "ptr": 3684,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "あ、あの！　それで、チェスターさんとは、[n]それからすぐ仲良くなれたのですか？",
+  "en": "",
+  "max": 75,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:7",
+  "offset": 6677,
+  "ptr": 4420,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ううん。チェスターは、ほら、ああだから。",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:8",
+  "offset": 6718,
+  "ptr": 5148,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "アミィちゃんとは、[n]すぐに仲良くなれたんだけどね。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:9",
+  "offset": 6768,
+  "ptr": 5492,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "チェスターは、いい顔しなかったなあ。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10580:10",
+  "offset": 6805,
+  "ptr": 5868,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "そういえば、あの時も……。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

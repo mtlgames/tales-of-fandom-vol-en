@@ -1,0 +1,38 @@
+[
+ {
+  "id": "30565:0",
+  "offset": 1208,
+  "ptr": 396,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ウィリアムの部屋",
+  "en": "",
+  "max": 16,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30565:1",
+  "offset": 1225,
+  "ptr": 812,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あてずっぽうに動いても時間の無駄だわ。[tab]",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30565:2",
+  "offset": 1265,
+  "ptr": 1028,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ちゃんと考えて行動しなくちゃ[n]名探偵の名が泣くわ！[tab][tab][tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

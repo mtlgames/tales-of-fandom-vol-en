@@ -1,0 +1,110 @@
+[
+ {
+  "id": "83020:0",
+  "offset": 3128,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "83020:1",
+  "offset": 3131,
+  "ptr": 692,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "キール！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:2",
+  "offset": 3140,
+  "ptr": 860,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "劇の役者が不足しているの。[n]出てくれないかな？",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:3",
+  "offset": 3186,
+  "ptr": 1236,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "げ、劇ぃ？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:4",
+  "offset": 3197,
+  "ptr": 1556,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "だ、だめだ！[n]専門外だよ！　",
+  "en": "",
+  "max": 27,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:5",
+  "offset": 3225,
+  "ptr": 1852,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "他をあたってくれ。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:6",
+  "offset": 3244,
+  "ptr": 2180,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "他がないから頼んでるんでしょ！[n]やって！！",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:7",
+  "offset": 3286,
+  "ptr": 2476,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "いやだ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "83020:8",
+  "offset": 3295,
+  "ptr": 2820,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "やりなさーい！！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

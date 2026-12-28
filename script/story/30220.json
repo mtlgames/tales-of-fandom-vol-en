@@ -1,0 +1,62 @@
+[
+ {
+  "id": "30220:0",
+  "offset": 1728,
+  "ptr": 396,
+  "actor": 0,
+  "speaker": "",
+  "jp": "プリムラの部屋",
+  "en": "",
+  "max": 14,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30220:1",
+  "offset": 1743,
+  "ptr": 876,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ん？　ポストになにか入ってる……。[tab]",
+  "en": "",
+  "max": 35,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30220:2",
+  "offset": 1779,
+  "ptr": 972,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "「学生寮居住者一覧表」。[tab][tab]",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30220:3",
+  "offset": 1806,
+  "ptr": 1108,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "なにかの役に立つかもしれないな。[n]一応持ち歩いておこうかな！[tab][tab]",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30220:4",
+  "offset": 1868,
+  "ptr": 1588,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ひとやすみするにはまだ早いわ。[tab][tab]",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

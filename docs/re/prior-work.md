@@ -5,8 +5,9 @@ read at commit c6c4d47, 2026-12-13). An unfinished English patch project for the
 
 - `tools/codebase/untof.py`: the `TOF.BIN` table and the script format. Table, header and opcode `0x17` confirmed on our
   dump (archive.md, text.md).
-- Its speaker tracking (opcodes 0x2/0x3 push, 0x12 param 2/4/23 takes the speaker, 0x12/11 box type, 0x1A choice) and
-  its speaker id → name table are **not yet verified**: check them in phase 4, they give translators the speaker.
+- Its speaker tracking and name table inform the hints in `tools/extract.py`. Phase 4 confirmed the
+  argument patterns and all 263 choice rows. The last sprite controlled can be a prop or a listener.
+  See `text.md` for the limits of the speaker hints.
 - `2_translated/story/*.xml`: about 1,584 of 7,583 entries have English. `menu/*.xml`: almost none.
 - `2_translated/graphic/`: PNG dumps of the TIMs.
 

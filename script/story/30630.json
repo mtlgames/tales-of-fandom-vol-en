@@ -1,0 +1,135 @@
+[
+ {
+  "id": "30630:label",
+  "offset": 3512,
+  "ptr": [
+   228,
+   268
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30630:0",
+  "offset": 3527,
+  "ptr": 748,
+  "actor": 0,
+  "speaker": "",
+  "jp": "教室",
+  "en": "",
+  "max": 4,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30630:1",
+  "offset": 3532,
+  "ptr": 1140,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "『人がセイファートの御業に挑む』[n]たぶん教室のことよね。[tab][tab][tab]",
+  "en": "",
+  "max": 58,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:2",
+  "offset": 3591,
+  "ptr": 1484,
+  "actor": 1300,
+  "speaker": "アン",
+  "jp": "あ。[n]あなたもキーファ様のゲームの参加者？[tab]",
+  "en": "",
+  "max": 42,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:3",
+  "offset": 3634,
+  "ptr": 1676,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "シルフの君はここには[n]いらっしゃらないわよ。[tab][tab][tab]",
+  "en": "",
+  "max": 46,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:4",
+  "offset": 3681,
+  "ptr": 1748,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ホラ、黒板にこんな紙が……。[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:5",
+  "offset": 3712,
+  "ptr": 2212,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "『我はアンを愛し、ルナリアを愛する。[tab]",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:6",
+  "offset": 3750,
+  "ptr": 2284,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "さらにミルドレッドに恋し、[n]グロッサに恋する。[tab][tab][tab]",
+  "en": "",
+  "max": 48,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:7",
+  "offset": 3799,
+  "ptr": 2356,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "最後にウィリアムとグロッサを愛する……。[n]わが元に来れ、子猫たちよ！』[tab][tab]",
+  "en": "",
+  "max": 71,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:8",
+  "offset": 3871,
+  "ptr": 2628,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "もう！[n]どうしてこの私が[tab][tab][tab]",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30630:9",
+  "offset": 3898,
+  "ptr": 2740,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "貴族のバカ息子の遊びに[n]つきあわなくちゃいけないのよ～！[tab]",
+  "en": "",
+  "max": 56,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

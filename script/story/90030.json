@@ -1,0 +1,122 @@
+[
+ {
+  "id": "90030:0",
+  "offset": 2800,
+  "ptr": 580,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90030:1",
+  "offset": 2803,
+  "ptr": 764,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "ワイール！　あのな、リッドなっ、[n]ファラのことなっ……。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:2",
+  "offset": 2859,
+  "ptr": 1020,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "なっ、何を言い出すんだ、[n]突然っ……！　ぼくは、そんなっ！",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:3",
+  "offset": 2917,
+  "ptr": 1364,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "ん？　どうしたの？　リッド？",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:4",
+  "offset": 2946,
+  "ptr": 1580,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "ったく……、[n]何言ってんだよ……。",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:5",
+  "offset": 2980,
+  "ptr": 1796,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "あのなっ、あのなっ……。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:6",
+  "offset": 3005,
+  "ptr": 2012,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "もー……リッドったら、[n]ちょっと落ちつかなきゃダメだよ？",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:7",
+  "offset": 3061,
+  "ptr": 2228,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "そっ、そうだぞっ……、[n]ぼくもまだ心の準備が……っ",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:8",
+  "offset": 3111,
+  "ptr": 2444,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "はぁ……、[n]オマエも落ちつけって……。",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90030:9",
+  "offset": 3149,
+  "ptr": 2660,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "あのなっ、ん～となっ☆",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

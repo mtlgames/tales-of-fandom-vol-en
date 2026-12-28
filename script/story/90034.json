@@ -1,0 +1,26 @@
+[
+ {
+  "id": "90034:0",
+  "offset": 432,
+  "ptr": 220,
+  "actor": 0,
+  "speaker": "",
+  "jp": "このふたりの関係だけは、[n]変わらなさそうです……（笑）",
+  "en": "",
+  "max": 53,
+  "box": "caption",
+  "status": "todo"
+ },
+ {
+  "id": "90034:1",
+  "offset": 486,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "おしまい",
+  "en": "",
+  "max": 8,
+  "box": "caption",
+  "status": "todo"
+ }
+]

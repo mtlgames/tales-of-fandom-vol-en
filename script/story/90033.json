@@ -1,0 +1,38 @@
+[
+ {
+  "id": "90033:0",
+  "offset": 1432,
+  "ptr": 180,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "90033:1",
+  "offset": 1435,
+  "ptr": 508,
+  "actor": 5100,
+  "speaker": "イフリート",
+  "jp": "クィッキーッ！[n]クククィッキー！！",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "90033:2",
+  "offset": 1469,
+  "ptr": 1076,
+  "actor": 5300,
+  "speaker": "セルシウス",
+  "jp": "わぁぁぁぁぁぁぁんっ！！[n]動物ヤです～～～～～っ！！！！",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

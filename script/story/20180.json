@@ -1,0 +1,38 @@
+[
+ {
+  "id": "20180:0",
+  "offset": 1208,
+  "ptr": 468,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "20180:1",
+  "offset": 1211,
+  "ptr": 740,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "オリジン！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "20180:2",
+  "offset": 1222,
+  "ptr": 924,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

@@ -1,0 +1,171 @@
+[
+ {
+  "id": "10080:label",
+  "offset": 6984,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "クレスとの距離",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10080:0",
+  "offset": 6999,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10080:1",
+  "offset": 7000,
+  "ptr": 692,
+  "actor": 0,
+  "speaker": "",
+  "jp": "バークライト家[n]現在",
+  "en": "",
+  "max": 19,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "10080:2",
+  "offset": 7020,
+  "ptr": 1012,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "そういやあ、あったなあ……そんなこと。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:3",
+  "offset": 7059,
+  "ptr": 1356,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "……うん。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:4",
+  "offset": 7070,
+  "ptr": 1852,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "でもよ、クレスといやあ、あれだよな？",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:5",
+  "offset": 7107,
+  "ptr": 2404,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "え？　なに？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:6",
+  "offset": 7120,
+  "ptr": 2676,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "おいおい、とぼけるなよ。ありゃあ、[n]確か、キルト作りの帰りだったっけ？",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:7",
+  "offset": 7190,
+  "ptr": 3580,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "……アミィは見た！　衝撃の現場！",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:8",
+  "offset": 7223,
+  "ptr": 4028,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "お兄ちゃんっ！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:9",
+  "offset": 7238,
+  "ptr": 4524,
+  "actor": 3600,
+  "speaker": "チェスター",
+  "jp": "っと！[tab]待った待った、[n]枕、投げんのは禁止。な？",
+  "en": "",
+  "max": 46,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:10",
+  "offset": 7285,
+  "ptr": 5052,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "知らないっ！",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:11",
+  "offset": 7298,
+  "ptr": 5884,
+  "actor": 3700,
+  "speaker": "アミィ",
+  "jp": "うぷっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "10080:12",
+  "offset": 7307,
+  "ptr": 6156,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

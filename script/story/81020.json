@@ -1,0 +1,86 @@
+[
+ {
+  "id": "81020:0",
+  "offset": 2272,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "81020:1",
+  "offset": 2275,
+  "ptr": 628,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "こっちに来てはだめ！　危ないわ。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81020:2",
+  "offset": 2308,
+  "ptr": 892,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "生徒がいたずらで落とし穴作っちゃってね。",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81020:3",
+  "offset": 2349,
+  "ptr": 1156,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "急いでるんです！　通らせてください。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81020:4",
+  "offset": 2386,
+  "ptr": 1468,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "聞き分けのないこと言わないで。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81020:5",
+  "offset": 2417,
+  "ptr": 1732,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "急がなくちゃいけないんです！",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81020:6",
+  "offset": 2446,
+  "ptr": 2044,
+  "actor": 4200,
+  "speaker": "ミラルド",
+  "jp": "ダーメ！　危ないって言ってるでしょ！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

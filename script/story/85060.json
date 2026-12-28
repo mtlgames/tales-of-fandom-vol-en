@@ -1,0 +1,98 @@
+[
+ {
+  "id": "85060:0",
+  "offset": 2600,
+  "ptr": 412,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "85060:1",
+  "offset": 2603,
+  "ptr": 676,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ごごご……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:2",
+  "offset": 2616,
+  "ptr": 892,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "……しかたないわ。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:3",
+  "offset": 2635,
+  "ptr": 1156,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "最後の手段よ！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:4",
+  "offset": 2650,
+  "ptr": 1500,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "ねぇん……スタンさん。[n]おきてぇ。",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:5",
+  "offset": 2684,
+  "ptr": 1812,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "お姉さんと、気持ちいいこと、[n]し、ま、しょ？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:6",
+  "offset": 2728,
+  "ptr": 2076,
+  "actor": 2200,
+  "speaker": "スタン",
+  "jp": "ごごご……。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "85060:7",
+  "offset": 2741,
+  "ptr": 2372,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "ちょっと、スターン！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

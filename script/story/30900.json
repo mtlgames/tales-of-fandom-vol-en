@@ -1,0 +1,98 @@
+[
+ {
+  "id": "30900:0",
+  "offset": 1008,
+  "ptr": 388,
+  "actor": 0,
+  "speaker": "",
+  "jp": "あれから三ヶ月が経ちました。[tab][tab]",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:1",
+  "offset": 1039,
+  "ptr": 460,
+  "actor": 0,
+  "speaker": "",
+  "jp": "私たちの知らないところで、[n]事件は静かにおしまいをむかえたようです。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:2",
+  "offset": 1107,
+  "ptr": 532,
+  "actor": 0,
+  "speaker": "",
+  "jp": "何人かの教授が説明もなく、[n]ひっそりと大学を去っていきました。[tab]",
+  "en": "",
+  "max": 62,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:3",
+  "offset": 1170,
+  "ptr": 604,
+  "actor": 0,
+  "speaker": "",
+  "jp": "王都インフェリアで、何人かの貴族が[n]厳しい取り調べを受けたと聞きます。[tab]",
+  "en": "",
+  "max": 70,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:4",
+  "offset": 1241,
+  "ptr": 676,
+  "actor": 0,
+  "speaker": "",
+  "jp": "とはいえミンツはいつものとおり。[tab][tab]",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:5",
+  "offset": 1276,
+  "ptr": 748,
+  "actor": 0,
+  "speaker": "",
+  "jp": "みんな、なにごともなかったかのように[n]のんびりと研究に励んでいます。[tab][tab]",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:6",
+  "offset": 1346,
+  "ptr": 820,
+  "actor": 0,
+  "speaker": "",
+  "jp": "時々、[n]あの大冒険は夢だったんじゃないかなって[tab]",
+  "en": "",
+  "max": 46,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30900:7",
+  "offset": 1393,
+  "ptr": 892,
+  "actor": 0,
+  "speaker": "",
+  "jp": "そんなふうに思うときもあります。[n]でも……。[tab][tab][tab][tab]",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "87040:0",
+  "offset": 2184,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "87040:1",
+  "offset": 2187,
+  "ptr": 628,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "ようやく、ユークリッドに着いたぞ。[n]さて。古本屋は、と。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87040:2",
+  "offset": 2243,
+  "ptr": 844,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "うわあ！　闘技場のドラゴンが、[n]逃げ出した！",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87040:3",
+  "offset": 2287,
+  "ptr": 1044,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "きゃああ！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87040:4",
+  "offset": 2298,
+  "ptr": 1284,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "ドラゴンだと？",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87040:5",
+  "offset": 2313,
+  "ptr": 1628,
+  "actor": 5400,
+  "speaker": "ドラゴン",
+  "jp": "ガウウッ！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87040:6",
+  "offset": 2324,
+  "ptr": 1988,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "なんでこうなるんだ……。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

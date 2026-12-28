@@ -1,0 +1,122 @@
+[
+ {
+  "id": "30645:0",
+  "offset": 2024,
+  "ptr": 660,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "近き者はその目に見よ、[n]遠き者は耳に聞け！[tab][tab][tab]",
+  "en": "",
+  "max": 44,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:1",
+  "offset": 2069,
+  "ptr": 732,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "我が名はロエン・ラーモア！[n]栄光あるインフェリアの衛兵隊長だ！[tab]",
+  "en": "",
+  "max": 62,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:2",
+  "offset": 2132,
+  "ptr": 804,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "もう安心だ、ミンツの民よ。[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:3",
+  "offset": 2161,
+  "ptr": 876,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "俺が来たからには、犯罪者どもに[n]でかい面はさせんぞ！[tab][tab][tab]",
+  "en": "",
+  "max": 54,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:4",
+  "offset": 2216,
+  "ptr": 948,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "なぜなら俺は正義の使者、[n]ロエン・ラーモアだからだッ！[tab][tab]",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:5",
+  "offset": 2272,
+  "ptr": 1068,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "……ウム、我ながら決まったな。[n]また伝説を作ってしまった……。[tab][tab]",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:6",
+  "offset": 2336,
+  "ptr": 1284,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "いつかアレンデ姫のお耳に届けば[n]好感度アップ間違いなし！[tab][tab]",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:7",
+  "offset": 2394,
+  "ptr": 1404,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "オラ、とっとと歩かんか犯罪者ども！[n]ふっふっふ。[tab][tab][tab][tab]",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:8",
+  "offset": 2446,
+  "ptr": 1668,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "うわーっはっはっは！[tab][tab][tab]",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30645:9",
+  "offset": 2470,
+  "ptr": 1860,
+  "actor": 1500,
+  "speaker": "ロエン",
+  "jp": "その後、[n]キールの姿を見た者はいない……。[tab]",
+  "en": "",
+  "max": 42,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

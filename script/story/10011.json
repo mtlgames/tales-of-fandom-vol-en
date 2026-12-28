@@ -1,0 +1,27 @@
+[
+ {
+  "id": "10011:label",
+  "offset": 400,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "クレスとの距離",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10011:0",
+  "offset": 415,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

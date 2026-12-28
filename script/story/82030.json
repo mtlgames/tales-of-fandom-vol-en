@@ -1,0 +1,74 @@
+[
+ {
+  "id": "82030:0",
+  "offset": 1976,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "82030:1",
+  "offset": 1979,
+  "ptr": 732,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "待ちなさい、ルーティさん！[tab]",
+  "en": "",
+  "max": 27,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82030:2",
+  "offset": 2007,
+  "ptr": 996,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "あ～らリリス。スタンの仇討ちかしら？[n]悪いわね。あたし忙しくて……。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82030:3",
+  "offset": 2075,
+  "ptr": 1260,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "交換するアイテムもない人と[n]戦ってるヒマないのよ～。[tab][tab]",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82030:4",
+  "offset": 2129,
+  "ptr": 1524,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "リキュールボトルをかけるわ。どう？",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82030:5",
+  "offset": 2164,
+  "ptr": 1828,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "『売り値は２２７ガルド。[n]……よしっ！』[tab][tab][tab]",
+  "en": "",
+  "max": 42,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

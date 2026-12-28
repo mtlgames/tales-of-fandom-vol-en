@@ -1,0 +1,39 @@
+[
+ {
+  "id": "10531:label",
+  "offset": 480,
+  "ptr": [
+   84,
+   124
+  ],
+  "jp": "兄妹の警戒心",
+  "en": "",
+  "max": 12,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "10531:0",
+  "offset": 493,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "10531:1",
+  "offset": 494,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "",
+  "en": "",
+  "max": 0,
+  "box": "dialogue",
+  "status": "blank"
+ }
+]

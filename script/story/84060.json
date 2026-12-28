@@ -1,0 +1,110 @@
+[
+ {
+  "id": "84060:0",
+  "offset": 3352,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "84060:1",
+  "offset": 3355,
+  "ptr": 620,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ど、どこ行くの？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:2",
+  "offset": 3372,
+  "ptr": 884,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "ちょっと山菜をつみに……。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:3",
+  "offset": 3399,
+  "ptr": 1228,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "……通せない。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:4",
+  "offset": 3414,
+  "ptr": 1492,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "え？",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:5",
+  "offset": 3419,
+  "ptr": 1756,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "いくらミントの頼みでも、今[n]ここを通すわけにはいかない。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:6",
+  "offset": 3475,
+  "ptr": 2020,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "なぜ？　……隠し事ですか？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:7",
+  "offset": 3502,
+  "ptr": 2604,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "通してください！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "84060:8",
+  "offset": 3519,
+  "ptr": 3156,
+  "actor": 3200,
+  "speaker": "クレス",
+  "jp": "ミント……ごめん！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

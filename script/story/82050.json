@@ -1,0 +1,86 @@
+[
+ {
+  "id": "82050:0",
+  "offset": 2600,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "82050:1",
+  "offset": 2603,
+  "ptr": 580,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "ふう……。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82050:2",
+  "offset": 2614,
+  "ptr": 892,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "うわ！　なに悩ましい声出して、[n]マジカルルージュなんか見つめてんのよ。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82050:3",
+  "offset": 2684,
+  "ptr": 1156,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "あんた、女装癖でもあるわけ？",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82050:4",
+  "offset": 2713,
+  "ptr": 1508,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "し、失敬なこと言うな！",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82050:5",
+  "offset": 2736,
+  "ptr": 2060,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "むきになってる。あやしーんだ。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82050:6",
+  "offset": 2767,
+  "ptr": 2324,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "もし無実だって証明したいのなら、[n]そのルージュ、よこしなさ～い！",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

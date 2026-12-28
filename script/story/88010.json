@@ -1,0 +1,98 @@
+[
+ {
+  "id": "88010:0",
+  "offset": 3120,
+  "ptr": 812,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88010:1",
+  "offset": 3123,
+  "ptr": 996,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "なんですか、その大きな荷物！？",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:2",
+  "offset": 3154,
+  "ptr": 1260,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "え？　あぁ……家の大掃除中なんだ。[n]長く留守にしちまったからよ。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:3",
+  "offset": 3218,
+  "ptr": 1524,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "へぇー。[n]いらない本あったら、ボクにくださいよ。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:4",
+  "offset": 3266,
+  "ptr": 2036,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "チャットはインフェリアの文字[n]読めないだろ？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:5",
+  "offset": 3310,
+  "ptr": 2324,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "インフェリアの本はキレイな絵がいっぱい[n]描かれていて、それだけで楽しめるんです。",
+  "en": "",
+  "max": 79,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:6",
+  "offset": 3390,
+  "ptr": 2588,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "なるほどな。ま、残念ながらオレは[n]本なんて持ってねぇよ。キールに頼め。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88010:7",
+  "offset": 3460,
+  "ptr": 2932,
+  "actor": 600,
+  "speaker": "チャット",
+  "jp": "キールさんの本は[n]数字だらけなんですよー。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

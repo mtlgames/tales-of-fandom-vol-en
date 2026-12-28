@@ -1,0 +1,86 @@
+[
+ {
+  "id": "86060:0",
+  "offset": 2168,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "86060:1",
+  "offset": 2171,
+  "ptr": 604,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "なんだ？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86060:2",
+  "offset": 2180,
+  "ptr": 916,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "お兄ちゃんの敵討ちです。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86060:3",
+  "offset": 2205,
+  "ptr": 1180,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "私が勝ったら戦利品をいただきますよ。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86060:4",
+  "offset": 2242,
+  "ptr": 1444,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "敵討ち？[n]……本当はアイスが欲しいだけだろ？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86060:5",
+  "offset": 2286,
+  "ptr": 1708,
+  "actor": 2600,
+  "speaker": "リリス",
+  "jp": "……えへ。バレちゃいましたー？",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "86060:6",
+  "offset": 2317,
+  "ptr": 1972,
+  "actor": 2400,
+  "speaker": "リオン",
+  "jp": "どいつもこいつも！！[tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

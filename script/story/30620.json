@@ -1,0 +1,111 @@
+[
+ {
+  "id": "30620:label",
+  "offset": 2824,
+  "ptr": [
+   228,
+   268
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30620:0",
+  "offset": 2839,
+  "ptr": 548,
+  "actor": 0,
+  "speaker": "",
+  "jp": "キーファの部屋",
+  "en": "",
+  "max": 14,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30620:1",
+  "offset": 2854,
+  "ptr": 916,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "緑の部屋でしかも男が住んでるって言ったら[n]ここしかないわけだけど……。[tab][tab]",
+  "en": "",
+  "max": 71,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:2",
+  "offset": 2926,
+  "ptr": 988,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ん？[n]ドアになにか紙が貼ってあるわ。[tab][tab]",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:3",
+  "offset": 2964,
+  "ptr": 1532,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "『ようこそシルフの宮殿へ！[n]恋に焦がれし子猫たちよ。[tab][tab]",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:4",
+  "offset": 3018,
+  "ptr": 1604,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "人がセイファートの御業に挑まんとする[n]かの呪われし場所にて、君を待つ。[tab]",
+  "en": "",
+  "max": 70,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:5",
+  "offset": 3089,
+  "ptr": 1676,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "君たちのキーファ』[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:6",
+  "offset": 3111,
+  "ptr": 1876,
+  "actor": 6700,
+  "speaker": "",
+  "jp": "…………。[tab][tab][tab][tab]",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30620:7",
+  "offset": 3126,
+  "ptr": 2172,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "一発ぶん殴ってやろうかしら……！[tab]",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

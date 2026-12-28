@@ -1,0 +1,74 @@
+[
+ {
+  "id": "88015:0",
+  "offset": 2560,
+  "ptr": 204,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88015:1",
+  "offset": 2563,
+  "ptr": 468,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "さて……と、だいぶ片付いたな。[n]あとはポケットの中のコイツを処分して……。",
+  "en": "",
+  "max": 73,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88015:2",
+  "offset": 2637,
+  "ptr": 764,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "あれ？　あれ？　マジかよ！",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88015:3",
+  "offset": 2664,
+  "ptr": 1380,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "やっべぇ……どこで落としたんだ？",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88015:4",
+  "offset": 2697,
+  "ptr": 1740,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "アレ誰かに見られたりしたら……。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88015:5",
+  "offset": 2730,
+  "ptr": 2188,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "早く取り戻さねぇと！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

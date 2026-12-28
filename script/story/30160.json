@@ -1,0 +1,38 @@
+[
+ {
+  "id": "30160:0",
+  "offset": 1824,
+  "ptr": 532,
+  "actor": 0,
+  "speaker": "",
+  "jp": "繁華街",
+  "en": "",
+  "max": 6,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30160:1",
+  "offset": 1831,
+  "ptr": 1012,
+  "actor": 1200,
+  "speaker": "ウィリアム",
+  "jp": "「評議会」？[n]教授会の間違いじゃないのか？[tab][tab]",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30160:2",
+  "offset": 1875,
+  "ptr": 1460,
+  "actor": 1200,
+  "speaker": "ウィリアム",
+  "jp": "「評議会」？[n]食事会の間違いじゃないのか？[tab][tab]",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "87020:0",
+  "offset": 2664,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "87020:1",
+  "offset": 2667,
+  "ptr": 628,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "クラース、どこ行くの？[n]もうすぐ夕飯でしょ。",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87020:2",
+  "offset": 2711,
+  "ptr": 892,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "わたしは抜きだ。[n]お前たちだけで済ませてくれ。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87020:3",
+  "offset": 2757,
+  "ptr": 1156,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "なにいってんの。[n]あんた、今日の当番でしょうが。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87020:4",
+  "offset": 2805,
+  "ptr": 1460,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "さぼろうったって、そうはいかないわよ！",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87020:5",
+  "offset": 2844,
+  "ptr": 2124,
+  "actor": 3500,
+  "speaker": "クラース",
+  "jp": "いや、これには理由が……。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "87020:6",
+  "offset": 2871,
+  "ptr": 2388,
+  "actor": 3400,
+  "speaker": "アーチェ",
+  "jp": "問答無用！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

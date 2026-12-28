@@ -1,0 +1,98 @@
+[
+ {
+  "id": "88030:0",
+  "offset": 3216,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "88030:1",
+  "offset": 3219,
+  "ptr": 660,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "メルディ！[n]キールから便せんもらっただろ？",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:2",
+  "offset": 3261,
+  "ptr": 924,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "バアエティ？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:3",
+  "offset": 3274,
+  "ptr": 1188,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "返せよ！　アレ、オレんだぞ！！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:4",
+  "offset": 3305,
+  "ptr": 2012,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "バイバ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:5",
+  "offset": 3314,
+  "ptr": 2316,
+  "actor": 400,
+  "speaker": "メルディ",
+  "jp": "リッドが言葉、わからんよー。",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:6",
+  "offset": 3343,
+  "ptr": 2708,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "わからんよーとか言って",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "88030:7",
+  "offset": 3366,
+  "ptr": 2972,
+  "actor": 100,
+  "speaker": "リッド",
+  "jp": "とぼけんな！！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

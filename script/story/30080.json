@@ -1,0 +1,159 @@
+[
+ {
+  "id": "30080:label",
+  "offset": 3880,
+  "ptr": [
+   292,
+   332
+  ],
+  "jp": "名探偵ポイント",
+  "en": "",
+  "max": 14,
+  "box": "score",
+  "status": "todo"
+ },
+ {
+  "id": "30080:0",
+  "offset": 3895,
+  "ptr": 724,
+  "actor": 0,
+  "speaker": "",
+  "jp": "カフェテリア",
+  "en": "",
+  "max": 12,
+  "box": "location",
+  "status": "todo"
+ },
+ {
+  "id": "30080:1",
+  "offset": 3908,
+  "ptr": 1380,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "ぷはー！　満腹満腹～！[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:2",
+  "offset": 3934,
+  "ptr": 1644,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "君は本当によく食べるなあ。[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:3",
+  "offset": 3963,
+  "ptr": 1908,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あなたが少食過ぎるの！[n]好き嫌いいってると大きくなれないよ！[tab]",
+  "en": "",
+  "max": 60,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:4",
+  "offset": 4024,
+  "ptr": 2172,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "ふふふ。[tab][tab][tab][tab]",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:5",
+  "offset": 4037,
+  "ptr": 2244,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "僕と結婚する人は料理のしがいがあって[n]退屈しないんじゃないかな。[tab][tab]",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:6",
+  "offset": 4103,
+  "ptr": 2508,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "あなたみたいな変人、[n]だれもお婿にもらってくれないよ！[tab]",
+  "en": "",
+  "max": 54,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:7",
+  "offset": 4158,
+  "ptr": 2788,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "…………。[tab]",
+  "en": "",
+  "max": 11,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:8",
+  "offset": 4170,
+  "ptr": 3028,
+  "actor": 300,
+  "speaker": "キール",
+  "jp": "君は……どうなんだい？[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:9",
+  "offset": 4196,
+  "ptr": 3364,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "……えっ！？[tab][tab][tab][tab]",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30080:10",
+  "offset": 4213,
+  "ptr": 3644,
+  "actor": 0,
+  "speaker": "",
+  "jp": "町の中で情報収集[n]",
+  "en": "",
+  "max": 17,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30080:11",
+  "offset": 4231,
+  "ptr": 3652,
+  "actor": 0,
+  "speaker": "",
+  "jp": "さらにもう少し現実逃避[n]",
+  "en": "",
+  "max": 23,
+  "box": "choice",
+  "status": "todo"
+ }
+]

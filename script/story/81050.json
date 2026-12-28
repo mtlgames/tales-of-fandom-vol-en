@@ -1,0 +1,98 @@
+[
+ {
+  "id": "81050:0",
+  "offset": 2520,
+  "ptr": 316,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "81050:1",
+  "offset": 2523,
+  "ptr": 660,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "村祭り行かないの？",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:2",
+  "offset": 2542,
+  "ptr": 924,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "チェスターさんから誘われてますけど",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:3",
+  "offset": 2577,
+  "ptr": 1188,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "行きません。忍者ですから。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:4",
+  "offset": 2604,
+  "ptr": 1452,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "すずちゃん……。",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:5",
+  "offset": 2621,
+  "ptr": 1716,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "しかし！　ミントさんとの勝負に負けたら[n]行っても良いです。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:6",
+  "offset": 2679,
+  "ptr": 1980,
+  "actor": 3300,
+  "speaker": "ミント",
+  "jp": "な、なぜ私が……。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "81050:7",
+  "offset": 2698,
+  "ptr": 2244,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "勝負！",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

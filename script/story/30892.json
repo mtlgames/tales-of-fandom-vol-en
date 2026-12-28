@@ -1,0 +1,122 @@
+[
+ {
+  "id": "30892:0",
+  "offset": 6744,
+  "ptr": 708,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ファイアーボールを撃つ[n]",
+  "en": "",
+  "max": 23,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30892:1",
+  "offset": 6768,
+  "ptr": 716,
+  "actor": 0,
+  "speaker": "",
+  "jp": "アクアエッジを撃つ[n]",
+  "en": "",
+  "max": 19,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30892:2",
+  "offset": 6788,
+  "ptr": 724,
+  "actor": 0,
+  "speaker": "",
+  "jp": "ウィンドカッターを撃つ[n]",
+  "en": "",
+  "max": 23,
+  "box": "choice",
+  "status": "todo"
+ },
+ {
+  "id": "30892:3",
+  "offset": 6812,
+  "ptr": 1636,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "火晶霊よ私に力を！[n]ファイアーボール！[tab][tab][tab]",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:4",
+  "offset": 6853,
+  "ptr": 2828,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "水晶霊よ私に力を！[n]アクアエッジ！[tab][tab][tab][tab]",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:5",
+  "offset": 6891,
+  "ptr": 3916,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "風晶霊よ私に力を！[n]ウィンドカッター！[tab][tab][tab]",
+  "en": "",
+  "max": 40,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:6",
+  "offset": 6932,
+  "ptr": 4908,
+  "actor": 5400,
+  "speaker": "ドラゴン",
+  "jp": "グオオオオオ――ッ！[tab][tab][tab]",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:7",
+  "offset": 6956,
+  "ptr": 5180,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "き、効いてないっ！？[tab][tab][tab]",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:8",
+  "offset": 6980,
+  "ptr": 5876,
+  "actor": 5400,
+  "speaker": "ドラゴン",
+  "jp": "キシャーーーーー！[tab][tab][tab]",
+  "en": "",
+  "max": 21,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "30892:9",
+  "offset": 7002,
+  "ptr": 6308,
+  "actor": 1100,
+  "speaker": "プリムラ",
+  "jp": "きゃあああああああっ！[tab][tab][tab]",
+  "en": "",
+  "max": 25,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

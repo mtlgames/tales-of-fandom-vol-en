@@ -1,0 +1,62 @@
+[
+ {
+  "id": "61050:0",
+  "offset": 1920,
+  "ptr": 452,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "61050:1",
+  "offset": 1923,
+  "ptr": 780,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "どうでした？[tab][tab][tab][tab]",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61050:2",
+  "offset": 1940,
+  "ptr": 1044,
+  "actor": 200,
+  "speaker": "ファラ",
+  "jp": "もう疲れちゃった……。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61050:3",
+  "offset": 1963,
+  "ptr": 1308,
+  "actor": 2500,
+  "speaker": "フィリア",
+  "jp": "忍者のカンはすごいですね。[tab][tab]",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "61050:4",
+  "offset": 1992,
+  "ptr": 1572,
+  "actor": 4100,
+  "speaker": "すず",
+  "jp": "えぇ。またの名を[tab][n]女のカンと言うんです。[tab][tab][tab]",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

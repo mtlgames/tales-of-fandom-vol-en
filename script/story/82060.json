@@ -1,0 +1,86 @@
+[
+ {
+  "id": "82060:0",
+  "offset": 2184,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "status": "blank"
+ },
+ {
+  "id": "82060:1",
+  "offset": 2187,
+  "ptr": 652,
+  "actor": 2800,
+  "speaker": "マリアン",
+  "jp": "ルーティさん……、[n]リオンの贈り物を返してください。[tab]",
+  "en": "",
+  "max": 52,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82060:2",
+  "offset": 2240,
+  "ptr": 868,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "『なるほど。[n]このルージュはマリアンへの……。』",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82060:3",
+  "offset": 2288,
+  "ptr": 1084,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "やだ、って言ったら？[tab][tab]",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82060:4",
+  "offset": 2311,
+  "ptr": 1348,
+  "actor": 2800,
+  "speaker": "マリアン",
+  "jp": "……だんな様秘蔵の[n]デリスエンブレムをかけて戦います。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82060:5",
+  "offset": 2365,
+  "ptr": 1612,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "貴重品じゃない！　",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ },
+ {
+  "id": "82060:6",
+  "offset": 2384,
+  "ptr": 1988,
+  "actor": 2300,
+  "speaker": "ルーティ",
+  "jp": "よーし、いくわよ！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "status": "todo"
+ }
+]

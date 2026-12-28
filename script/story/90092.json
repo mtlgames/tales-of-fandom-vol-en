@@ -1,0 +1,26 @@
+[
+ {
+  "id": "90092:0",
+  "offset": 432,
+  "ptr": 220,
+  "actor": 0,
+  "speaker": "",
+  "jp": "リッド全治三ヶ月……。",
+  "en": "",
+  "max": 22,
+  "box": "caption",
+  "status": "todo"
+ },
+ {
+  "id": "90092:1",
+  "offset": 455,
+  "ptr": 308,
+  "actor": 0,
+  "speaker": "",
+  "jp": "おしまい",
+  "en": "",
+  "max": 8,
+  "box": "caption",
+  "status": "todo"
+ }
+]

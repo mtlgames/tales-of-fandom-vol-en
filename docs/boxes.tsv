@@ -38,6 +38,7 @@ web-list	none	30	work/qa/width/dora_web_list/final.png	180 px before the scrollb
 filter	none	12	work/qa/width/online_search/final.png	72 px centred values. Keep each value on one line.
 options	none	22	work/qa/width/options/final.png	132 px centred in 148 px.
 subtitles	none	8	work/qa/width/options_subtitles/final.png	48 px heading, shorter switch slots.
+lab-header	none	26	work/qa/width/options_lab/final.png	"Greater Craymel" heading of the Lab options, widened to 156 px by insert.widen.
 lab-option	none	18	work/qa/width/options_lab/final.png	108 px heading. Individual label and toggle UVs constrain each item.
 adjust	none	28	work/qa/width/options_screen/final.png	168 px help strip, including triangle in the second row.
 memory	none	22	work/qa/width/memcard_menu/final.png	132 px for the long buttons. Preserve switch slots.

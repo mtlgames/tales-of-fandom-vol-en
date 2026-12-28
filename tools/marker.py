@@ -24,6 +24,8 @@ def rows():
 def group(row):
     """One budget per layout. Reused values take the smaller field."""
     key, box = row["id"], row["box"]
+    if key == "0051/0/3/0/5@4":  # its box is widened by the build (insert.widen)
+        return "lab-header"
     if box == "card":
         return "card-prefix" if key == "exe:8003CF50" else "card"
     if box == "profile":

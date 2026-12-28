@@ -84,6 +84,16 @@ def stories(rows, leaves, table):
     return out
 
 
+def widen(leaves):
+    """The Lab options heading box for "Greater Craymel Animations": its middle piece and right cap (records of
+    type, group, x, y, w, h in layout 0051/0/3/3)."""
+    middle, cap = bytearray(leaves["0051/0/3/3/7"]), bytearray(leaves["0051/0/3/3/8"])
+    assert struct.unpack_from("<4H", middle, 4) == (44, 134, 64, 20) and struct.unpack_from("<H", cap, 4) == (108,)
+    struct.pack_into("<H", middle, 8, 156)
+    struct.pack_into("<H", cap, 4, 200)
+    return {"0051/0/3/3/7": bytes(middle), "0051/0/3/3/8": bytes(cap)}
+
+
 def interface(rows, leaves, table):
     changed = {}  # leaf -> {offset: (old length, new bytes)}
     for row in rows:
@@ -244,8 +254,36 @@ def pictures(leaves):
                 x, w = x + inked[0], inked[-1] - inked[0] + 1
             # x counts VRAM words (4 pixels); the drawer adds the top nibble as a pixel offset (0x800ADFAC)
             struct.pack_into("<6H", records, at, (vx + x // 4) | (x % 4) << 12, vy + y, w, h, *clut)
+    goal_rows(leaves, out, records)
     out["0010"] = bytes(records)
     return out
+
+
+def goal_rows(leaves, out, records):
+    """The word after the number in the lab's goal panel (段, record at 0xA20) has a 12 px cell and the panel's atlas
+    is full. "rows" is drawn with the panel's palette into the free corner of the mission atlas 0011/0/86."""
+    word = gfx.Tim(leaves["0011/0/48"])
+    gfx.apply(word, "0,0,24,12", "panel_brown", "rows", gfx.options("base=1"))
+    old = out["0011/0/86"]
+    atlas = gfx.Tim(old)
+    x, y = 84, 84
+    for r in range(12):
+        row = (y + r) * atlas.w + x
+        assert all(i in atlas.holes for i in atlas.index[row:row + 24]), "0011/0/86 corner is taken"
+        atlas.index[row:row + 24] = word.index[r * word.w:r * word.w + 24]
+    new = atlas.bytes()
+    for path, blob in list(out.items()):
+        if blob == old:
+            out[path] = new
+    assert struct.unpack_from("<3H", records, 0xA20) == (360 + 72 // 4, 336, 12)
+    vx, vy = struct.unpack_from("<HH", atlas.blob, atlas.pos - 8)
+    struct.pack_into("<6H", records, 0xA20, vx + x // 4, vy + y, 24, 12, *struct.unpack_from("<HH", word.blob, 12))
+    # The record at 0x900 shows the end of 融合晶霊石 ("crystal stone") alone: point it at "Stone" in "Fused Stone".
+    panel = gfx.Tim(out["0011/0/48"])
+    ink = [c for c in range(60) if any(panel.index[r * panel.w + c] not in panel.holes for r in range(12))]
+    start = max((b - a, b) for a, b in zip(ink, ink[1:]))[1]  # after the widest gap, the word space
+    assert struct.unpack_from("<3H", records, 0x900) == (360 + 24 // 4, 324, 36)
+    struct.pack_into("<3H", records, 0x900, (360 + start // 4) | (start % 4) << 12, 324, ink[-1] - start + 1)
 
 
 def text(exe, leaves):
@@ -253,6 +291,7 @@ def text(exe, leaves):
     rows = [r for r in marker.rows() if r["status"] == "done"]
     edits = stories(rows, leaves, table)
     edits.update(interface(rows, leaves, table))
+    edits.update(widen(leaves))
     pool = Pool(exe)
     executable(rows, exe, table, pool)
     keyboards(exe, pool)

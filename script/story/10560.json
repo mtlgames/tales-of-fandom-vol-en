@@ -439,7 +439,7 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "どうしても金銭的援助を受けたくないと[n]言うのだから、仕方あるまい。",
-  "en": "He flatly refuses to accept any money from us, so there's no other way.",
+  "en": "He flatly refuses financial help, so there's no other way.",
   "max": 65,
   "box": "dialogue",
   "status": "done"

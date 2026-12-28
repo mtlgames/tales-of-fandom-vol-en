@@ -54,7 +54,7 @@
    100
   ],
   "jp": "ユーザーＩＤとパスワードを入力してくださ",
-  "en": "Enter your User ID and password to",
+  "en": "Enter your User ID and your password to",
   "max": 40,
   "box": "login",
   "status": "done"
@@ -66,7 +66,7 @@
    88
   ],
   "jp": "い。",
-  "en": "connect.",
+  "en": "log in.",
   "max": 4,
   "box": "login",
   "status": "done"

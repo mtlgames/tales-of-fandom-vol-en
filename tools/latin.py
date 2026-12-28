@@ -46,6 +46,12 @@ def encode(line):
     return bytes(out)
 
 
+def assemble(folder, source):
+    """Run one tools/asm file over folder/game.exe."""
+    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/asm" / source, "-erroronwarning"],
+                   cwd=folder, check=True)
+
+
 def patch(path):
     """Assemble in a private build directory. Never patch the unpacked source."""
     raw = path.read_bytes()
@@ -53,8 +59,7 @@ def patch(path):
     assert raw[0x80064640-BASE:0x80064644-BASE] == bytes.fromhex("4490010c")
     (path.parent / "latin.dat").write_bytes(font())
     (path.parent / "game.exe").write_bytes(raw)
-    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/asm/latin.asm",
-                    "-erroronwarning"], cwd=path.parent, check=True)
+    assemble(path.parent, "latin.asm")
     patched = (path.parent / "game.exe").read_bytes()
     assert len(raw) == len(patched) and patched[offset:offset+4] == bytes.fromhex("ff008830")
     path.write_bytes(patched)

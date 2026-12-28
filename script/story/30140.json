@@ -895,7 +895,7 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "つまり事件の中核……重みは、[tab][tab]",
-  "en": "In other words, the heart of this case... what carries the weight,",
+  "en": "In other words, the heart of this case...",
   "max": 30,
   "box": "dialogue",
   "status": "done"
@@ -907,7 +907,7 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "キールが陥れられた事よりも、[n]試験問題の漏洩にあると考えるべきだ。[tab]",
-  "en": "is the exam leak, more than the fact that Keele was set up.",
+  "en": "...is the exam leak. Framing Keele was secondary.",
   "max": 66,
   "box": "dialogue",
   "status": "done"

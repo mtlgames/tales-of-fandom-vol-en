@@ -106,10 +106,19 @@ def walk(data):
         yield from rec(f"{i:04d}", blob)
 
 
-def repack(data, edits=None):
+def fit(entry, size):
+    """A rebuilt top entry in as few sectors as possible: padding after its end makes room, or is put back."""
+    spare = len(entry) - len(entry.rstrip(b"\0"))
+    if len(entry) > size:
+        entry = entry[:len(entry) - min(len(entry) - size, max(spare - 4, 0))]
+    return bytes(entry).ljust(max(size, (len(entry) + SECTOR - 1) // SECTOR * SECTOR), b"\0")
+
+
+def repack(data, edits=None, resize=False):
     """Rebuild all tables from member sizes. Preserve gaps, closing IDs and trailing bytes.
 
-    Only same-size leaves for now: changing a load size needs an in-game buffer check.
+    Leaves keep their size unless resize is set (the English build): a top entry then keeps its sector count where its
+    padding allows.
     """
     pending = dict(edits or {})
 
@@ -117,7 +126,7 @@ def repack(data, edits=None):
         members = _members(path, blob)
         if members is None:
             result = pending.pop(path, blob)
-            if len(result) != len(blob):
+            if len(result) != len(blob) and not resize:
                 raise ValueError(f"{path}: expected {len(blob)} bytes, got {len(result)}")
             return result
 
@@ -145,7 +154,8 @@ def repack(data, edits=None):
     struct.pack_into("<II", out, 0, hs, len(entries))
     for i, blob in enumerate(entries):
         struct.pack_into("<I", out, 8 + 4 * i, len(out) // SECTOR - hs)
-        out.extend(rec(f"{i:04d}", blob))
+        entry = rec(f"{i:04d}", blob)
+        out.extend(fit(entry, len(blob)) if len(entry) != len(blob) else entry)
     if pending:
         raise ValueError(f"unknown TOF.BIN leaves: {sorted(pending)}")
     return bytes(out)

@@ -4,6 +4,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import check_rom
+import insert
+import latin
 import tofarc
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,7 +15,22 @@ DISCS = {v.lower(): ROOT / f"rom/Tales of Fandom Vol. 1 - {v} Version (Japan).bi
          for v in ("Cless", "Mint")}
 
 
-def _build_disc(version, output, edits, transform=None):
+def english(exe, archive):
+    """Patch one disc's EXE in place; returns the TOF.BIN leaves to replace (text, graphics, sprite records)."""
+    latin.patch(exe)
+    program = exe.parent / "game.exe"
+    program.write_bytes(exe.read_bytes())
+    latin.assemble(exe.parent, "mission.asm")
+    latin.assemble(exe.parent, "labels.asm")
+    patched = bytearray(program.read_bytes())
+    leaves = dict(tofarc.walk(archive))
+    edits = insert.text(patched, leaves)
+    edits.update(insert.pictures({**leaves, "_archive": archive}))
+    exe.write_bytes(patched)
+    return edits
+
+
+def _build_disc(version, output, edits, transform=None, resize=False):
     # Run the two tools in the same fresh directory. The XML embeds the -x path.
     with TemporaryDirectory(prefix=f"{version}-", dir=WORK) as scratch:
         subprocess.run([TOOLS / "dumpsxiso.exe", "-q", "-x", "tree", "-s", "layout.xml", DISCS[version]],
@@ -22,7 +39,7 @@ def _build_disc(version, output, edits, transform=None):
         original = archive.read_bytes()
         if transform:
             edits = transform(next(archive.parent.glob("SLPS_*")), original)
-        rebuilt = tofarc.repack(original, edits)
+        rebuilt = tofarc.repack(original, edits, resize)
         if not edits and rebuilt != original:
             raise ValueError(f"{version}: TOF.BIN did not roundtrip")
         archive.write_bytes(rebuilt)
@@ -34,14 +51,15 @@ def _build_disc(version, output, edits, transform=None):
         print(f"Built {cue}")
 
 
-def build(output=ROOT / "build", edits=None):
+def build(output=ROOT / "build", edits=None, transform=None):
+    """With no transform and no edits, the identity pair."""
     check_rom.check()
     WORK.mkdir(exist_ok=True)
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     for version in DISCS:
-        _build_disc(version, output, edits)
+        _build_disc(version, output, edits, transform, resize=transform is english)
 
 
 if __name__ == "__main__":
-    build()
+    build(transform=english)

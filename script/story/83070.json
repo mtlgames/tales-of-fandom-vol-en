@@ -126,7 +126,7 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "しゃあねぇなあ……、[n]やっぱり主役は主役ってか？",
-  "en": "Well, if I gotta... So the hero gets to be the hero after all, huh?",
+  "en": "Well, if I gotta... Guess the star gets to be the star after all, huh?",
   "max": 47,
   "box": "dialogue",
   "status": "done"
@@ -198,7 +198,7 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "でしょう？",
-  "en": "Isn't it?",
+  "en": "See? Told you!",
   "max": 10,
   "box": "dialogue",
   "status": "done"

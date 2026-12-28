@@ -823,7 +823,7 @@
   "actor": 2000,
   "speaker": "ルナリア",
   "jp": "危ないところにあなたが来てくれて[n]本当に助かったわ。[tab][tab][tab]",
-  "en": "You showed up just when I was in danger. You really saved me!",
+  "en": "You got here just in time! You really saved me!",
   "max": 54,
   "box": "dialogue",
   "status": "done"

@@ -114,7 +114,7 @@
    2147845648
   ],
   "jp": "どこにしおりを作成しますか？",
-  "en": "Add the bookmark where?",
+  "en": "Where to add the bookmark?",
   "max": 28,
   "box": "pause",
   "status": "done"
@@ -126,7 +126,7 @@
    2148041536
   ],
   "jp": "カオドラファイル・",
-  "en": "Face Drama File -",
+  "en": "My Drama",
   "max": 18,
   "box": "card",
   "status": "done"
@@ -138,7 +138,7 @@
    2148045028
   ],
   "jp": "テイルズオブファンダム　ユーザーファイル",
-  "en": "Tales of Fandom  User File",
+  "en": "Tales of Fandom File",
   "max": 40,
   "box": "card",
   "status": "done"
@@ -150,7 +150,7 @@
    2148045880
   ],
   "jp": "テイルズオブファンダム　ユーザーファイル",
-  "en": "Tales of Fandom  User File",
+  "en": "Tales of Fandom File",
   "max": 40,
   "box": "card",
   "status": "done"
@@ -547,7 +547,7 @@
    2148566164
   ],
   "jp": "風景・昼",
-  "en": "Scenery/Day",
+  "en": "View/Day",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -559,7 +559,7 @@
    2148566172
   ],
   "jp": "風景・夜",
-  "en": "Scenery/Night",
+  "en": "View/Night",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -572,7 +572,7 @@
    2148566196
   ],
   "jp": "建物・昼",
-  "en": "Building/Day",
+  "en": "Town/Day",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -585,7 +585,7 @@
    2148566204
   ],
   "jp": "建物・夜",
-  "en": "Building/Night",
+  "en": "Town/Night",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -729,7 +729,7 @@
    2148566588
   ],
   "jp": "擬音文字カット",
-  "en": "Sound Text",
+  "en": "Sound Effect",
   "max": 14,
   "box": "editor-word",
   "status": "done"
@@ -765,7 +765,7 @@
    2148566612
   ],
   "jp": "セリフ前",
-  "en": "Before Line",
+  "en": "Before",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -777,7 +777,7 @@
    2148566620
   ],
   "jp": "セリフ後",
-  "en": "After Line",
+  "en": "After",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1947,7 +1947,7 @@
    2148569100
   ],
   "jp": "おじさん",
-  "en": "Adult Man",
+  "en": "Older Man",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1959,7 +1959,7 @@
    2148569108
   ],
   "jp": "おばさん",
-  "en": "Adult Woman",
+  "en": "Older Woman",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -2129,7 +2129,7 @@
    2147890224
   ],
   "jp": "新規作成",
-  "en": "New File",
+  "en": "New",
   "max": 8,
   "box": "new",
   "status": "done"
@@ -2313,7 +2313,7 @@
    2148566124
   ],
   "jp": "単色",
-  "en": "Plain Color",
+  "en": "Flat",
   "max": 4,
   "box": "editor-word",
   "status": "done"
@@ -2325,7 +2325,7 @@
    2148566132
   ],
   "jp": "屋外",
-  "en": "Outdoors",
+  "en": "Open",
   "max": 4,
   "box": "editor-word",
   "status": "done"
@@ -2337,7 +2337,7 @@
    2148566140
   ],
   "jp": "屋内",
-  "en": "Indoors",
+  "en": "Room",
   "max": 4,
   "box": "editor-word",
   "status": "done"

@@ -967,7 +967,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "クレスにおじぎだけする[n]",
-  "en": "Just bow to Cress[n]",
+  "en": "Bow a quick apology to Cress[n]",
   "max": 23,
   "box": "choice",
   "status": "done"

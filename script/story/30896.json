@@ -30,7 +30,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……あれ？　あれれれ？[n]なんか傷、治っちゃってるんですけど！？[tab]",
-  "en": "...Huh? Huh-huh-huh? Um, my wounds are, like, totally healed!?",
+  "en": "...Huh? Wait, what!? My wounds are all healed!?",
   "max": 62,
   "box": "dialogue",
   "status": "done"
@@ -1062,7 +1062,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "一年前の恩返しもできたっぽいし！[n]これであなたと私は対等ってことよね！[tab]",
-  "en": "Looks like I paid you back for last year, too! So now we're equals, right!?",
+  "en": "Looks like I returned the favor from last year! Now we're equals, right!?",
   "max": 70,
   "box": "dialogue",
   "status": "done"

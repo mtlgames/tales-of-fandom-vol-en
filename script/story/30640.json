@@ -535,7 +535,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "晶霊術でキーファを脅す[n]",
-  "en": "Aim Craymel Artes at Kiefer[n]",
+  "en": "Threaten Kiefer with Artes[n]",
   "max": 23,
   "box": "choice",
   "status": "done"
@@ -679,7 +679,7 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "もう結構だ、子猫ちゃん。[tab][tab]",
-  "en": "That's enough, kitten.",
+  "en": "Never mind, kitten.",
   "max": 26,
   "box": "dialogue",
   "status": "done"
@@ -811,7 +811,7 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "君についたほうが、退屈な今より[n]よっぽど面白いゲームをやらかせそうだ。[tab]",
-  "en": "Your side promises a far more exciting game than this dull life of mine.",
+  "en": "Playing on your side sounds a lot more fun than this dull life of mine.",
   "max": 70,
   "box": "dialogue",
   "status": "done"

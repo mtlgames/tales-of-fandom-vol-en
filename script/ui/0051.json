@@ -174,7 +174,7 @@
    32
   ],
   "jp": "効果音",
-  "en": "Sound Effects",
+  "en": "Effects",
   "max": 6,
   "box": "option",
   "status": "done"
@@ -270,7 +270,7 @@
    44
   ],
   "jp": "ボタン：デフォルト位置",
-  "en": "button: Default Position",
+  "en": "button: Reset Position",
   "max": 22,
   "box": "option",
   "status": "done"

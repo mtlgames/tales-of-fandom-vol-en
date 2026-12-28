@@ -246,7 +246,7 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "いや。[n]君は立派にやった。[tab][tab][tab]",
-  "en": "No. You did splendidly.",
+  "en": "No. You did a great job.",
   "max": 28,
   "box": "dialogue",
   "status": "done"
@@ -258,7 +258,7 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "君は立派な名探偵だ！[tab][tab][tab]",
-  "en": "You are a truly great detective!",
+  "en": "You're a great detective, Primula!",
   "max": 23,
   "box": "dialogue",
   "status": "done"

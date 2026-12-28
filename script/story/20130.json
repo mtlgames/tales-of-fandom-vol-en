@@ -151,7 +151,7 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "のっけから、目まぐるしい攻防だぜ……。",
-  "en": "They're goin' at it at a dizzyin' pace right from the get-go...",
+  "en": "They're tradin' blows so fast I can barely keep up already!",
   "max": 38,
   "box": "dialogue",
   "status": "done"
@@ -1435,7 +1435,7 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あの～。",
-  "en": "Ummm...",
+  "en": "Um... Me again.",
   "max": 8,
   "box": "dialogue",
   "status": "done"

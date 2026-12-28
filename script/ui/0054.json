@@ -42,7 +42,7 @@
    12
   ],
   "jp": "投票済み作品の表示",
-  "en": "Show What I Rated",
+  "en": "Show Voted Dramas",
   "max": 18,
   "box": "editor",
   "status": "done"
@@ -318,7 +318,7 @@
    24
   ],
   "jp": "投票済み作品の表示",
-  "en": "Show What I Rated",
+  "en": "Show Voted Dramas",
   "max": 18,
   "box": "editor",
   "status": "done"
@@ -402,7 +402,7 @@
    100
   ],
   "jp": "ユーザーＩＤとパスワードを入力してくださ",
-  "en": "Enter your User ID and password to",
+  "en": "Enter your User ID and your password to",
   "max": 40,
   "box": "editor",
   "status": "done"
@@ -414,7 +414,7 @@
    88
   ],
   "jp": "い。",
-  "en": "connect.",
+  "en": "log in.",
   "max": 4,
   "box": "editor",
   "status": "done"

@@ -834,7 +834,7 @@
   "actor": 1800,
   "speaker": "ジャッコ",
   "jp": "どっちからやってやろうかなぁ？[n]へっへっへ！[tab][tab][tab][tab]",
-  "en": "Now, which one of ya should I do first? Heh heh heh!",
+  "en": "Now, which one of ya should I finish off first? Heh heh heh!",
   "max": 47,
   "box": "dialogue",
   "status": "done"
@@ -1638,7 +1638,7 @@
   "actor": 2100,
   "speaker": "キーファ",
   "jp": "俺の証言だけじゃ信ぴょう性が薄い。",
-  "en": "My testimony alone isn't very credible.",
+  "en": "Who's gonna take my word for it?",
   "max": 34,
   "box": "dialogue",
   "status": "done"

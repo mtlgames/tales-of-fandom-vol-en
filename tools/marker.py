@@ -144,12 +144,18 @@ def markers():
         yield row, tag, data, lines
 
 
-def pack_story(blob, rows, replacements):
-    """Rebase both kinds of operands and move the asset list within the loaded sectors."""
+def pack_story(blob, rows, replacements, grow=False):
+    """Rebase both kinds of operands and move the asset list. The script keeps its sectors unless grow is set, which
+    adds whole sectors when the strings need them."""
     area, count, end = struct.unpack_from("<III", blob, 20)
     out = bytearray(blob)
     pos = area
     limit = len(blob) - 4 * count
+    if grow:
+        need = area + sum(len(replacements.get(r["id"], b" " * r["max"])) + 1 for r in rows) + 3 + 4 * count
+        out.extend(bytes(max(0, (need + 0x7FF & ~0x7FF) - len(blob))))
+        limit = len(out) - 4 * count
+    size = len(out)
     for row in rows:
         start = row["offset"]
         text = replacements.get(row["id"], blob[start:start+row["max"]])
@@ -165,7 +171,7 @@ def pack_story(blob, rows, replacements):
     out[pos:new_end] = bytes(new_end - pos)
     struct.pack_into("<I", out, 28, new_end)
     out[new_end:new_end+4*count] = blob[end:end+4*count]
-    assert len(out) == len(blob)
+    assert len(out) == size
     return bytes(out)
 
 

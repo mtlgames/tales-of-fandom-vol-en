@@ -10,7 +10,7 @@ Names below are the PNG names (entry path). `-N..M` is a range.
 | Group | Images | Text |
 |---|---|---|
 | Opening pictures | 1364-5, 1364-6, 1364-13..15 | オールスター, 夢の競演!!, クレーメルラボ, カオベンチャー, カオドラ logos |
-| Title screen | 0050-0-0-2-* | logo and legal lines are already English; keep |
+| Title screen | 0050-0-0-2-* | English logo and PRESS START. The legal line includes いのまたむつみ, visible in work/qa/width/boot/final.png. Redraw this credit. |
 | Mode menu | 0051-0-0-2-1..6 | カオベンチャー, カオドラ, クレーメルラボ, ギャラリー, オプション, モードをえらんでください |
 | Adventure menu | 0052-1-0-2-0..4 | mode logo, three story titles, トップメニューにもどる |
 | Mode wipe | 0020-2-7, 0020-2-8, 0020-2-10, 0020-2-11 | slanted カオベンチャー / カオドラ logos |
@@ -23,6 +23,7 @@ Names below are the PNG names (entry path). `-N..M` is a range.
 | Craymel Lab online | 0015-0..7 | record confirmation, online entry and ranking, back to top |
 | Online login | 0017-2-6, 0017-2-7 (again at 0054-1-4-2-6, -7) | ユーザーID, パスワード |
 | Kana keyboards | 0022-0, 0022-1, 0022-2 | hiragana, katakana, Latin/symbols input grids |
+| Editor controls | locate in the editor and keyboard TIMs | カオドラ基本設定, 文字種変更, ゾーン切替, 変換, 削除, 入力, 取消, 範囲変更, 候補選択, 無変換, メニュー. Include the conversion popup and both input states. |
 | Gallery menu | 1365-4 | ギャラリー, トップメニュー |
 | Gallery art | 1367-1539 (the sketch sheets) | handwritten production notes inside the artwork |
 
@@ -30,5 +31,5 @@ Already English: GAME OVER, END, Fin., NOW LOADING, namco.
 
 ## Not yet covered
 - Non-TIM sprite data (entries 0007, 0009) was not swept: watch for lettering on the in-game tour (phase 8).
-- The marker-build tour (phase 5) is the second half of this survey: anything still Japanese there joins the table.
+- The phase 5 tour confirmed that the title credit and editor prompts survive text insertion. Inspect the rest of the online screens during graphics QA.
 - Font-drawn, not graphics: options buttons, dialogs, drama-editor lists.

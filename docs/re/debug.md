@@ -30,6 +30,12 @@ prompt, 18 edit and drama editor, 19 online login, 20-23 online.
 ## User data
 `*0x80109BB8` = `0x80135CE0`. `+0x110` option bits (`0x2F` default, `0x10` subtitles). `+0x1C98` gallery unlock mask.
 A warp from a cold boot runs before the game sets the options, so `warp.lua` writes the defaults plus subtitles.
+The exception is `venture_back`. It tests mode 9, the unsaved-options prompt on leaving the adventure
+menu. The warp toggles subtitles once so that both the original and the marker default produce a
+change. With unchanged settings the shortcut goes straight back to an uninitialized main menu and
+PCSX pauses at frame 1981 on both discs. For that return path use the normal boot route instead.
+From the title, press Start, wait 360 frames, press Circle, wait 360, press Down three times with
+60 frames between presses, then Circle. Verified back at the main menu on the marker build.
 
 ## The tool
 - `tools/debug/warp.lua`: `SCENE` = `s<script>` (`@n` starts at instruction n), `m<mode>[.<mode>]`, `lab`, or a name
@@ -37,9 +43,13 @@ A warp from a cold boot runs before the game sets the options, so `warp.lua` wri
 - `tools/debug/scenes.py` writes `scenes.tsv` (named scenes plus all 313 scripts); `frames.py` measures the run length
   for scripts whose picture is gone at the default (`frames.tsv`).
 - `tools/debug/viewer.py`: any script line or `TOF.BIN` string in the dialogue box, one shot each (60 per boot).
+- To reach a choice, use SCENE='s10020@975' and PC_AFTER=1410 with 2,800 frames. An earlier PC write can be lost to the opening scene setup.
+- For the drama editor, reuse the EDIT route in tools/marker_check.py. Choose the first genre and
+  subject, enter the title screen, press Circle three times to pick あ, then Triangle and Circle to
+  accept the conversion, R2 to move zones and Cross to close. Select a background, Next and a
+  cut type. The cut, background and warning jobs exercise those paths from cold boots. The warning
+  hook seeds 21 cells when selecting Shout so the game shows the truncation prompt.
 
 ## Not reached
-- The drama editor past its basic settings (次へ needs a title committed through the kana input; the confirm sequence
-  was not found). Its strings are viewable with `viewer.py`.
 - Skit All Stars entries are listed but locked; their unlock flags were not found. **guess**: they are among the
   scripts, which all warp.

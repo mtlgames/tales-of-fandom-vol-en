@@ -1,0 +1,53 @@
+# group	wrap	line_max	shot	note
+dialogue	self	40	work/qa/width/story/f001650.png	240 px from x40. Two 12 px rows. Store word breaks.
+location	stored	20	work/qa/width/story/f001080.png	120 px x2 centred. Prefer 18 for a margin.
+choice	stored	30	work/qa/width/choice/final.png	180 px each. Four shared lines, one LF per item.
+caption	stored	32	work/qa/width/caption/final.png	192 px centred. Tested four lines to the end of the reveal.
+score	none	24	work/qa/width/story/score.png	Two copies of one label. VRAM x960 y340 and y352, each 144 px.
+pause	stored	14	work/qa/width/pause/final.png	84 px content. Preserve the option count, up to four rows.
+bookmark-heading	none	28	work/qa/width/bookmark/final.png	168 px centred above the list.
+bookmark	stored	36	work/qa/width/bookmark/final.png	216 px. One row with final LF.
+bookmark-name	none	26	work/qa/width/bookmark/final.png	156 px of the 216 px row, reserve five full cells for the timer.
+card-prefix	none	18	work/qa/width/fields/prefix.png	Viewer. Fixed 18-byte prefix copied into header, nine SJIS cells.
+card	none	40	work/qa/width/fields/card.png	Viewer. User header, 20 real SJIS cells, 240 px.
+country	none	4	work/qa/width/fields/country.png	Viewer with 24 px selector descriptor at 800FEA88.
+region	none	10	work/qa/width/fields/region.png	Viewer with 60 px selector descriptor at 800FEA9A.
+age	none	10	work/qa/width/fields/age.png	Viewer. 60 px age column, shorter names indented 12 px.
+editor-word	none	12	work/qa/width/cut/f006100.png	72 px across character and action fields. Observe the narrower original texture slots too.
+settings	none	4	work/qa/width/editor_settings/final.png	24 px labels in 40 px buttons.
+background	none	14	work/qa/width/background/final.png	84 px on the right. Keep short left categories in their 24 or 48 px slots.
+editor-style	none	6	work/qa/width/cut/f006100.png	36 px style slot at x104.
+effect	none	10	work/qa/width/cut/f006100.png	60 px at x30.
+cut-menu	none	18	work/qa/width/cut/final.png	108 px inside a 116 px button.
+cut-type	none	14	work/qa/width/cut/f005500.png	84 px inside a 92 px button.
+style-limit	none	12	work/qa/width/warning/f006590.png	72 px sample in each bubble.
+style-answer	none	10	work/qa/width/warning/final.png	60 px inside 68 px.
+warning	self	40	work/qa/width/warning/final.png	240 px x5. Hard wrap every 20 pairs, no LF.
+new	none	8	work/qa/width/fields/new.png	Viewer. 48 px default name copied by 8006342C.
+login-button	none	10	work/qa/width/dora_login/final.png	60 px shortest interior. The two copies use different VRAM bases.
+login	none	40	work/qa/width/dora_login/final.png	240 px. Title and continuation pieces keep their individual atlas slots.
+imode	stored	40	work/qa/width/fields/imode.png	Viewer. 240 px per line with CRLF. See also the matching message panel.
+message	none	40	work/qa/width/boot/f001640.png	240 px from x38. One line per leaf. The four JP overhangs are noted in engine.md.
+list-title	none	40	work/qa/width/dora_skits/final.png	240 px in the 256 px title strip.
+yes-no	none	6	work/qa/width/online_notice/final.png	36 px in the small confirmation window.
+menu	none	32	work/qa/width/dora_play/final.png	192 px usable inside the 208 px main list.
+replay	none	20	work/qa/width/dora_replay/final.png	120 px in the 132 px prompt.
+online	none	28	work/qa/width/online/final.png	168 px to the right of the selector.
+skit	none	20	work/qa/width/dora_skits/final.png	120 px within x60..183.
+web-list	none	30	work/qa/width/dora_web_list/final.png	180 px before the scrollbar.
+filter	none	12	work/qa/width/online_search/final.png	72 px centred values. Keep each value on one line.
+options	none	22	work/qa/width/options/final.png	132 px centred in 148 px.
+subtitles	none	8	work/qa/width/options_subtitles/final.png	48 px heading, shorter switch slots.
+lab-option	none	18	work/qa/width/options_lab/final.png	108 px heading. Individual label and toggle UVs constrain each item.
+adjust	none	28	work/qa/width/options_screen/final.png	168 px help strip, including triangle in the second row.
+memory	none	22	work/qa/width/memcard_menu/final.png	132 px for the long buttons. Preserve switch slots.
+search	none	18	work/qa/width/fields/search.png	Viewer. 108 px filter label in the positioned bank.
+subject	none	12	work/qa/width/fields/subject.png	Viewer. 72 px topic field, see also editor genre buttons.
+years	none	10	work/qa/width/fields/years.png	Viewer. 60 px age filter.
+voted	none	18	work/qa/width/fields/voted.png	Viewer. 108 px label before the switch.
+credits	none	36	work/qa/width/credits/f005800.png	216 px left headings. One line per sprite.
+credit-name	none	20	work/qa/width/credits/f002600.png	120 px from x180. Staggered vertically.
+cast	none	32	work/qa/width/credits/f003400.png	192 px from x60. Names on alternate lines.
+gallery-title	none	40	work/qa/width/gallery_view/final.png	480 px from x76 at 2x display scale. First line.
+gallery-caption	none	40	work/qa/width/gallery_view/final.png	480 px. Two separate caption rows.
+gallery-page	none	40	work/qa/width/gallery_view/final.png	480 px. Last row before controls, includes spacing.

@@ -16,7 +16,8 @@ both physical copies of the menus. It also checks all known pointer tables and s
 names and runs of four kana. Short isolated glyphs, text assembled by code and pictures
 can evade these scans. Check those during the marker tour.
 
-The 8,781 JSON rows comprise 7,823 candidates for translation, 755 blanks and 203 data rows.
+The 8,781 JSON rows comprise 7,816 candidates for translation, 755 blanks and 210 data rows.
+Phase 5 reclassified the seven symbol banks at 0020/1/21 as input data, including their mirrors.
 `max` starts as the original payload length in bytes, excluding NUL and padding. Measure actual
 box limits in phase 5. Keep `blank` and `data` byte-exact during the marker build. These include
 empty lines, spacing, 34 square placeholders, input and formatting tables. Review the keyboards
@@ -88,7 +89,7 @@ string. The test pins this tail by hash in both copies. Preserve it during inser
   byte is skipped, ASCII included**. Cursor advances 3 VRAM units (12 px) per glyph, 12 px per line.
 - Glyph call 0x80064620 (code, work buffer, rect, colour): `LoadImage` of one 12×12 4bpp cell into VRAM. Also called
   from 0x8005F144, 0x80061B8C, 0x80065D10, 0x8006612C, 0x8008A5E4, 0x8008A95C.
-- So English needs a renderer patch (half-width or variable width); phase 5 decides.
+- The [marker build](engine.md) hooks the shared glyph lookup for paired Latin letters.
 - The dialogue box holds about 20 full-width cells on 2 lines (4,547 one-line, 2,315 two-line strings).
 
 ## Font (**verified**: `tools/font.py` renders it)

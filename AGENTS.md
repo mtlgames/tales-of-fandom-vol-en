@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of both original discs); fresh clone: `git config core.hooksPath tools/hooks`, then the `fetch_emu.py` targets under Paths
 - Build:    `python -X utf8 tools/build.py`        -> build/tof1_cless_en.cue + build/tof1_mint_en.cue (checks the dumps against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Markers:  `python -X utf8 tools/marker_check.py` (Cless diagnostic disc, cold boots and widths under work/qa/width, see docs/re/engine.md)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/tof1_cless_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; same for mint)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Debug:    any scene from a cold boot: `tools/skill.py emu.py DISC --script tools/debug/warp.lua --var "SCENE='s10920'"`; any string: `python -X utf8 tools/debug/viewer.py 10010:5`; all scene states: the phase-2 check in `docs/status.json` (`docs/re/debug.md`)

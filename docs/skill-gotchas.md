@@ -13,3 +13,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` (Identity build): two container formats can both roundtrip the same bytes. Six three-file sound banks passed the ID-table check too. Check signatures at member offsets and stop recursion at known script headers.
 - `pipeline.md` (Extract): entry 0018 uses halfword-aligned offsets and CRLF without NULs. A four-kana scan independent of terminators found the entire missing bank.
 - `platform-ps1.md` (pointers): the EXE font contains aligned words matching real string addresses. Restrict repointing to confirmed tables and code sites.
+- `platform-ps1.md` (free space): verify blank EXE spans in RAM before the first glyph. The BIOS or startup code overwrote 80105D00 before the boot notice.
+- `pipeline.md` (width gate): wait for the last letter of a typewriter caption. An early shot of 90026 looked like a two-line cap but the full four lines appeared by frame 1800.
+- `pipeline.md` (boxes.py): prefix a TSV header with # or the word group becomes another required box.
+- `emulator-qa.md` (warps): a prompt that depends on changed options can vanish after patching defaults. Toggle from the loaded value and test the unchanged path with normal input.

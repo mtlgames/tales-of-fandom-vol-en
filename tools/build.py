@@ -13,13 +13,15 @@ DISCS = {v.lower(): ROOT / f"rom/Tales of Fandom Vol. 1 - {v} Version (Japan).bi
          for v in ("Cless", "Mint")}
 
 
-def _build_disc(version, output, edits):
+def _build_disc(version, output, edits, transform=None):
     # Run the two tools in the same fresh directory. The XML embeds the -x path.
     with TemporaryDirectory(prefix=f"{version}-", dir=WORK) as scratch:
         subprocess.run([TOOLS / "dumpsxiso.exe", "-q", "-x", "tree", "-s", "layout.xml", DISCS[version]],
                        cwd=scratch, check=True)
         archive = Path(scratch) / "tree/TOF.BIN"
         original = archive.read_bytes()
+        if transform:
+            edits = transform(next(archive.parent.glob("SLPS_*")), original)
         rebuilt = tofarc.repack(original, edits)
         if not edits and rebuilt != original:
             raise ValueError(f"{version}: TOF.BIN did not roundtrip")

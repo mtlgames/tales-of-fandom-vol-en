@@ -2,8 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build. No English inserted yet.
-- **Done:** Phase 4. `tools/extract.py` reads the verified original into `script/` and preserves existing files.
+- **Phase:** 6. Translate the script and redraw the graphics.
+- **Done:** Phase 5. `python -X utf8 tools/marker_check.py` passed. A separate Cless marker disc
+  under `work/qa/width/` boots with subtitles on. All 7,816 candidates have IDs. Seven symbol
+  rows were reclassified as input data. The gate checks 52 groups, proof images, all printable
+  ASCII and relocation in a script with twice the original text. See `docs/re/engine.md` and
+  `docs/boxes.tsv` for limits, offline viewer fixtures and remaining risks. The drama editor
+  is now reachable through the cut and warning screens. Normal build.py still makes identity discs.
+  All 359 states under `work/states/` now belong to the marker disc. The first run passed 358.
+  The corrected `venture_back` setup passed on both discs (original and marker), and its state
+  regenerated separately. Checked all 359 final RAM flags and shot and state timestamps.
+  Phase 4. `tools/extract.py` reads the verified original into `script/` and preserves existing files.
   All 8,781 rows roundtrip, including 88 score labels, 24 CRLF messages in 0018 and 507 EXE rows.
   `docs/re/text.md` records both score pointers, the six traced EXE references, duplicate menu writes
   and unused Japanese in padding. Treat sprite-based speaker names as hints.
@@ -15,14 +24,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   endings are scripts), every menu, the credits, gallery (unlocked) and Craymel Lab to its result screens, each from a
   cold boot; `viewer.py` shows any string in the dialogue box. The phase check writes 359 states (7.6 GB) to
   `work/states/`; delete them when disk is short. Phase 1 (recon): `docs/re/`. Phase 0 (setup).
-- **Next:** Phase 5. Choose and prove the Latin renderer, test load buffers and relocation, insert ID markers
-  for each text group and measure boxes in cold-boot shots. Run the skill's `boxes.py` gate. The JSON
-  `max` values are original byte lengths. Check data rows and any remaining Japanese during the tour.
-- **Engine work ahead (phase 5/7):** the renderer skips ASCII and draws fixed 12 px cells (about 20 per line), so it
-  needs a half-width or variable-width patch; turn subtitles on by default (D9; option bits in `docs/re/debug.md`).
-- **Debug tool gaps:** the drama editor past its basic settings and the locked Skit All Stars entries (`debug.md`, "Not
-  reached"); no save editor yet (D10), build one in phase 8 if stress saves need it. The warps poke RAM addresses of the
-  original EXE: after an EXE patch, rerun the phase-2 check against the build.
+- **Next:** Phase 6. Set up batches and briefs, use `marker.group` and the width table, translate and
+  review every chapter, and redraw the graphics in `docs/re/graphics.md`. The harness selects Codex
+  for independent reviews. Keep the shared script for both discs. JSON `max` is the source byte count.
+- **Engine work ahead:** use `latin.encode` for each line, pad fixed textures and account for control
+  bytes and script sectors. Check the reused kanji range against input and old saves. Recheck the
+  viewer-only fields in their native contexts when accessible. Rerun the warps after EXE changes.
+- **Debug tool gaps:** locked Skit All Stars entries, live network responses and player saves. Build a
+  save editor in phase 8 if the stress cases require it (D10).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Notes:
   - The gallery art (entries 1367-1539) has handwritten Japanese production notes inside the drawings. D5 says nothing

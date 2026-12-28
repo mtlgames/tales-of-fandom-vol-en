@@ -158,7 +158,7 @@ def interface(table, leaves):
         stop = blob.index(0, start)
         raw = blob[start:stop]
         yield entry(table, f"{path}@{start}", box, raw,
-                    data=box == "message" and raw == b"\x81\xa1", **meta)
+                    data=(box == "message" and raw == b"\x81\xa1") or path.startswith("0020/1/21/"), **meta)
 
 
 # Half-open RAM ranges of word-aligned C strings. Lookup rows are decoded

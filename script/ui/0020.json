@@ -2859,7 +2859,7 @@
   "en": "",
   "max": 32,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/1@0",
@@ -2868,7 +2868,7 @@
   "en": "",
   "max": 32,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/2@0",
@@ -2877,7 +2877,7 @@
   "en": "",
   "max": 32,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/3@0",
@@ -2886,7 +2886,7 @@
   "en": "",
   "max": 32,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/4@0",
@@ -2895,7 +2895,7 @@
   "en": "",
   "max": 32,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/5@0",
@@ -2904,7 +2904,7 @@
   "en": "",
   "max": 14,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  },
  {
   "id": "0020/1/21/6@0",
@@ -2913,6 +2913,6 @@
   "en": "",
   "max": 24,
   "box": "menu",
-  "status": "todo"
+  "status": "data"
  }
 ]

@@ -114,6 +114,10 @@ L.on_frame(function(n)
     end
     if warped then
       L.log("WARP " .. scene .. " frame " .. n)
+      -- This scene targets the unsaved-options prompt (mode 9). Turning on
+      -- subtitles only changes a setting on the Japanese disc. Toggle once
+      -- from either default so the prompt stays open on both builds.
+      if SCENE == "venture_back" and not NOSUB then w8(CONFIG, bit.bxor(u8(CONFIG), 0x10)) end
       if steps ~= "" then L.press("-", SETTLE) end
       for k in steps:gmatch("[^,]+") do
         if tonumber(k) then
@@ -126,7 +130,7 @@ L.on_frame(function(n)
     end
   end
   -- "@n": once the script is running, move its instruction pointer and empty the VM's stacks
-  if warped and start_pc and here() then
+  if warped and start_pc and here() and n >= (PC_AFTER or 0) then
     local vm = u32(VM_PTR)[0]
     if vm >= 0x80000000 and vm < 0x80200000 and u32(vm + 0x25C)[0] > 0 then
       u32(vm + 0x25C)[0] = start_pc
@@ -137,7 +141,9 @@ L.on_frame(function(n)
     end
   end
   -- A script warp runs before the game has set its option bytes: give it the defaults (0x2F) plus subtitles.
-  if warped and not NOSUB then w8(CONFIG, bit.bor(u8(CONFIG) == 0 and 0x2F or u8(CONFIG), 0x10)) end
+  if warped and not NOSUB and SCENE ~= "venture_back" then
+    w8(CONFIG, bit.bor(u8(CONFIG) == 0 and 0x2F or u8(CONFIG), 0x10))
+  end
   if warped and n % 100 == 0 then  -- what a new scene's RAM flag can be read from
     local p = menu()
     L.log(string.format("AT frame %d task %08x step %d mode %d", n, u32(TASK)[0], u32(TASK + 4)[0], p and u8(p) or -1))

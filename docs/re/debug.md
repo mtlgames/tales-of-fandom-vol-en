@@ -50,6 +50,33 @@ From the title, press Start, wait 360 frames, press Circle, wait 360, press Down
   cut type. The cut, background and warning jobs exercise those paths from cold boots. The warning
   hook seeds 21 cells when selecting Shout so the game shows the truncation prompt.
 
+## Tours (phase 8)
+Every command also takes `--jp` for the original disc, whose shots are the reviewers' reference. Scenes whose inputs did
+not change since their last run are skipped; `--stale` only lists the ones that need a run.
+1. `python -X utf8 tools/story_tour.py [SCRIPT ..]`: plays each script to its end and shoots every line. Unseen branches are reached
+   by jumping (`textlog.lua`, `NEED`), lines jumped to in the dark are shot again through `viewer.lua`.
+2. `python -X utf8 tools/ui_tour.py [SCENE ..]`: every other screen, from the scene table in the file. `messages.lua` shows each
+   menu message and list, `ranking.lua` the online ranking, `poke.lua` sets RAM words for screens that hang on progress.
+3. `python -X utf8 tools/coverage.py`: every string drawn letter for letter? Reads the glyph logs of both tours. Strings no
+   screen can show go to `docs/text_unshown.tsv` with the reason.
+4. `python -X utf8 tools/centre_check.py`: choices, place names, prompts and buttons are centred.
+5. `python -X utf8 tools/qa_sheets.py`, then `python tools/skill.py qa_gate.py init work/qa/manifest.tsv work/qa/sheets --glob "*.png"
+   --build build/tof1_cless_en.bin`, `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`, and
+   `vqa.py codex work/qa/chunks/chunk_*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary glossary.md`.
+6. `python -X utf8 tools/phase8_check.py`: all of it at once, without replaying the tours.
+
+Facts the tours rest on:
+- Glyphs: `0x80064620(code, buffer, rect, colour)`, one two-byte cell a call, the code as a little-endian halfword (a log has the
+  low byte first). Script lines: `0x80049E84` called from `0x80055974`. Script VM: `*0x80107FF8`, instruction at `+0x25C`.
+- Mode 21 (online search) never gets past its phone check with the emulator's `--debugger`, on the original disc too. It is
+  toured without it, so it has no glyph log.
+- The game only offers to save once a setting changed (option bits at `0x80135DF0`).
+- Pause menu: `0x80109E68` = 1 adds Scene Jump, `0x80109E70` = 2 leaves Resume and Quit.
+- Gallery: 16 thumbnails, four a row, with 18, 8, 18, 7, 7, 7, 11, 9, 17, 9, 9, 14, 19, 7, 6 and 7 pictures (entries 1367 to
+  1539). Circle opens the caption, right goes on to the next, circle again opens the picture, triangle hides the caption.
+- Home regions, server messages and memory-card titles need a phone or the console's own card screen: `ui_tour.py` shows
+  them in the dialogue box (scenes `names1`, `names2`).
+
 ## Not reached
 - Skit All Stars entries are listed but locked; their unlock flags were not found. **guess**: they are among the
   scripts, which all warp.

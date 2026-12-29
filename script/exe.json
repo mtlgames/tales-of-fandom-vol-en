@@ -885,7 +885,7 @@
    2148566796
   ],
   "jp": "ＴＯＥ１",
-  "en": "Eternia 1",
+  "en": "TOE 1",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -897,7 +897,7 @@
    2148566804
   ],
   "jp": "ＴＯＥ２",
-  "en": "Eternia 2",
+  "en": "TOE 2",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -909,7 +909,7 @@
    2148566812
   ],
   "jp": "ＴＯＰ１",
-  "en": "Phantasia 1",
+  "en": "TOP 1",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -921,7 +921,7 @@
    2148566820
   ],
   "jp": "ＴＯＰ２",
-  "en": "Phantasia 2",
+  "en": "TOP 2",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1334,7 +1334,7 @@
    2148567356
   ],
   "jp": "やる気なし",
-  "en": "Unmotivated",
+  "en": "Listless",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1373,7 +1373,7 @@
    2148567660
   ],
   "jp": "元気に喋る",
-  "en": "Talk Happily",
+  "en": "Cheerful",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1385,7 +1385,7 @@
    2148567388
   ],
   "jp": "考え込む",
-  "en": "Deep Thought",
+  "en": "Ponder",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1403,7 +1403,7 @@
    2148568404
   ],
   "jp": "真剣に喋る",
-  "en": "Talk Gravely",
+  "en": "Solemn",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1415,7 +1415,7 @@
    2148567476
   ],
   "jp": "命令する",
-  "en": "Give Orders",
+  "en": "Command",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1455,7 +1455,7 @@
    2148567684
   ],
   "jp": "恥ずかしい",
-  "en": "Embarrassed",
+  "en": "Sheepish",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1491,7 +1491,7 @@
    2148567564
   ],
   "jp": "本を読む",
-  "en": "Read a Book",
+  "en": "Reading",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1517,7 +1517,7 @@
    2148567580
   ],
   "jp": "弁解する",
-  "en": "Make Excuses",
+  "en": "Excuses",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1603,7 +1603,7 @@
    2148567908
   ],
   "jp": "ひらめく",
-  "en": "Get an Idea",
+  "en": "Inspired",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1666,7 +1666,7 @@
    2148569036
   ],
   "jp": "不敵に喋る",
-  "en": "Talk Boldly",
+  "en": "Bold Talk",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1717,7 +1717,7 @@
    2148568180
   ],
   "jp": "愛想笑い",
-  "en": "Forced Smile",
+  "en": "Fake Smile",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1754,7 +1754,7 @@
    2148568540
   ],
   "jp": "ぽりぽり",
-  "en": "Scratch Head",
+  "en": "Scratch",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1766,7 +1766,7 @@
    2148568556
   ],
   "jp": "眠り口閉じ",
-  "en": "Silent Sleep",
+  "en": "Slumber",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1790,7 +1790,7 @@
    2148568612
   ],
   "jp": "金数える",
-  "en": "Count Money",
+  "en": "Count Cash",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1802,7 +1802,7 @@
    2148568652
   ],
   "jp": "照れむくれ",
-  "en": "Blush & Sulk",
+  "en": "Shy Pout",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1814,7 +1814,7 @@
    2148568700
   ],
   "jp": "照れて驚く",
-  "en": "Blush & Gasp",
+  "en": "Shy Gasp",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1935,7 +1935,7 @@
    2148569092
   ],
   "jp": "おばあさん",
-  "en": "Old Woman",
+  "en": "Old Lady",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1947,7 +1947,7 @@
    2148569100
   ],
   "jp": "おじさん",
-  "en": "Mature Man",
+  "en": "Adult Man",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1959,7 +1959,7 @@
    2148569108
   ],
   "jp": "おばさん",
-  "en": "Mature Woman",
+  "en": "Adult Lady",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1983,7 +1983,7 @@
    2148569124
   ],
   "jp": "お姉さん",
-  "en": "Young Woman",
+  "en": "Young Lady",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -2055,7 +2055,7 @@
    2148569316
   ],
   "jp": "吹っ飛び",
-  "en": "Sent Flying",
+  "en": "Blown Away",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -2789,7 +2789,7 @@
    2148566828
   ],
   "jp": "ＴＯＤ",
-  "en": "Destiny",
+  "en": "TOD",
   "max": 6,
   "box": "editor-word",
   "status": "done"
@@ -3335,7 +3335,7 @@
    2148568844
   ],
   "jp": "呆れる",
-  "en": "Exasperated",
+  "en": "Fed Up",
   "max": 6,
   "box": "editor-word",
   "status": "done"
@@ -3532,7 +3532,7 @@
    2148568548
   ],
   "jp": "鼻提灯",
-  "en": "Snot Bubble",
+  "en": "Dozing",
   "max": 6,
   "box": "editor-word",
   "status": "done"

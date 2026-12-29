@@ -37,7 +37,7 @@ def done_rows():
 HOOKS = (
     (0x800910A8, 4), (0x80064640, 4), (0x800F9D54, 1536),  # latin.asm
     (0x8007B600, 4), (0x8007B61C, 4), (0x800F8154, 0x800),  # mission.asm
-    (0x80062498, 0x154),  # labels.asm
+    (0x80062498, 0x154), (0x8005D11C, 4), (0x8005D2BC, 4), *((0x800E5F74 + 12 * i, 2) for i in range(9)),  # labels.asm
     (0x8003CFF8, 44), (0x8003D024, 34), (0x8008D098, 8), (0x8008D0CC, 8), (0x8008D758, 0x1344),  # ranking.asm
 )
 
@@ -225,12 +225,51 @@ def labels(built):
     return out
 
 
+def buttons(original, built):
+    """[(list address, button width, [label bytes])] of the drama editor's button lists, as the built EXE has them. The
+    records (labels, w, h, x, rows) sit together; labels: pointers to items, whose second word is the string."""
+    def word(at, data=original):
+        return struct.unpack_from("<I", data, at - BASE)[0]
+
+    def inside(address):
+        return address % 4 == 0 and 0x800D0000 <= address < BASE + len(original) - 8
+
+    out = []
+    for at in range(0x800E5000, 0x800E7400, 4):
+        width, height, _, rows = struct.unpack_from("<4H", original, at + 4 - BASE)
+        if not (inside(word(at)) and 20 <= width <= 200 and height in (20, 24) and 1 <= rows <= 8):
+            continue
+        items, count = word(word(at)), word(word(at) + 4)
+        if not (inside(items) and 1 <= count <= 80 and all(inside(word(items + 4 * i)) for i in range(count))):
+            continue
+        names = [string(built, word(word(items + 4 * i) + 4, built)) for i in range(count)]
+        out.append((at, struct.unpack_from("<H", built, at + 4 - BASE)[0], names))
+    return out
+
+
+def fits(original, built):
+    """Every editor label keeps 2 px to each edge of its button."""
+    out, lists = [], buttons(original, built)
+    if len(lists) < 80:
+        out.append(f"only {len(lists)} editor button lists found")
+    for at, width, names in lists:
+        for name in names:
+            letters = len(name.removesuffix(b"\0"))
+            while letters and name[letters - 2:letters] == latin.encode("  "):
+                letters -= 2
+            if letters and name[letters - 1] in (0x40, 0xA0) and name[0] >= 0xA0:
+                letters -= 1  # the second letter of the last pair is a space
+            if letters * 6 > width - 4:
+                out.append(f"button list {at:08X}: {letters * 6} px of text in a {width} px button")
+    return out
+
+
 def exe(original, built, writes, rows):
     if len(original) != len(built):
         return ["the EXE changed length"]
     table = extract.japanese()
     return (ranges(original, built, rows) + recorded(original, built, writes)
-            + strings(original, built, rows, table) + keyboard(original, built) + labels(built)
+            + strings(original, built, rows, table) + keyboard(original, built) + labels(built) + fits(original, built)
             + stale(original, built, rows, writes, table) + branches(original) + widths(rows, table))
 
 

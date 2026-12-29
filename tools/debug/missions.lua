@@ -7,9 +7,15 @@ local function u32(a) return ffi.cast("uint32_t*", mem + (a % 0x200000))[0] end
 local FROM = tonumber(MISSION_FROM) or 6850
 local TYPES = { 0, 1, 2, 3, 4, 5, 6, 8, 9, 10 }  -- 10 repeats type 1 with haste and dark
 local STEP = 40
+-- MISSION_RESULT = 1 (cleared) or 255 (failed): from FROM on only the result is set (lab block + 0xA9, as 0x8007842C and
+-- 0x80078464 do), for its banner.
 
 L.on_frame(function(n)
   local i = math.floor((n - FROM) / STEP) + 1
+  if MISSION_RESULT then
+    if n == FROM then mem[(u32(0x8010A12C) + 0x7A9) % 0x200000] = MISSION_RESULT end
+    return
+  end
   if n < FROM or i > #TYPES then return end
   local player = u32(0x8010A14C) % 0x200000
   local lab = (u32(0x8010A12C) + 0x700) % 0x200000

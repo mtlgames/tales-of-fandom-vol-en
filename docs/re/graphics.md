@@ -7,25 +7,27 @@ All found as TIM images inside `TOF.BIN` (**verified** by rendering them). Regen
 
 Names below are the PNG names (entry path). `-N..M` is a range.
 
-| Group | Images | Text |
-|---|---|---|
-| Opening pictures | 1364-5, 1364-6, 1364-13..15 | オールスター, 夢の競演!!, クレーメルラボ, カオベンチャー, カオドラ logos |
-| Title screen | 0050-0-0-2-* | English logo and PRESS START. The legal line includes いのまたむつみ, visible in work/qa/width/boot/final.png. Redraw this credit. |
-| Mode menu | 0051-0-0-2-1..6 | カオベンチャー, カオドラ, クレーメルラボ, ギャラリー, オプション, モードをえらんでください |
-| Adventure menu | 0052-1-0-2-0..4 | mode logo, three story titles, トップメニューにもどる |
-| Mode wipe | 0020-2-7, 0020-2-8, 0020-2-10, 0020-2-11 | slanted カオベンチャー / カオドラ logos |
-| Title banners | 0020-4-0..4 | カオドラ (and オンライン), three story titles |
-| Title cards | 0006-65..68 | 宝石の思い出 (アミィ編, クレス編), 晶霊探偵！, リリスがんばります！ |
-| Button prompts | 0020-3-*, 0020-5-* | 戻る, 通信切断, 決定, 検索, 隠す, 前へ, 次へ |
-| Sound effects | 0003-7..13 | バキッ, ズシャ, ガシャーン, ちゅど〜ん, ゴゴゴ, コオオオ, どさっ |
-| Craymel Lab | 0011-0-11, -12, -25..29, -31, -32, -36..53, -55..60, -67..84, -86, -87, -89..97, -100..108 | names, menus, results, mode labels, rules text, portraits with names; 0011-0-86/87 are glyph atlases for mission sentences |
-| Craymel Lab results | 0013-0, 0013-1, 0014-0, 0014-1 | 勝ち, 負け, 成功, 失敗 |
-| Craymel Lab online | 0015-0..7 | record confirmation, online entry and ranking, back to top |
-| Online login | 0017-2-6, 0017-2-7 (again at 0054-1-4-2-6, -7) | ユーザーID, パスワード |
-| Kana keyboards | 0022-0, 0022-1, 0022-2 | hiragana, katakana, Latin/symbols input grids |
-| Editor controls | locate in the editor and keyboard TIMs | カオドラ基本設定, 文字種変更, ゾーン切替, 変換, 削除, 入力, 取消, 範囲変更, 候補選択, 無変換, メニュー. Include the conversion popup and both input states. |
-| Gallery menu | 1365-4 | ギャラリー, トップメニュー |
-| Gallery art | 1367-1539 (the sketch sheets) | handwritten production notes inside the artwork |
+| Group | Images | Text | Seen in |
+|---|---|---|---|
+| Opening pictures | 1364-5, 1364-6, 1364-13..15 | オールスター, 夢の競演!!, クレーメルラボ, カオベンチャー, カオドラ logos | `opening` |
+| Title screen | 0050-0-0-2-* | English logo and PRESS START. The legal line includes いのまたむつみ, visible in work/qa/width/boot/final.png. Redraw this credit. | `title` `opening` |
+| Mode menu | 0051-0-0-2-1..6 | カオベンチャー, カオドラ, クレーメルラボ, ギャラリー, オプション, モードをえらんでください | `mode_menu` |
+| Adventure menu | 0052-1-0-2-0..4 | mode logo, three story titles, トップメニューにもどる | `venture` `venture_lilith` `venture_detective` |
+| Mode wipe | 0020-2-7, 0020-2-8, 0020-2-10, 0020-2-11 | slanted カオベンチャー / カオドラ logos | `venture` `dora` |
+| Title banners | 0020-4-0..4 | カオドラ (and オンライン), three story titles | `venture_gem` `venture_lilith` `venture_detective` `dora` `online` |
+| Title cards | 0006-65..68 | 宝石の思い出 (アミィ編, クレス編), 晶霊探偵！, リリスがんばります！ | `score10011` `score10531` `card_lilith` `card_detective` |
+| Button prompts | 0020-3-*, 0020-5-* | 戻る, 通信切断, 決定, 検索, 隠す, 前へ, 次へ | `venture` `gallery` `online_search` `editor_genre` `dora_replay` |
+| Sound effects | 0003-7..13 | バキッ, ズシャ, ガシャーン, ちゅど〜ん, ゴゴゴ, コオオオ, どさっ | `editor_effects` `editor_after` |
+| Craymel Lab | 0011-0-11, -12, -25..29, -31, -32, -36..53, -55..60, -67..84, -86, -87, -89..97, -100..108 | names, menus, results, mode labels, rules text, portraits with names; 0011-0-86/87 are glyph atlases for mission sentences | `lab` `lab_menu` `lab_players` `lab_scenario_players` `lab_versus` `lab_time` `lab_play` `lab_pause` `lab_gameover` `lab_ranking` `lab_ranks` `lab_fight` `lab_full_ranks` `lab_full_play` `missions` |
+| Craymel Lab results | 0013-0, 0013-1, 0014-0, 0014-1 | 勝ち, 負け, 成功, 失敗 | `lab_fight` `lab_clear` `lab_failed` |
+| Craymel Lab online | 0015-0..7 | record confirmation, online entry and ranking, back to top | `lab_online` |
+| Online login | 0017-2-6, 0017-2-7 (again at 0054-1-4-2-6, -7) | ユーザーID, パスワード | `dora_login` |
+| Kana keyboards | 0022-0, 0022-1, 0022-2 | hiragana, katakana, Latin/symbols input grids | `editor_keyboard` `editor_keys` |
+| Editor controls | locate in the editor and keyboard TIMs | カオドラ基本設定, 文字種変更, ゾーン切替, 変換, 削除, 入力, 取消, 範囲変更, 候補選択, 無変換, メニュー. Include the conversion popup and both input states. | `editor_keyboard` `editor_keys` `editor_cut` `editor_text` `editor_warning` |
+| Gallery menu | 1365-4 | ギャラリー, トップメニュー | `gallery` |
+| Gallery art | 1367-1539 (the sketch sheets) | handwritten production notes inside the artwork | `picture1372` `picture1385` `picture1411` `picture1433` `picture1449` `picture1452` `picture1491` `picture1533` |
+
+`Seen in` names scenes of `tools/ui_tour.py`; the gallery art lists one picture a group, every redrawn picture has a scene.
 
 Already English: GAME OVER, END, Fin., NOW LOADING, namco.
 

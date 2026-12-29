@@ -11,11 +11,21 @@ Normal build.py still produces the phase 3 identity pair.
 ## The English build (phase 7, `tools/insert.py`)
 
 - Scripts may grow by whole sectors (`marker.pack_story(grow=True)`); `tofarc.repack(resize=True)` rewrites the offset
-  tables. TOF.BIN grew 8 sectors, TALESXA moved with it; the game opens its files by name. Voice playback after the
-  move has not been listened to (the emulator runs muted): check it in phase 8.
+  tables. TOF.BIN grew 8 sectors, TALESXA moved with it; the game opens its files by name. `0x80085804` looks up both
+  audio files at boot and every playback adds that sector. `tools/debug/audio.lua` logs each start: the same sectors
+  inside the file on both discs, and `phase7_check.py` finds the files identical.
 - EXE strings that outgrow their slot move to the pool at 0x800F8954 (kanji bank) and their pointers follow.
 - `tools/asm/labels.asm` replaces the menu label allocator at 0x80062498: one shelf for every width, since English
-  widths overflowed the per-width shelves (two labels landed on one slot).
+  widths overflowed the per-width shelves (two labels landed on one slot). It also drops a label's trailing blanks, so
+  labels sit in the middle of their button.
+- The drama editor's button lists are records at 0x800E5F40 to 0x800E6450, 12 bytes: pointer to {items, count}, then
+  halfwords w, h, x, rows. `labels.asm` widens the background lists and moves their column. `verify.fits` checks every
+  label against its button.
+- Menu windows: message at 0x8008B9CC, its window by style (jump table at context `+0x78`), list window at 0x8008C2F8. The
+  code replaced by `ranking.asm` ends in a path that every window with a choice list takes: its exit must reload `a0`
+  (jump to 0x8008EAF0, not 0x8008EAF4), or each Yes/No prompt freezes.
+- Craymel Lab sprite records cut words out of the atlases by position: a word drawn wider than its record is cut, and one
+  that starts early shows in its neighbour. Records may also sit outside the main table (the ranking header at 0x6D2).
 - `tools/verify.py` (run by `phase7_check.py` on the built discs, by `tests/test_writes.py` in memory): every EXE write
   is recorded with its original and new bytes (`romdiff.py --writes`), every pointer must read its own translation, no
   reference may change unlisted or still read a moved string, and every TOF.BIN leaf must be the planned one.

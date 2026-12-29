@@ -2,7 +2,7 @@
 -- the window as its "set message" routine (0x8008B9CC, window style 1 and the list style at 0x8008C2F8) does, one every
 -- STEP frames, and shoots msg<n>.png and menu<n>.png. Add beside warp.lua on a scene whose screen has the panel up, with
 -- emu.py --debugger.
---   --var MESSAGES="{7,13,25}" --var MENUS="{0,4}" --var MESSAGE_FROM=2000
+--   --var MESSAGES="{7,13,25}" --var MENUS="{0,4,612}" --var MESSAGE_FROM=2000     612: list 12 from its row 6 on
 
 local ffi = require("ffi")
 local mem = PCSX.getMemPtr()
@@ -16,12 +16,13 @@ local FROM, STEP = tonumber(MESSAGE_FROM) or 2000, 40
 local frame, filled = 0, 0
 local shows = {}
 for _, n in ipairs(MESSAGES or {}) do shows[#shows + 1] = { "msg", n } end
-for _, n in ipairs(MENUS or {}) do shows[#shows + 1] = { "menu", n } end
+for _, n in ipairs(MENUS or {}) do shows[#shows + 1] = { "menu", n % 100, math.floor(n / 100) } end
 
-local function rows_of(pak, n, at, limit)  -- the row pointers of one leaf list, at most `limit`; returns their number
+local function rows_of(pak, n, at, limit, first)  -- the row pointers of one leaf list, at most `limit`; returns their number
   local list = item(pak, n)
-  local count = math.min(u32(list), limit)
-  for i = 0, count - 1 do w32(at + 4 * i, item(list, i)) end
+  first = first or 0
+  local count = math.min(u32(list) - first, limit)
+  for i = 0, count - 1 do w32(at + 4 * i, item(list, first + i)) end
   return count
 end
 
@@ -43,7 +44,7 @@ L.on_exec(0x8008CB60, function()
     w16(ctx + 0x430, 0x20); w16(ctx + 0x432, y); w16(ctx + 0x434, 0x100); w16(ctx + 0x436, height(count))
     w16(ctx + 0x448, 0x26); w16(ctx + 0x44A, y + 6)
   else
-    count = rows_of(u32(ctx + 0x58), number, ctx + 0x84, 6)  -- longer lists scroll in windows of 6 rows
+    count = rows_of(u32(ctx + 0x58), number, ctx + 0x84, 6, shows[n][3])  -- longer lists scroll in windows of 6 rows
     w8(ctx + 0x274, 13)
     w8(ctx + 0x276, rows_of(u32(ctx + 0x54), 13, ctx + 0x234, 1))
     w8(ctx + 0x215, number)
@@ -64,6 +65,6 @@ L.on_frame(function(n)
   frame = n
   local i = math.floor((n - FROM) / STEP) + 1
   if n >= FROM and i <= #shows and (n - FROM) % STEP == STEP - 8 then
-    L.shot(string.format("%s%03d", shows[i][1], shows[i][2]))
+    L.shot(string.format("%s%04d", shows[i][1], shows[i][2] + 100 * (shows[i][3] or 0)))
   end
 end)

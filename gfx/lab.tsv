@@ -48,17 +48,18 @@
 0011/0/41	all	sel_violet	Play Time Select
 0011/0/42	all	over	Game|Over
 0011/0/43	all	timeup	Time|Up!
-0011/0/45	all	glow_n	Points	size=12 min=0.5
+0011/0/45	all	glow_n		clear=auto
+0011/0/45	0,0,23,24	glow_n	Points	size=12 min=0.5
 0011/0/46	0,0,27,12	panel_white	Score	base=1
 0011/0/46	27,0,28,12	panel_white	Chain	base=1
 0011/0/46	55,0,28,12	panel_white	Drain	base=1
 0011/0/46	84,0,12,12	panel_white	mv	base=1
 0011/0/47	0,0,48,12	panel_brown	High Score	align=l
-0011/0/47	0,12,48,12	panel_brown	Chain	align=l
-0011/0/47	0,24,48,12	panel_brown	Drain	align=l
+0011/0/47	0,12,28,12	panel_brown	Chain	align=l
+0011/0/47	0,24,28,12	panel_brown	Drain	align=l
 0011/0/48	0,0,60,12	panel_brown	Fused Stone	base=1
 0011/0/48	60,0,24,12	panel_brown	Status	base=1
-0011/0/48	0,12,24,13	panel_brown	Goal	align=r base=1
+0011/0/48	0,12,24,13	panel_brown	Goal	align=l base=1
 0011/0/48	24,12,12,13	panel_brown	:	align=l
 0011/0/48	72,12,12,13	panel_brown	No	base=1
 0011/0/49	all	glow	Quit
@@ -77,10 +78,12 @@
 0011/0/68	all	teal_big	My Ranking
 0011/0/69	all	teal_big	Ranking
 0011/0/70	0,0,30,14	head_orange	Rank	align=l base=1
-0011/0/70	30,0,34,14	head_orange	Score	base=1
+0011/0/70	30,0,34,14	head_orange		clear=auto
+0011/0/70	32,0,28,14	head_orange	Score	base=1
 0011/0/70	74,0,34,14	head_orange	Chain	base=1
+0011/0/70	150,0,34,14	head_orange		clear=auto
 0011/0/70	118,0,32,14	head_orange	Drain	base=1
-0011/0/70	150,0,34,14	head_orange	Player	base=1
+0011/0/70	153,0,31,14	head_orange	Player	base=1
 0011/0/71	all	glow	Start Over
 0011/0/73	all	glow	Continue
 0011/0/74	0,0,80,34	teal	Online|Ranking	align=l

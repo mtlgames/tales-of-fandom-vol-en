@@ -33,3 +33,12 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` (Checks): a write check that only allows ranges accepts the right bytes at the wrong pointer. Record each write (original and new bytes) and read every string back through its own pointer.
 - `pipeline.md` (Extract): glyph rows that code cuts labels out of by position look like lookup tables, get marked "data" and stay Japanese. Follow every "data" string to its consumer.
 - `pipeline.md` (Checks): run `jp_left.py` over every pointer of the built EXE, not a listed few. Treat an unlisted target as a string only if it decodes strictly to its NUL; its spaced-text scan gives false hits on strings concatenated into one file.
+- `platform-ps1.md` (Engine patching): a jump out of replaced code must land before the instructions that reload the argument registers. One exit four bytes late froze every menu window with a choice list, and no tour had opened a Yes/No prompt.
+- `emulator-qa.md` (Hooks): PCSX-Redux's `--debugger` can hang a screen that waits for a peripheral, on the original disc too. Compare with the original before looking for the bug in the patch.
+- `emulator-qa.md` (Screen tour): a script tour that jumps to unseen branches takes some shots in a faded-out scene (6% here). Test every shot for its text box and show the dark ones again through the string viewer.
+- `emulator-qa.md` (Text coverage): glyph logs written from a frame hook can split a row in two; join the rows without spaces before comparing. Delete a scene's old log folder before each run, or an older build's log counts as coverage.
+- `emulator-qa.md` (Screen tour): key the scenes on what they show (EXE, shared entries, their own script), not on the disc's hash, or each text fix replays everything.
+- `graphics.md` (Edit and re-import): compare each redraw's light and dark with the original on the colour of the panel it stands on. Two styles had pale letters with a dark edge where the original has dark letters, readable on the contact sheet's purple but not in the game.
+- `graphics.md` (Edit and re-import): read the sprite records of an atlas and fail when a record's edge cuts through ink: "Chain" lost its last letter and a neighbour's outline showed as a stray line.
+- `pipeline.md` (Width gate): measure each button of a list, not one per kind. The drama editor has 84 lists in six widths.
+- `emulator-qa.md` (QA cost): emulator slots are shared by all projects on the machine, so a tour can take three times as long. Settle graphics and layout fixes before a full tour.

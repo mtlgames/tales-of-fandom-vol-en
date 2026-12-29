@@ -182,6 +182,11 @@ def test_padding_stays_in_the_box(planned):
     assert verify.widths(list(rows.values()), table) == []
 
 
+def test_label_wider_than_its_button(planned):
+    problems = verify.exe(*rewrite(planned, 0x800E5F74, b"\x38\0"))  # the background groups in the original's 56 px
+    assert "button list 800E5F70: 60 px of text in a 56 px button" in problems, problems
+
+
 def test_edit_to_a_duplicate_leaf_is_caught():
     original = tofarc.TOF.read_bytes()
     leaves = dict(tofarc.walk(original))

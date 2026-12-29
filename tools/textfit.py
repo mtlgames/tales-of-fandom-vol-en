@@ -11,6 +11,7 @@ WIDTH = {g: int(w) for g, _, w, *_ in
           if s and not s.startswith("#"))}
 for g in ("card", "card-prefix", "new"):  # boxes.tsv counts cells; insert.py writes these full-width, two each
     WIDTH[g] //= 2
+WIDTH["location"] = 18  # the card draws 20 letters, but the outer ones touch its frame
 ROWS = {"dialogue": 2, "location": 2, "caption": 4, "warning": 5}  # wrapped here; one row anywhere else
 FIXED = {"choice", "pause"}  # [n] separates menu items: as many as the Japanese
 CODE = re.compile(r"\[(?:tab|cr)\]")

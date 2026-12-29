@@ -23,7 +23,7 @@ POOL = (0x800F8954, 0x800F9D54)  # relocated EXE strings, just below the latin r
 JUNK = {"0020": "0020/0/117/1", "0049": "0049/0/0/117/1"}  # its bytes after the string are stale fragments
 # one-row layouts whose text sits in the middle of its field: shorter English is padded on both sides
 CENTRED = {"login-button", "subtitles", "memory", "lab-option", "options", "filter", "age", "pause",
-           "bookmark-heading"}
+           "bookmark-heading", "effect"}
 UNPADDED = {"dialogue", "location", "caption", "choice", "warning", "imode"}
 TRAILING = {"choice", "imode", "bookmark", "pause"}  # these keep the Japanese's closing line break
 CARD_EXACT = {"card", "card-prefix"}  # copied by a fixed length, the user's name follows
@@ -38,7 +38,7 @@ def pad(line, cells, centred):
     spare = 2 * cells - len(line)
     if spare <= 0:
         return line
-    left = spare // 2 if centred else 0
+    left = (spare + 1) // 2 if centred else 0  # letters end in a blank column: the odd space goes to the left
     return " " * left + line + " " * (spare - left)
 
 
@@ -302,6 +302,9 @@ def goal_panel(leaves, out, records):
     start = max((b - a, b) for a, b in zip(ink, ink[1:]))[1]  # after the widest gap, the word space
     assert struct.unpack_from("<3H", records, 0x900) == (360 + 24 // 4, 324, 36)
     struct.pack_into("<3H", records, 0x900, (360 + start // 4) | (start % 4) << 12, 324, ink[-1] - start + 1)
+    for at in (0x372, 0x384):  # "Chain" and "Drain" beside the high score: 28 px, the Japanese took 24
+        assert struct.unpack_from("<2H", records, at + 4) == (24, 12)
+        struct.pack_into("<H", records, at + 4, 28)
 
 
 def program(rows, exe, table, log):

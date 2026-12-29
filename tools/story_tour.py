@@ -6,13 +6,15 @@
 Shots: work/qa/story_tour/<en|jp>/<script>/<script>_<line>.png, the same names on both discs, so every English shot has
 its Japanese twin. A menu that comes back gets its next option each time (textlog.lua). A script that still has unseen
 lines is played again from other options (PICK), then jumping from one unseen line to the next (NEED), again from a cold
-boot whenever a jump runs into the end of the script.
+boot whenever a jump runs into the end of the script. A line whose shot does not show its text (jumped to while the scene
+was dark) is shot again in the dialogue box of another scene (viewer.lua).
 A script whose text, engine and player are unchanged since its last run is skipped. Prints the lines never shown; exit 1
 if there are any.
 """
 import argparse
 import hashlib
 import json
+import shutil
 import struct
 import subprocess
 import sys
@@ -27,7 +29,7 @@ import tofarc
 from skill import SCRIPTS
 
 sys.path.append(SCRIPTS)
-from pool import run_cmd, run_pool  # noqa: E402
+from pool import current, run_cmd, run_pool  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/qa/story_tour"
@@ -73,8 +75,44 @@ def typed_out(shots):
         with Image.open(path) as image:
             grey = image.convert("L").histogram()
         return sum(grey[160:]) if sum(grey[:16]) > 0.6 * sum(grey) else 0
-    most = max(map(ink, shots))
-    return [p for p in shots if ink(p) >= 0.98 * most][-1]
+    inks = [ink(p) for p in shots]
+    # the caption before it can still be fading out in the first shots: start at the dark frame between the two
+    dark = next((i for i, n in enumerate(inks) if n < 40), 0)
+    if max(inks[dark:]) < 40:
+        dark = 0
+    most = max(inks[dark:])
+    return [p for p, n in list(zip(shots, inks))[dark:] if n >= 0.98 * most][-1]
+
+
+def near(pixel, colour, reach):
+    return all(abs(a - b) < reach for a, b in zip(pixel, colour))
+
+
+def panel(image):
+    """(first row, rows) of the choice box: where its olive ground runs from side to side; None if it is not open."""
+    px, best, run = image.load(), (0, 0), 0
+    for y in range(40, 220):
+        ground = sum(near(px[x, y], (82, 74, 34), 34) for x in (54, 57, 60, 63, 66, 254, 257, 260, 264, 267))
+        run = run + 1 if ground >= 9 else 0
+        best = max(best, (run, y - run + 1))
+    return (best[1], best[0]) if best[0] >= 24 else None
+
+
+def parchment(image):
+    """Whether the dialogue box is up and holds ink."""
+    px = image.load()
+    ground = sum(110 < px[x, y][0] < 215 and px[x, y][0] > px[x, y][2] + 25 for x in range(36, 286, 5) for y in (19, 45))
+    return ground > 70 and sum(max(px[x, y]) < 60 for x in range(36, 288) for y in range(18, 46)) > 12
+
+
+def readable(path, box, viewed):
+    """Whether a shot shows its text. A jump can land while the scene has faded to black or its box is not open, or
+    draw a menu's rows into the dialogue box. viewed: taken by viewer.lua, which shows everything in the dialogue box."""
+    if box not in ("dialogue", "choice"):
+        return True
+    with Image.open(path) as file:
+        image = file.convert("RGB")
+    return parchment(image) if box == "dialogue" or viewed else panel(image) is not None
 
 
 class Script:
@@ -113,6 +151,7 @@ class Script:
         """0, or the exit code of a run that failed."""
         for old in self.folder.glob("*.png"):
             old.unlink()
+        shutil.rmtree(self.folder / "_run", ignore_errors=True)  # an older build's logs would count as coverage
         scene = f"s{self.name}"
         codes = [self.play("main", scene)]
         self.collect("main")
@@ -126,10 +165,11 @@ class Script:
         place, ended = starts(self.blob), {}  # ended: lines whose jump led to the end of the script, and how often
         for n in range(1, 25):
             left = sorted(self.missing(), key=lambda o: ended.get(o, 0))
-            if any(codes) or not left or ended.get(left[0], 0) > 1:
+            if any(codes) or not left or ended.get(left[0], 0) > 2:
                 break
             need = ",".join("{%d,%d,%d}" % (o, place[o][o in ended], place[o][1]) for o in left)
-            codes.append(self.play(f"jump{n}", scene, "--var", f"NEED={{{need}}}"))
+            pick = (n - 1) % max(rows, default=1)  # some options end the script before a jump can happen
+            codes.append(self.play(f"jump{n}", scene, "--var", f"NEED={{{need}}}", "--var", f"PICK={pick}"))
             self.collect(f"jump{n}")
             log = (self.folder / f"_run/jump{n}/log.txt").read_text(encoding="utf-8", errors="replace")
             jumps = [int(line.split()[2], 16) for line in log.splitlines() if line.startswith("JUMP")]
@@ -137,12 +177,48 @@ class Script:
             ended[last] = ended.get(last, 0) + 1
         return max(codes)
 
+    def hidden(self):
+        """The lines whose shot does not show their text."""
+        viewed = self.viewed()
+        shots = {o: self.folder / f"{shot}.png" for o, (shot, _) in self.lines.items()}
+        return sorted(o for o, path in shots.items()
+                      if path.exists() and not readable(path, self.lines[o][1], path.stem in viewed))
+
+    def viewed(self):
+        """The shots that viewer.lua took in this tour."""
+        table = self.folder / "_run/viewed.txt"
+        return set(table.read_text(encoding="ascii").split()) if table.exists() else set()
+
+    def reshoot(self):
+        """Shoot the hidden lines again in the dialogue box of a visible scene (viewer.lua). How many are still hidden."""
+        area, = struct.unpack_from("<I", self.blob, 20)
+        strings = {o: self.blob[area + o:self.blob.index(b"\0", area + o)] for o in self.hidden()}
+        if not strings:
+            return 0
+        out = self.folder / "_run/viewer"
+        shutil.rmtree(out, ignore_errors=True)
+        out.mkdir(parents=True)
+        table = ",".join(f'{{"{self.lines[o][0]}","{data.hex()}"}}' for o, data in strings.items())
+        (out / "strings.lua").write_text(f"STRINGS = {{{table}}}\n", encoding="ascii")
+        run_cmd([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(self.disc), "--out", str(out),
+                 "--debugger", "--mash", "90", "--frames", str(2000 + 300 * len(strings)), "--var", "SCENE='s10010'",
+                 "--script", str(out / "strings.lua"), "--script", str(PLAYER[0]),
+                 "--script", str(ROOT / "tools/debug/viewer.lua")], out / "emu.txt", timeout=400)
+        taken = self.viewed()
+        for shot, _ in self.lines.values():
+            if (out / f"{shot}.png").exists():
+                (out / f"{shot}.png").replace(self.folder / f"{shot}.png")
+                taken.add(shot)
+        (self.folder / "_run/viewed.txt").write_text(" ".join(sorted(taken)), encoding="ascii")
+        return len(self.hidden())
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("scripts", nargs="*")
     parser.add_argument("--jp", action="store_true", help="the original disc, for the reviewers to compare with")
     parser.add_argument("--jobs", type=int, default=8)
+    parser.add_argument("--stale", action="store_true", help="run nothing; exit 1 if any shot is of an older build")
     args = parser.parse_args()
     disc = build.DISCS["cless"] if args.jp else ROOT / "build/tof1_cless_en.bin"
     exe, archive = disc_files(disc)
@@ -155,9 +231,18 @@ def main():
             scripts[path.stem] = Script(path.stem, leaves[f"0005/{path.stem}"], disc.with_suffix(".cue"),
                                         folder / path.stem, engine)
     scripts = {n: s for n, s in scripts.items() if s.lines}
+    if args.stale:
+        stale = [n for n, s in scripts.items() if not current(folder / n / "done", s.key) or s.missing()]
+        print(f"story tour: {len(scripts)} scripts, not shot on the current build: {' '.join(stale) or 'none'}")
+        return bool(stale)
     results = run_pool(list(scripts), lambda n: scripts[n].tour(), workers=args.jobs, key=lambda n: scripts[n].key,
                        marker=lambda n: folder / n / "done", cost=lambda n: len(scripts[n].lines))
     failed = [f"{n} {r}" for n, r in results.items() if r.startswith("FAIL")]
+    with ThreadPoolExecutor(args.jobs) as pool:
+        # a line can fall on a transition of the host scene: the next pass, with fewer lines, shows it elsewhere
+        for name, still in zip(scripts, pool.map(lambda n: next((0 for _ in range(3) if not scripts[n].reshoot()), 1), scripts)):
+            if still:
+                failed.append(f"{name}: shots without their text {[scripts[name].lines[o][0] for o in scripts[name].hidden()]}")
     never = [scripts[n].lines[o][0] for n in scripts for o in scripts[n].missing()]
     total = sum(len(s.lines) for s in scripts.values())
     print(f"{len(scripts)} scripts, {total - len(never)}/{total} lines shot in {folder}; failed: {failed or 'none'}")

@@ -10,7 +10,7 @@ Evidence: `work/playtest/pt_menus-bugs/NNNN.png|.sheetK.png|.<state>`, presses i
 ## 2026-12-29 playtest - tof1_cless_en.cue sha1 5ca56fffd838
 Evidence: `work/playtest/pt_drama_lab-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
 
-- [x] step 0015-0023 - wording - Face Drama Latin name-entry keyboard - triangle button is labeled "Kanji" on the English Latin keyboard, even though pressing it (then O "Enter") is required to commit typed letters from the middle buffer to the top title box (and Start does nothing); an English player won't know to press "Kanji" to confirm Latin text - "Kanji" (waived: already ruled in `docs/polish.md` — Triangle invokes the original conversion routine and Square "Keep" commits directly without conversion; both keep their original functions)
+- [x] step 0015-0023 - wording - Face Drama Latin name-entry keyboard - triangle button is labeled "Kanji" on the English Latin keyboard, even though pressing it (then O "Enter") is required to commit typed letters from the middle buffer to the top title box (and Start does nothing); an English player won't know to press "Kanji" to confirm Latin text - "Kanji" (fixed in v1.0 as released: the key reads "Done", D19; the reviewer of the new label also found the smeared "Delete" (now "Erase") and "Enter", an old shadow stroke, a leftover dash and key caps with broken outlines, all redrawn)
 
 ## 2026-12-29 playtest - tof1_cless_en.cue sha1 5ca56fffd838
 Evidence: `work/playtest/pt_lilith-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.

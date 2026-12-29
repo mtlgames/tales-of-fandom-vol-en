@@ -42,18 +42,22 @@
 0017/2/6	all	gold	User ID	align=l
 0017/2/7	all	gold	Password	align=l
 # name entry
-0021#3478	0,0,22,14	keyn_green	Kanji	
+0021#3478	22,0,2,8	keyn_green		align=c
+0021#3478	22,8,1,1	keyn_green		align=c
+0021#3478	0,0,22,14	keyn_green	Done	
 0021#3478	54,0,24,14	keyn_red	Enter	
 0021#3478	92,0,28,14	key_blue	Back	align=l
 0021#3478	0,16,30,14	key_pink	Keep
-0021#3478	43,16,24,14	keyn_pink	Delete	
+0021#3478	43,16,24,14	keyn_pink	Erase	align=c
 0021#3478	92,16,28,14	key_blue	Back	align=l
 0021#3c38	0,0,44,13	key_help	Range
 0021#3c38	0,13,44,13	key_help	Choose
 0021#3c38	0,26,44,13	key_help	Input
 0021#3fd4	0,12,64,12	key_help	Letters
 0021#3fd4	0,36,64,12	key_help	Zone
-0021#3fd4	34,8,30,4	key_help		
+0021#3fd4	34,8,30,4	key_help		align=c
+0021#3fd4	0,11,34,1	key_help		align=c
+0021#3fd4	0,35,34,1	key_help		align=c
 0021#3fd4	34,32,30,4	key_help		
 0021#5a04	0,0,88,20	gold	Password	align=l
 0021#5a04	0,20,88,20	gold	User ID	align=l

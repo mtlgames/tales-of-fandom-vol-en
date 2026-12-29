@@ -12,7 +12,7 @@ Minor findings and shortened labels to settle in phase 7, before phase 8 reviews
 - [x] Lab panel 0011/0/48: "No" stands for 段 (stage) after the goal's arrow in a 12 px cell; widen its record for "Stage", or put "Stage" before the number. [applied: "rows", drawn into the mission atlas (insert.goal_panel); "Stone" record fixed too]
 - [x] Lab results 0011/0/45: "Points" is squeezed into 24 px; widen its record if it is hard to read in the game. [kept: "Points" reads in the 24 px image]
 - [x] Buttons 0020/5: "Prev" stands for "Previous" in a 32 px image. [applied: "Back", a whole word beside "Next"]
-- [x] Name-entry key help 0021#3478, #3c38, #3fd4: wording (Kanji, Keep, Range, Choose, Letters, Zone) depends on what the keys do once the keyboards type Latin letters. [kept: the keys keep their functions on the Latin keyboard (Triangle converts, Square keeps)]
+- [x] Name-entry key help 0021#3478, #3c38, #3fd4: wording (Kanji, Keep, Range, Choose, Letters, Zone) depends on what the keys do once the keyboards type Latin letters. [Kanji became "Done" (D19); the others kept: the keys keep their functions on the Latin keyboard]
 
 ## Story pass (codex, 2026-12-29)
 

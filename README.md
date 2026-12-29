@@ -46,7 +46,8 @@ disc creation timestamp differ.
    (Replace the filename with `tof1_mint_en.bin` for the Mint Version.)
 3. **Cold boot:** always start from a fresh boot rather than loading a savestate from the Japanese disc (savestates
    retain old code and VRAM). In-game memory card saves (`BISLPS-03375...`) are compatible across builds.
-4. **Controls:** Circle confirms, Cross cancels, Start pauses/skips the opening.
+4. **Controls:** Circle confirms, Cross cancels, Start pauses/skips the opening. When typing a name in Face Drama, Circle
+   types each letter; Triangle (Done), then Circle, puts the word in the title box.
 
 Tested in **PCSX-Redux** (QA fork qa-3) with the Japanese `SCPH-5500` BIOS.
 

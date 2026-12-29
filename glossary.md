@@ -239,7 +239,7 @@ The tables are enforced by `batches.py check`: when the Japanese holds the term,
 - Gallery notes: ベルセリオス = Belserius, オージェのピアス = Orz Earring, シリンジ = syringe, バリル = Balir, モルル = Morle,
   ルイシカ = Luishka, クレーメルエクスプレス = Craymel Express, 晶霊砲 = Craymel Cannon, メルニクス = Melnics, 操舵室 = helm room.
 - メウム = meum. ランゲ = range. ウィス = Wis (card game). ダブル / チェンジ / プリズム = Double / Change / Prism.
-- UI verbs: 決定 OK, 入力 Enter, 取消 / 戻る Back, 削除 Delete, 接続 Connect, 切断 Disconnect, 投稿 Submit, しおり bookmark, 再開 Resume,
+- UI verbs: 決定 OK, 入力 Enter, 取消 / 戻る Back, 削除 Delete ("Erase" on the 24 px name-entry key), 接続 Connect, 切断 Disconnect, 投稿 Submit, しおり bookmark, 再開 Resume,
   終了 Quit, 題名 Title, 題材 Game (which game a drama is about), 作者 Author, 内容 Type, 評価 Rating, 投票 Vote, カット Panel.
   Four-letter slots of the drama editor: Type, Name (題名), Area (背景), Next; docs/polish.md asks phase 7 to widen them.
 

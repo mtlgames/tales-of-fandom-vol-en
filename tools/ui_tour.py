@@ -120,7 +120,7 @@ def scenes(jp=False):
                                        6100 + 70 * (i + count) + 900, 70, 6000 + 70 * i)
            for i, count in enumerate(CAST)},
         "editor_warning": warp(m.EDIT + "down,circle,250,circle", 7400, 60, 6300, ["measure.lua"], STYLE=1),
-        "editor_keys": warp(m.KEYS + "right,right,down,down,select,100,select,100,select,100", 5200, 60, 3200),
+        "editor_keys": warp(m.KEYS + "right,right,down,down,r1,100,r1,100,r1,100,circle,100,triangle,100", 5200, 60, 3200),
         "search_values": warp("m3.21+" + ",down,".join([keys("right", 7)] * 3 + [keys("right", 3)]), 3800, 70, 1700),
         "opening": warp("m3.1", 4600, 70, 1700),
         "lab_menu": warp("lab+" + ",".join(["down,40"] * 6), 2300, 110, 1490),

@@ -61,6 +61,7 @@ FILE "tof1_cless_en.bin" BINARY
 - **Cold boot:** Always cold-boot the patched disc. Do not load a savestate taken from the Japanese disc (savestates
   carry old VRAM and code). In-game memory card saves (`BISLPS-03375...`) work normally.
 - **Controls:** Circle confirms, Cross cancels, Start skips the opening or pauses during stories / Craymel Lab.
+- **Typing a name (Face Drama):** Circle types each letter; Triangle (Done), then Circle, puts the word in the title box.
 - **Tested in:** PCSX-Redux (QA fork qa-3) with Japanese `SCPH-5500` BIOS.
 
 ## Known issues & translation notes

@@ -82,13 +82,14 @@
   "key_red": {"font": "pixel", "size": 9, "fill": ["#ffffff"], "strokes": [["#b04858", 1]]},
   "key_blue": {"font": "pixel", "size": 9, "fill": ["#ffffff"], "strokes": [["#4850c0", 1]]},
   "key_pink": {"font": "pixel", "size": 9, "fill": ["#ffffff"], "strokes": [["#c03890", 1]]},
-  "keyn_green": {"font": "LiberationSansNarrow-Bold.ttf", "size": 11, "fill": ["#ffffff"], "strokes": [["#107030", 1]], "min": 0.6},
-  "keyn_red": {"font": "LiberationSansNarrow-Bold.ttf", "size": 11, "fill": ["#ffffff"], "strokes": [["#b04858", 1]], "min": 0.6},
-  "keyn_pink": {"font": "LiberationSansNarrow-Bold.ttf", "size": 11, "fill": ["#ffffff"], "strokes": [["#c03890", 1]], "min": 0.6},
+  "keyn_green": {"font": "Tiny5.ttf", "size": 8, "fill": ["#ffffff"], "strokes": [["#107030", 1]], "smooth": false, "min": 0.9},
+  "keyn_red": {"font": "Tiny5.ttf", "size": 8, "fill": ["#ffffff"], "strokes": [["#b04858", 1]], "smooth": false, "min": 0.9},
+  "keyn_pink": {"font": "Tiny5.ttf", "size": 8, "fill": ["#ffffff"], "strokes": [["#c03890", 1]], "smooth": false, "min": 0.9},
   "narrow_orange": {"font": "LiberationSansNarrow-Bold.ttf", "size": 10, "fill": ["#b86008"], "strokes": [["#ffffff", 1]], "min": 0.55},
   "mission12": {"font": "LiberationSansNarrow-Bold.ttf", "size": 11, "fill": ["#ffffff"], "strokes": [["#305850", 1]], "min": 0.75},
   "mission20": {"font": "LiberationSansNarrow-Bold.ttf", "size": 18, "fill": ["#ffffff"], "strokes": [["#303030", 1]], "min": 0.75},
-  "key_cell": {"font": "LiberationSans-Bold.ttf", "size": 13, "fill": ["#ffffff"], "strokes": [["#202020", 0.6]], "min": 0.8},
+  "key_sign": {"font": "pixel", "size": 9, "fill": ["#404040"], "strokes": [["#f8f8f8", 1]]},
+  "key_cell": {"font": "LiberationSansNarrow-Bold.ttf", "size": 13, "fill": ["#404040"], "strokes": [["#f8f8f8", 1]], "smooth": false, "min": 0.8},
   "editor_title": {"font": "TitanOne-Regular.ttf", "size": 16, "fill": ["#ffd830", "#f07810"], "strokes": [["#803808", 1], ["#ffffff", 2]], "min": 0.6},
   "note": {"font": "PatrickHand-Regular.ttf", "size": 14, "fill": ["#404040"], "strokes": [], "min": 0.75, "gap": 0.75, "floor": 9}
 }

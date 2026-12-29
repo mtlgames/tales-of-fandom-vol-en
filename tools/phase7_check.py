@@ -1,9 +1,11 @@
 """Phase 7 done-when. Exit 0 only when all hold:
 
 both English discs build (build.py re-imports the redrawn graphics and asserts every original string it replaces);
-nothing changed that was not planned (verify.py): other disc files byte-identical, every EXE write recorded with its
-original and new bytes, every pointer on its own string, every TOF.BIN leaf the planned one;
-no Japanese left in the strings the engine loads from data rows (the ranking panel's glyph rows);
+nothing changed that was not planned (verify.py): other disc files byte-identical, every changed EXE byte in a
+declared range and in a write recorded with its original and new bytes, every pointer on its own string, every TOF.BIN
+leaf the planned one, every copy of a redrawn image redrawn;
+no Japanese left in any string the built EXE, the story scripts or the UI entries hold, bar tools/japanese_kept.tsv
+(leftovers.py);
 tests, text lint (with control codes), graphics check and the story pass on the current text (phase6_check.py);
 docs/polish.md has no open line; both discs boot to the title screen.
 
@@ -17,7 +19,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import build
-import ranking
+import leftovers
+import marker
+import tofarc
 import verify
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,20 +76,6 @@ def plan(exe, archive):
         return path.read_bytes(), log, edits
 
 
-def japanese_loads(patched):
-    """jp_left.py over the glyph rows the ranking panel loads, and the places of the Japanese ones."""
-    slots = [f"{slot - verify.BASE:X} {slot - verify.BASE:X}" for slot in (ranking.SLOT_A, ranking.SLOT_B)]
-    for lui in ranking.LOADS:
-        high, = struct.unpack_from("<H", patched, lui - verify.BASE)
-        low, = struct.unpack_from("<h", patched, lui + 4 - verify.BASE)
-        slots.append(f"{lui - verify.BASE:X} {(high << 16) + low - verify.BASE:X}")
-    with TemporaryDirectory() as temp:
-        (Path(temp) / "exe").write_bytes(patched)
-        (Path(temp) / "slots").write_text("\n".join(slots), encoding="ascii")
-        return run("tools/skill.py", "jp_left.py", f"{temp}/exe", "--sjis", "--dbcs", "--kanji-runs", "--min", "2",
-                   "--slots", f"{temp}/slots")
-
-
 def writes():
     """[problems] with what the built discs change."""
     rows = verify.done_rows()
@@ -113,8 +103,9 @@ def writes():
         found = verify.exe(exe, patched, log, rows) + verify.archive(archive, packed, edits, rows)
         problems += [f"{version}: {p}" for p in found]
         print(f"{version}: {len(log)} EXE writes, {len(edits)} TOF.BIN leaves checked, {len(found)} problems")
-        if not japanese_loads(patched):
-            problems.append(f"{version}: Japanese in a string the engine loads")
+        japanese = leftovers.check(patched, dict(tofarc.walk(archive)), dict(tofarc.walk(packed)), list(marker.rows()))
+        problems += [f"{version}: {p}" for p in japanese]
+        print(f"{version}: {len(japanese)} Japanese runs not listed as kept")
     if len(set(built.values())) != 1:
         problems.append("the two discs differ in their EXE or TOF.BIN")
     return problems

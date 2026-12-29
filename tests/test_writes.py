@@ -11,6 +11,7 @@ sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import extract  # noqa: E402
 import insert  # noqa: E402
+import leftovers  # noqa: E402
 import ranking  # noqa: E402
 import tofarc  # noqa: E402
 import verify  # noqa: E402
@@ -58,10 +59,68 @@ def test_swapped_target(planned):
 def test_overlapping_and_unrecorded_writes(planned):
     original, patched, log, rows = planned
     at, data, _ = next(w for w in log if w[2] == "pool")
-    assert any("overlaps" in p for p in verify.romdiff(original, patched, log + [(at + 1, data[1:], "second")]))
+    assert any("overlaps" in p for p in verify.recorded(original, patched, log + [(at + 1, data[1:], "second")]))
     stray = bytearray(patched)
     stray[0x1000] ^= 1
-    assert any("outside writes" in p for p in verify.romdiff(original, bytes(stray), log))
+    assert any("outside writes" in p for p in verify.recorded(original, bytes(stray), log))
+
+
+def test_identical_write_made_twice(planned):
+    original, patched, log, rows = planned
+    pooled = next(w for w in log if w[2] == "pool")
+    assert any("overlaps" in p for p in verify.recorded(original, patched, log + [pooled]))
+
+
+def test_logged_write_outside_the_ranges(planned):
+    """A write the log owns up to is still no good in the header, which nothing declares."""
+    assert planned[0][0x400] == 0
+    bad = rewrite(planned, BASE + 0x400, b"\x01")
+    assert verify.recorded(*bad[:3]) == []
+    assert any(p.startswith("range: 0x000400") for p in verify.exe(*bad))
+
+
+def japanese_in(patched, leaves, rows):
+    return {where: text for where, text in leftovers.japanese(patched, leaves, leaves, rows) - leftovers.kept().keys()}
+
+
+def test_japanese_left_in_the_exe(planned):
+    original, patched, log, rows = planned
+    exe_rows = [r for r in rows if r["id"].startswith("exe:")]
+    assert japanese_in(patched, {}, exe_rows) == {}
+    pause = row(planned, "exe:80010480")  # its pointer back on the Japanese
+    bad = bytearray(patched)
+    site = pause["ptr"][0] - BASE
+    bad[pause["offset"]:pause["offset"] + pause["max"]] = original[pause["offset"]:pause["offset"] + pause["max"]]
+    bad[site:site + 4] = original[site:site + 4]
+    assert "exe:80010480" in japanese_in(bytes(bad), {}, exe_rows)
+    # a string no extractor listed, behind a pointer word of its own
+    bad = bytearray(patched)
+    bad[0x1000:0x1008] = "未訳".encode("cp932") + bytes(4)
+    struct.pack_into("<I", bad, 0x1010, BASE + 0x1000)
+    assert japanese_in(bytes(bad), {}, exe_rows) == {f"exe:{BASE + 0x1000:08X}": "未訳"}
+
+
+def test_japanese_left_in_scripts_and_ui(planned):
+    leaves = dict(tofarc.walk(tofarc.TOF.read_bytes()))
+    rows = planned[3]
+    story = {"0005/10010": leaves["0005/10010"]}
+    assert any(where.startswith("0005/10010+") for where in japanese_in(planned[1], story, rows[:0]))
+    menu = next(r for r in rows if r["id"].startswith("0020/0/") and "mirror" in r)
+    path = menu["id"].split("@")[0]
+    found = japanese_in(planned[1], {path: leaves[path], menu["mirror"]: leaves[menu["mirror"]]}, [menu])
+    assert menu["id"] in found and f'{menu["mirror"]}@{menu["id"].split("@")[1]}' in found
+
+
+@pytest.mark.parametrize("broken", [None, bytes])  # a copy left alone, and one blanked
+def test_copy_of_a_redraw_left_behind(broken):
+    original = tofarc.TOF.read_bytes()
+    leaves = dict(tofarc.walk(original))
+    path, copy = "0020/2/10", "0049/0/2/10"
+    english = leaves[path][:-2] + bytes(b ^ 1 for b in leaves[path][-2:])
+    edits = {path: english} if broken is None else {path: english, copy: broken(len(leaves[copy]))}
+    built = tofarc.repack(original, edits, resize=True)
+    problems = verify.archive(original, built, edits, [])
+    assert f"{copy}#0: a copy of {path} that does not show its redraw" in problems
 
 
 def test_stale_reader(planned):

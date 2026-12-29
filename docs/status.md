@@ -11,8 +11,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The failed phase-7 review's four Important findings are fixed: the online ranking panel is English
   (`tools/ranking_tour.py`, seen offline with sample entries in every layout), padding stops at the box, and
   `tools/verify.py` checks every EXE write, pointer and TOF.BIN leaf against the plan (`tests/test_writes.py`).
-  Its three Minors are not done: `missions.lua` seeds no target colour for mission types 0 and 2, choice `30640:43`
-  drops the term 晶霊術, and "mv" (D17) has no owner approval.
+  The second review's three Important findings are fixed: EXE changes must lie in ranges `tools/verify.py` declares
+  itself, besides matching the write log; every copy of a redrawn image must show the redraw, found from the original
+  archive; `tools/leftovers.py` scans every EXE, script and UI string for Japanese, with the deliberate runs listed in
+  `tools/japanese_kept.tsv`. `romdiff.py` and `jp_left.py` are copied into `tools/`.
+  Open Minors: `missions.lua` seeds no target colour for mission types 0 and 2, the box width gate (`boxes.py`) runs
+  only in the marker check, choice `30640:43` drops the term 晶霊術, and "mv" (D17) has no owner approval.
   Phases 0 to 6: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build (`docs/re/archive.md`),
   extraction (`docs/re/text.md`), engine spike and marker disc (`docs/re/engine.md`, `docs/boxes.tsv`), translation.
 - **Next (phase 8):**

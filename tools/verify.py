@@ -1,17 +1,17 @@
 """Check what an English EXE and TOF.BIN hold against the originals and the rows of script/ (phase7_check.py, and
 tests/test_writes.py on an EXE patched in memory).
 
-exe(): every changed byte belongs to one recorded write (romdiff.py --writes: original bytes, new bytes, no overlap);
-every string reaches the game as its own translation, through its own pointers; no reference changed that nothing
-listed, none still reads a moved string's old place, and nothing branches into the middle of replaced code.
-archive(): every leaf is the planned one, and every text row is read back from where the game finds it.
+exe(): every changed byte lies in a range declared here (allowed(), which the build's write log has no say in) and
+belongs to one recorded write (romdiff.py --writes: original bytes, new bytes, no overlap); every string reaches the
+game as its own translation, through its own pointers; no reference changed that nothing listed, none still reads a
+moved string's old place, and nothing branches into the middle of replaced code.
+archive(): every leaf is the planned one, every copy of a redrawn image shows the redraw, and every text row is read
+back from where the game finds it.
 Both return a list of problems.
 """
+import re
 import struct
-import subprocess
-import sys
 from pathlib import Path
-from tempfile import TemporaryDirectory
 
 import extract
 import gfx
@@ -19,6 +19,7 @@ import insert
 import latin
 import marker
 import ranking
+import romdiff
 import tofarc
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,19 +33,47 @@ def done_rows():
     return [r for r in marker.rows() if r["status"] == "done"]
 
 
-def romdiff(original, built, writes):
-    """romdiff.py --writes over two EXE images; writes: (offset, bytes, writer), identical ones count once."""
-    lines = {(at, data): f"{at:X} {original[at:at + len(data)].hex()} {data.hex()} {who}" for at, data, who in writes}
-    with TemporaryDirectory() as temp:
-        folder = Path(temp)
-        (folder / "old").write_bytes(original)
-        (folder / "new").write_bytes(built)
-        (folder / "writes").write_text("\n".join(lines.values()), encoding="utf-8")
-        result = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "romdiff.py", str(folder / "old"),
-                                 str(folder / "new"), "--writes", str(folder / "writes")],
-                                cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
-    report = (result.stdout + result.stderr).strip().splitlines()
-    return ["writes: " + line for line in report[-12:]] if result.returncode else []
+# (address, length) of the code and data the engine patches (tools/asm) may change
+HOOKS = (
+    (0x800910A8, 4), (0x80064640, 4), (0x800F9D54, 1536),  # latin.asm
+    (0x8007B600, 4), (0x8007B61C, 4), (0x800F8154, 0x800),  # mission.asm
+    (0x80062498, 0x154),  # labels.asm
+    (0x8003CFF8, 44), (0x8003D024, 34), (0x8008D098, 8), (0x8008D0CC, 8), (0x8008D758, 0x1344),  # ranking.asm
+)
+
+
+def allowed(original, rows):
+    """The EXE's file offsets the build may change: the hooks, each translated row's slot, pointer words and lui /
+    low-half pairs, the changed keyboard keys and the relocation pool."""
+    spans = [(address - BASE, size) for address, size in HOOKS]
+    spans.append((insert.POOL[0] - BASE, insert.POOL[1] - insert.POOL[0]))
+    for row in rows:
+        if not row["id"].startswith("exe:"):
+            continue
+        spans.append((row["offset"], row["max"]))
+        spans += [(site - BASE, 4) for site in row.get("ptr", [])]
+        for site in row.get("lo", []):
+            spans += [(insert.load(original, site)[0], 2), (site - BASE, 2)]
+    for line in (ROOT / "gfx/keyboard.tsv").read_text(encoding="utf-8").splitlines():
+        if line.startswith("0022/"):
+            spans.append((key_site(*line.split("\t")[:2]), 4))
+    return [range(at, at + size) for at, size in spans]
+
+
+def key_site(leaf, rect):
+    """The file offset of the record pointer of the key drawn at rect of keyboard page leaf."""
+    x, y, *_ = map(int, rect.split(","))
+    return 0x800E7388 + 0xF0 * int(leaf[-1]) + 4 * (12 * (y // 16) + x // 18) - BASE
+
+
+def ranges(original, built, rows):
+    return ["range: " + line for line in romdiff.check(original, built, allowed(original, rows), [])[0][-12:]]
+
+
+def recorded(original, built, writes):
+    """romdiff.py --writes over two EXE images; writes: every (offset, bytes, writer) the build made."""
+    lines = [(at, original[at:at + len(data)], data, who) for at, data, who in writes]
+    return ["writes: " + line for line in romdiff.check(original, built, [], lines)[0][-12:]]
 
 
 def string(data, address):
@@ -86,9 +115,7 @@ def keyboard(original, built):
         if not line.startswith("0022/"):
             continue
         leaf, rect, _, char, *_ = line.split("\t")
-        x, y, *_ = map(int, rect.split(","))
-        site = 0x800E7388 + 0xF0 * int(leaf[-1]) + 4 * (12 * (y // 16) + x // 18) - BASE
-        record, = struct.unpack_from("<I", built, site)
+        record, = struct.unpack_from("<I", built, key_site(leaf, rect))
         letter, count = struct.unpack_from("<II", built, record - BASE)
         wide = {'"': "”", "'": "’"}.get(char) or chr(ord(char) + 0xFEE0)
         if count != 1 or string(built, letter) != wide.encode("cp932"):
@@ -182,8 +209,9 @@ def exe(original, built, writes, rows):
     if len(original) != len(built):
         return ["the EXE changed length"]
     table = extract.japanese()
-    return (romdiff(original, built, writes) + strings(original, built, rows, table) + keyboard(original, built)
-            + labels(built) + stale(original, built, rows, writes, table) + branches(original) + widths(rows, table))
+    return (ranges(original, built, rows) + recorded(original, built, writes)
+            + strings(original, built, rows, table) + keyboard(original, built) + labels(built)
+            + stale(original, built, rows, writes, table) + branches(original) + widths(rows, table))
 
 
 def ui_string(leaf, original, built, offset):
@@ -226,6 +254,39 @@ def pictures(before):
     return out
 
 
+def images(leaves):
+    """{image bytes: [(leaf, offset)]} for every TIM in the archive, whether a leaf of its own or inside one."""
+    header = re.compile(rb"\x10\0\0\0[\0\1\2\3\x08\x09]\0\0\0")
+    out = {}
+    for path, blob in leaves.items():
+        for m in header.finditer(blob):
+            at = m.start()
+            try:
+                size = gfx.tim_size(blob[at:])
+            except struct.error:
+                continue
+            if 20 < size <= len(blob) - at:
+                out.setdefault(blob[at:at + size], []).append((path, at))
+    return out
+
+
+def copies(before, after):
+    """Every image of the original archive that is byte for byte one the redraw tables name shows what that one now
+    shows."""
+    found = images(before)
+    named = {row[1] for group in gfx.groups() for row in gfx.rows(group)}
+    out = []
+    for name in sorted(named):
+        leaf, _, at = name.partition("#")
+        at = int(at or "0", 16)
+        size = gfx.tim_size(before[leaf][at:])
+        english = after[leaf][at:at + size]
+        for path, offset in found[before[leaf][at:at + size]]:
+            if after[path][offset:offset + size] != english:
+                out.append(f"{path}#{offset:x}: a copy of {name} that does not show its redraw")
+    return out
+
+
 def archive(original, built, edits, rows):
     """edits: the planned {leaf: new bytes}, redraws and their copies included."""
     before, after = dict(tofarc.walk(original)), dict(tofarc.walk(built))
@@ -242,4 +303,4 @@ def archive(original, built, edits, rows):
             out.append(f"{path}: not the planned bytes")
     if built != tofarc.repack(original, edits, resize=True):
         out.append("TOF.BIN differs from the planned archive outside its leaves")
-    return out + text(before, after, rows)
+    return out + copies(before, after) + text(before, after, rows)

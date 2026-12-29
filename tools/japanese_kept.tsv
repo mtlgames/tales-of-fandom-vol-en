@@ -1,0 +1,4 @@
+# Japanese the English build keeps on purpose, one run per line: where, text, why (tools/leftovers.py).
+0020/1/21/6@0	翔凰吼雹曼丼瀑炒洒冽壁眞	name entry: the bank of extra kanji a player can type (docs/re/engine.md)
+0049/0/1/21/6@0	翔凰吼雹曼丼瀑炒洒冽壁眞	the mirror of 0020/1/21/6
+exe:800FA518	翔凰吼雹曼丼瀑炒洒冽璧眞渕澤	font lookup: the 14 kanji the code at 0x80064760 swaps in, never drawn as a string (docs/re/text.md)

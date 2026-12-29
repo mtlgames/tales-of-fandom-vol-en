@@ -34,8 +34,9 @@ def is_text(data, at):
 def exe_strings(built, rows):
     """[(slot, target)]: offsets in the built EXE.
 
-    A reference nothing extracted is a string only if it reads as one (the rest point at tables, code and pixels). A
-    keyboard record's string is read only when a key page points at the record.
+    Every extracted string is listed where its pointers and loads now lead, and so are the ranking panel's names,
+    whatever they hold. A reference nothing extracted is a string only if it reads as one (the rest point at tables,
+    code and pixels). A keyboard record's string is read only when a key page points at the record.
     """
     references = verify.references(built)
     read = set(references.values())
@@ -50,8 +51,12 @@ def exe_strings(built, rows):
             continue
         sites = [s - insert.BASE for s in row.get("ptr", [])]
         listed += [(s, struct.unpack_from("<I", built, s)[0] - insert.BASE) for s in sites if not unused(s)]
-        if not sites:  # read where it lies; a lui + low-half load of it is among the references
+        loads = [s - insert.BASE for s in row.get("lo", [])]
+        listed += [(s, references[s] - insert.BASE) for s in loads if s in references]
+        # read where it lies, or by a load whose lui is out of reach (data rows only: insert.py moves no such row)
+        if not sites and (not loads or any(s not in references for s in loads)):
             listed.append((row["offset"], row["offset"]))
+    listed += [slot for table in verify.name_tables(built) for slot in table]
     extracted = {t for _, t in listed}
     found = [(s, a - insert.BASE) for s, a in references.items() if not unused(s)]
     return listed + [(s, t) for s, t in found

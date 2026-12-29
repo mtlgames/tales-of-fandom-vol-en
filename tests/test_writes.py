@@ -12,6 +12,7 @@ import build  # noqa: E402
 import extract  # noqa: E402
 import insert  # noqa: E402
 import leftovers  # noqa: E402
+import marker  # noqa: E402
 import ranking  # noqa: E402
 import tofarc  # noqa: E402
 import verify  # noqa: E402
@@ -98,6 +99,25 @@ def test_japanese_left_in_the_exe(planned):
     bad[0x1000:0x1008] = "未訳".encode("cp932") + bytes(4)
     struct.pack_into("<I", bad, 0x1010, BASE + 0x1000)
     assert japanese_in(bytes(bad), {}, exe_rows) == {f"exe:{BASE + 0x1000:08X}": "未訳"}
+
+
+def test_japanese_among_packed_english(planned):
+    """Strings only code or the ranking panel's tables lead to, with Japanese in front of the English left behind."""
+    patched, exe_rows = planned[1], [r for r in planned[3] if r["id"].startswith("exe:")]
+    assert [len(t) for t in verify.name_tables(patched)] == [len(ranking.names(15)), len(ranking.names(16)), 5]
+    age = verify.name_tables(patched)[2][0][1]
+    second_row = verify.target(patched, patched, ranking.LOADS[1] + 4) - BASE
+    assert ranking.SPACE[0] <= second_row + BASE < ranking.SPACE[1]
+    shown = next(r for r in exe_rows if r.get("lo") and not r.get("ptr") and r["max"] >= 28)  # any row loaded by code
+    loaded = verify.target(patched, patched, shown["lo"][0]) - BASE
+    data_rows = [r for r in marker.rows() if r["id"].startswith("exe:")]
+    for at in (age, second_row, loaded):
+        bad = bytearray(patched)
+        bad[at:at + 4] = "未訳".encode("cp932")
+        found = japanese_in(bytes(bad), {}, data_rows)
+        assert found.get(f"exe:{at + BASE:08X}", "").startswith("未訳"), (hex(at + BASE), found)
+        if at != loaded:
+            assert any(p.startswith("ranking") for p in verify.labels(bytes(bad)))
 
 
 def test_japanese_left_in_scripts_and_ui(planned):

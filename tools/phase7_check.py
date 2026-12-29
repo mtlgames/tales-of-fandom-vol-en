@@ -15,10 +15,12 @@ import mmap
 import struct
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import build
+import check
 import leftovers
 import marker
 import tofarc
@@ -115,17 +117,18 @@ def main():
     if not run("tools/build.py"):
         print("phase 7: FAILED build")
         return 1
-    failed = writes()
-    if not run("tools/phase6_check.py"):
-        failed.append("text, graphics or story pass")
-    if not run("-m", "pytest", "-q", "-m", "not slow", "tests"):
-        failed.append("tests")
+    # none of these writes what another reads, so they run at the same time as the write check
+    steps = {"text, graphics or story pass": ["tools/phase6_check.py"],
+             "write tests": check.TESTS[0], "other tests": check.TESTS[1]}
+    for version in build.DISCS:
+        steps[f"{version} smoke"] = ["tools/skill.py", "emu.py", f"build/tof1_{version}_en.cue", "--out",
+                                     f"work/qa/smoke/{version}", "--route", "tools/routes/boot.txt", "--smoke"]
+    with ThreadPoolExecutor(len(steps)) as pool:
+        results = {name: pool.submit(run, *args) for name, args in steps.items()}
+        failed = writes()
+        failed += [name for name, result in results.items() if not result.result()]
     if "- [ ]" in (ROOT / "docs/polish.md").read_text(encoding="utf-8"):
         failed.append("docs/polish.md has open lines")
-    for version in build.DISCS:
-        if not run("tools/skill.py", "emu.py", f"build/tof1_{version}_en.cue", "--out", f"work/qa/smoke/{version}",
-                   "--route", "tools/routes/boot.txt", "--smoke"):
-            failed.append(f"{version} smoke")
     print("phase 7: " + ("FAILED " + "; ".join(failed) if failed else "ok"))
     return bool(failed)
 

@@ -7,7 +7,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = [["-m", "pytest", "-q", "-m", "not slow", "tests"]]
+PYTEST = ["-m", "pytest", "-q", "-m", "not slow"]
+TESTS = [[*PYTEST, "tests/test_writes.py"], [*PYTEST, "tests", "--ignore", "tests/test_writes.py"]]  # equal halves
+STEPS = list(TESTS)
 if (ROOT / "tools/batches.py").is_file():
     STEPS.append(["tools/batches.py", "lint"])
 STEPS.append(["tools/gfx.py", "check"])

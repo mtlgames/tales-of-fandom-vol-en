@@ -192,9 +192,29 @@ def widths(rows, table):
     return out
 
 
+def name_tables(built):
+    """[[(slot, target)]]: the ranking panel's genre, series and age pointer tables, found from the code that loads
+    them (la a1, table; ... addiu a3, zero, count)."""
+    lo, hi = ranking.SPACE
+    counts = {}  # table address: names, over every load of it (one draws, one uploads)
+    for site, address in references(built).items():
+        word, = struct.unpack_from("<I", built, site)
+        if lo <= site + BASE < hi and lo <= address < hi and word >> 16 == 0x24A5:  # addiu a1, a1
+            after = struct.unpack_from("<4I", built, site + 4)
+            counts.setdefault(address, set()).update(w & 0xFFFF for w in after if w >> 16 == 0x2407)
+    assert len(counts) == 3 and all(counts.values()), "the ranking panel's name tables were not found"
+    return [[(s, struct.unpack_from("<I", built, s)[0] - BASE)
+             for s in range(address - BASE, address - BASE + 4 * max(counts[address]), 4)] for address in sorted(counts)]
+
+
 def labels(built):
-    """The ranking panel's two rows are where its loads look, and hold tools/ranking.py's words."""
+    """The ranking panel's two rows are where its loads look, and hold tools/ranking.py's words; so do its genre,
+    series and age tables."""
     out = []
+    for name, table, words in zip(("genre", "series", "age"), name_tables(built),
+                                  (ranking.names(15), ranking.names(16), ranking.AGES)):
+        if [string(built, t + BASE) for _, t in table] != [latin.encode(ranking.padded(w)) for w in words]:
+            out.append(f"ranking {name} names: not the English words")
     for lui, words in zip(ranking.LOADS, (ranking.ROW_A, ranking.ROW_B)):
         low, = struct.unpack_from("<h", built, lui + 4 - BASE)
         high, = struct.unpack_from("<H", built, lui - BASE)

@@ -55,7 +55,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "シルフの君はここには[n]いらっしゃらないわよ。[tab][tab][tab]",
-  "en": "The Lord of the Sylphs is not gracing us with his presence here.",
+  "en": "The Lord of the Sylphs isn't here, I'm afraid.",
   "max": 46,
   "box": "dialogue",
   "status": "done"

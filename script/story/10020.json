@@ -163,7 +163,7 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "それはそうだが……。",
-  "en": "Well, no, but...",
+  "en": "That's true, but...",
   "max": 20,
   "box": "dialogue",
   "status": "done"
@@ -235,7 +235,7 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "それはそうだが……。",
-  "en": "Well, yes, but...",
+  "en": "That's true, but...",
   "max": 20,
   "box": "dialogue",
   "status": "done"

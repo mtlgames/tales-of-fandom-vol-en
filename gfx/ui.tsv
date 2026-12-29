@@ -32,7 +32,7 @@
 0020/3/2	16,0,24,17	prompt	OK	align=l
 0020/3/4	16,0,24,17	prompt	Find	align=l
 0020/3/5	16,0,24,17	prompt	Hide	align=l
-0020/5/0	0,32,32,16	prompt	Prev
+0020/5/0	0,32,32,16	prompt	Back
 0020/5/1	0,32,32,16	prompt	Next
 0020/2/7	all	venture_tile	Face|Venture	angle=45
 0020/2/8	all	drama_tile	Face|Drama	angle=45

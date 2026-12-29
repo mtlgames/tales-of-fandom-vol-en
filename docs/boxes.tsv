@@ -8,8 +8,8 @@ pause	stored	14	work/qa/width/pause/final.png	84 px content. Preserve the option
 bookmark-heading	none	28	work/qa/width/bookmark/final.png	168 px centred above the list.
 bookmark	stored	36	work/qa/width/bookmark/final.png	216 px. One row with final LF.
 bookmark-name	none	26	work/qa/width/bookmark/final.png	156 px of the 216 px row, reserve five full cells for the timer.
-card-prefix	none	9	work/qa/width/fields/prefix.png	Viewer. Fixed 18-byte prefix copied into header, nine full-width SJIS characters.
-card	none	20	work/qa/width/fields/card.png	Viewer. User header, 40 bytes: 20 full-width SJIS characters, 240 px.
+card-prefix	none	18	work/qa/width/fields/prefix.png	Viewer. Fixed 18-byte prefix copied into header: nine full-width SJIS characters in English.
+card	none	40	work/qa/width/fields/card.png	Viewer. User header, 40 bytes: 20 full-width SJIS characters in English, 240 px.
 country	none	4	work/qa/width/fields/country.png	Viewer with 24 px selector descriptor at 800FEA88.
 region	none	10	work/qa/width/fields/region.png	Viewer with 60 px selector descriptor at 800FEA9A.
 age	none	10	work/qa/width/fields/age.png	Viewer. 60 px age column, shorter names indented 12 px.

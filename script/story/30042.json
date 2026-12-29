@@ -283,7 +283,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "警備隊長のみぞおちにパンチ！[n]",
-  "en": "Gut-punch security captain![n]",
+  "en": "Gut-punch the captain![n]",
   "max": 29,
   "box": "choice",
   "status": "done"
@@ -319,7 +319,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "警備隊長のみぞおちにパンチ！[n]",
-  "en": "Gut-punch security captain![n]",
+  "en": "Gut-punch the captain![n]",
   "max": 29,
   "box": "choice",
   "status": "done"

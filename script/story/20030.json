@@ -271,7 +271,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "耳元で名前を呼ぶ[n]",
-  "en": "Call to him in his ear[n]",
+  "en": "Whisper in his ear[n]",
   "max": 17,
   "box": "choice",
   "status": "done"

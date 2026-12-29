@@ -127,7 +127,7 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "気がついたら、全員、こいつに[n]こき使われてるなんて事になりかねねえゃ。",
-  "en": "Next thing ya know, he'll be the one bossin' the whole lot of us around.",
+  "en": "Next thing ya know, he'll be workin' us all to the bone!",
   "max": 69,
   "box": "dialogue",
   "status": "done"
@@ -403,7 +403,7 @@
   "actor": 4000,
   "speaker": "チェスター（幼少）",
   "jp": "おまえが俺の弟になるだって？[n]ごめんだね。",
-  "en": "You, my little brother? Forget it.",
+  "en": "You, my kid brother-in-law? Forget it.",
   "max": 41,
   "box": "dialogue",
   "status": "done"

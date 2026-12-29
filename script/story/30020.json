@@ -18,7 +18,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "インフェリアが誇る叡智の殿堂、[n]ミンツ大学で光晶霊術を専攻中の１７歳。[tab]",
-  "en": "17, Light Craymel Artes major at Mintche University, Inferia's hall of wisdom.",
+  "en": "I'm 17! I study Light Craymel Artes at Mintche, Inferia's hall of wisdom!",
   "max": 70,
   "box": "dialogue",
   "status": "done"
@@ -174,7 +174,7 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "真実を得るためならば、私は……。[tab]",
-  "en": "To reach the truth, I...",
+  "en": "To reach the truth, we...",
   "max": 33,
   "box": "dialogue",
   "status": "done"

@@ -1026,7 +1026,7 @@
   "actor": 300,
   "speaker": "キール",
   "jp": "お、お前だって！[tab][tab][tab]",
-  "en": "S-So are you!",
+  "en": "L-Look who's talking!",
   "max": 19,
   "box": "dialogue",
   "status": "done"
@@ -1182,7 +1182,7 @@
   "actor": 1600,
   "speaker": "ヒューラ",
   "jp": "護送車に移される際のごたごたを利用して[n]気持ちよくスルリと抜けさせてもらったよ。",
-  "en": "As I was moved to the prison wagon, I used the fuss to slip delightfully free.",
+  "en": "In all the fuss over the prison wagon, I simply slipped away. Quite delightful!",
   "max": 79,
   "box": "dialogue",
   "status": "done"

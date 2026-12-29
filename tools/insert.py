@@ -254,12 +254,12 @@ def pictures(leaves):
                 x, w = x + inked[0], inked[-1] - inked[0] + 1
             # x counts VRAM words (4 pixels); the drawer adds the top nibble as a pixel offset (0x800ADFAC)
             struct.pack_into("<6H", records, at, (vx + x // 4) | (x % 4) << 12, vy + y, w, h, *clut)
-    goal_rows(leaves, out, records)
+    goal_panel(leaves, out, records)
     out["0010"] = bytes(records)
     return out
 
 
-def goal_rows(leaves, out, records):
+def goal_panel(leaves, out, records):
     """The word after the number in the lab's goal panel (段, record at 0xA20) has a 12 px cell and the panel's atlas
     is full. "rows" is drawn with the panel's palette into the free corner of the mission atlas 0011/0/86."""
     word = gfx.Tim(leaves["0011/0/48"])

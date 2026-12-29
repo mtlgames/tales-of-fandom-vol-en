@@ -801,7 +801,7 @@
    2148566644
   ],
   "jp": "単色（明）",
-  "en": "Plain, Light",
+  "en": "Flat, Light",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -813,7 +813,7 @@
    2148566652
   ],
   "jp": "単色（暗）",
-  "en": "Plain, Dark",
+  "en": "Flat, Dark",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1766,7 +1766,7 @@
    2148568556
   ],
   "jp": "眠り口閉じ",
-  "en": "Sleep (Shut)",
+  "en": "Silent Sleep",
   "max": 10,
   "box": "editor-word",
   "status": "done"
@@ -1947,7 +1947,7 @@
    2148569100
   ],
   "jp": "おじさん",
-  "en": "Older Man",
+  "en": "Mature Man",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -1959,7 +1959,7 @@
    2148569108
   ],
   "jp": "おばさん",
-  "en": "Older Woman",
+  "en": "Mature Woman",
   "max": 8,
   "box": "editor-word",
   "status": "done"
@@ -2325,7 +2325,7 @@
    2148566132
   ],
   "jp": "屋外",
-  "en": "Open",
+  "en": "Out",
   "max": 4,
   "box": "editor-word",
   "status": "done"
@@ -2337,7 +2337,7 @@
    2148566140
   ],
   "jp": "屋内",
-  "en": "Room",
+  "en": "In",
   "max": 4,
   "box": "editor-word",
   "status": "done"

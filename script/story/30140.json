@@ -187,7 +187,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そう。あなたが、私に。[tab][tab][tab]",
-  "en": "That's right. You, help me.",
+  "en": "That's right. You helping me.",
   "max": 25,
   "box": "dialogue",
   "status": "done"
@@ -883,7 +883,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "それでも盗まれたのは試験問題だった。[tab]",
-  "en": "But what got stolen was still the exam questions.",
+  "en": "And yet they still went after the exam questions.",
   "max": 37,
   "box": "dialogue",
   "status": "done"

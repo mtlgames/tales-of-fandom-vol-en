@@ -66,7 +66,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "そうかー！　私はてっきり、[n]お母さんが名前を書いたパンツを[tab][tab]",
-  "en": "Oh, is that it! And here I was sure it was because I saw that your mom",
+  "en": "Ohhh! And here I thought it was because I saw your underpants...",
   "max": 59,
   "box": "dialogue",
   "status": "done"
@@ -78,7 +78,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "私に見られたからだとばかり――[tab][tab]",
-  "en": "writes your name on your underpants--",
+  "en": "The ones your mom wrote your name on--",
   "max": 32,
   "box": "dialogue",
   "status": "done"

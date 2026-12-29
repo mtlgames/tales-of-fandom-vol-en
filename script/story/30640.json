@@ -847,7 +847,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "どうかな、とごまかす[n]",
-  "en": "Dodge with \"I wonder\"[n]",
+  "en": "Dodge with \"Who knows?\"[n]",
   "max": 21,
   "box": "choice",
   "status": "done"
@@ -883,7 +883,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "……どうかな。[tab][tab][tab][tab]",
-  "en": "...I wonder.",
+  "en": "...Who knows?",
   "max": 18,
   "box": "dialogue",
   "status": "done"

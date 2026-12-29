@@ -8,6 +8,16 @@ repo. To repeat individual jobs on an existing disc, pass names such as
 `story choice torture` to marker_check.py. Only the no-argument run is the gate.
 Normal build.py still produces the phase 3 identity pair.
 
+## The English build (phase 7, `tools/insert.py`)
+
+- Scripts may grow by whole sectors (`marker.pack_story(grow=True)`); `tofarc.repack(resize=True)` rewrites the offset
+  tables. TOF.BIN grew 8 sectors, TALESXA moved with it; the game opens its files by name. Voice playback after the
+  move has not been listened to (the emulator runs muted): check it in phase 8.
+- EXE strings that outgrow their slot move to the pool at 0x800F8954 (kanji bank) and their pointers follow.
+- `tools/asm/labels.asm` replaces the menu label allocator at 0x80062498: one shelf for every width, since English
+  widths overflowed the per-width shelves (two labels landed on one slot).
+- `tools/phase7_check.py` holds the allowed write ranges of the EXE and the archive.
+
 ## Verified on the marker disc
 
 The 7,816 translatable rows have unique markers. Most numbers are zero-based

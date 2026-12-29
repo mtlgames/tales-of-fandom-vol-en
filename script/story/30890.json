@@ -30,7 +30,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "証拠はゲットできなかったけど、[n]これ以上は無理みたい！[tab][tab][tab]",
-  "en": "I couldn't get the evidence, but I don't think I can do any more than this!",
+  "en": "I couldn't get the evidence, but I've done all I can!",
   "max": 56,
   "box": "dialogue",
   "status": "done"

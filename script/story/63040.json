@@ -42,7 +42,7 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "あらら、ご機嫌ななめ？[tab][tab][tab]",
-  "en": "Uh-oh, are you in a bad mood?",
+  "en": "Awww, is somebody in a bad mood?",
   "max": 25,
   "box": "dialogue",
   "status": "done"
@@ -174,7 +174,7 @@
   "actor": 2400,
   "speaker": "リオン",
   "jp": "あ、あぁ……。",
-  "en": "Y-Yeah...",
+  "en": "Y-Yes...",
   "max": 14,
   "box": "dialogue",
   "status": "done"

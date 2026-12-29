@@ -90,7 +90,7 @@
   "actor": 1100,
   "speaker": "プリムラ",
   "jp": "…………。[n]飛び降りるの、話が終わってからにして。[tab]",
-  "en": "...Save the jumping until after we've talked.",
+  "en": "...Could you wait till we're done talking before you jump?",
   "max": 50,
   "box": "dialogue",
   "status": "done"

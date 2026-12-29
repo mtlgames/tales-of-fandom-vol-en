@@ -91,7 +91,7 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "どうしたの、こんなところで。",
-  "en": "What are you doing in a place like this?",
+  "en": "What are you doing out here, Ami-chan?",
   "max": 28,
   "box": "dialogue",
   "status": "done"
@@ -187,7 +187,7 @@
   "actor": 3900,
   "speaker": "クレス（幼少）",
   "jp": "アルベイン流は剣士ばかりだから、[n]弓使いが敵にいたときのために、",
-  "en": "The Albane school is all swordsmen, so in case they have archers,",
+  "en": "We're all swordsmen at the Albane school. If we're up against archers,",
   "max": 63,
   "box": "dialogue",
   "status": "done"

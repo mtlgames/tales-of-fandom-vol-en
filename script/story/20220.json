@@ -138,7 +138,7 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "そっかー。そうだよなー。",
-  "en": "Oh, okay. Yeah, I guess not, huh.",
+  "en": "Oh... Yeah, I guess it couldn't be, huh...",
   "max": 24,
   "box": "dialogue",
   "status": "done"
@@ -546,7 +546,7 @@
   "actor": 2200,
   "speaker": "スタン",
   "jp": "魔神剣の切り上げはこの角度で、と。[n]虎牙破斬のときは手首をこう、と。",
-  "en": "Demon Fang's upswing goes at this angle. For Tiger Blade, the wrist goes like so.",
+  "en": "Demon Fang's upswing goes like this. For Tiger Blade, I turn my wrist like so.",
   "max": 67,
   "box": "dialogue",
   "status": "done"
@@ -654,7 +654,7 @@
   "actor": 2600,
   "speaker": "リリス",
   "jp": "あれが、いいところでもあるけどね。[n]それにしてもさ、あたし思うんだけど。",
-  "en": "That's one of his good points, though. You know, I've been thinking.",
+  "en": "That's what I like about him, though. You know, I've been thinking.",
   "max": 71,
   "box": "dialogue",
   "status": "done"

@@ -187,7 +187,7 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "ただし、心の方はわかりません。",
-  "en": "How they are inside, however, we cannot say.",
+  "en": "How they are faring emotionally, however, we cannot say.",
   "max": 30,
   "box": "dialogue",
   "status": "done"
@@ -391,7 +391,7 @@
   "actor": 4300,
   "speaker": "ミゲール",
   "jp": "あの子は弓の腕が相当立つらしい。[n]狩猟隊に入れると言っていた。",
-  "en": "He's quite the archer, I hear. Goli says he'll join the hunting party.",
+  "en": "Quite the archer, I hear. Goli plans to take him into the hunting party.",
   "max": 61,
   "box": "dialogue",
   "status": "done"

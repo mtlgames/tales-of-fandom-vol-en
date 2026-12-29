@@ -48,16 +48,20 @@ with it. A key like `0021#3478` means: write at that hex offset inside leaf 0021
   engine badges). Notes marked UNSURE in `gfx/gallery*.tsv` are best readings of blurred handwriting.
 
 ## Craymel Lab sprites (leaf 0010)
-Leaf 0010 holds the Lab's sprite records, 18 bytes each: x, y, w, h (x in VRAM pixels of the image's depth), CLUT x, CLUT y,
-16, 1, 0. The table starts at 0x1734. Widening or moving a label is an edit here, not in code. Panel layouts are lists of
+Leaf 0010 holds the Lab's sprite records, 18 bytes each: x, y, w, h, CLUT x, CLUT y, 16, 1, 0. **x counts VRAM words**
+(4 pixels of a 4bpp image); its top nibble is a signed pixel offset, so `u = (x & 0x3F) * 4 + (x >> 12)` (0x800ADFAC).
+The main table starts at 0x1734. Widening or moving a label is an edit here, not in code. A record may show only part of
+a Japanese word (0x900 shows 晶霊石 out of 融合晶霊石), so check sub-rects after a redraw. `insert.goal_panel` points
+0x900 at "Stone" and 0xA20 (段) at "rows", drawn into the free corner of 0011/0/86. Panel layouts are lists of
 (record, x, y) halfwords ending in -1, in the EXE from 0x800FED48 to 0x800FF020.
 
 ### Mission sentences (scenario mode)
 The rules text is put together from word sprites. Two sets of 24 records: 12 px in play (leaf 0010 + 0x2718, image 0011/0/86) and
 20 px on the briefing (+ 0x28C8, image 0011/0/87). Records 24 and 25 of the 20 px set are 制限時間 and 制限.
 0x8007B508 draws a sentence: mission type (0-9) in the byte at +0x128, a jump table at 0x80039D80, each fragment placed by code.
-The atlases are redrawn with English fragments whose rects are in `gfx/mission_fragments.txt`. **Phase 7** writes those rects
-into leaf 0010 and changes the drawing order to English. N is a number, [c] a colour icon:
+The atlases are redrawn with English fragments whose rects are in `gfx/mission_fragments.txt`. The build writes those rects
+into leaf 0010 (trimmed to the ink), and `tools/asm/mission.asm` draws each type in English order from an item list.
+`tools/debug/missions.lua` forces every type in a running stage. N is a number, [c] a colour icon:
 
 | Type | Code | Japanese | English |
 |---|---|---|---|
@@ -71,12 +75,17 @@ into leaf 0010 and changes the drawing order to English. N is a number, [c] a co
 | 8 | 8007BE08 | N回 / 晶霊石を反応させよう | React stones / N times |
 | 9 | 8007BEE0 | [c][c]の色を同時に / 反応させよう | React at once: / [c][c] |
 
-Bytes 0x94 and 0x95 of the player block add 加速状態 / 闇状態 before the sentence: "Haste:" and "Dark:".
+The player block is at `*(0x8010A14C)`. Bytes 0x94 and 0x95 of the lab block (`*(0x8010A12C) + 0x700`) add 加速状態 /
+闇状態: "Haste:" and "Dark:", on a third line (the sentence moves up 4 px and tightens to 12 px lines).
+The 20 px form is the briefing before a scenario stage (0x8006F6F4).
 `SCENE='lab+down,circle,200,circle,200,circle'` with circle pressed for 15,000 frames reaches type 6.
 
 ### Name-entry keyboards
 0022/0 (hiragana) is redrawn as lower case and 0022/1 (katakana) as upper case, 12 columns x 5 rows of 18x16 px; the layout is in
-`gfx/keyboard.tsv`. 0022/2 already is Latin. **Phase 7** changes the character each cell types; the table was not located yet.
+`gfx/keyboard.tsv`. 0022/2 already is Latin. What a key types comes from three 12x5 tables of record pointers at
+0x800E7388, +0xF0 and +0x1E0; a record is (string pointer, variant count), entry 128 of 0x801095B4 is blank.
+`insert.keyboards` gives pages 0 and 1 new records with full-width letters. △ converts and □ keeps the typed text, as in
+the original.
 
 ## Not yet covered
 - Non-TIM sprite data (entries 0007, 0009) was not swept: watch for lettering on the in-game tour (phase 8).

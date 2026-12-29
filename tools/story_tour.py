@@ -14,6 +14,7 @@ if there are any.
 import argparse
 import hashlib
 import json
+import mmap
 import shutil
 import struct
 import subprocess
@@ -38,9 +39,9 @@ PLAYER = [ROOT / "tools/debug/warp.lua", ROOT / "tools/debug/textlog.lua"]
 
 def disc_files(path):
     """(EXE, TOF.BIN) of a disc's raw track."""
-    track = path.read_bytes()
-    found = phase7_check.files(track)
-    return [phase7_check.read(track, found[n]) for n in (next(n for n in found if n.startswith("SLPS_")), "TOF.BIN;1")]
+    with open(path, "rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as track:
+        found = phase7_check.files(track)
+        return [phase7_check.read(track, found[n]) for n in (next(n for n in found if n.startswith("SLPS_")), "TOF.BIN;1")]
 
 
 def lines(blob, rows):

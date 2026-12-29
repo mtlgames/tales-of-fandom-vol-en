@@ -2,33 +2,34 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release.
-- **Done:** Phase 8. `python -X utf8 tools/phase8_check.py` passed: both English discs boot to the title screen; every
-  one of the 6,174 story lines and 166 other screens was shot on the current build beside the original
-  (`tools/story_tour.py`, `tools/ui_tour.py`); all 833 sheets have an `ok` from the read-only reviewer (Codex);
-  every string was drawn letter for letter, bar the ones `docs/text_unshown.tsv` lists with a reason; no line hides
-  behind a portrait where the Japanese does not; choices, prompts and buttons are centred.
-  Found and fixed on the way: every menu window with a choice list froze the game; stray letters in a gallery note; labels
-  cut off in the drama editor and the Lab; page counters, bookmarks and logos off centre; the colour missing from a
-  Lab mission; English rows running under portraits.
-  Voices play right after TALESXA's move on the disc, Lab results, pause, rankings, memory-card screens and full-score
-  screens are seen with data. How the tours work and what to run after a change: `docs/re/debug.md` (Tours).
-  Phases 0 to 7: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build (`docs/re/archive.md`),
-  extraction (`docs/re/text.md`), engine spike and marker disc (`docs/re/engine.md`, `docs/boxes.tsv`), translation,
-  insertion and its checks (`tools/phase7_check.py`).
-- **Next (phase 9):**
-  1. `tools/release.py` (from the skill's `assets/release.py`): build, tests, smoke, `jp_left.py`, both QA gates, four page
-     screenshots in `docs/screenshots/`, coverage, polish ticked, README, debug tool off, patch re-applied, zip.
-     Two discs: one patch each (xdelta), and `patchaudit.py` on both.
-  2. Agent playtesters on the release candidate (skill `references/emulator-qa.md`, Agent playtest); every report line fixed
-     or ruled in `docs/bugs.md`.
-  3. README: hashes of both original discs, how to patch.
-  4. After a script edit: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters
-     --glob "*.txt"`, `tools/review.py story`, `init` again, `tools/review.py verdicts NN` (appends the Minors to
-     `docs/polish.md`), then the tours. A change to the EXE re-runs all 294 story scripts (about 35 minutes).
+- **Phase:** 9. Release complete (v1.0 built and verified).
+- **Done:** Phase 9 (`python -X utf8 tools/release.py --version 1.0 --force` exited 0).
+  - Release package built and verified at `release/Tales_of_Fandom_Vol1_EN_v1.0.zip` (3,419,436 bytes, SHA-1
+    `7ffb058b54d8f085ef230f7112b3a02f24ed62fd`), containing `Tales_of_Fandom_Vol1_EN_v1.0_Disc1.xdelta` (Cless,
+    1.6 MB), `Tales_of_Fandom_Vol1_EN_v1.0_Disc2.xdelta` (Mint, 1.6 MB), and `README.md`.
+  - Both patches re-applied cleanly to clean original dumps and reproduced `build/tof1_cless_en.bin` (SHA-1
+    `c391554d168b3a5232e4a46f1dfc005ce835e4fe`) and `build/tof1_mint_en.bin` (SHA-1
+    `e197a4a1c4329288b5c9fb6efb1a18dac82b0946`) byte-for-byte; both passed `patchaudit.py` (0 original data carried,
+    2.0 MB carried of their own).
+  - All release gates passed: build, tests/lint/graphics (`tools/check.py`), smoke on both discs, `jp_left` /
+    `verify.py` on both discs (0 problems, 0 unlisted Japanese), `qa_gate.py` (833 visual QA sheets + 29 story
+    chapters, 0 stale), `qa_gate.py scope` (`0 scenes to re-tour`), 4 page screenshots committed in
+    `docs/screenshots/`, `textcover` (7,815/7,815 strings shown, 0 waived, 0 mismatches), `boxes.py` on the English
+    build (`0 problems`), `docs/polish.md` and `docs/bugs.md` fully ticked, `README.md` and `docs/release/README.md`
+    complete with Redump hashes, and `debug_off`.
+  - Agent playtesting completed across 6 sessions (~220 turn-by-turn `play.py` steps) covering cold boot, menus,
+    Options, Memory Card save/load, Gallery, Face Venture (*Jeweled Memories*, *Lilith Does Her Best!*, *Craymel
+    Detective!*), Face Drama (skits, editor, Latin keyboards), and Craymel Lab (Rankings, Scenario mode, puzzle play,
+    Pause menu). Credits unlocks after clearing a story and was verified in Phase 8 via `ui_tour`. All 5 minor
+    observations were verified against the original Japanese disc / prior rulings and closed in `docs/bugs.md` (0 real
+    translation bugs or blockers).
+  - Phases 0 to 8: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build (`docs/re/archive.md`),
+    extraction (`docs/re/text.md`), engine spike and marker disc (`docs/re/engine.md`, `docs/boxes.tsv`), translation,
+    insertion and its checks (`tools/phase7_check.py`), emulator QA (`tools/phase8_check.py`).
+- **Next:** Ready for owner review and optional publishing (`gh release create`, not run automatically).
 - **Not seen in the game:** answers of the i-mode network (the service is gone; its messages are shown through
-  `messages.lua`), and the strings in `docs/text_unshown.tsv`.
-- **Open bugs:** none. Open Minor: the box width gate (`boxes.py`) runs only in the marker check.
+  `messages.lua`), and the strings in `docs/text_unshown.tsv` (empty).
+- **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Notes:
   - Decisions D11 to D18 in `docs/decisions.md` are the agent's defaults (story and mode titles, Cress, thoughts in
     parentheses, gallery notes redrawn in English, Latin keyboards, memory-card titles, "mv" for moves, shortened words on

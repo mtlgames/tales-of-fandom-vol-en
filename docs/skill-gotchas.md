@@ -47,3 +47,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/emulator-qa.md`: compare where dialogue is hidden by portraits on both discs (`tools/covered.py`): the English rows are longer and ran under portraits the Japanese stopped short of; no reviewer reported it as a class.
 - `references/graphics.md` (Edit and re-import): a lost tab in a graphics TSV put "clear=paper size=13" into the drawn text, and the build accepted it; make the reader refuse option words in the text column.
 - `references/emulator-qa.md` (QA cost): when a tour is keyed on the whole EXE, one label position re-tours every script. Collect every EXE fix from a review round, then build once.
+- `references/emulator-qa.md` (qa_gate.py): `qa_gate.py scope` prints its `N scenes to re-tour` summary to `stderr` (scene names to `stdout`), so scripts gating on it must check `stdout` empty and `stderr` for `0 scenes to re-tour`.
+- `references/platform-ps1.md` (disc images): `Path.read_bytes()` on a 696 MB PS1 `.bin` on Windows can raise `OSError: [Errno 22] Invalid argument`; read disc tracks via `mmap.mmap` instead.

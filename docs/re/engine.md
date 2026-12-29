@@ -16,7 +16,16 @@ Normal build.py still produces the phase 3 identity pair.
 - EXE strings that outgrow their slot move to the pool at 0x800F8954 (kanji bank) and their pointers follow.
 - `tools/asm/labels.asm` replaces the menu label allocator at 0x80062498: one shelf for every width, since English
   widths overflowed the per-width shelves (two labels landed on one slot).
-- `tools/phase7_check.py` holds the allowed write ranges of the EXE and the archive.
+- `tools/verify.py` (run by `phase7_check.py` on the built discs, by `tests/test_writes.py` in memory): every EXE write
+  is recorded with its original and new bytes (`romdiff.py --writes`), every pointer must read its own translation, no
+  reference may change unlisted or still read a moved string, and every TOF.BIN leaf must be the planned one.
+- Padding stops at the measured box: a few Japanese message lines are 21 cells wide and run into the frame.
+- The online ranking panel (drawer in 0x8008D3A0) cuts its labels out of the glyph rows at 0x8003CFF8 and 0x8003D024
+  by cell position. `tools/asm/ranking.asm` + `tools/ranking.py` replace the sprite code (0x8008D758-0x8008EA9C) and the
+  genre, series and age uploads with an English layout. Fields: context = `gp+0x1C6C`; title +0x0C (32 bytes), author
+  +0x34 (16), layout byte +0x22C (1-4), status +0x6E (1 pending, 2 popular, else classic), rank +0x230, score +0x232
+  (hundredths), age +0x22D (1-5), genre +0x22E, series +0x22F. No server exists: `tools/ranking_tour.py` fills the panel
+  on the web list screen and shoots every layout.
 
 ## Verified on the marker disc
 

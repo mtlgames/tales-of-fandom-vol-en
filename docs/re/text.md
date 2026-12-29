@@ -20,8 +20,9 @@ The 8,781 JSON rows comprise 7,816 candidates for translation, 755 blanks and 21
 Phase 5 reclassified the seven symbol banks at 0020/1/21 as input data, including their mirrors.
 `max` starts as the original payload length in bytes, excluding NUL and padding. Measure actual
 box limits in phase 5. Keep `blank` and `data` byte-exact during the marker build. These include
-empty lines, spacing, 34 square placeholders, input and formatting tables. Review the keyboards
-and ranking glyphs as part of the engine work. Their order and indices matter.
+empty lines, spacing, 34 square placeholders, input and formatting tables. The keyboards
+and ranking glyphs are data rows the engine work replaces (their order and indices matter): see
+[engine.md](engine.md).
 
 `tools/tbl.py` uses CP932 pairs, printable ASCII and `tbl/jp.tbl`. The tokens are `[tab]`, `[n]`
 and `[cr]`. `[8540]` represents a game glyph absent from CP932. Keep the two literal `\N`

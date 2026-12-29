@@ -3,6 +3,7 @@ import argparse
 import json
 import struct
 from collections import defaultdict
+from functools import cache
 from pathlib import Path
 
 import check_rom
@@ -26,6 +27,7 @@ def originals():
         return payload(4069, 63817), payload(24, 501)
 
 
+@cache
 def japanese():
     lines = (ROOT / "tbl/jp.tbl").read_text(encoding="utf-8").splitlines()
     lines.extend(f"{i:02X}={chr(i)}" for i in range(32, 127))

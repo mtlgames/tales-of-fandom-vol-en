@@ -1,7 +1,7 @@
 """Put the English of script/ into the game: story scripts, UI strings and EXE strings (docs/re/engine.md).
 
-build.py calls text(exe, leaves) with the latin-patched EXE (a bytearray, edited in place) and the original TOF.BIN
-leaves; it returns {leaf path: new bytes}. Leaves may change length (tofarc.repack(resize=True)).
+build.py calls text(exe, leaves, log) with the engine-patched EXE (a bytearray, edited in place) and the original
+TOF.BIN leaves; it returns {leaf path: new bytes}. Leaves may change length (tofarc.repack(resize=True)).
 
 Story scripts are repacked and grow by whole sectors when they must. A UI string longer than its Japanese moves the
 rest of its pak along; in the two menu entries the growth comes out of the never-indexed fragments after the last
@@ -42,6 +42,22 @@ def pad(line, cells, centred):
     return " " * left + line + " " * (spare - left)
 
 
+def overflow(row, data):
+    """Why the row as written to the game, padding included, is wider than its measured box; None if it fits."""
+    group = marker.group(row)
+    lines = data.replace(b"\r", b"").split(b"\n")
+    # a Latin letter is one byte of its pair; card titles and the default name are full-width, one letter in two
+    letters = max(len(line) // (2 if group == "new" or group in CARD_EXACT else 1) for line in lines)
+    limit = textfit.WIDTH[group] * (textfit.ROWS[group] if group == "warning" else 1)
+    return f"{letters} letters written, the {group} box holds {limit}" if letters > limit else None
+
+
+def put(exe, log, at, data, writer):
+    """One write to the EXE, recorded for the build's write check (verify.py)."""
+    exe[at:at + len(data)] = data
+    log.append((at, bytes(data), writer))
+
+
 def encode(row, original):
     """The bytes of one translated row; original: the Japanese bytes."""
     group = marker.group(row)
@@ -68,6 +84,7 @@ def encode(row, original):
             fields = [jp.replace("[n]", "")]
         cells = [len(extract.japanese().encode(f)) // 2 for f in fields]
         cells += cells[-1:] * (len(lines) - len(cells))
+        cells = [min(n, textfit.WIDTH[group] // 2) for n in cells]  # a few Japanese lines run into the frame
         lines = [pad(s, n, group in CENTRED) for s, n in zip(lines, cells)]
     breaker = b"\r\n" if group == "imode" else b"\n"
     data = breaker.join(latin.encode(s) for s in lines)
@@ -165,15 +182,15 @@ def load(exe, site):
 class Pool:
     """Room for moved data in the kanji bank."""
 
-    def __init__(self, exe):
-        self.exe, (self.free, self.end) = exe, POOL
+    def __init__(self, exe, log):
+        self.exe, self.log, (self.free, self.end) = exe, log, POOL
 
     def put(self, data):
         """Store data, NUL-terminated and word-aligned; returns its RAM address."""
         address, self.free = self.free, self.free + ((len(data) + 4) & ~3)
         if self.free > self.end:
             raise ValueError("relocation pool full")
-        self.exe[address - BASE:self.free - BASE] = data.ljust(self.free - address, b"\0")
+        put(self.exe, self.log, address - BASE, data.ljust(self.free - address, b"\0"), "pool")
         return address
 
 
@@ -192,10 +209,11 @@ def keyboards(exe, pool):
         if char not in made:
             wide = {'"': "”", "'": "’"}.get(char) or chr(ord(char) + 0xFEE0)
             made[char] = pool.put(struct.pack("<II", pool.put(wide.encode("cp932")), 1))
-        struct.pack_into("<I", exe, site, made[char])
+        put(exe, pool.log, site, struct.pack("<I", made[char]), f"key {leaf} {rect}")
 
 
 def executable(rows, exe, table, pool):
+    log = pool.log
     for row in rows:
         if not row["id"].startswith("exe:"):
             continue
@@ -204,7 +222,7 @@ def executable(rows, exe, table, pool):
         assert exe[start:start + len(original)] == original, row["id"]
         data = encode(row, original)
         if len(data) <= row["max"]:
-            exe[start:start + row["max"]] = data.ljust(row["max"], b"\0")
+            put(exe, log, start, data.ljust(row["max"], b"\0"), row["id"])
             continue
         if row["box"] == "card" or not (row.get("ptr") or row.get("lo")):
             raise ValueError(f'{row["id"]}: {len(data)} bytes, {row["max"]} in place and it cannot move')
@@ -212,14 +230,14 @@ def executable(rows, exe, table, pool):
         old = start + BASE
         for site in row.get("ptr", []):
             assert struct.unpack_from("<I", exe, site - BASE)[0] == old, row["id"]
-            struct.pack_into("<I", exe, site - BASE, address)
+            put(exe, log, site - BASE, struct.pack("<I", address), row["id"] + " pointer")
         for site in row.get("lo", []):
             at, _ = load(exe, site)
             high, = struct.unpack_from("<H", exe, at)
             low, = struct.unpack_from("<h", exe, site - BASE)
             assert (high << 16) + low == old, row["id"]
-            struct.pack_into("<H", exe, at, (address + 0x8000) >> 16)
-            struct.pack_into("<H", exe, site - BASE, address & 0xFFFF)
+            put(exe, log, at, struct.pack("<H", (address + 0x8000) >> 16), "lui " + str(site))
+            put(exe, log, site - BASE, struct.pack("<H", address & 0xFFFF), row["id"] + " low half")
 
 
 def pictures(leaves):
@@ -286,13 +304,18 @@ def goal_panel(leaves, out, records):
     struct.pack_into("<3H", records, 0x900, (360 + start // 4) | (start % 4) << 12, 324, ink[-1] - start + 1)
 
 
-def text(exe, leaves):
+def program(rows, exe, table, log):
+    """Every text write to the EXE, each recorded in log as (file offset, bytes, writer)."""
+    pool = Pool(exe, log)
+    executable(rows, exe, table, pool)
+    keyboards(exe, pool)
+
+
+def text(exe, leaves, log):
     table = extract.japanese()
     rows = [r for r in marker.rows() if r["status"] == "done"]
     edits = stories(rows, leaves, table)
     edits.update(interface(rows, leaves, table))
     edits.update(widen(leaves))
-    pool = Pool(exe)
-    executable(rows, exe, table, pool)
-    keyboards(exe, pool)
+    program(rows, exe, table, log)
     return edits

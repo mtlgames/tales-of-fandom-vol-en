@@ -1,4 +1,5 @@
 """Build both versions from the verified raw discs. Run python -X utf8 tools/build.py."""
+import re
 import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -6,6 +7,7 @@ from tempfile import TemporaryDirectory
 import check_rom
 import insert
 import latin
+import ranking
 import tofarc
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,16 +17,34 @@ DISCS = {v.lower(): ROOT / f"rom/Tales of Fandom Vol. 1 - {v} Version (Japan).bi
          for v in ("Cless", "Mint")}
 
 
-def english(exe, archive):
-    """Patch one disc's EXE in place; returns the TOF.BIN leaves to replace (text, graphics, sprite records)."""
+def changes(old, new, writer):
+    """The runs of bytes a patch changed, as (offset, new bytes, writer)."""
+    assert len(old) == len(new), writer
+    return [(m.start(), new[m.start():m.end()], writer)
+            for m in re.finditer(rb"[^\0]+", bytes(a ^ b for a, b in zip(old, new)))]
+
+
+def engine(exe, log):
+    """The engine patches (tools/asm) on one disc's EXE, in place; returns the patched bytes."""
+    before = exe.read_bytes()
     latin.patch(exe)
     program = exe.parent / "game.exe"
     program.write_bytes(exe.read_bytes())
-    latin.assemble(exe.parent, "mission.asm")
-    latin.assemble(exe.parent, "labels.asm")
-    patched = bytearray(program.read_bytes())
+    log += changes(before, program.read_bytes(), "latin.asm")
+    for name, step in (("mission.asm", None), ("labels.asm", None), ("ranking.asm", ranking.patch)):
+        before = program.read_bytes()
+        step(exe.parent) if step else latin.assemble(exe.parent, name)
+        log += changes(before, program.read_bytes(), name)
+    return program.read_bytes()
+
+
+def english(exe, archive, log=None):
+    """Patch one disc's EXE in place; returns the TOF.BIN leaves to replace (text, graphics, sprite records).
+    log, if given, receives every EXE write as (file offset, bytes, writer)."""
+    log = [] if log is None else log
+    patched = bytearray(engine(exe, log))
     leaves = dict(tofarc.walk(archive))
-    edits = insert.text(patched, leaves)
+    edits = insert.text(patched, leaves, log)
     edits.update(insert.pictures({**leaves, "_archive": archive}))
     exe.write_bytes(patched)
     return edits

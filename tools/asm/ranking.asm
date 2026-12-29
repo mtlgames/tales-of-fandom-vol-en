@@ -177,7 +177,7 @@ line_subject:
     j 0x8008EA9C
     nop
 no_panel:
-    j 0x8008EAF4
+    j 0x8008EAF0                ; reloads a0 = ctx, which the original held here; 0x8008EAF4 hangs every menu window
     nop
 
 ; Draw entry a0 of the a3 names at table a1, which name_uploads put at letter a2 of the names row; none if a0 is

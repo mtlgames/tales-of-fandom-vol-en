@@ -228,7 +228,7 @@
   "id": "0020/0/25/0@0",
   "mirror": "0049/0/0/25/0",
   "jp": "これから、ご覧いただくカオドラは、",
-  "en": "The Face Drama you are about to see was",
+  "en": "The Face Drama you are about",
   "max": 34,
   "box": "message",
   "status": "done"
@@ -237,7 +237,7 @@
   "id": "0020/0/25/1@0",
   "mirror": "0049/0/0/25/1",
   "jp": "人気や評判などを考慮せず、他のユーザーが",
-  "en": "submitted by another user and chosen at",
+  "en": "to see was submitted by another",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -246,7 +246,7 @@
   "id": "0020/0/25/2@0",
   "mirror": "0049/0/0/25/2",
   "jp": "投稿したものがランダムに表示されます。",
-  "en": "random, regardless of its popularity or",
+  "en": "user and chosen at random,",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -255,7 +255,7 @@
   "id": "0020/0/25/3@0",
   "mirror": "0049/0/0/25/3",
   "jp": "閲覧終了時に、ご覧になった作品の評価を",
-  "en": "ratings. When it ends, please rate the",
+  "en": "regardless of its popularity or ratings.",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -264,7 +264,7 @@
   "id": "0020/0/25/4@0",
   "mirror": "0049/0/0/25/4",
   "jp": "していただきます。",
-  "en": "drama.",
+  "en": "When it ends, please rate the drama.",
   "max": 18,
   "box": "message",
   "status": "done"
@@ -273,7 +273,7 @@
   "id": "0020/0/26/0@0",
   "mirror": "0049/0/0/26/0",
   "jp": "検索条件に該当する作品は",
-  "en": "No dramas matching your search",
+  "en": "No dramas matching",
   "max": 24,
   "box": "message",
   "status": "done"
@@ -282,7 +282,7 @@
   "id": "0020/0/26/1@0",
   "mirror": "0049/0/0/26/1",
   "jp": "見つかりませんでした。",
-  "en": "were found.",
+  "en": "your search were found.",
   "max": 22,
   "box": "message",
   "status": "done"
@@ -345,7 +345,7 @@
   "id": "0020/0/30/0@0",
   "mirror": "0049/0/0/30/0",
   "jp": "作品を投稿する際には、下記ＵＲＬに記載の",
-  "en": "When you submit a drama, take care not",
+  "en": "When you submit a drama,",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -354,7 +354,7 @@
   "id": "0020/0/30/1@0",
   "mirror": "0049/0/0/30/1",
   "jp": "禁止行為に反しないようご注意ください。",
-  "en": "to break the rules listed at the URL",
+  "en": "take care not to break the rules listed",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -363,7 +363,7 @@
   "id": "0020/0/30/2@0",
   "mirror": "0049/0/0/30/2",
   "jp": "投稿作品は、当社が開発する製品に収録して",
-  "en": "below. Submitted dramas may be included",
+  "en": "at the URL below. Submitted dramas",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -372,7 +372,7 @@
   "id": "0020/0/30/3@0",
   "mirror": "0049/0/0/30/3",
   "jp": "販売され、また、広告、宣伝等のために、",
-  "en": "in products we develop and sell, or sent",
+  "en": "may be included in products we develop",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -381,7 +381,7 @@
   "id": "0020/0/30/4@0",
   "mirror": "0049/0/0/30/4",
   "jp": "ネットワークを通じて送信されることが",
-  "en": "over networks for advertising and",
+  "en": "and sell, or sent over networks",
   "max": 36,
   "box": "message",
   "status": "done"
@@ -390,7 +390,7 @@
   "id": "0020/0/30/5@0",
   "mirror": "0049/0/0/30/5",
   "jp": "あります。",
-  "en": "promotion.",
+  "en": "for advertising and promotion.",
   "max": 10,
   "box": "message",
   "status": "done"
@@ -786,7 +786,7 @@
   "id": "0020/0/59/2@0",
   "mirror": "0049/0/0/59/2",
   "jp": "ありません。ユーザーファイルを作成",
-  "en": "Do you want to create",
+  "en": "Do you want to create a User File?",
   "max": 34,
   "box": "message",
   "status": "done"
@@ -795,7 +795,7 @@
   "id": "0020/0/59/3@0",
   "mirror": "0049/0/0/59/3",
   "jp": "しますか？",
-  "en": "a User File?",
+  "en": " ",
   "max": 10,
   "box": "message",
   "status": "done"
@@ -831,7 +831,7 @@
   "id": "0020/0/61/1@0",
   "mirror": "0049/0/0/61/1",
   "jp": "メモリーカードは、フォーマットされて",
-  "en": "The memory card is not",
+  "en": "The memory card is not formatted.",
   "max": 36,
   "box": "message",
   "status": "done"
@@ -840,7 +840,7 @@
   "id": "0020/0/61/2@0",
   "mirror": "0049/0/0/61/2",
   "jp": "いません。",
-  "en": "formatted.",
+  "en": "Do you want to format the memory card?",
   "max": 10,
   "box": "message",
   "status": "done"
@@ -849,7 +849,7 @@
   "id": "0020/0/61/3@0",
   "mirror": "0049/0/0/61/3",
   "jp": "メモリーカードをフォーマットしますか？",
-  "en": "Do you want to format the memory card?",
+  "en": " ",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -885,7 +885,7 @@
   "id": "0020/0/63/1@0",
   "mirror": "0049/0/0/63/1",
   "jp": "メモリーカードのフォーマットに失敗",
-  "en": "The memory card could not be",
+  "en": "The memory card could not be formatted.",
   "max": 34,
   "box": "message",
   "status": "done"
@@ -894,7 +894,7 @@
   "id": "0020/0/63/2@0",
   "mirror": "0049/0/0/63/2",
   "jp": "しました。",
-  "en": "formatted.",
+  "en": " ",
   "max": 10,
   "box": "message",
   "status": "done"
@@ -966,7 +966,7 @@
   "id": "0020/0/67/1@0",
   "mirror": "0049/0/0/67/1",
   "jp": "メモリーカード内のユーザーファイルが、",
-  "en": "The User File on the memory card",
+  "en": "The User File on the memory card differs",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -975,7 +975,7 @@
   "id": "0020/0/67/2@0",
   "mirror": "0049/0/0/67/2",
   "jp": "前にアクセスしたときのファイルと",
-  "en": "differs from the file that was",
+  "en": "from the file that was last accessed.",
   "max": 32,
   "box": "message",
   "status": "done"
@@ -984,7 +984,7 @@
   "id": "0020/0/67/3@0",
   "mirror": "0049/0/0/67/3",
   "jp": "異なります。",
-  "en": "last accessed.",
+  "en": "Is it all right to overwrite it?",
   "max": 12,
   "box": "message",
   "status": "done"
@@ -993,7 +993,7 @@
   "id": "0020/0/67/4@0",
   "mirror": "0049/0/0/67/4",
   "jp": "上書きセーブをしてよろしいでしょうか？",
-  "en": "Is it all right to overwrite it?",
+  "en": " ",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -1065,7 +1065,7 @@
   "id": "0020/0/72/1@0",
   "mirror": "0049/0/0/72/1",
   "jp": "メモリーカードは、フォーマットされて",
-  "en": "The memory card is not",
+  "en": "The memory card is not formatted.",
   "max": 36,
   "box": "message",
   "status": "done"
@@ -1074,7 +1074,7 @@
   "id": "0020/0/72/2@0",
   "mirror": "0049/0/0/72/2",
   "jp": "いません。",
-  "en": "formatted.",
+  "en": " ",
   "max": 10,
   "box": "message",
   "status": "done"
@@ -1092,7 +1092,7 @@
   "id": "0020/0/73/1@0",
   "mirror": "0049/0/0/73/1",
   "jp": "メモリーカードには、カオドラファイルが",
-  "en": "The memory card has no",
+  "en": "The memory card has no Face Drama file.",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -1101,7 +1101,7 @@
   "id": "0020/0/73/2@0",
   "mirror": "0049/0/0/73/2",
   "jp": "ありません。",
-  "en": "Face Drama file.",
+  "en": " ",
   "max": 12,
   "box": "message",
   "status": "done"
@@ -1272,7 +1272,7 @@
   "id": "0020/0/84/1@0",
   "mirror": "0049/0/0/84/1",
   "jp": "メモリーカードには、ユーザーファイルが",
-  "en": "The memory card has no",
+  "en": "The memory card has no User File.",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -1281,7 +1281,7 @@
   "id": "0020/0/84/2@0",
   "mirror": "0049/0/0/84/2",
   "jp": "ありません。",
-  "en": "User File.",
+  "en": " ",
   "max": 12,
   "box": "message",
   "status": "done"
@@ -1290,7 +1290,7 @@
   "id": "0020/0/85/0@0",
   "mirror": "0049/0/0/85/0",
   "jp": "ユーザーファイルを作成するには、",
-  "en": "To create a User File, you need",
+  "en": "To create a User File, you need at least",
   "max": 32,
   "box": "message",
   "status": "done"
@@ -1299,7 +1299,7 @@
   "id": "0020/0/85/1@0",
   "mirror": "0049/0/0/85/1",
   "jp": "少なくとも１ブロックの空きが存在する",
-  "en": "at least one free block on the",
+  "en": "one free block on the memory card.",
   "max": 36,
   "box": "message",
   "status": "done"
@@ -1308,7 +1308,7 @@
   "id": "0020/0/85/2@0",
   "mirror": "0049/0/0/85/2",
   "jp": "メモリーカードが必要です。",
-  "en": "memory card.",
+  "en": " ",
   "max": 26,
   "box": "message",
   "status": "done"
@@ -1317,7 +1317,7 @@
   "id": "0020/0/86/0@0",
   "mirror": "0049/0/0/86/0",
   "jp": "ユーザーファイルをロードしないで",
-  "en": "Continue without loading",
+  "en": "Continue without loading the User File?",
   "max": 32,
   "box": "message",
   "status": "done"
@@ -1326,7 +1326,7 @@
   "id": "0020/0/86/1@0",
   "mirror": "0049/0/0/86/1",
   "jp": "よろしいでしょうか？",
-  "en": "the User File?",
+  "en": " ",
   "max": 20,
   "box": "message",
   "status": "done"
@@ -1353,7 +1353,7 @@
   "id": "0020/0/88/0@0",
   "mirror": "0049/0/0/88/0",
   "jp": "カオドラファイルを作成するには、",
-  "en": "To create a Face Drama file, you need",
+  "en": "To create a Face Drama file, you need at",
   "max": 32,
   "box": "message",
   "status": "done"
@@ -1362,7 +1362,7 @@
   "id": "0020/0/88/1@0",
   "mirror": "0049/0/0/88/1",
   "jp": "少なくとも１ブロックの空きが存在する",
-  "en": "at least one free block on the",
+  "en": "least one free block on the memory card.",
   "max": 36,
   "box": "message",
   "status": "done"
@@ -1371,7 +1371,7 @@
   "id": "0020/0/88/2@0",
   "mirror": "0049/0/0/88/2",
   "jp": "メモリーカードが必要です。",
-  "en": "memory card.",
+  "en": " ",
   "max": 26,
   "box": "message",
   "status": "done"
@@ -1515,7 +1515,7 @@
   "id": "0020/0/102/0@0",
   "mirror": "0049/0/0/102/0",
   "jp": "ユーザーＩＤまたはパスワードが間違ってい",
-  "en": "The User ID or password is",
+  "en": "The User ID or password is incorrect.",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1524,7 +1524,7 @@
   "id": "0020/0/102/1@0",
   "mirror": "0049/0/0/102/1",
   "jp": "ます。",
-  "en": "incorrect.",
+  "en": "The first email you received from",
   "max": 6,
   "box": "message",
   "status": "done"
@@ -1533,7 +1533,7 @@
   "id": "0020/0/102/2@0",
   "mirror": "0049/0/0/102/2",
   "jp": "ユーザーＩＤはテイルズオブファンダム・オ",
-  "en": "Your User ID is in the first email you",
+  "en": "Tales of Fandom Online has your User ID.",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1542,7 +1542,7 @@
   "id": "0020/0/102/3@0",
   "mirror": "0049/0/0/102/3",
   "jp": "ンラインから最初に来たメールに記載されて",
-  "en": "received from Tales of Fandom Online.",
+  "en": "If you have not signed up for a",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1551,7 +1551,7 @@
   "id": "0020/0/102/4@0",
   "mirror": "0049/0/0/102/4",
   "jp": "います。まだユーザーＩＤをお持ちでない場",
-  "en": "If you do not have a User ID yet, visit",
+  "en": "User ID yet, please register as a user",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1560,7 +1560,7 @@
   "id": "0020/0/102/5@0",
   "mirror": "0049/0/0/102/5",
   "jp": "合は、ｉモード携帯電話から下記ＵＲＬにア",
-  "en": "the URL below on an i-mode phone and",
+  "en": "at the URL below on an i-mode phone.",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1569,7 +1569,7 @@
   "id": "0020/0/102/6@0",
   "mirror": "0049/0/0/102/6",
   "jp": "クセスし、ユーザー登録を行ってください。",
-  "en": "register as a user.",
+  "en": " ",
   "max": 40,
   "box": "message",
   "status": "done"
@@ -1605,7 +1605,7 @@
   "id": "0020/0/105/0@0",
   "mirror": "0049/0/0/105/0",
   "jp": "現在、本ソフトのネットワークサービスは",
-  "en": "The network service for this game",
+  "en": "The network service for this",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -1614,7 +1614,7 @@
   "id": "0020/0/105/1@0",
   "mirror": "0049/0/0/105/1",
   "jp": "行っておりません。",
-  "en": "is not available at present.",
+  "en": "game is not available at present.",
   "max": 18,
   "box": "message",
   "status": "done"
@@ -1632,7 +1632,7 @@
   "id": "0020/0/105/3@0",
   "mirror": "0049/0/0/105/3",
   "jp": "ご覧ください。ナムコ・ワンダーページの",
-  "en": "The URL of the Namco Wonder Page",
+  "en": "The URL of the Namco Wonder Page is",
   "max": 38,
   "box": "message",
   "status": "done"
@@ -1641,7 +1641,7 @@
   "id": "0020/0/105/4@0",
   "mirror": "0049/0/0/105/4",
   "jp": "ＵＲＬは、パッケージの裏に",
-  "en": "is printed on the back",
+  "en": "printed on the back of the package.",
   "max": 26,
   "box": "message",
   "status": "done"
@@ -1650,7 +1650,7 @@
   "id": "0020/0/105/5@0",
   "mirror": "0049/0/0/105/5",
   "jp": "記載されています。",
-  "en": "of the package.",
+  "en": " ",
   "max": 18,
   "box": "message",
   "status": "done"

@@ -22,7 +22,7 @@ BASE = 0x8000F800
 POOL = (0x800F8954, 0x800F9D54)  # relocated EXE strings, just below the latin routine
 JUNK = {"0020": "0020/0/117/1", "0049": "0049/0/0/117/1"}  # its bytes after the string are stale fragments
 # one-row layouts whose text sits in the middle of its field: shorter English is padded on both sides
-CENTRED = {"yes-no", "login-button", "subtitles", "memory", "lab-option", "options", "filter", "age", "pause",
+CENTRED = {"login-button", "subtitles", "memory", "lab-option", "options", "filter", "age", "pause",
            "bookmark-heading"}
 UNPADDED = {"dialogue", "location", "caption", "choice", "warning", "imode"}
 TRAILING = {"choice", "imode", "bookmark", "pause"}  # these keep the Japanese's closing line break

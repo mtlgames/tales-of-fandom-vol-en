@@ -245,6 +245,8 @@ def glossary():
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"].strip(BLANK)  # padded fields: the build pads the English
+    if en == " " and entry["box"] == "message" and not entry["id"].endswith("/0@0"):
+        return []  # a message row the reflowed English left over, blank on purpose
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []

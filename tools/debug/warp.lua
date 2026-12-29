@@ -62,7 +62,10 @@ local NAMED = {
 }
 
 -- After "+", comma-separated steps run once warped: a key (held 10 frames, then 60 idle) or a number of idle frames.
-local scene, steps = (NAMED[SCENE] or SCENE or ""):match("^([^+]*)%+?(.*)$")
+-- A named scene takes further steps too: "gallery+right,circle".
+local name, more = (SCENE or ""):match("^([^+]*)%+?(.*)$")
+local target = NAMED[name] and NAMED[name] .. (more ~= "" and (NAMED[name]:find("+", 1, true) and "," or "+") .. more or "")
+local scene, steps = (target or SCENE or ""):match("^([^+]*)%+?(.*)$")
 local script_id, start_pc = scene:match("^s(%d+)@?(%d*)$")
 script_id, start_pc = tonumber(script_id), tonumber(start_pc)
 local VM_PTR = 0x80107FF8        -- -> script VM object: +0xC script header, +0x25C instruction index

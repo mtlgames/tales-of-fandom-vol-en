@@ -16,8 +16,26 @@ FIXED = {"choice", "pause"}  # [n] separates menu items: as many as the Japanese
 CODE = re.compile(r"\[(?:tab|cr)\]")
 
 
+ENDS = re.compile(r"[.!?~][\"')]*$")  # a word that closes a sentence
+PAUSES = re.compile(r"[,;:][\"')]*$|--$")
+WEAK = {"a", "an", "the", "of", "to", "in", "on", "at", "for", "and", "or", "but", "my", "your", "his", "her", "our",
+        "their", "its", "with", "from", "I"}
+
+
+def seam(words, j):
+    """Cost of breaking before word j, against the squared slack of the rows: a break belongs where the reader pauses,
+    not after a sentence's first word or a word that leans on the next."""
+    last = words[j - 1]
+    if ENDS.search(last):
+        return -500
+    if PAUSES.search(last):
+        return -150
+    cost = 150 if last in WEAK else 0
+    return cost + (400 if j > 1 and ENDS.search(words[j - 2]) else 0)
+
+
 def wrap(text, width):
-    """Fewest rows, then the most even ones, so no row is left with a single short word."""
+    """Fewest rows, then the most even ones that break at a pause, so no row is left with a single short word."""
     words = text.split()
     if not words:
         return [""]
@@ -29,6 +47,10 @@ def wrap(text, width):
             if size > width and j > i + 1:
                 break
             rows, cost, _ = best[j]
+            if j < len(words):
+                cost += seam(words, j)
+            elif 0 < i == j - 1:  # one word alone on the last row
+                cost += 600
             options.append((rows + 1, cost + max(0, width - size) ** 2, j))
         best[i] = min(options)
     out, i = [], 0

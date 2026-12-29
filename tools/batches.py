@@ -52,7 +52,9 @@ VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"先生": "-sensei", "先輩": "-senpai", "さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun",
               "様": "-sama", "さま": "-sama", "殿": "-dono"}  # the glossary ruling
-RULED = {"10090:27"}  # the Japanese names the wrong family (glossary.md, Slips): no name check on these lines
+# No name check on these lines: the Japanese names the wrong family (glossary.md, Slips); a menu row of 30 letters, too
+# short for "Kiefer" beside "Craymel Artes", under a row that names Kiefer.
+RULED = {"10090:27", "30640:43"}
 NEWLINE = "[n]"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)

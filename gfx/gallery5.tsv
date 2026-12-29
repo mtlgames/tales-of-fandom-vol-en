@@ -12,7 +12,7 @@
 1498	316,79,1,1	note		clear=#f8f8f8
 1498	276,80,76,19	note	Under the cape	clear=paper size=13
 # UNSURE 1498: the two words of the vertical note before the bracket are illegible; "cape" is taken from the arrow and drawing.
-1498	417,94,138,18	note	Cape (drawing = prototype)	clear=paper turn=-90 size=13
+1498	417,94,138,18	note	Back view, cape (prototype)	clear=paper turn=-90 size=13
 # 1499: the small name under the speech bubble is the artist's signature and stays.
 # UNSURE 1499: speech bubble, second line is faint ("something like this, maybe?"; "rounder").
 # 1499: ends of the Japanese strokes outside the text rects
@@ -20,6 +20,7 @@
 1499	261,50,1,2	note		clear=#f8f8f8
 1499	242,84,2,1	note		clear=#f8f8f8
 1499	178,120,2,1	note		clear=#f8f8f8
+1499	213,82,38,15	note		clear=paper
 1499	181,36,80,48	note	Side by side,|they'd look like|this? He could|be rounder, I think.	clear=paper size=12 min=0.75
 1499	163,116,9,8	note		clear=paper
 1499	156,103,32,14	note	Stahn	clear=paper size=11

@@ -4,6 +4,7 @@ both English discs boot to the title screen;
 every story line and every other screen was shot on the current build (story_tour.py, ui_tour.py) and is on a sheet that
 has an ok or fixed verdict from the read-only reviewer (qa_sheets.py, qa_gate.py);
 every translated string was drawn letter for letter, bar the ones docs/text_unshown.tsv lists with a reason (coverage.py);
+no dialogue line hides behind a portrait where the Japanese does not, bar docs/covered_ok.tsv (covered.py);
 choices, place names, prompts and buttons are centred (centre_check.py);
 every row of the drawn-text survey in docs/re/graphics.md names tour scenes that show it.
 
@@ -30,6 +31,7 @@ STEPS = {
     "screen shots": ["tools/ui_tour.py", "--stale"],
     "visual QA": ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"],
     "text coverage": ["tools/coverage.py"],
+    "covered text": ["tools/covered.py"],
     "centring": ["tools/centre_check.py"],
 }
 

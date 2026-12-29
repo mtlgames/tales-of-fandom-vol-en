@@ -25,7 +25,7 @@ L.on_frame(function(n)
   mem[player + 0x12A] = 3
   mem[player + 0x12B] = 5
   mem[player + 0x12E] = 10
-  if kind == 2 then mem[player + 0x12C] = 2 end
+  if kind == 0 or kind == 2 then mem[player + 0x12C] = 0x20 end  -- the colour is the high digit (0x8007B430)
   if TYPES[i] == 10 then mem[lab + 0x94], mem[lab + 0x95] = 1, 1 end
   if (n - FROM) % STEP == STEP - 10 then L.shot("m" .. TYPES[i]) end
 end)

@@ -1,5 +1,5 @@
 # id<TAB>Japanese<TAB>English<TAB>rect in 0011/0/86<TAB>rect in 0011/0/87. Records: leaf 0010, 18 bytes each,
-# 12 px set from 0x2718, 20 px set from 0x28c8. Fragments 9, 12, 14 and 19 are not used in English.
+# 12 px set from 0x2718, 20 px set from 0x28c8. Fragments 7, 9, 12, 14 and 19 are not used in English.
 0	の順に	React in order:	0,48,78,12	0,80,130,20
 1	ずに	without	80,48,40,12	133,80,67,20
 2	→	(arrow, unchanged)	48,0,12,12	80,0,20,20

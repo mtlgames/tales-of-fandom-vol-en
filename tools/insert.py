@@ -23,7 +23,8 @@ POOL = (0x800F8954, 0x800F9D54)  # relocated EXE strings, just below the latin r
 JUNK = {"0020": "0020/0/117/1", "0049": "0049/0/0/117/1"}  # its bytes after the string are stale fragments
 # one-row layouts whose text sits in the middle of its field: shorter English is padded on both sides
 CENTRED = {"login-button", "subtitles", "memory", "lab-option", "options", "filter", "age", "pause",
-           "bookmark-heading", "effect"}
+           "bookmark-heading", "effect", "adjust"}
+SPACED = {"gallery-page", "bookmark"}  # centred in the Japanese by leading spaces
 UNPADDED = {"dialogue", "location", "caption", "choice", "warning", "imode"}
 TRAILING = {"choice", "imode", "bookmark", "pause"}  # these keep the Japanese's closing line break
 CARD_EXACT = {"card", "card-prefix"}  # copied by a fixed length, the user's name follows
@@ -40,6 +41,14 @@ def pad(line, cells, centred):
         return line
     left = (spare + 1) // 2 if centred else 0  # letters end in a blank column: the odd space goes to the left
     return " " * left + line + " " * (spare - left)
+
+
+def centre_like(line, field):
+    """Latin text with the spaces in front that put its middle where the Japanese has its own: that text is centred by
+    full-width spaces."""
+    text = field.lstrip("　")
+    middle = 4 * (len(field) - len(text)) + 2 * len(text.rstrip("　"))  # in half letters
+    return " " * ((middle - len(line) + 1) // 2) + line
 
 
 def overflow(row, data):
@@ -85,7 +94,13 @@ def encode(row, original):
         cells = [len(extract.japanese().encode(f)) // 2 for f in fields]
         cells += cells[-1:] * (len(lines) - len(cells))
         cells = [min(n, textfit.WIDTH[group] // 2) for n in cells]  # a few Japanese lines run into the frame
+        if group in SPACED and fields[0].startswith("　"):
+            lines = [centre_like(s, f) for s, f in zip(lines, fields)]
         lines = [pad(s, n, group in CENTRED) for s, n in zip(lines, cells)]
+        if group == "subtitles" and lines[0].startswith("  "):  # these cells start right of the button's middle
+            lines = [s[1:] + " " for s in lines]
+    elif group == "dialogue" and jp.startswith("　　　"):  # a title card in the dialogue box
+        lines = [centre_like(s, f) for s, f in zip(lines, jp.split("[n]"), strict=True)]
     breaker = b"\r\n" if group == "imode" else b"\n"
     data = breaker.join(latin.encode(s) for s in lines)
     return data + breaker if closing else data
@@ -281,7 +296,7 @@ def goal_panel(leaves, out, records):
     """The word after the number in the lab's goal panel (段, record at 0xA20) has a 12 px cell and the panel's atlas
     is full. "rows" is drawn with the panel's palette into the free corner of the mission atlas 0011/0/86."""
     word = gfx.Tim(leaves["0011/0/48"])
-    gfx.apply(word, "0,0,24,12", "panel_brown", "rows", gfx.options("base=1"))
+    gfx.apply(word, "0,0,24,12", "panel_brown", "rows", gfx.options("base=1 align=r"))
     old = out["0011/0/86"]
     atlas = gfx.Tim(old)
     x, y = 84, 84

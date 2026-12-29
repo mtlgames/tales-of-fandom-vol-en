@@ -715,7 +715,7 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "お前も、村の一員なんだろ？[n]協力する義務があるよな。",
-  "en": "You're part of the village now, aren't you? Then it's your duty to help.",
+  "en": "You're a villager too, right? So it's your duty to help.",
   "max": 51,
   "box": "dialogue",
   "status": "done"
@@ -751,7 +751,7 @@
   "actor": 6100,
   "speaker": "男性３",
   "jp": "さあ、行こうぜ。",
-  "en": "Right, let's be off.",
+  "en": "Come on, let's go.",
   "max": 16,
   "box": "dialogue",
   "status": "done"

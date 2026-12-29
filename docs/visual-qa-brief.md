@@ -46,6 +46,18 @@ Standing non-bugs, `ok`:
   the games' own worlds;
 - "mv" in the Lab's move counter; "TOE", "TOP" and "TOD" in the drama editor (Tales of Eternia, Phantasia, Destiny);
   "New" as a file name; memory-card titles in wide letters; honorifics (-san, -chan, -sama) and "big brother";
+- menu lists (Yes / No, Face Drama's menus) are left-aligned in their windows, as in the original;
+- the dimmed options above and below the chosen one in the Lab's menus, and the small symbol keys of the keyboard: compare
+  them with the right side; dim or small on both sides is the game's look;
+- "a a" typed in a drama's Name field where the original has one あ: the tour presses the key twice, and only kana convert;
+- "Town/Day" and "Town/Night" for 建物: the editor's button has 10 letters (ruled in `docs/decisions.md`, D18);
+- "Goal :" before a percentage in the Lab's mission panel; an 8-digit high score touching its label (it does in the original);
+- the details window of the web submissions (`ranking` scenes) is see-through: the list under it shows, as in the game's
+  own design;
+- "All-Star", "Dream Team-Up!!" and the other words of the opening slide through the picture, so an edge can cut them;
+- in the gallery sketches, a frame or pointer line drawn by the artist that touches a note; notes smaller than the sheet can
+  show (each was compared with the original at full size when it was drawn);
+- `names1` and `names2` show long messages two rows at a time, the rest on the next tile or not at all;
 - "Trial", "Demo", the clock and the pad symbols that are English or symbols in the original too;
 - a tile that says `missing` on the right side only.
 

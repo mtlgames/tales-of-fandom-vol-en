@@ -78,7 +78,7 @@
   "actor": 200,
   "speaker": "ファラ",
   "jp": "はい！　次リッド！",
-  "en": "There! Reid, you're next!",
+  "en": "There! Next, Reid!",
   "max": 18,
   "box": "dialogue",
   "status": "done"
@@ -114,7 +114,7 @@
   "actor": 100,
   "speaker": "リッド",
   "jp": "ほい、次キール。",
-  "en": "There. You're up, Keele.",
+  "en": "There. Next, Keele.",
   "max": 16,
   "box": "dialogue",
   "status": "done"

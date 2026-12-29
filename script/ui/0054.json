@@ -390,7 +390,7 @@
    88
   ],
   "jp": "ｉモード接続",
-  "en": "i-mode Connection",
+  "en": "i-mode Login",
   "max": 12,
   "box": "editor",
   "status": "done"
@@ -402,7 +402,7 @@
    100
   ],
   "jp": "ユーザーＩＤとパスワードを入力してくださ",
-  "en": "Enter your User ID and your password to",
+  "en": " Enter your User ID and password to log",
   "max": 40,
   "box": "editor",
   "status": "done"
@@ -414,7 +414,7 @@
    88
   ],
   "jp": "い。",
-  "en": "log in.",
+  "en": "in.",
   "max": 4,
   "box": "editor",
   "status": "done"

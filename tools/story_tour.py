@@ -68,20 +68,23 @@ def starts(blob):
     return out
 
 
-def typed_out(shots):
-    """The last of a caption's shots before it fades: no later one has more ink. Captions stand on black: a frame that
-    is not mostly dark is the scene after it."""
-    def ink(path):
-        with Image.open(path) as image:
-            grey = image.convert("L").histogram()
-        return sum(grey[160:]) if sum(grey[:16]) > 0.6 * sum(grey) else 0
-    inks = [ink(p) for p in shots]
-    # the caption before it can still be fading out in the first shots: start at the dark frame between the two
-    dark = next((i for i, n in enumerate(inks) if n < 40), 0)
-    if max(inks[dark:]) < 40:
-        dark = 0
-    most = max(inks[dark:])
-    return [p for p, n in list(zip(shots, inks))[dark:] if n >= 0.98 * most][-1]
+def letters(path, floor=90):
+    """The lit pixels of a caption. Captions stand on black and have little ink: anything else is the scene after it."""
+    with Image.open(path) as image:
+        grey = image.convert("L")
+    lit = {i for i, v in enumerate(grey.getdata()) if v > floor}
+    return lit if sum(grey.histogram()[:16]) > 0.6 * grey.width * grey.height and len(lit) < 5000 else set()
+
+
+def typed_out(shots, before=frozenset()):
+    """The last of a caption's shots before it fades: no later one has more ink. before: the lit pixels of the caption
+    before it, which can still be fading out in the first shots."""
+    lit = [letters(p) for p in shots]
+    start = next((i for i, now in enumerate(lit) if len(now & before) < 0.7 * len(now) or not now), 0)
+    if not any(lit[start:]):
+        start = 0
+    most = max(map(len, lit[start:]))
+    return [p for p, now in list(zip(shots, lit))[start:] if len(now) >= 0.98 * most][-1]
 
 
 def near(pixel, colour, reach):
@@ -102,7 +105,7 @@ def parchment(image):
     """Whether the dialogue box is up and holds ink."""
     px = image.load()
     ground = sum(110 < px[x, y][0] < 215 and px[x, y][0] > px[x, y][2] + 25 for x in range(36, 286, 5) for y in (19, 45))
-    return ground > 70 and sum(max(px[x, y]) < 60 for x in range(36, 288) for y in range(18, 46)) > 12
+    return ground > 70 and sum(max(px[x, y]) < 60 for x in range(36, 288) for y in range(18, 46)) > 2  # "!" is 6
 
 
 def readable(path, box, viewed):
@@ -138,10 +141,11 @@ class Script:
         return run_cmd(cmd, out / "emu.txt", timeout=400)
 
     def collect(self, run):
-        out = self.folder / "_run" / run
-        for shot, box in self.lines.values():
+        out, before = self.folder / "_run" / run, set()
+        for _, (shot, box) in sorted(self.lines.items()):
             if box == "caption" and (frames := sorted(out.glob(f"{shot}~*.png"))):
-                typed_out(frames).replace(out / f"{shot}.png")
+                typed_out(frames, before).replace(out / f"{shot}.png")
+                before = letters(out / f"{shot}.png")
             if (out / f"{shot}.png").exists() and not (self.folder / f"{shot}.png").exists():
                 (out / f"{shot}.png").replace(self.folder / f"{shot}.png")
         for left in out.glob("*.png"):
@@ -165,7 +169,7 @@ class Script:
         place, ended = starts(self.blob), {}  # ended: lines whose jump led to the end of the script, and how often
         for n in range(1, 25):
             left = sorted(self.missing(), key=lambda o: ended.get(o, 0))
-            if any(codes) or not left or ended.get(left[0], 0) > 2:
+            if any(codes) or not left or ended.get(left[0], 0) > 5:
                 break
             need = ",".join("{%d,%d,%d}" % (o, place[o][o in ended], place[o][1]) for o in left)
             pick = (n - 1) % max(rows, default=1)  # some options end the script before a jump can happen

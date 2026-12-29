@@ -535,7 +535,7 @@
   "actor": 0,
   "speaker": "",
   "jp": "晶霊術でキーファを脅す[n]",
-  "en": "Threaten Kiefer with Artes[n]",
+  "en": "Threaten to use Craymel Artes[n]",
   "max": 23,
   "box": "choice",
   "status": "done"

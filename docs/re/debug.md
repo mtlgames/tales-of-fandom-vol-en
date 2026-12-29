@@ -60,6 +60,7 @@ not change since their last run are skipped; `--stale` only lists the ones that 
 3. `python -X utf8 tools/coverage.py`: every string drawn letter for letter? Reads the glyph logs of both tours. Strings no
    screen can show go to `docs/text_unshown.tsv` with the reason.
 4. `python -X utf8 tools/centre_check.py`: choices, place names, prompts and buttons are centred.
+   `python -X utf8 tools/covered.py`: no line ends under a portrait where the Japanese does not (`docs/covered_ok.tsv`: kept ones).
 5. `python -X utf8 tools/qa_sheets.py`, then `python tools/skill.py qa_gate.py init work/qa/manifest.tsv work/qa/sheets --glob "*.png"
    --build build/tof1_cless_en.bin`, `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`, and
    `vqa.py codex work/qa/chunks/chunk_*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary glossary.md`.
@@ -74,6 +75,16 @@ Facts the tours rest on:
 - Pause menu: `0x80109E68` = 1 adds Scene Jump, `0x80109E70` = 2 leaves Resume and Quit.
 - Gallery: 16 thumbnails, four a row, with 18, 8, 18, 7, 7, 7, 11, 9, 17, 9, 9, 14, 19, 7, 6 and 7 pictures (entries 1367 to
   1539). Circle opens the caption, right goes on to the next, circle again opens the picture, triangle hides the caption.
+- Craymel Lab: entry loader `0x80080068(entry, buffer)`, entry table `0x800FE6CC`, image groups per screen `0x800FE70C`. The
+  lab block is `*0x8010A12C + 0x700`; its `+0xA9` is the stage result (1 clear, 255 failed). The player block
+  `*0x8010A14C` holds the mission: `+0x128` type, `+0x12B` moves left, `+0x12E` rows or limit, `+0x12F` progress.
+- Lab online: top state `*0x8010A164`, the screen's step in the player block of `labonline.lua` (`+4`, frame counter `+6`):
+  0-2 login, 4 online menu, 5 mode choice, 6 record to enter. No phone answers in the emulator, so the script sets it.
+- Lab rankings: `*(0x80138C70 + 4 * mode)`, ten entries of 0x40, 0x80, 0x100 and 0x100 bytes, reader `0x800AB9CC`. An
+  entry whose key words are FFFF is plain; `labscores.lua` writes full tables that way (stress screens).
+- Pads: raw buffers `0x80138608` (first) and `0x80138688` (second), parsed at `0x800A63CC`. The emulator has no second pad
+  plugged in, so `pad2.lua` fills the buffer there (needs `--debugger`).
+- An emotion bubble over the dialogue box is gone within a second; a portrait stays for the whole line.
 - Home regions, server messages and memory-card titles need a phone or the console's own card screen: `ui_tour.py` shows
   them in the dialogue box (scenes `names1`, `names2`).
 

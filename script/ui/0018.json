@@ -111,7 +111,7 @@
   "id": "0018@408",
   "ptr": 52,
   "jp": "ユーザーＩＤまたはパスワードが間違ってい[cr][n]ます。[cr][n]ユーザーＩＤはテイルズオブファンダム・オ[cr][n]ンラインから最初に来たメールに記載されて[cr][n]います。まだユーザーＩＤをお持ちでない場[cr][n]合は、ｉモード携帯電話から下記ＵＲＬにア[cr][n]クセスし、ユーザー登録を行ってください。[cr][n]",
-  "en": "The User ID or password is[n]incorrect.[n]Your User ID is in the first email you[n]received from Tales of Fandom Online.[n]If you do not have a User ID yet, visit[n]the URL below on an i-mode phone and[n]register as a user.[n]",
+  "en": "The User ID or password is incorrect.[n]Your User ID is in the first email you[n]received from Tales of Fandom Online.[n]If you do not have a User ID yet, visit[n]the URL below on an i-mode phone and[n]register as a user.[n]",
   "max": 260,
   "box": "imode",
   "status": "done"

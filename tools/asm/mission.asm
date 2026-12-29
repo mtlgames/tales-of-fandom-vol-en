@@ -280,10 +280,10 @@ type3:
 ; "Drain N / or more at once"
 type4:
     .byte I_WORD, 13, I_GAP, 0, I_NUM, 0x2B, I_LINE, 0, I_WORD, 6, I_END, 0
-; "Drain N or more at once / and a N -chain!"
+; "Drain N or more at once / Make a N -chain!"
 type5:
     .byte I_WORD, 13, I_GAP, 0, I_NUM, 0x2B, I_GAP, 0, I_WORD, 6, I_LINE, 0
-    .byte I_WORD, 7, I_GAP, 0, I_NUM, 0x2A, I_WORD, 5, I_END, 0
+    .byte I_WORD, 21, I_GAP, 0, I_NUM, 0x2A, I_WORD, 5, I_END, 0
 ; "React in order: / [c]->[c]"
 type6:
     .byte I_WORD, 0, I_LINE, 0, I_SEQ, 1, I_END, 0

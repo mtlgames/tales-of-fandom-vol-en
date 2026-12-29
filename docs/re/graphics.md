@@ -72,7 +72,7 @@ into leaf 0010 (trimmed to the ink), and `tools/asm/mission.asm` draws each type
 | 2 | 8007B8F8 | [c]の色を反応させずに / N手耐えよう | Last N moves without / reacting [c] |
 | 3 | 8007BA6C | N連鎖しよう | Make a N -chain! |
 | 4 | 8007BAF0 | N個以上 / 同時吸込しよう | Drain N / or more at once |
-| 5 | 8007BBCC | N個以上同時吸込と / N連鎖をしよう | Drain N or more at once / and a N -chain! |
+| 5 | 8007BBCC | N個以上同時吸込と / N連鎖をしよう | Drain N or more at once / Make a N -chain! |
 | 6, 7 | 8007BD74 | [c]→[c]の色の順に / 反応させよう | React in order: / [c]→[c] |
 | 8 | 8007BE08 | N回 / 晶霊石を反応させよう | React stones / N times |
 | 9 | 8007BEE0 | [c][c]の色を同時に / 反応させよう | React at once: / [c][c] |
@@ -89,7 +89,6 @@ The 20 px form is the briefing before a scenario stage (0x8006F6F4).
 `insert.keyboards` gives pages 0 and 1 new records with full-width letters. △ converts and □ keeps the typed text, as in
 the original.
 
-## Not yet covered
-- Non-TIM sprite data (entries 0007, 0009) was not swept: watch for lettering on the in-game tour (phase 8).
-- The phase 5 tour confirmed that the title credit and editor prompts survive text insertion. Inspect the rest of the online screens during graphics QA.
+## Not swept
+- Non-TIM sprite data (entries 0007, 0009) was not swept for lettering. The phase 8 tours of every screen show none.
 - Font-drawn, not graphics: options buttons, dialogs, drama-editor lists.

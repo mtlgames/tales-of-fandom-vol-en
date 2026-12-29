@@ -108,13 +108,21 @@
 0011/0/95	16,0,24,16	prompt	Switch	align=l
 0011/0/96	all	you	You
 0011/0/97	24,0,55,12	attack	Attack Type	clear=#60a8f0
+0011/0/100	2,46,44,1	face_name		clear=left
 0011/0/100	2,35,44,11	face_name	CRESS	clear=#201818
+0011/0/102	2,46,44,1	face_name		clear=left
 0011/0/102	2,35,44,11	face_name	FARAH	clear=#201818
+0011/0/103	2,46,44,1	face_name		clear=left
 0011/0/103	2,35,44,11	face_name	MINT	clear=#201818
+0011/0/104	2,46,44,1	face_name		clear=left
 0011/0/104	2,35,44,11	face_name	REID	clear=#201818
+0011/0/105	2,46,44,1	face_name		clear=left
 0011/0/105	2,35,44,11	face_name	RUTEE	clear=#201818
+0011/0/106	2,46,44,1	face_name		clear=left
 0011/0/106	2,35,44,11	face_name	STAHN	clear=#201818
+0011/0/107	2,46,44,1	face_name		clear=left
 0011/0/107	2,35,44,11	face_name	LEON	clear=#201818
+0011/0/108	2,46,44,1	face_name		clear=left
 0011/0/108	2,35,44,11	face_name	KLARTH	clear=#201818
 0013/0	all	win	Win!
 0013/1	all	lose	Lose...

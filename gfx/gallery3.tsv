@@ -72,7 +72,7 @@
 1449	238,453,3,1	note		clear=#f8f8f8
 1449	176,0,20,6	note		clear=paper
 1449	322,6,57,15	note	Aifread	clear=paper turn=10 size=14
-1449	384,22,70,14	note	Pretty rough, but.	clear=paper size=12
+1449	384,22,70,14	note	It's rough, though.	clear=paper size=12
 1449	412,46,84,36	note		clear=paper
 1449	427,82,60,11	note		clear=paper
 1449	434,93,50,10	note		clear=paper
@@ -157,7 +157,7 @@
 1454	167,130,15,14	note	red	clear=paper size=11 min=0.6
 1454	163,147,16,9	note		clear=paper
 1454	163,155,27,10	note		clear=paper
-1454	163,147,27,18	note	darker|red	clear=none align=l size=11 min=0.6
+1454	163,147,27,18	note	dark|red	clear=none align=l size=11 min=0.6
 1454	166,186,19,15	note	black	clear=paper size=11 min=0.6
 1454	374,166,18,27	note	light|blue|cord	clear=paper size=11 min=0.6
 # UNSURE 1454: the box at the bottom is barely legible (something, embroidery?, that should not stand out)

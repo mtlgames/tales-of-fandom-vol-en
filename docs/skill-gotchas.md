@@ -32,3 +32,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `platform-ps1.md` (Engine patching): armips symbols are case-insensitive (an `equ NUMBER` collides with a label `number`), and labels defined inside a `.macro` are local to the expansion: put generated data in an `.include` file instead.
 - `pipeline.md` (Checks): a write check that only allows ranges accepts the right bytes at the wrong pointer. Record each write (original and new bytes) and read every string back through its own pointer.
 - `pipeline.md` (Extract): glyph rows that code cuts labels out of by position look like lookup tables, get marked "data" and stay Japanese. Follow every "data" string to its consumer.
+- `pipeline.md` (Checks): run `jp_left.py` over every pointer of the built EXE, not a listed few. Treat an unlisted target as a string only if it decodes strictly to its NUL; its spaced-text scan gives false hits on strings concatenated into one file.

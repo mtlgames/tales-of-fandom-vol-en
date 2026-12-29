@@ -36,7 +36,7 @@ def done_rows():
 # (address, length) of the code and data the engine patches (tools/asm) may change
 HOOKS = (
     (0x800910A8, 4), (0x80064640, 4), (0x800F9D54, 1536),  # latin.asm
-    (0x8007B600, 4), (0x8007B61C, 4), (0x800F8154, 0x800),  # mission.asm
+    (0x8007B600, 4), (0x8007B61C, 4), (0x8007C168, 4), (0x800F8154, 0x800),  # mission.asm
     (0x80062498, 0x154), (0x8005D11C, 4), (0x8005D2BC, 4), *((0x800E5F74 + 12 * i, 2) for i in range(9)),  # labels.asm
     (0x8003CFF8, 44), (0x8003D024, 34), (0x8008D098, 8), (0x8008D0CC, 8), (0x8008D758, 0x1344),  # ranking.asm
 )

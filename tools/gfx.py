@@ -362,6 +362,8 @@ def rows(group):
             cells += [""] * (5 - len(cells))
         if len(cells) != 5:
             raise ValueError(f"{group}.tsv:{n}: {len(cells)} columns")
+        if re.search(r"(clear|align|valign|size|dx|base|turn)=", cells[3]):
+            raise ValueError(f"{group}.tsv:{n}: options in the text column, a tab is lost")
         out.append((n, *cells))
     return out
 

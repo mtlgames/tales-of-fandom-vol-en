@@ -69,10 +69,11 @@ def starts(blob):
 
 
 def letters(path, floor=90):
-    """The lit pixels of a caption. Captions stand on black and have little ink: anything else is the scene after it."""
+    """The lit pixels of a caption, inside the screen's frame (which has more ink than "The End"). Captions stand on
+    black and have little ink: anything else is the scene after it."""
     with Image.open(path) as image:
-        grey = image.convert("L")
-    lit = {i for i, v in enumerate(grey.getdata()) if v > floor}
+        grey = image.convert("L").crop((12, 22, image.width - 12, image.height - 22))
+    lit = {i for i, v in enumerate(grey.tobytes()) if v > floor}
     return lit if sum(grey.histogram()[:16]) > 0.6 * grey.width * grey.height and len(lit) < 5000 else set()
 
 

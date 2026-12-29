@@ -87,8 +87,8 @@
 0006/66	60,120,200,26	card_sub	Cress's Story
 0006/67	20,12,280,33	detective	Craymel Detective!	size=30
 0006/67	20,45,280,20	detective_sub	~ Keele Zeibel's Last Case? ~	size=16
-0006/68	24,82,79,44	lilith_y	Lilith	align=r size=25
-0006/68	103,82,197,44	lilith	Does Her Best!	align=l size=25 dx=5
+0006/68	19,82,79,44	lilith_y	Lilith	align=r size=25
+0006/68	98,82,197,44	lilith	Does Her Best!	align=l size=25 dx=5
 # gallery and credits screens
 1364/5	all	allstar	All-Star
 1364/6	all	allstar	Dream Team-Up!!

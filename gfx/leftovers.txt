@@ -233,8 +233,7 @@
 0023#6f8	15,0,25,16	83	pad button icon
 0023#6f8	55,0,25,16	11	pad button icon
 0023#9b8	15,0,25,16	17	pad button icon
-0006/68	24,82,79,44	10	edge of the clear rect: plain background
-0006/68	103,82,197,44	20	edge of the clear rect: plain background
+0006/68	19,82,79,44	20	edge of the clear rect: plain background
 1364/14	0,0,242,67	11	TM mark
 1364/14	242,0,14,46	63	TM mark
 1364/13	0,0,244,55	5	TM mark

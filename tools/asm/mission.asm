@@ -30,6 +30,9 @@ I_FRAME equ 7       ; the frame's colour icon
 .org 0x8007B61C
     j mission
 
+.org 0x8007C168                 ; the goal panel's row counter: x of the number's right and the word's left edge
+    addiu s1, s3, 0x35          ; 0x3A in the original; "rows" is 11 px wider than its word
+
 .org 0x800F8154
 .area 0x800
 mission:

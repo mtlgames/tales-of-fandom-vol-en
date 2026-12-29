@@ -97,7 +97,8 @@ def encode(row, original):
         if group in SPACED and fields[0].startswith("　"):
             lines = [centre_like(s, f) for s, f in zip(lines, fields)]
         lines = [pad(s, n, group in CENTRED) for s, n in zip(lines, cells)]
-        if group == "subtitles" and lines[0].startswith("  "):  # these cells start right of the button's middle
+        # these cells start right of the button's middle
+        if group == "subtitles" and lines[0].startswith("  ") or group == "login-button" and len(row["en"]) % 2:
             lines = [s[1:] + " " for s in lines]
     elif group == "dialogue" and jp.startswith("　　　"):  # a title card in the dialogue box
         lines = [centre_like(s, f) for s, f in zip(lines, jp.split("[n]"), strict=True)]

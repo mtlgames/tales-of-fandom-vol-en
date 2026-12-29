@@ -78,7 +78,7 @@ into leaf 0010 (trimmed to the ink), and `tools/asm/mission.asm` draws each type
 | 9 | 8007BEE0 | [c][c]の色を同時に / 反応させよう | React at once: / [c][c] |
 
 The player block is at `*(0x8010A14C)`. Bytes 0x94 and 0x95 of the lab block (`*(0x8010A12C) + 0x700`) add 加速状態 /
-闇状態: "Haste:" and "Dark:", on a third line (the sentence moves up 4 px and tightens to 12 px lines).
+闇状態: "Haste" and "Dark", on a third line (the sentence moves up 4 px and tightens to 12 px lines).
 The 20 px form is the briefing before a scenario stage (0x8006F6F4).
 `SCENE='lab+down,circle,200,circle,200,circle'` with circle pressed for 15,000 frames reaches type 6.
 

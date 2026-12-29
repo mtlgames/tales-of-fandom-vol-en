@@ -2,41 +2,37 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator.
-- **Done:** Phase 7. `python -X utf8 tools/phase7_check.py` passed: `build.py` makes the two English discs (text,
-  redrawn graphics, engine changes), nothing outside the allowed ranges changes, every chapter has a story-pass `ok` on
-  the current text, `docs/polish.md` has no open line and both discs boot to the title screen. The phase-5 marker check
-  still passes. Seen in the game: the 25 routes of `tools/tour.py`, every Craymel Lab mission sentence and its briefing,
-  Latin name entry, the seven scripts that grew past their sectors.
-  The failed phase-7 review's four Important findings are fixed: the online ranking panel is English
-  (`tools/ranking_tour.py`, seen offline with sample entries in every layout), padding stops at the box, and
-  `tools/verify.py` checks every EXE write, pointer and TOF.BIN leaf against the plan (`tests/test_writes.py`).
-  The second review's three Important findings are fixed: EXE changes must lie in ranges `tools/verify.py` declares
-  itself, besides matching the write log; every copy of a redrawn image must show the redraw, found from the original
-  archive; `tools/leftovers.py` scans every EXE, script and UI string for Japanese, with the deliberate runs listed in
-  `tools/japanese_kept.tsv`. `romdiff.py` and `jp_left.py` are copied into `tools/`.
-  Open Minors: `missions.lua` seeds no target colour for mission types 0 and 2, the box width gate (`boxes.py`) runs
-  only in the marker check, choice `30640:43` drops the term 晶霊術, and "mv" (D17) has no owner approval.
-  Phases 0 to 6: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build (`docs/re/archive.md`),
-  extraction (`docs/re/text.md`), engine spike and marker disc (`docs/re/engine.md`, `docs/boxes.tsv`), translation.
-- **Next (phase 8):**
-  1. Set the phase-8 check, then tour every scene on the English discs (`scene_states.py`, `tools/tour.py`) and run
-     read-only visual QA on the sheets (`work/qa/manifest.tsv`). The `warp.lua` scene list was written for the marker
-     disc: check each still lands.
-  2. Not yet seen or heard: **voice playback** (TALESXA moved 8 sectors on the disc), Lab results, pause and ranking
-     panels with the redrawn words ("Points"), memory-card screens with a real card (titles, default name), the search
-     results and the web list's own rows with data.
-  3. Stress saves need a save editor (D10).
+- **Phase:** 9. Release.
+- **Done:** Phase 8. `python -X utf8 tools/phase8_check.py` passed: both English discs boot to the title screen; every
+  one of the 6,174 story lines and 166 other screens was shot on the current build beside the original
+  (`tools/story_tour.py`, `tools/ui_tour.py`); all 833 sheets have an `ok` from the read-only reviewer (Codex);
+  every string was drawn letter for letter, bar the ones `docs/text_unshown.tsv` lists with a reason; no line hides
+  behind a portrait where the Japanese does not; choices, prompts and buttons are centred.
+  Found and fixed on the way: every menu window with a choice list froze the game; stray letters in a gallery note; labels
+  cut off in the drama editor and the Lab; page counters, bookmarks and logos off centre; the colour missing from a
+  Lab mission; English rows running under portraits.
+  Voices play right after TALESXA's move on the disc, Lab results, pause, rankings, memory-card screens and full-score
+  screens are seen with data. How the tours work and what to run after a change: `docs/re/debug.md` (Tours).
+  Phases 0 to 7: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build (`docs/re/archive.md`),
+  extraction (`docs/re/text.md`), engine spike and marker disc (`docs/re/engine.md`, `docs/boxes.tsv`), translation,
+  insertion and its checks (`tools/phase7_check.py`).
+- **Next (phase 9):**
+  1. `tools/release.py` (from the skill's `assets/release.py`): build, tests, smoke, `jp_left.py`, both QA gates, four page
+     screenshots in `docs/screenshots/`, coverage, polish ticked, README, debug tool off, patch re-applied, zip.
+     Two discs: one patch each (xdelta), and `patchaudit.py` on both.
+  2. Agent playtesters on the release candidate (skill `references/emulator-qa.md`, Agent playtest); every report line fixed
+     or ruled in `docs/bugs.md`.
+  3. README: hashes of both original discs, how to patch.
   4. After a script edit: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters
-     --glob "*.txt"`, `tools/review.py story`, `init` again, `tools/review.py verdicts`. `verdicts` appends the Minors to
-     `docs/polish.md` on every run: remove the duplicates.
-- **Debug tool gaps:** locked Skit All Stars entries, live network responses and player saves. The states in
-  `work/states/` were deleted (7.6 GB, disk full); the phase-2 check command regenerates them.
-- **Open bugs:** none.
+     --glob "*.txt"`, `tools/review.py story`, `init` again, `tools/review.py verdicts NN` (appends the Minors to
+     `docs/polish.md`), then the tours. A change to the EXE re-runs all 294 story scripts (about 35 minutes).
+- **Not seen in the game:** answers of the i-mode network (the service is gone; its messages are shown through
+  `messages.lua`), and the strings in `docs/text_unshown.tsv`.
+- **Open bugs:** none. Open Minor: the box width gate (`boxes.py`) runs only in the marker check.
 - **Waiting on the user:** nothing blocking. Notes:
-  - Decisions D11 to D17 in `docs/decisions.md` are the agent's defaults (story and mode titles, Cress, thoughts in
-    parentheses, gallery notes redrawn in English, Latin keyboards, memory-card titles, "mv" for moves). Say if any
-    should change.
+  - Decisions D11 to D18 in `docs/decisions.md` are the agent's defaults (story and mode titles, Cress, thoughts in
+    parentheses, gallery notes redrawn in English, Latin keyboards, memory-card titles, "mv" for moves, shortened words on
+    the drama editor's buttons). Say if any should change.
   - Some staff-name readings in the credits are unverified: 塚田聖, 角康昭, the suffix of MIT Gathering, and Sho Yuki,
     Mitsumasa Fujita, Masako Ogami, Natsuki Isaki, Takeshi Yaegashi.
   - About 30 gallery notes are best readings of blurred handwriting (marked UNSURE in `gfx/gallery*.tsv`).

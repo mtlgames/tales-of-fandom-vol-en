@@ -57,6 +57,12 @@ Standing non-bugs, `ok`:
 - "All-Star", "Dream Team-Up!!" and the other words of the opening slide through the picture, so an edge can cut them;
 - in the gallery sketches, a frame or pointer line drawn by the artist that touches a note; notes smaller than the sheet can
   show (each was compared with the original at full size when it was drawn);
+- notes in the gallery sketches keep the artist's row breaks and stand where the Japanese stood;
+- the gallery's page counter ("1/18") stands 9 px right of its box's middle, exactly where the original's does;
+- three lines that differ from the Japanese on purpose: 30061:11 "Uh, pans!" (Keele covers up パンツ with パン; in English
+  "underpants" with "pans"), 20130:108 "this splendid contest" (the line also follows a draw, where nobody won), 30640:43
+  without Kiefer's name (30 letters, the row above names Kiefer);
+- lines that were checked against the Japanese and are right: 10150:5, 10202:20, 30660:68, 30830:2, 90010:11;
 - `names1` and `names2` show long messages two rows at a time, the rest on the next tile or not at all;
 - "Trial", "Demo", the clock and the pad symbols that are English or symbols in the original too;
 - a tile that says `missing` on the right side only.
